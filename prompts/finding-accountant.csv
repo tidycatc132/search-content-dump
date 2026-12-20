@@ -1,0 +1,25 @@
+prompt_id,prompt_text,intent,audience,query_style,notes
+fa-001,when should I hire an accountant for my personal taxes,informational,individual,short query,replaces a near-me query
+fa-002,CPA vs tax preparer for individual tax return,informational,individual,short query,
+fa-003,how much does a CPA charge to do taxes,commercial,individual,short query,pricing
+fa-004,best online tax accountant,commercial,individual,short query,brand-heavy
+fa-005,accountant for self employed 1099,commercial,self-employed,short query,
+fa-006,how to find a good tax accountant,informational,individual,short query,
+fa-007,"I have a W-2 job, a rental property and some stock sales. Do I need a CPA or can I use tax software?",informational,individual,conversational,
+fa-008,How do I choose an accountant to help with my personal taxes? What should I ask them?,informational,individual,conversational,
+fa-009,I'm a freelancer behind on my taxes. Who should I hire to help me catch up?,commercial,self-employed,conversational,
+fa-010,Recommend some reputable online services that connect individuals with a tax accountant.,commercial,individual,conversational,brand-heavy
+fa-011,"What credentials should a personal tax accountant have, and how can I verify them?",informational,individual,conversational,
+fa-012,"Is it worth paying for a financial advisor who also does taxes, or should I keep those separate?",informational,individual,conversational,
+fa-013,how to hire a bookkeeper for a small business,informational,small business owner,short query,replaces a near-me query
+fa-014,bookkeeper vs accountant for small business,informational,small business owner,short query,
+fa-015,how much does a bookkeeper cost per month,commercial,small business owner,short query,pricing
+fa-016,best outsourced bookkeeping services,commercial,small business owner,short query,brand-heavy
+fa-017,CPA for LLC taxes,commercial,small business owner,short query,
+fa-018,QuickBooks certified bookkeeper,commercial,small business owner,short query,
+fa-019,"I run a small LLC with about $300k in revenue. Do I need a bookkeeper, an accountant or both?",informational,small business owner,conversational,
+fa-020,"What are the best online bookkeeping services for small businesses, and how do they compare?",commercial,small business owner,conversational,brand-heavy
+fa-021,"How do I find a trustworthy accountant for my small business, and what red flags should I watch for?",informational,small business owner,conversational,
+fa-022,My restaurant's books are a mess. Who should I hire to clean them up and keep them current?,commercial,small business owner,conversational,
+fa-023,"Should a startup use a fractional CFO, an outsourced accounting firm or an in-house bookkeeper?",informational,startup founder,conversational,
+fa-024,What questions should I ask when interviewing a CPA for my business taxes?,informational,small business owner,conversational,

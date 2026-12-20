@@ -1,0 +1,292 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "how much does a CPA charge to do taxes",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_04ef711afca81c95006b286586d83087d1be01968c07d23f29",
+    "object": "response",
+    "created_at": 1797809542,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1797809551,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "rs_04ef711afca81c95006b28658794e087d1a284af7e2fc2e14a",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGWPOhjq0t8omFjx011uol1__B66CapjevWrDII274MLpLz7QkR1GSgjgbccgZvFqh5lg_mjhbfFobpp-fLAWbvRO1KEivnmB0JDsgiiTMzuhbucPfJRsfRs0wY7g_5Xs027fx_GTq06B_usRX8KCaDPkq5IpUFO9wXiWSbTNWhpGYc1W7mQfIgicJt-oY9NaQ3oTBq3lrjJqpdSOx6IQO66_EqDKdLlcVM2hbfk2PdnkC09j_HsY7UxVghvfaubcDcbja0OzHa0fPjpxUa_Bb38VNFctjp6aYQDxm_D3IG2PsRJTL12g-bHByiZOhOQY6-H2z9C5tBxha_4hUP7oALs974naiI2dC4MmdgUAgdnmCOnBtTWA1lm5Ql-h04YRGAgKMJDT4ZGQHQ-Pz8KPgBYRVeRrbGJq_qnKhb7Dt8g21bRuToLgF2YaoJ5wuSZCetgEkdgYgTYOWmw0gwXWOsWPo8HoqB45kfb0rL7CiKsRVMQseGj2gPlnQhM9Sr5QG-uoBSV8usUFxQdhLLC1GAXWC4qA3P7-IZtmmkPVTGdJddTg2xwjxXTKXnSUf6CFWF-g_LR2iTPhdNqCc7s1wL3uEdsA7REeqMuGSVfRep-sWL6kc9Sw9WCXyU2A3Pyzv8csrKY0pEbYkMMYNcAf9Jqr55qIVpUpKhlo_PEyVDNI-Zl9QTNT_-vDY9iNVoPN6k6En5LdspUNjy9JaI_6VHnS2QNdS9hQw8iEyq_0DIqOtJwSVnFIiWVR0qsGCzoH-RW2H7oXO1HCQVOAwPZgzGOXp0nPDVlOEZO9Nd8lO5F6BhLuQh5t4lpzXo_g-v3LgmJ1mG7CNxxvKFhZgDzU9U4vaDcA0zjhmutLwng8FVAbIHeREnj03wDWOk4p9Sn5hZ3UI8vwPSAy4hB5SoqH_ev03-Pa5AUZGQYRbCmQ0XmEzZMrDJcUnPYP2B9NsirOS8E93Zld8-34dPbBTuU89XcmXEH-ZzlYKcxxyBKt8Ex1Hx3i4h_gIjLkhTxwbzYmeI2ZASE7C7YZYvblKwS207H0dXluxfGS75rs36bSSzM_qy-cHfeHMYNncbcHY9DFT3XiRtss8CKuYRUe2NqRzHdq2gEzq_80-8U99ame1QvodZV9k92f6NSytPbgKa5izLssv_NBdNA44TL84Xl3ffFtRH1nj0zfTmRcgEQF8uSbkHZMTrSV6xE9jvEaTJQP7Lv-txJYA8VLXjoom_wYh3-PmppkTVUidNXwdGaKIHx73rdDDZyjr0raN9cbCjHo5dZza3Hw9NImqs0nWa-QNDx1otrXmGxGXRpR0OzYv5V1W0-dBkThR1g8JfnZokDQHVKS1ezP3zWc1zAw-Vj4fKn3hnax4gQaLwRaYYr8F9mCoYbbUwu50e_r1wGcnnkEqWzuVZPZlhY1_7pHi2N7gh5kTE0mNlWbl526V005W7BhCvD852ig5oRN1u-LoV7LdtUhyccIAfhOwwv7scK90UFWIjLX2e2JP9gMpw5LylS5ulAVDHl4fs76BftzKqfTDdkK4rVGZe65MwEJiuLn2tYFZi64c8W3whhDL-fIADP253BnD_3m9Vm58xoDcSQ0Z_vRItULHSHg0IN-Upi-Qspq6qDqHwJtOqVg30vqK1yUM6vpNpi_HZ99ve7-liDvFtzKgvMCqgThhYmfLojL7cP-WWxUiv6F7ueI60gf3fC098tfnfvyjMv93Foha9_5Jw5tpr442DR_YoeFMnjyrQyjo5M2uc46AvXmOXwh5p84Zk4RKVx-EwttFAaGvRzOLNehIAX3SB0GXg0qle9Lj0FFLHzxNQmgE3C9vYB-OucKz1iw4ZR7WFHGSANd794nlu_iN8XXgxuePRB7eUSgOUN_A9s9Tl-xZynoX56j5yT1T7J-h7ZwdEypFyspBicAAX2loYcUD15zsIIFR-s75ZUQ1Y8X3xqw88dIPimUx_7MV3xOmfHButGjzJ2_DA1wVbcp0EUle12zNb9OZDUBfonZRGPq7CrAHSSSE3EurhkhqeWWf_u_MsuB_qc9c5D2HsD7q01dU5TMQlv9lmh9gevrWDSCTWDycFymr_ZH9Fec8vAhwvXLxsMiP9--MV_CNi75sVtCg1k9fjpL_yUIbbC-eUEeJH71xzXIJMuZscdFicf6gU0W5jK4qSetn01mjdZ7fJSBERJXigG7RTa1z6WrSGFN4T-UfRdDOPqe3gFdm_ObZK12mc9zZEZqLqD5lGXZIrJVzSdB1UyulOvT24lmn_DFbufyUaLh6x-5kQ7JBZ4bNanZxfy8ahgWkai8QBrKvYMkDcTAMyidCqIN6IVJNfmB60E9ciJAJ9dzD6fOnRPrVjAPBhIYzkNRLqldDgXVRwJ_qm07fSs57-wcYmXpBJh6srQdFki3eiWeNFW2-wjcaRAKmTz1GwCCL_xf_XZsBwsyxpRu1Kia37S3f-h9CE9j1fm72EM1X6M9BmJ5Wsa3v9ObZsmCzhb2jgIUbKeLQyhzxIaXQgvoXyaRiLiUIhaELr6d1U9OQhzbJ721uAhYxnWyo4ksZlBMYML41cxp5qUzkrTIUx4zugng3z0CjnvzKTDYSK0bckx8pjxUkNQ0UQMrxjLRhdp_5_8Ff3eVoiD74_7MG1ZwpowD6oVlRsWiUWaqM3asqmtSKDfoqA0JOe4bXL28EJqCu3K8PIIUIAL23HjRY5x3aLY9wfSU-SHj-ePWPNK90ikLn_xrMYCS4A7aJk7VfsxLdpU9eLdT9rzNuQREmqQ5eu8O2fhVXuyfZtRF-EaS8dFX6xAnKJNYhUzwA7mBFgPl8CPziXUoaWnjsCVxOXJwlmaZ-yxOxDiW3TZvfk_VwafX2a1kBj0amPjl68KrP8MAlpIF1V5",
+        "summary": []
+      },
+      {
+        "id": "ws_04ef711afca81c95006b286588214087d1af3df4b986aebc73",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "2026 average CPA tax preparation fees individual tax return United States",
+            "National Society of Accountants average tax preparation fees 2025 2026 CPA 1040 Schedule C"
+          ],
+          "query": "2026 average CPA tax preparation fees individual tax return United States",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-planning/year-end-tax-strategies-for-high-earners"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/retirement-planning/smart-tax-retirement-and-estate-planning-moves"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/h-and-r-block-usd5-million-settlement"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/trust-and-estate-tax-changes-to-watch-in-2027"
+            },
+            {
+              "type": "url",
+              "url": "https://www.longangle.com/research/how-much-does-a-cpa-cost"
+            },
+            {
+              "type": "url",
+              "url": "https://www.usenino.com/blog/how-much-does-a-cpa-cost"
+            },
+            {
+              "type": "url",
+              "url": "https://bpa.tax/average-cost-tax-preparation-cpa/"
+            },
+            {
+              "type": "url",
+              "url": "https://strataxadvisors.com/average-cost-of-tax-preparation-for-individual/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.houston.tax/blog/how-much-will-an-accountant-cost-what-houstonians-pay"
+            },
+            {
+              "type": "url",
+              "url": "https://connect.nsacct.org/nsacctwww/findapro/howmuch"
+            },
+            {
+              "type": "url",
+              "url": "https://www.fidelity.com/learning-center/smart-money/tax-filing"
+            },
+            {
+              "type": "url",
+              "url": "https://countsure.com/blog/cpa-tax-preparation-cost-guide/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.teamdigiworks.com/guides/how-much-does-a-cpa-cost"
+            },
+            {
+              "type": "url",
+              "url": "https://taxstra.com/resources/how-much-does-a-cpa-cost/"
+            },
+            {
+              "type": "url",
+              "url": "https://strataxadvisors.com/cpa-tax-preparation-cost/"
+            },
+            {
+              "type": "url",
+              "url": "https://innovatureinc.com/how-much-does-a-tax-preparer-cost/"
+            },
+            {
+              "type": "url",
+              "url": "https://abjtax.com/wp-content/uploads/2026/01/2026-Price-list-for-preparing-2025-tax-returns.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://0e190a550a8c4c8c4b93-fcd009c875a5577fd4fe2f5b7e3bf4eb.ssl.cf2.rackcdn.com/EINPresswire-841645248-the-end-of-hourly-billing-ignition-s-2025-benchmark-signals-pricing-shift-for-firms-1.pdf#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://gdccpa.com/wp-content/uploads/2026/02/2026-Welcome-Packet.pdf#page=3"
+            },
+            {
+              "type": "url",
+              "url": "https://tonyduea.com/wp-content/uploads/2026/01/AD_txPrepCosts.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://northeasternadvisors.com/wp-content/uploads/2026/11/NEA_Accounting_CPA_Tax_Industry_Report_2026.pdf#page=12"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-dft/i1040gi--dft.pdf?mod=article_inline#page=129"
+            },
+            {
+              "type": "url",
+              "url": "https://connect.nsacct.org/nsacctwww/findapro/howmuch?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.usenino.com/blog/how-much-does-a-cpa-cost?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-dft/i1040gi--dft.pdf?mod=article_inline&utm_source=openai#page=129"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_04ef711afca81c95006b286589f49487d1ae955676afca7a58",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGWPncmXyNNzbq-A5P9cEpjrOCWoREmeBL7p3yLjXaNstYmk3vXgaw3GBGD8VGT4gei5O-_Ofk9qCCnhA3Ox1JEaUKdz8uzHatpyffS3FExCSvKi2ZnDRrqmUSb3n_Kk6Ql32eKZeexTwLmQ55zXnVo5QokrfmuFvTkEAfthdgVKo5gopDl9DFhDcBDNkNW_GaAFQdIPr1r2zNI_WICSPCEaaEtjgXIqdVQy-_F3sRhZOAVtAhN6ofZGbyCdr1zsWHrSZsSZ22088rO-JD3VuUiyLfWp6IyS1uJ5gInd6aiw9C7z5NVUnMWQhGskUtPVOF2But-OKG6ZocyN5-NYkdmi2OEDFDWhUxqbkT06B2zbkp_p70iQVLZDTrool5fvtA0hmYu-OUG_6p5TvAX9b208_E62pNjWM68V1GZc4IgPvTT6-triiNyp9OwSIfmO2TIkQnPib0YNWTWBkHZ3PkUtF_a2oc_-SC0G1VpjGsZmItRK-6GW1pkg-NjbCb37nclSNoLBbaQyRdwzLoth_vQc0eKVU8ZfekK4tzpFSt_xmxpCcV5fGJM5pSnhOVLEF4TNFBEEvIUtGPbDzaeHxhFG82er7G-Ni761TsH95_H_BgunZ0FVx0aEGlM0y3Vb53ZY4YH274tsdkbnFuMbKAyZI3ED-WW93GM5pXUHGQ3hcMVHzUK3FTk3TsoC-OA7hPG_whhdkaZsMNQ605SmSuPdQYyyxFqdEP4tk4ZiEifCnfp8JpbME_7_NB1FsB5OusWAJEOPkHPO04ivb2Gn60BHgtSZ4o3R6y664pNzCp7EWLn0wlCM5ZfoTPbllbyQnKG4_oBO7OLlK8xQaNj02GM3tGt3xUdS6NtUFbi7n20YXW1Z4Gt7RFU_AaQW8Ux0pAGsX1Fqg9_J_ggwZdjV3uKBuuFXvExO2myQTA0L1Guhblq9k7JwQIek9LA8LH4cQGs8sYrBMHbuMm4Bc_kKkyFUGTmze4RBekv64Fym93jFZnIDtqHHodaW6qHXFCv1OeuB3Hf2KwMoRMoBnyhWbFsj1-Nqf1KIuy-CI07y68myvWKkxHxQdmJth4KFs6iLMNH_t4aTfXrhA3xpNZJzyoaBUbUYbK1w3aRIjzlbCgjKLBHMLhQQ8MsUGgAaDPz6b2EXxPE9gbAfnnqZdnjVkb5wLalUK3_igJP4Jj3xh7_kuGQQEPHEj0BGLAH-9AO7qUmu8Xn3jL0OcDvDEazB4rvmmGiaMUs8WwI8ZHSmp3DefQEfJWmdMA0Skk6cZQpbJseJi14z5In6xVeMzC0Ob3BA7ILY3dlOHFHzm0Lgd0apb73xkMMBbIGqayJEzu9zkRYIrs9ceF2-daMHTJmHizUyGmIy5K_ZLIaQVrOrFTHJxaY6FFFgA8aJDE0Zd5iYxG1Ha7hjvxOjevRq_nhRPc9_FIoGd8xv_Aexev0YMNZRi0SczmufK-RsuqZnnEczBAXLC4pb4h9EAN7_RjdStG9WvvfCSVc_b2zB_AVZdNq-T1daC-SrlJrqo-6jRKU0m4OwbV5aH6ckDC7BoY0MOGvUgK6c_M4xNIFaTaAvamJN-9GAlZY8VqLiMJ3HlEZvxkLXcrqjdQcEXogu-OrHx00Xvzy_UuoPQLWc4hZ0SIGM8BNqpyp29T-eKLKZHnUL1r3R_WOyKIssoVVgxJsUjiLxg5iLuQjc1VdttwNVpJ21xm_Y7J0NJskYPmKFqax8_kaqARXtFS-aPiiCwjyW7ZuBAhxN1-SEXq0zpHrFGQ4ohTZtf_bqjJNtHgPfdyY-nkRnhh8VwiTgSZa3rOzhwHR2X_wlXAXNBAC9BWfQepta-k9sQi86Os1eORc6af8qWkQs-aVgdawlO47c_Htq9O_CZ_RyFqpI5Z9nBHPe0-Uj_TNTbUhILAn5W4mU-J1yyZRQMGKk_TVCqn8Pa6DRkxoPBYLRWkQBYbz6H7SMcUlxG_FI7gXPRc5-gDLFYNgasAa3-jXwT0tcqYOXBlDlmfDjzFCCIku5GPiaAQWoBtvPkKSu3o24uflVelxHHOJqzPAilJlPmXt60QvJ9VcCukpHWkWWRzwr1A4bvY2dm_gm5NH5wxge9Q8owWn3tZN95cFqq50CnTHStX6fzw97aj7eVqfrtjTFqoWpyiUkoCrNqvGlAHKq5Yiownkp3cZQc0zZ9nJqHfqzviIe2MONpz0J42PPfSh2dP2oh-1srhaumJ5q3trHuE56KVcc4SOqZVDV4QrzGEooFYg4RIdmy-QnAvCDNXB6xZbeER4GsNr4hzgtZ-iu3kM7kMEcWqr_0SIdsV-yXJR6Ki23gWTAxCY5T-OPjEL4eHLxYhCDh2TCqAjI-bBLpom16UILUPcQ21UQ2OE6iHLRXTn8tkAdMf0imC6FjlHWzcOa562xoyqRdnbxG5k0U6lDYFHUDoExMKujXeRwui09YZdhHtLbiNtcOhgmXx6QT5TtOTJbbMfxjavHu5NhpV9UHsFfdxVBot2wYz4qWRxi9FO340rQJECtfjI03QnmCoMvyD1q2KXNQZJLw49KiGFldxoElaU0Ygo2OXg0SD1kCxyhqHN9w-zDfJRGd2GykyMFbkOT8ciCOzs2oE_LOXd5kltjOgJvX4cdx68kurfod-sS--i4H45cOnI05Tdkwv_0C3JY4qDBM4DDp_mxKpN2gGToPntJVfvZa-YwgzyVCoo6iYeIfo3ivAbvBDOE_9h1UcgE37uIIA04RmxX_JyT6VNi6Zh1mpJ_JJU2Stv4GeHkjbbfWVpo3vEF7O2ACykDWGzYvzyWrfTFVnXmf1R-TFOh7MiIB4wTIKe4b9MEJNbtBtfIFL4Hvc_6YqmuJAOHgTYQn4OYjAnCmOH2Fd0Awz7tSDvdzSPA_yZ38R6sqrr-TEBhEg3Wo9qswAQ-lfa5FT9lv3S8Yp1hys5qr9PzdCEkHdVgUmcwpdw9oGFckehFEltLbT214B979T9POUzf_L4jtfqwzKCepUYGvQjXA4Pjb28rFlO28JLVjxjgMRr4MqT01-tiEIcJNwsQxXosTLEMyvDMo68P8rOf5cSlTBKifseZppVWC3jQA5Az18iaWAI5cXUMvigO11GPMheuIbnAqFbGGJQ=",
+        "summary": []
+      },
+      {
+        "id": "msg_04ef711afca81c95006b28658a7b3487d18d9bfde4b1c7b0f0",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 896,
+                "start_index": 801,
+                "title": "How Much - National Society of Accountants",
+                "url": "https://connect.nsacct.org/nsacctwww/findapro/howmuch?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1175,
+                "start_index": 1087,
+                "title": "How Much Does a CPA Cost for Taxes in 2026? | Nino",
+                "url": "https://www.usenino.com/blog/how-much-does-a-cpa-cost?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1390,
+                "start_index": 1283,
+                "title": "2026 Instruction 1040",
+                "url": "https://www.irs.gov/pub/irs-dft/i1040gi--dft.pdf?mod=article_inline&utm_source=openai#page=129"
+              }
+            ],
+            "logprobs": [],
+            "text": "In the U.S., a **CPA typically charges anywhere from about $250 to $800+** to prepare an individual tax return, depending on complexity.\n\nTypical ranges:\n\n| Tax situation | Rough CPA fee |\n|---|---:|\n| Simple W-2 return, standard deduction | **$200–$400** |\n| Itemized deductions, investments, state return | **$300–$700** |\n| Self-employed / Schedule C | **$500–$1,200+** |\n| Rental property / Schedule E | **$600–$1,500+** |\n| Multiple states, K-1s, stock options, crypto, complex investments | **$1,000–$3,000+** |\n| Business return — S-corp, partnership, corporation | often **$800–$2,500+** |\n\nA National Society of Accountants page cites an average of **$273** for an itemized Form 1040 with Schedule A and a state return, but many CPA firms now have higher minimums, especially in metro areas. ([connect.nsacct.org](https://connect.nsacct.org/nsacctwww/findapro/howmuch?utm_source=openai)) Recent 2026 pricing guides commonly put a basic CPA-prepared Form 1040 around **$280**, with higher fees for business income, rentals, K-1s, equity compensation, crypto, or multiple states. ([usenino.com](https://www.usenino.com/blog/how-much-does-a-cpa-cost?utm_source=openai)) The IRS also notes that prep fees vary widely based on your tax situation, type of preparer, and location. ([irs.gov](https://www.irs.gov/pub/irs-dft/i1040gi--dft.pdf?mod=article_inline&utm_source=openai#page=129))\n\n**Rule of thumb:**  \nIf your return is just W-2 income and standard deduction, a CPA may be overkill unless you want advice. If you’re self-employed, own rentals, have RSUs/options, sold investments, received K-1s, or had a major life event, paying a CPA can be worth it.\n\nBefore hiring one, ask: **“What’s your minimum fee, what forms are included, and what would make the price go up?”**"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 8721,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3712
+      },
+      "output_tokens": 582,
+      "output_tokens_details": {
+        "reasoning_tokens": 137
+      },
+      "total_tokens": 9303
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

@@ -5,7 +5,7 @@ Research repo for two goals:
 1. **Compare AI answers across platforms.** Send the same prompt to ChatGPT, Gemini, Google AI Mode and Google AI Overviews (more later), record each answer with every variable that could explain a difference, and note what differs.
 2. **Build industry content indexes.** Collect the pages those answers cite (and the top organic results next to them) into a per-industry index, then pull the page content.
 
-The first industry is **accounting/finance**.
+The first industry is **accounting/finance**. The locked core prompt set is `prompts/finding-accountant.csv`: 24 prompts about finding a bookkeeper or accountant for personal or business use. Local-intent ("near me") queries are out of scope for it and will be studied separately.
 
 ## Layout
 

@@ -1,0 +1,290 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "when should I hire an accountant for my personal taxes",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_0e665012cc36b277006b286567acf887d1b701813630757481",
+    "object": "response",
+    "created_at": 1797809511,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1797809525,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "rs_0e665012cc36b277006b286568ad7887d18ff1c4e7cd0e407d",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGV1By4K8_VtwAjvNpJtYyz1RYcA9xPHGav4PQpsq0Mxze_x7zVuLGQzA3lLOuzgS6eg4KA1Ee0tt_iWRS5y16WNBwFyY3QH4rnGj30PBz05wfBtwM5y4_89fKlJMjhg1BQZLlofJPIPOLVu1BiKGa3TJvlCFQcU5_Di0OP-IiJkJDg_07UNdc5eOkC7IRq7vpzkFrNsTDfm1pDI9CKIQH7kWQEhSCeCcr-uAjAJUaF6FSJInIzs8KtwIU5oruhqgq9tb76bqh8D3yYxsyDhgfhtr80QRYShIAzpgSn1Vmg84_tTpsK2dAMgGmboMSG2ua3jNBOAKogcBribkoDHv9qaDNPUlT_Ft6RdQ_LlXbg-U0sd3BITlEWv_45sLMr62SttbZ1lIhDhsGdGTojYMIqMHDjyo78sTeHtHHFgpKxekgdcYze2yyK6EUMbIEs-gTGytdHzwQODJNg81LEdN3-nkm6LRF3vIRd9PCtrVzLOSfg8dhKOKcl44wspIjVXV6zoNkIDkerY0vI0fKrF-E4zeLDXl2BxSzEiWzscL_V4f8ESgnsjzlzSkKs3mmvhJybrrRPebPZA-yzKlu4HSDEvYJSlYUBNtXUzazK6Cqym_caI2pI8YwfWyyNhhxAqwsDeGxTSYNsZCI89T_FEnPUbj1ucv0XvoM1AFLCoZLSZ0JBHLy6tZLORP6PWW6jlnPRxx_JRGBvsE_eStkU5kDd18_8eaM5R5xFjDmMblAgn_-6poMlaJeFWakuekyp42Lr4dpgvuCphOWPuQ0qmG8JR2SzAAu61DjSpyrKTpM3cTvMorGDJkmuHNhO9k6sBOaQ-zXgICdfeKWVJHv2xuXYn5gLqN9_vGJAJUcuaGEpuhZ_w8n8rgwHPBiDPiSAh-T5OOXpCgak-GWDJzfK2PyMmCindHQXnZS8emRcUro2yeeTCWT_DpRDyFMFnNLunMqcAbHQLx4BV_8ytVKcunfRUyOJsrw_1mTdZBQOF0SNwIXxOBxOHZCIMAkUqMBzl0FDTTddac4d_Tx4AUX8nTsFiYphmC_835j-r7jHn5YiK-7_CzSA8gODy2DoMPZzUNz3KVEYTPGH98BC8u_y0vtTSfU9eRYBYLqeNx-rZ2PURtNQ45cPSR3LO1D2d6pgYa7dhaWgS9H8fDMmtuZF8rIYZdhNQxT13z_6ueFk3W6IRSKoCeWJjUAKCmnFXM2jZ-rqaPEYo2KqBME-QAuiFe7sEreqqtYgI5ER0ECEDj9gaYUOy_nqgaWCg3n2aCbDY_2jc3dmFQEp99QOhiQzrjLBSKs0---ibBqmEX9QuSkmujUCb6UsAkWVBxpoxps4Sj35cak7s78aSC49seEmnq_-co8mxZ8jjTBJfreDot9wTpY-Nn6aKcalOTrMIoeW_rIKQvxc9dOfrEom5tmDJtB4ynqnvqhqskI0wpJq-tpcAfB8q_FDYc1VczP9-JLQegX40Zd3JileQ4H9yzoYiy1q5lLB7z7nM61bQKS_bEu4_nQ3e7umVF1Q4JMRoslXz2KZ1BEXGZX_sPT9xizQRdhXGLmvShWGVm91UlWFJ8Knll-3LdTkbTTK8-rthJcTGbUsgx8VyJVSBLNYgDK6zrNJFL3nkxPp3NXpEIvABXW_FZkyoMv9SYTI7Eg9Nomqt53v_upMcx3pkbHLDbn49vnyPlf3vIcrYhHFRu6FTn2eluHomKHSysQrUgyFk0c1H8dt54QNk1s6__y0y4mlEZ5Rr45FaER7wIsc7UwXB2qyD7LDhnG2YMMyZ2Kb85OQYJeg_wC9g1e1wn6NSyC-gSmzRBoNA3udquzG9hLeJBacrH1tbaOAZh9yA02euJE3ahygFEhb-MnLxaeIFoC4z_ctGLkRtmhwXvaNB9HOGlWYZngdwlndKu1cBlcZDFsNqqb5TuUFyIAo9xqmnVJz8wqftno89Aej-t0xsIeXDO0yZU0DzpmvPUm_bZ7Jdk_9uOrLCPR8gli64DsxPKqJ5CO50TSPdHg1mnHRGAuZY8Idc-DOTIKz8mi-lMlfT4mr0bSN1NKEGbS3FpVEBproD47oU7uneBIlacb8ftO4KSbYio3QDpZCpnN_iMnHtID8i_2ooopqEzfDvcXKFpWl6Xf733JkfxjMtunyBuINzngDVq6P4fzO3150mClo9jxrWI4_TYVsdrRsjB0f2ZbE3zp2Bfy85Dx5g6TXlpfBbjomjXVwMlv5kmjGsvQsMePH489MXwSuCZj6rrBPQRWySX-pSneiaDEvPL2b2CStwl1Xki_SB_NdFuvb9XDiv2IyIQoTtwosnKrPVM0lIdHOk4bHjAD0i2NyXGCPoOZvFaGTI9iXiG_K745gMTQJ3L8JHWzNQKDW7ClDC8Ma-ixE-aLeijBVuERi0INppDJz3vVX05bBsQKk-f4PmkjBRtNaXyrc3Gkb2pORHCzORVyXDdccZBk-42_LCk1WqHTOz-WpkcJ97fEmjixH08T55DVhzommvqEq0L9f7GD-IyXJk0K2yTItwSp6xcZ1l7fEyM5Qn4XG-e6y9kxtoiqYDkiozJn5VPAAahYkQ8XseAQKVOCep74oO0kXWgkSbFMHxm2yVJTiV3R4HMBDKE12_JaJfO0KVhfD2lGx3kkgVKMrd26khUbE7aQV3Mydx6YfgI5fSO9ag9l0d5Ftl4v1s7TYcrmXlN5oQyTeTsZrD2DfDY1ZAF2T1ODhBs2wJzzL1qcAZwpdMdfZK2sUqhECa5ZqIdUZjPNQDYwvy1d-UGQrivKYV9TzhcyxcF0R1DMxWVwgydtZzLwNRkJnFnbD09mnOJA6DUxVtS17XPj6W0vKpstcrb7vIr7xR9B7pRZWIQDpVPn0ETSq80CXlVA1KzpDs5eq53BtuHz5u84oCNtuE-vMtWESfJUckklkgBUOScghngCWK19MkcGzk7rOOy9HU10W1QVuG31BYCo71G7AmbQZBzWMzZGYRIMry55bJHGdBaWDikzoGcQ2tT-iFz3a4cPpQTMDWwALWbqcpHMoa4o2lOxFI0afrHaPIVmxL5d3bI3w=",
+        "summary": []
+      },
+      {
+        "id": "ws_0e665012cc36b277006b28656967cc87d1a5a95b70839fa949",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "IRS choosing a tax return preparer tips personal taxes",
+            "IRS Tax Topic tax return preparers choosing a tax professional",
+            "IRS Direct File tax preparation help VITA income limit 2026"
+          ],
+          "query": "IRS choosing a tax return preparer tips personal taxes",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-planning/year-end-tax-strategies-for-high-earners"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/retirement-planning/smart-tax-retirement-and-estate-planning-moves"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-planning/year-end-planning-for-high-net-worth-families"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-planning/year-end-money-moves-for-americans-living-abroad"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/ask-the-tax-editor-december-using-savings-bonds-to-pay-for-college"
+            },
+            {
+              "type": "url",
+              "url": "https://theweek.com/personal-finance/dont-overlook-the-charitable-tax-deduction-this-holiday-season"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/taxtopics/tc254"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/newsroom/quick-tips-for-picking-a-tax-pro?.com="
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/newsroom/tips-for-choosing-a-tax-professional"
+            },
+            {
+              "type": "url",
+              "url": "https://www.taxpayeradvocate.irs.gov/get-help/filing-returns/choosing-a-tax-return-preparer/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.taxpayeradvocate.irs.gov/notices/paid-return-preparer/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-news/at-04-26.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/choosing-a-tax-professional?mf_ct_campaign=tribune-synd-feed&utm_content=syndication"
+            },
+            {
+              "type": "url",
+              "url": "https://www.consumerreports.org/taxes/where-to-get-tax-preparation-help/?EXTKEY=AYFCF06"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p515.pdf#page=80"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/newsroom/important-reminders-for-extension-filers-choosing-a-tax-preparer"
+            },
+            {
+              "type": "url",
+              "url": "https://irs.treasury.gov/rpo/rpo.jsf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/newsroom/tips-to-help-taxpayers-choose-a-reputable-tax-return-preparer"
+            },
+            {
+              "type": "url",
+              "url": "https://www.fairfaxcounty.gov/familyservices/sites/familyservices/files/Assets/olderadults/golden-gazette/2025/GG%20January2025WEB.pdf#page=12"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p516.pdf#page=12"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/newsroom/selecting-a-tax-professional-as-a-small-business-taxpayer"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p523.pdf?os=win&ref=app#page=23"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-utl/OC-Tipsforfindingapaidtaxpreparerorfreetaxhelp.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-utl/OC-Tipsforfindingapaidtaxpreparerorfreetaxhelp.pdf?utm_source=openai#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/taxtopics/tc254?utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0e665012cc36b277006b28656b859487d1ae25d3ada1ffcc05",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGV1x1W-knyavU013A0rJlV36gVhG_9JGbPn-5D04Rl39c78Pg_TOwey6zCmtTci3XLPWGhkVq_Q5ekjWQd8pxchjyyHT1TN0i9SHhUALP43kUSVoFnwMtjBRY70JqF7K3AkmfkNnFPjLTlwflqrPjmmM78i1kiBPK88RZJFb7d8fDchJqebVyjn3CzyFP9WD9NdxGwGsUEKzai7OwZZLX0mi0kuosaGgpnwdAOwcCa8OAP3JDN8FLCXGNRObJ9gPIWhNSSdXBV7HcexWOZRdnHmSXS5Oq1MujYnqthezaqT5cELmsDiWiroB4taKrAPkeYsDmVyvA0b_vkx-svq9gqxtyXEJwC7IlKPs4YNO1hVrH5Rc5t3B6WIfmJFg7XEXatRbpDvTn8lqgTQl2F0qf8fyMiPzZpMB8YTrsYHvyxtJc6LJmiwcrA27aco6_9BOWSCMZe8R_gmDSTlLAVgRnWu5Uf3hYHKCdioP-eW2vqlSds2rRnGXXBST69qgjFNClaBZytboJrV6oZ38mp6iyoERiOayYs2cyMShXUx1Wa49epQOJr-FYabIAExV1TZ2cVU9jEu53nJiwEZytbi2oChOQzH9AdVMzAOF0SgpZKtv4SkclYYI5DzkD2HGFgtol1Op6dT0KDhBRk55Yp2M16SfRBjmPQL-FC64bD9bhmRW0cUp7OhpaK-2395iowT25hRHOozkM-SQhTAE3piSVUhYXyBJOAY4QPOXFxEpfsyfIl9lqFCcLLUP-sn-DNjSoWmsc5AGYmdpSuNWX3qs_CTryqZr_cG21BwBFMeBAUcvGRexx4YBvrKplbI513kdZE3VuEbwbvWS49Fw7-GaqlNteHbaWrSRnVLm44xeWGYaEjTkzZWG1hbT-VDAG7H1PN_FJRaq0CfXkn1Y9Xc7MxjeplOBwoZhKm_YFM2zfwwqtV-kwxMx9pBYJArfSlszt2yLMkUuazh_9xfCFK3pS00RTGkuG0K2SYpjcLqlQdUeu7Q2pcGUlBNBiH4Ki9ZGwhjDpZ5-FxvW-o3k9QfWEN8dVcapAlIw9t-j6PDKkiaxa2lvLbdPxqzUHVk0ub-S4ugqUClOe5fnNlRxKtXWFJ2C5OSp4Nc27JVD_9_WO_89YXn5N4c99myzhex_3JwAGiEnGgLnulMNK_v14vFHJLy_jXlcEsEsYE-MrG8fT1UyGeHEJSIBlcl1qBkUPBAtDI7Kok9e1jb_NUMCZR-wfWbpDT1oQCW516zt5jjRbyX6GLLyiL0P4uluUispAo7w-rdyN4y8l08kqSLwJdVpCokhf1f_HB4UmyS5a7CyE2LCBb6ILM33zTdo-0ice9VKSKRwY7HIyUMYc-PUe2je__XLUFY8eRGNLovQg3w4p1Y6BChZe_N3lHRajCXnQ4nEBc1Bf-NazXGSUed2yXoEQrZeLzOc1wJssvUW8foFwVGqXdsPeslRw6DdH3YtjatxVxjssnvxsIIqbRX0YdTN0hnFyKBTdHmsKlt_T-dnvjLTIiBNVo4Awu5OFMVW6JWAQF3btulWnqdo8Qzl1Lfq5n5Enr9lN0o2v29C1H3ruoImeWgUUpW_Sebgz9ML1Tlv6K-2sTA_Pi3-2mnSbeQzmVMsiqmaH0C-slwwJpCX2T2nvr09s8og18WGfWKsTSK6k9WZ1ZN1AInxXaSKWjEbe_QmUJFWwPrTCdIpVBxyBjiUk9Zkaaxw2fI9mAVuQfkkr5sX0TPs9bHDjrGAs-mbwhcL9rHAWBgY-z-iK0uX8YkhVLUZ8dwFJq7dKp_IkMpo-9C7yuPLF3zZtv2W_BFPuipdXA-X0Gs5hy7AgraOVqKf08bz6DdhBLTo365Xs-KxxzcrEukuCsqCsHZOAFbD_rp9r0-bc4ihixDdflFDSFmmJrmrqM7SkEjrPwn4OQSAQhcDvnrcdVHBlQlfXdymvvmtaYO-iaR0Zsj-AuiQDQrIymRZiNrzRR7P7y2cWilG3qQ3IAjOKfLSY7XSjbvyQWh1yjwYm46W1lbhq7H2peJey2vru2Gy4VDBsSPis5gL0zKC716pXbTn3jmf35TpyvzyCV8Vce8c6f9BEKavzwx4g58s5YkwDmbdO_qeZQb2J0CElgMI9BF2vg-acyCUHiWet6dU9B4lRYu2Ew70V0MLH-8GXViL6QS83uz6e0HOBsAa6xl9dImO88JcybRA27T3YoDObKYu9ET1nLEg2sS2XGGj-iUsXvZ5ciTu9Qx_f7jY-sJ2160Znshyl5HNpwwDG5Xf4MAe6j7Wg74ZDPu0kZzKHCYCrfCOkIIweFqlFWj6CNyBthlkTCMDQWj0wI7RDq4WEHzwBZyRoc4-YqORJ46t5nNzNljZ6LggeQCKQ3McXFsdU-5kk568NnXnxd1trFgpegIeR3mO-jPj_2Z5-29tHgzkXfjIgpt_xcrrFbDFcv-yy_wHWhs2hO7itblmnGi11YzF8KSISo2frgYCK_D7oCYwCxbfazv1NoDInA-aFbdCmaoH3MSbrXKqYsZhrcxXi6E3EsTsgI8LMYMQNv0v8-ZHUOYX49sQkBdHU81YLne87SMcY-Auyye6sNj6arAR6Z6k3DfcODdIcawzgThHy3y6cvUXc9R3fNdvrlYxRbFT_jdkE7bup0coR0ii1FW1iZg-bNvaVBKp4idN6JLWxOAenluxWHRFNExAHy5IEne78Lw5qS9DhvZfRGNloRLYGwwLnF0w6um5UcJG-9VUpQJpfS2-AiyBKQ2cS4yYV2OTEAb1kCISNrOxtqtLycfNO2LwJI-7g_yvwe46dnMT4zMaVdMf-tYAy8T2oxWIml9zj3-ZE_nmBzXR3FLoXcJMD5tvipZHzV9WRWkMGA4CG6dkqJfuc01l7i1bO5LaOaRqTQpET8fHgxXncYIi2zg-xAxIgX8uZFBXj91raUV3M3DtOsmeRSbfbZbqJkI3nIDO5P0x6yRPnCwqwPpEjT11J7-4UDHqH93hKJwtVsMCjLYWwXxPPthELRrl_3MkVxp6fUSJmOnUS1USketLuexv7rk78fYyizf4qlazB0ihsytG9uZAC0GCw_T2x_yjw3YCQbCYPdpJ8LDg9GG-4NTCLxg4iqa6NgFyTV05ixxrxUhKWEylm6nbi-UPRB6kl-5M_D9FNWzn1aq-nNKoN10e28k5nLsHObf_SUSAD9mM3lSAipyLu_rigtmSVWW1RdouIvZGPY5FqN-KGBiqfG_VbTscyHnpCKe8PusmIjXCN7qm8wyhHii67M4xy2-TjzF9mOViF2do6VFE2A9kdpO0jiUVlSSyNpfB8HOzQQnB8RBQgOXigmHdNbp65bv3qNO2OQipGelZJSnBVtewNIFixsazda75fUhqO80uyudYHmOQxZfr-Lp2r_zpOVRNDukhBsaGEeq2UtTyGl1VdWm7BDkv_kp0GSItQuQN59GNPvYCZanncD2p7KkONexKMeBiRTsxbxx6usbzO-tUivN10Yyf9Yd81qV5z8H9SQsjPWTTz1G4hvcaOOd7m5MeH43G2322C8WOUgpSwYxBdgqAvYgs80xBwxJJPunFvMvV22HtD2YeblU3WAvVlBl2iq_3wZDb3Wj2H9NnMelbjAvvhIlhAjqbPY8-ujE3PLAyPebGsqdRYcvQE-gNGtNbwAktS40Yay2TOm5Pk7zf57-tZslSC9QWi6OepVOFAytKfhDrctlm_1eZ_ld9lZm6mJJGSuwDKgICKIvBwHT260xtdTBFQhIDRnRn0idR2YneuilQL087cFo811FitSDEcjTDK6w3_GlReX4u6olqqvVB1ebVp8xD7hED1rFhpLUbcDwugHEjb7UrgGRnSzKXttWq4qqWLQZt29Xo6wap6scTN7juq_NqIka7ks247FD9UxfyQrOLBtsolxqI_wGZGvSYmnnLfUAowpYLRU8tc4XH3OSVbW_Jv8U70qxrojBi-a-B56rtT_489aY8l77AzljAbLr1wgM5XLg_qnK07aF1clog14ZzhS3WasOQW_sn1S5urA5eG7i1yfrj4Jlog1AvKReBv-WMJ-q3Ewdsg==",
+        "summary": []
+      },
+      {
+        "id": "msg_0e665012cc36b277006b28656cd76087d19ca7e723a82b2f6a",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 1695,
+                "start_index": 1575,
+                "title": "Find a tax preparer plus free tax help options",
+                "url": "https://www.irs.gov/pub/irs-utl/OC-Tipsforfindingapaidtaxpreparerorfreetaxhelp.pdf?utm_source=openai#page=1"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2481,
+                "start_index": 2415,
+                "title": "Topic no. 254, How to choose a tax return preparer | Internal Revenue Service",
+                "url": "https://www.irs.gov/taxtopics/tc254?utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "You should consider hiring an accountant/tax professional **when your tax situation is complex enough that the cost is likely outweighed by avoided mistakes, reduced tax, or peace of mind**.\n\n## Good times to hire one\n\n**Hire a tax pro if any of these apply:**\n\n- You **started a side business**, freelanced, got 1099 income, or need to file **Schedule C**.\n- You have **rental property**, K-1s, partnerships, S-corps, trusts, or estate-related income.\n- You bought/sold a home, especially if there were large gains, rental use, or home-office issues.\n- You had major investment activity: stock options, RSUs, crypto, day trading, large capital gains/losses.\n- You moved states, worked in multiple states, or have foreign income/accounts.\n- You got married/divorced, had a child, became a caregiver, or had major medical/education expenses.\n- You owe a lot, received an IRS/state notice, are being audited, or need to amend prior returns.\n- You want **tax planning**, not just filing — for example, retirement contributions, Roth conversions, estimated payments, or year-end strategies.\n- You simply don’t understand the forms and feel there’s a meaningful chance you’ll make a mistake.\n\n## When you probably don’t need one\n\nYou can likely use tax software or free filing help if you have a straightforward return: W-2 income, standard deduction, simple interest/dividends, maybe a basic student loan interest or child tax credit situation. The IRS also points taxpayers to free filing and free tax help options, and it maintains information on choosing qualified preparers. ([irs.gov](https://www.irs.gov/pub/irs-utl/OC-Tipsforfindingapaidtaxpreparerorfreetaxhelp.pdf?utm_source=openai#page=1))\n\n## Best timing\n\n- **For filing only:** contact someone in **January or early February** so you’re not scrambling before the April deadline.\n- **For planning:** contact them **before year-end**, ideally by **October–December**, because many tax-saving moves must happen before December 31.\n- **For a life/business change:** contact them **as soon as the event happens**, not at tax time.\n\n## What kind of pro to look for\n\nFor personal taxes, look for a **CPA**, **enrolled agent**, or experienced tax preparer with a PTIN. The IRS says paid preparers should sign the return, include their preparer tax identification number, and give you a copy; it also offers a directory of credentialed federal tax return preparers. ([irs.gov](https://www.irs.gov/taxtopics/tc254?utm_source=openai))\n\n## Quick rule of thumb\n\nIf your return is simple and the software questions make sense, DIY is fine.  \nIf you’re asking, “Am I missing deductions, reporting this correctly, or setting myself up for penalties?” — it’s probably time to hire someone."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 8685,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 834,
+      "output_tokens_details": {
+        "reasoning_tokens": 226
+      },
+      "total_tokens": 9519
+    },
+    "user": null,
+    "metadata": {}
+  }
+}
