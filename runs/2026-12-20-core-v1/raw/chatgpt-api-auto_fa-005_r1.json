@@ -1,0 +1,289 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "accountant for self employed 1099",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_0fb78f64464de6b2006b2865a12e4887d1a28c5b621c0295e0",
+    "object": "response",
+    "created_at": 1797809569,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1797809582,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "rs_0fb78f64464de6b2006b2865a23b3887d1becd82fef5630790",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGWu5r-mSlkpg3LL8GZVVFaoD3dGxe3YBjaTAQHIgvhWUW1I_kRoJeYPrMwGaqmB2WXlu-KWPILYxs3UFWyykyPAwyyHzwpJMS84ZBahXMGWvcIPWgCs5kCpn6O0mUTX16zi_2b2aIvXFSuPNueBTzSLB1Vg6soKOPIQ7h0dgHkwDyHdmfDQjB-lE556nTg32Doa-9aFLetb8AluxTjEmKOFhIq4tOHblDH9wI9RlcphctqoBYY2zJQb5ET25XRwRa7Vj-FnDT0G-T0RoEtFW9Y-6O2tdevz4nyFN8nWtsH6nLJbd4Q_yvLV-_j9eGjFCiM2uYfGxSiTnOdo1Uh6zWEkCU9LEInt9ls-5H4X8UBPqvso_G3__PjqfLDVrc1AhP_KpS31jV6cwH5-MdSSV-MnzVaejapi5o_-VT_gh4mqAntGZ1_SvoAgjYG9E9VxHRiI_1cU3uoWi8lvvZVOQ1Hw0V1npWV3VEfwm32vOXXiY9gKv38yByeKpyOUSgtEUtHTbgl70C0tDdPNqa2Xf4J6bHNohGFAXMpJ_NJCyrJCmGNdxhH5fmYwJls3zoCpm2tBbSXaD3RKju8pxcODyQ0t_OJftzyaqsX2-GP5J9gs4MKrPErJsijzD0_g6hIRCK-sxKPo8LnO53O1iEMlKfQ9CXFqO2oODDpHSnwPHnIGWCs3KVcIkTuD_ew73qw5rlXMQcDidzmjNx8Vjgk-3iFPGOYqhffFa5KsfIrjATrSTgIQxYD_3kKyCJGlEyjxzxVR_ifCXmo0kA2csT_akC1n3PMshpixb-D8CQY4izsaDzsD4SXbDKdR4_emBl70eCMcSUx5Jv9nBxEd_NTTysIbrSD1ltS3hMgd6o60WY8IVsMn5ZzpsJFXhTqhQtYyE1-eCat8wLH1gEzFUF0RmWMxMXSiiWC29jD3LIzg7xLHTjqcHjn3fsqBm1aD5dO0mmljq4GUMBTUXv07dKqunRqUVMmfntvdGPeraYPpA8JkAGZq6-CUQNol2s5t_Ooty5lt9Ku8lTZa2fYsVNOWF8w9fRO8IvUHMS0Lg7k-FqbkFcLwe9Jqe_HbR1nl6WhSRLK_zbdEaJ7TdqRS-iVSlilArAAa5pk3XqE7l0_sbNpl_auoXqaUqYyKlsI4Qxd3fQC0I2XI2rNs414Z7gqRHwU9rR8j-UtCYfPJ_ree06LDXv-YegTvvIBI4LJR3PoaUp1Z2VrAkKKX1oI_NJCt6cS0Ex2ljUBbXVbiNiUSnXdPQLG2-EIVKmBfYi-TC6p60A-gAtEKSbFwhxOD9_evd6yjJuVESfHj3x0llYajE4xoGlsvqBbyEVjpAJcGyh6iS5vFw8dPlMw4dzYCXlWRPV0iRKFQo3yqnW6fREafBD-Kj0FU4rLdAPuxnkyBK2Uyke2-IgQIy7PzzKa3k9EazaoqJc1pZp_Uv--5fbb9f22E0qjXw-B0Dm1lt3nRO9WRFIo_AfTLZIRbVj18W4p1__2wGAweF1B0AtcFwC1Y_KmBscVNscShOLn4UL5sYI-2q5qnUpesYKuRKM8daQdbCBM7OmUhbFHFIN2YICWHPtmIIpsP-qinu0wRdjE4rLS2taM_PF1lUzwulk5uGbep8o_WQwNLfmFjGMqoBp48qXoB814tffAcjes25BQPcYdWs76sxCre-XTsiNd7GRbXfyNclHTCBzNj04pc7zZF9qe_yDVQZ4DMuigvD2NyJbBAjp6T19d2TdFsHTEZOqfTp8yuoh_qIPMsj4OtWjkyzqHMnD9kATY2hNAXj9OVI4R8akauzm_G0PabS1cd4o9e9YCC6_62bSl-4G3PSCBE_RGWhlkFoSQ5ztNQi9bp8-ZslRbfg-__BSkiD-X1gP6GKvIkpFlTDegJ1G8mjK0BVQnP-6hSDj7Bu3mhd_Br8_afUwiXK26Wl5IrlObIUWS-4Ozv_3lNAHQQLVdAOR9nZxV2V06MSNEPB798JvKnPp6q86vrJQhX_DljHHtgTzqtARZ8aaLlzx8vGk2flDLrD4ZUl6soJJrhAU_LdOdEzvxcbPpS8z6BhUkPLvDxp9oOSx8MQXpJ1lXfCuxn5v_WtgjFJ0OuKL5tEyuYyGjiO4PKfYpHPkMqy26FC8y58BKJQjzB9HxatDv_iB8nIQNCSrIygRQo7JuS6UVAXyU1dzbRSXFLQnvqrzFx2azBAx_WVfhi-iRRevsjzYFqISkCHfuinUZHz-2k0M56GTigQ_VTAdP1e3cNpjWce5iMUH3WtnvotxWdPfAHRqFn6PVcGAIUrRqe5sXg-MlCVV0HjJ1VKEEwEra6ZtYChTsBKSwt0wfQ97Irx4YuyKSeh05nFyCJw3LiVNSNQKoImDlh3np4wCaH1BGD3JA2N_pbHz8JNRw_oi-9vE2iq17up7BZkBrUYL_xu6A-EIboqr7cLO5GHYaSGiraSqncYOGiObQQz2_20PbLmqSyPOUyfXE8z8-dL2dNeHCvka2Lp5Im-TQfZYCuFGbFkp668gmM9Q1b0XFmNb2_Mr_SkPZIic56B5Dj3G6_-5E25paL4namZm18fSVkaa6poXizB_HjVOOvrL2frzxJO0-7UYlK2OuV_-taGahw96SN9Pcli8lxZwxwO-CeVgyahhZ-qPkm_c_RQWddODbVQ74_7Md_LNWNA2ZSHdB9npQFfb2fcPV5fk2eEujDpTxzts_XRUtcfTy6bVPDYwr1RNr1qKe0XRYjq-LPRJPDuKUFJhF85mWR6y-nR73JI9u9LHVvsZiZdzamjBC6a5k7OVVnEOWuviK-3-p4FgEDQ9TGgFamzJtkUg9INTqtmgtgddJ8IYeeuHb5P-WAJKoV99VIjN83d3wusk_3dBa_X_xyxmNyAVYseaksYoaS75dwCjpMLILVk_Ibhi9C27Nz0SyamePQketRXpzcu3FfPLzxA7mjuTrTz68BXg01Qo7qMfpx1U4HuQAhLCLZS3Kq7huDOnh1c8gBS2qRQdmdqlO_9hzxr27cWsoTOtXN6_wNkDlPO6uLV5UTEP6sRVymIcTTbV0xV5JSBa9oPuDlbWosQ8Xt6k1_ipI4oR3I901w85V-FCajEiBMxDRsOJKIUzRn9nXJA3yzOMtM9Xfb9QRUB9jtF-2sLHs_Zdj6hUgnHj_MkeFET3ImDojBi-N1eF4t-PyJ-f2VZs6yBtK6nl7IfKBYDR5K-TiZGzZc2Rxa3Y2dryj8TORTgEKvo8YU0HaVrg3qfqZ7VsLme4jWNPv2Mp46D3jCcBG4L6bc-dn9eoEXMUn92zvkyZnwdG-jaRMjjv4vKLo4NDxhJo1n4TJzlopgf7xTRU-cCOWRGo-SaM8Ab5f5TMAqe_2hH4utNsLhdZGGV_1JKw0BPHPGTbBz_h2b15BbuGwgMbEfXpciO7Fi18dpBW7Eny09Hk3b4Aekko3WI-YH_05HQd7JieBRpd_0Ah_VOv3BSxsu",
+        "summary": []
+      },
+      {
+        "id": "ws_0fb78f64464de6b2006b2865a3244c87d18fe2872123f7ed25",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "IRS self employed individuals tax center 1099 estimated taxes Schedule C self-employment tax",
+            "IRS 1099-K 1099-NEC self employed Schedule C estimated taxes",
+            "IRS Topic self-employment tax Schedule SE net earnings 400"
+          ],
+          "query": "IRS self employed individuals tax center 1099 estimated taxes Schedule C self-employment tax",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/ask-the-tax-editor-december-using-savings-bonds-to-pay-for-college"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/social-security/social-security-earnings-test-explainer"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/retirement-planning/2027-retiree-calendar-social-security-medicare-taxes-and-market-holidays"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/what-to-do-with-form-1099-k"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i1040sse"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employed-individuals-tax-center?ftag=YHF4eb9d17"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/faqs/small-business-self-employed-other-business/form-1099-nec-and-independent-contractors"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/sole-proprietorships"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i1040sc?ref=blog.limewire.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/manage-taxes-for-your-gig-work"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/taxtopics/tc407"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/faqs/small-business-self-employed-other-business/schedule-c-schedule-se/schedule-c-schedule-se-1?ref=freedomafter45espanol.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/taxtopics/tc554"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/i1040sc.pdf?Tag=IMU#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i1040sc"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/forms-for-sole-proprietorship"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/i1040sse.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/f1040sse.pdf?tblci=GiBepIG1e-Lot2yBgnXVUzB6yQRnA5nN4xEp8xWaSkSGciC8ykEoxPP9lILN27EBMPqfTQ#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p225.pdf#page=82"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p225.pdf#page=78"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/f1040sse.pdf?ref=blog.freelancersunion.org#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/what-to-do-with-form-1099-k?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i1040sse?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employed-individuals-tax-center?ftag=YHF4eb9d17&utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0fb78f64464de6b2006b2865a5256487d1bff97ebc18af816f",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGWuLpWYRilcihbcud_XtdRqpw1_qVn3uyJQ6Ex6m-P-ppVbrVNvcJt0M_Qy1zCWjdew0doLnRck1_v2UKBuXzCLOeSjZvAAjE6s_Xsn2YwMPQd7OMANKK08BSAe9g1_sWI7NmawTLOcjxl8PWdHT03zJW7CFUVxAQy9eQ-sgDNhjYdqv7MAzWhKybFoovo4kUwgpxWOmy6uh4eSVzXzRNLI-vaVNr_jbNQG95wdVml6REFI9EKCDGZXLaw7cylSyhsUnl8eFgmrLQ9YPJ7I7cRsdJBnrxKBF_kgqgFUFPhH7IQdNmznwdYzW50fvfjrwdOlFl3qXWg0CDrGZ0vVbPPTulBCDBtD-Fptkuf91qUKt_oQS8Muc2xI-hE1yVUFz-x3M6-yZcS0lDreJfNqMorD5XGF0an9shmRPMlLOsHSnqormwnaAP13PWfKb9MON04Te3AMC9TZs-2jG11X5zkYPxTvSZRjMzyVXybLP-7NXrvANcLOzrn_HF-e-7BmlQIJv6YOpRBzey8GjAusdvb1Rnfeg_8ta6NYqwnyIyjglGR6BO8YoYNw5OKqeEm1NanBQgTmirY7BSLmWjldPr8yyGAZues9jD9dn0lI1kKeExhQJU7Hb5IoLGRmASGUa5no-f2mroJX1zLHp_p3s1asObNDLKVeIbUPtcWIqkPpcVuiADfQ56hNlr79sBpu5DxlZqtED_cedRpfyXw32BBu4Z79HAdbjf2KBsMDxa1G2d4wE1LdsQ8WQyalUZjr6LwyQK8nztZLZ7wC4ssk_FsJB-HVRqe0U4sn9XCBga1CccCu1wTwFaY2_35H8RYW-q3VGwuk8YJQCN7IrOdj8kRuQ9aY0s5vLn9TwK0nsle-e7rlisMT7wwptKtA5X-6U4GlUrtkReXLyN1qOn7tCOMlX4VEHuXITGcsuYjoCRmeR8PDAZ7nfqCzOc8T8iFhP1vdAQ_jtfXttsuYyetWwChW1iwF7f5Lyqz_WApe1F4rt56DO23ndZdOfT1mhKX5wJbQaIU16WEjXBZn2P6jQSuUUy_L8K4Y3v4yymEkf82aj9qiBrXCpNM8QZfUTusZWccfL49zzVTcl4IeRQzVgfeMo7uLh6CzLX9y6zbEotOoaLplqV_NhxUvD1-rYdE0rd3QOWXLb2ZWmnbLP3nxl1BFmx7n8Bg-ILEI_SLS_ynaoflPnJBcvWMdCrwqOa_eGJ3FFWc_8VXXAqt6EcUUWHgbJn_0U7u5we92_XHBcdxxv5ibBGSAikZ6FfWW2RGpnqlc87RamHTIIJENdYZwgUufAFcyODLWat54zRe9G9M52IZ0LUQ7H4NL3xGfgPAgxaQQ2Hy8El1m6vl4t0gwI2FGeHISik1azeLHnz_XLrkgb1tQ9r_3MscHixP2O0hTQ-02SV_SeVVra_jeKQfdP9VZt081jLEYEYqG80H-nlvRknMQjY-SvNIqTPUONA-Abhhz_lNVg7vzmzsqqzpwl9n8lNUdzGQNqrQ5pqTmY3P6Ha23DbZowE9oYpPF1i3JKnjOAleanzbjVjf8SgnjfYCqgfxlV3HKHX0J_tOxw1XYGxAG03YebN2eKA-TprpzMNoY5A6HGWZthZSsNjfBXulJHWBqgKKHa_Kmz5Pl1KafrqnfXtxkikIfk9NJux2FknwP-5SXLK9oFg206eC-y7-xWqi0bWWsRYa9ifmsW4MvJCrV7K0SJtQ6X4s5oKriSk0DEFDiFKcYS9s0dfM334XYrVDpOR2UhaAIMc7IWwnQm0_4Lcw67bRdgLHjRIH4HzDGURproCk-ODWuZsXr75cSL5QR6DAN7bARsQO8qOu8t07wrbjj4yErUd07y5W16DTcdmd6KHuRDyNS4aL3pl9kAJui_4nU_2vlt1-djy5vH5fTZT6lNmxLgYHFj3WmUbEbH6SnkCUeJQPkZLrMLBbx7Z4du_fQUJc1VwnHOuB7pfkry8JnL0ivU-6K0sFwSfNPDfrZN2rtVmuJ8-sKEfFV4y4Y9La0aXcKESJNlrhQl8_5wHyJunxOCKKsbVCI9ibxxKrMV-tiAD7fTr9HExf9ERzlSbeMoeS-u4cPNSV0dzi_JzBmBvtI9mIET_Qjdkb0v6XKj1Buh3Ghw8dgkBJOet9pvv4AT3b6NWQxsCO5ZyNi_x8EhwTPK6R7vaWiYhQWIXfCaBitOzz4Lwe61cD3pGg_-4xgiO10qA7udsiv-xL2d5KBEDZaw91o3XsP2WHDo_7awg4Q-Y_Qb9DMSZBH28wKACI8qFuexyfMTFZAbN2eetv_ZBRYO5W0KJ2nO4UlVnPsJAtbjEXmtgHrBDdKm04_DF4ja-orGY-3TC6mCT42XW2Di14ZRathQ9HvCs7uv3gvfJMS8PMyyTbF_rmXzHbz0bshFSwPFvZsdXL_T7BcRUJEpuKuSbbO5c_VYKeNBbIpri8Fw5OY_yzTMH0pI__LzEbtQZUPhTOujatRqdaMbUVeu6JASOxYHZe4t2WROHQshq5Z5dQ9L4CjLlb92qKFWMOZ7BXsFMD-rXU7GQkDLXG3PHe7uT71lYz8oaoekqaDNhf1xtdqlcni2Shg9ybu515RHyjeHnQf_8D1uRQ8utnGpMHLuxuvc_NhvkbxHM2JLMLJwJ8oY6-Fdz7plu9HpgHu0CNjrdsX9DEDcNcdt9frTyMlS-iNHRDkD1ju93lr5F987v4fxPiW3df36iCH4QMS36gTlK8FKoemx1bTKj-10VuayvEe8OUukoeyFUBnYPiPaKlWtkDIGZjQPRb85T1KfdlTxSEOK5o_JunxJ76kbvb0m7Qt913RhZ2zjzaZaMQyZbKtzkdYSTHRk2lIZ1JmiIUdLTl68Omt2wgmUxhN0XLp9QLLuqjXZVCk5ngjsGoNrYajUgr5uNcXntECuwYlUPd2vHcslBiBShwaWpAo_sLiG_8tZvUA-TPxTsDa7x8wRm1rgHWaiQXZpKe7Eyo4icqm74NhquHRVovwKs6unKGLpMPWX8vLkJySka-laf3EWC_U_TKWeLXv9T1n3tkGSRZnQsdurVB_zyGpDhSfwLBZdaB9HV368PDSjBzKyp77JFt8CWjxJyqhM952YddX3a_YrQaaAVTJzYJ81IB5yeZFLTXiVO3VLPC3Z30CGR2CnG8BgMeC1PxHfIwLQFAM_mWEdmEbw9IzBztbqc5JFgZtHngNzsT6XFGpde2pk3R2S9hOXjqXjL3HmFKT8kuFsAg9MgpT-0I5XPSNnhh-Esw9cItvlBGAqocspaVE45e2ViHScqUZUHFaazX_fQ3qbOTS3rq8GiTtO_dxgD4IAb5IlgEJEKSvGCVBwrZAL7dQL4vHYquI0UhUO5Isp_q2ybkMsNpgGmNTANkZMbp_BG8y81Q7XLRvacI6XEkGlxEh63m7v8Ajqeu9qtCdG0I1Uq7vWvMG5Whhq4LBd3p7WqbWY0pp9hBISVohIj4pgixEO-e3UeLfc8MOiJYClg-6d8WFpy265ciNy6sVutRflVw7LrZBX3W7wvmMhzWzXNn0KuoF3ZDt7OeeIZaeLRGbIGCR7OGC_xfdEH9jZ01Q0aQKuzVZXfi4fWBKEePbYdHRINwek_s8mZUBincmJ3vSBL69FH3HPqh_TpUOmaHVKRLPXFERI7flMmKLW52DTB9UcmLj0TVbcHccTkeUcwQtbzxd5l1eQiHunE4HewNj6u3VxLdqD6d8wCmHzvqNM1WS5H5ttdOANfoGsIm1GTLWFnL1gDLzrG8QWOOYD2MuGG2ljbkuEShzmbo_5V0HV3u12vqfyOfcemAwM9wOR4KjaZtkB_-habXBA4Q=",
+        "summary": []
+      },
+      {
+        "id": "msg_0fb78f64464de6b2006b2865a65a9887d18903e0a4e9aed560",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 530,
+                "start_index": 441,
+                "title": "What to do with Form 1099-K | Internal Revenue Service",
+                "url": "https://www.irs.gov/businesses/what-to-do-with-form-1099-k?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 953,
+                "start_index": 881,
+                "title": "Instructions for Schedule SE (Form 1040) (2026) | Internal Revenue Service",
+                "url": "https://www.irs.gov/instructions/i1040sse?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1311,
+                "start_index": 1166,
+                "title": "Self-employed individuals tax center | Internal Revenue Service",
+                "url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employed-individuals-tax-center?ftag=YHF4eb9d17&utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "If you’re **self-employed and paid on 1099s**, you usually want a **CPA, Enrolled Agent (EA), or tax preparer experienced with Schedule C businesses**—not just a basic W-2 tax filer.\n\n### What an accountant should help you with\n- **Report 1099 income** — 1099-NEC, 1099-MISC, 1099-K, cash, checks, Zelle/Venmo/PayPal, and any income even if no form was issued. The IRS says self-employed/gig workers generally report this on **Schedule C**. ([irs.gov](https://www.irs.gov/businesses/what-to-do-with-form-1099-k?utm_source=openai))  \n- **Claim business deductions** — mileage, supplies, tools, software, phone/internet business use, home office if eligible, insurance, advertising, contractor payments, etc.\n- **Calculate self-employment tax** — most self-employed people owe Social Security/Medicare self-employment tax if net earnings are **$400 or more**, using **Schedule SE**. ([irs.gov](https://www.irs.gov/instructions/i1040sse?utm_source=openai))  \n- **Set up quarterly estimated taxes** — because 1099 income usually has no withholding; the IRS says estimated tax is how self-employed people pay income tax plus Social Security/Medicare tax during the year. ([irs.gov](https://www.irs.gov/businesses/small-businesses-self-employed/self-employed-individuals-tax-center?ftag=YHF4eb9d17&utm_source=openai))  \n- **Advise on entity setup** — sole proprietor vs LLC vs S-corp, if your income is high enough to consider payroll/S-corp planning.\n\n### What to ask when hiring one\nAsk:\n1. “Do you regularly file **Schedule C** returns for 1099 contractors?”\n2. “Can you help with **quarterly estimated tax payments**?”\n3. “Do you advise on deductions and bookkeeping, or only file returns?”\n4. “Are you a **CPA, EA, or AFSP tax preparer**?”\n5. “What do you need from me before tax season?”\n6. “Can you represent me if the IRS sends a notice?”\n\n### What to prepare before meeting\nBring or organize:\n- All 1099s: **1099-NEC, 1099-MISC, 1099-K**\n- Total income not on 1099s\n- Business bank/credit card statements\n- Mileage log, if you drive for work\n- Receipts for business expenses\n- Home office details, if applicable\n- Prior-year tax return\n- Estimated tax payments already made\n\n### Simple setup going forward\nOpen a separate business checking account, track income/expenses monthly, save receipts, and set aside money from each payment for taxes. If you tell me your **state**, type of work, and approximate annual 1099 income, I can give you a more specific checklist and questions for an accountant."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 10699,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3712
+      },
+      "output_tokens": 867,
+      "output_tokens_details": {
+        "reasoning_tokens": 253
+      },
+      "total_tokens": 11566
+    },
+    "user": null,
+    "metadata": {}
+  }
+}
