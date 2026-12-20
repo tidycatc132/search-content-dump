@@ -1,0 +1,322 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "How do I find a trustworthy accountant for my small business, and what red flags should I watch for?",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_0d07fc00f2aa9d04006b28687aca6087d190557d187a9476f8",
+    "object": "response",
+    "created_at": 1797810298,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1797810322,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "rs_0d07fc00f2aa9d04006b28687b71cc87d18e3365a6cc2539e9",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGiSdLY4y21FOo2NKkPaI87_t6p7UA3RI-9wLPQWR6Ee7CGmPW5Hy3Pz4lZY8yELKw4hBqD-1CYc1_TF7YO4GTuhPzdX8KiO77uSEsNn_PwhmEm7V0tDsb0Pwb_zBRr2GwCRTQfi_60_QGIh65UTY0YBZ0Ikygc-ap-nF0_-UtR0lYlY2KkGm2-NCluPqKoSI1PKVtSJlU1g3YiRc4K6svqNJuy525Gl5QtEFNmqEllnKF3tAVVGlDJrPpi7lEGyIiJc_A7QxM_JPOjVmbmdVEpNW-o2M0H_tSUzTFq32t8aNzw_2xrhllN9E65EjCWkfHV9YB1Gh2PuTLhTLvXpD6kVtHXNV8GjSpR8n04Pf01JUNqQARZY5QKS-tHfjdQSA0XVWAqG8aKNNLbjvYmVSrehg5QaSOHtM6EovAlRbFdYKvhMxeKO63S_UAzPtYKbCTiy_AsJ4NxOOyYXiR6rp1nFEMAxRxxOloshbNQfLdVB4AeWg8O6Lw_CuBkXczufP0anej-6zSfWDpvR4f1QlU0hmVMn5I_tu4ZHNQ1DLWHTn4Mzh3zPsenei2CUKqWzQeCHrJzG5rJhYhgdyRDjH3MAHqb6cJc-LbdwTXqb4DKu6_IhWsTeirTnNx8Dri0n-oEmzUKWVTJbR_2ls0LODubzpVrPsntEShqJ5mJsPj_DhNAm9msOnCKAanQQ8pOVtzYxyNXGlWH5Nd6THXME_KyxgkWNzKhaqyjAQLNHMaDBvMcHZYMyygI9A9hJneSzOSVyOxXIjKMW8Z7ywJuIlilqiPUEn3qUrXs9fK0AdyB0pPQBTbNk_JeQQAIuwRC_Kbxwix7hBjjhxWjmqYgMwtkUorzV7KrprH_iFQC-LX7mpUlKrZCkOCBrHMZ2pdp9c7y4SuxZF5Xzc9LNv5YQLloks8oNzI3AzgnVm4oLBYq6XlgoOOF1bV2aarWz9TmTHPnqOspzVTh_qsxPR1ewbPIqDfYg3Bmw31stld_DyJzcOVNwIEMf8ayuskMzFka1bMH0TWiNA3DpqyAqp8R80CO-9jxT-XDoE9TWF_UFeqinkypmL-8_ubUmD2KYfk8kKZe5bx4UTr4Ga7OvPQxModMlRjwQiJN7NGWc_q8uhtw2dwylE1AFDdWusr5HF9Vv5d2idDhkv649QwjW5JJTsfaTKPA5kidTqgoT9noTxs15bztaD6_9Pmtx5xXW61yXyFJCKt9pAmDS4fqghuG7WJfIvnEDSBEKJ-NQ-NXxKEUmjnt8w91ZOn62_EALvGFhbdmu-IYxZFu2_k_1jFOepwc1Ewh6B-08-gpMSHbBDGOSl9Bgi2rRfkqc8shJJF-4HLLNjMdMAEkhnokOZBshNocI830leOTg-4NRjq4vx7W1B8G6RzLnPUgUMt-2W2VdWm3b5FZfVDqVZ9LscLVsVmwXGPEhpqXvjd83mKHUMgbqnulsOzZ4NGl9BLiDDedyPdac7DqJiiGHEpbgjvk18IwDfKoFocFeFMNzBHpLDJqOlPoaqEgD-PtRwm1_MM_K9olcDFgv6VIvwYWcVvmzjNKs25vGR3Vv_4mvYOHjkZLMTvCDJ3-brZ_pwIFOjgc1bxQdKUKzaJUozEhgRsZBl1OyNKHHleN2P__2sef3Aud5yb23nsTE6r096HC3mtasA4PXJvA9ungFdMEeulOA7w9ZzQH2oDfdl06AYOHpbSWdbiJxhB87J66_Ht-Bbrw6aQdDbG_0CVLovqUX_ljRndv3-YTqAthXO4nVKKVv69e-eQdAzT87jeQTBEBOnyxq3biGERwZ2dKa-iMe5TTD-bvfwn5BgqAegf4FtYz-SDrs2zruPIY_9kwPqBVp3hxHgbI2NY_-5M_dANgRzkKvjzagXTWgYwr--cvH0-mQd-G5_y1UYvuzZH1kBYPXG_Cwf2rs602BllT1nzuyhbGAKuQa14teyM250x33Jyl5vHjxwx49l_7HXUdhbhu-gcLNg8Fbh2qstuCfvKq9d6k0mwhwT-OGOlzc7vcW3NnuFLwxvbvH0hMV64nkSPHFDWGdjwINSIWptH6DEi2LwNrP4uHV89a4-Nq2V7kwyuxqCOk-0979VX-CQi3ULKz992GDOLvMfdQfcX_HOlqAkrROBEdq_5Fvhuhjh7RO6WwuEhej2iOWCrDEVs2E_FBUlli2aLY6zU8VCb_T7QkUhe13F_wF2gM5V_ruIXm1uaws7QKQ3ERBM_iFQhU7BoLZFoN0snNKRBRnnIjrClpZ1Y9q5vRVylrZISN2mRb7EPPg9Q3SSpDfnH5Lk9EKnmFFM7ni8RM0KGAF4qQUMl6-MhP9mopVlD9-80yHDi9nwapBG29DWrzkoW5JzgvlEmM9ZQ7m-Of0zRLD7KRHStvW_NFOwRg7gpeMYKbk7JnqCSKpRuIG3nrl7u6OqeM8vaBkaCq7roOWFnukQGyyv54r4GSIXlPP7-AvFrlL0vrrhySeDRZtWttPfTUREYO17rSn1zG1FtsD0C908hO_rmVmP2BUEDuHaGpVCkA2qVMBO7jKHRfbj9kpWfpwGIgLaObKNVesKuJm2XVoYHlNbDVpm01NVpSApM2XMlRfulThiS5h336lS5Xzjrc8rJqPrLY2M4NYC8JgOnFUL1vE_13_MwdlYtjLttPF2F6eGJpChIW8qER_up-HYylBFBOTevgZp1a8Hk07Srz0zGsc7nABEDbNyOFd-p9NLTrtHEJol3cvbNEYYLm6XiNUWhB8JXrvYclNKGWDkXzW15i0mm5GM2MS0ph5MSMN4qaZ7S5yRTX6RWbFmxKU9GA3SHD0QvKSDDO8zVoFrnmIC_VKCs18x9VkAT7aLboenqJnqx598trzlXl0hdevIJKthXx_TXhR__5pa4Vqd5y4_YOG0RtQgUdLhWotcH0yLVCYPtLZilr4C0pf86SNDTWReQ9Ic90CdiGevPzkTkP9V7AkJVlejfGqgMIuIaQY9L4GB-qRvTcTFB4hHi6fe2mKmf1gE4JBKEFpBUQ-MCTrjBtg02_wXYfORk_Ssgc8KIre_NZ_PGusLlyk9CH3XcCmKjM1q6HnxKLtHmdeZ10FTpRMCOIYKoqpUxnwYpPe1ttWtkPFaHy7zHzkFVoI18x_jCzvv-lBYT5p0LV7JtiroFlODk3cnLuipNJZffDRgXBHs0Gbs3TGfQ8G0vzrtR8eQjCruM2bArYasBaBr8S8b5d17r-yRlC_Ez2Al2AQGj2RK4M1Ls8MVtPSdZMkK8k70EXk7oJWzxUQHaKJcbUFQi8xI7l8dHiS9yuEyz30nFpfZ-9CG7QGhzI3aUkOw5sqBn7YgF0eaWZXVFV5iLRDxsjF_qEaqHZRsRi_o8Sn22Ks0L3JegqcFJtOD3gwRVKiu8v7a_tysm880U2rvB-E0-zYr9ZlZubx6WYnDkoRHvMQxqNfMq4MjwvM1sRvXx7UDiE0lRz7FjAuh7wIZAf_wb-fBnhBdfxlkU0HIlgeqJTiuE1QHgBA-ERRjMXaB4ByjhYfxUpb1XAkNVDrLd4QiMHuDMpb-joZgGZ89hTBFBLhj3Ihs0F2hazy68rR4iCkcdWEDuylUTRyOU0aB4StCTZrRla_P7iDLOg7MjDcHK6LYT8BywAgU0mIbhvPX5wP9cupuOUfqFn8irnYDisMT-_uLQMfPCX5NY_amKHUEl4_IrvD8XCAJW8Q0v2nL25FKh1GG2zcqfiZuWMeRxSCPds2lAjtnlB1BaMiQ4OkHfolPLXzvHuwYETc_RjyWe740tFvwfJM-GKfShbF",
+        "summary": []
+      },
+      {
+        "id": "ws_0d07fc00f2aa9d04006b28687cb96887d1b4842c3689c32956",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "IRS choose a tax preparer red flags PTIN directory",
+            "IRS directory federal tax return preparers with credentials and select qualifications",
+            "NASBA CPA verify license lookup accountant small business",
+            "AICPA find a CPA small business accountant questions"
+          ],
+          "query": "IRS choose a tax preparer red flags PTIN directory",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://irs.treasury.gov/rpo/rpo.jsf"
+            },
+            {
+              "type": "url",
+              "url": "https://ald.nasba.org/search/cpa"
+            },
+            {
+              "type": "url",
+              "url": "https://nasba.org/blog/2026/03/12/all-about-cpaverify/"
+            },
+            {
+              "type": "url",
+              "url": "https://nasba.org/blog/2023/11/13/what-is-cpaverify/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/taxtopics/tc254"
+            },
+            {
+              "type": "url",
+              "url": "https://nasba.org/blog/2025/10/17/redesigned-cpaverify-and-ald-sites-now-live/"
+            },
+            {
+              "type": "url",
+              "url": "https://ald.nasba.org/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.taxpayeradvocate.irs.gov/notices/paid-return-preparer"
+            },
+            {
+              "type": "url",
+              "url": "https://www.aicpa.com/resources/article/how-to-choose-a-cpa"
+            },
+            {
+              "type": "url",
+              "url": "https://www.taxpayeradvocate.irs.gov/get-help/filing-returns/choosing-a-tax-return-preparer/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p5924.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.columbus.tax/choosing-a-tax-professional"
+            },
+            {
+              "type": "url",
+              "url": "https://dca.ca.gov/cba/consumers/consumer-handbook.pdf#page=7"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p5227.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.houstontx.gov/obo/solutionscenter/guides/ACCOUNTANTS_LAWYERS.pdf#page=4"
+            },
+            {
+              "type": "url",
+              "url": "https://nasba.org/wp-content/uploads/2026/10/2026-NASBA-Annual-Report_FINAL-v02.pdf#page=32"
+            },
+            {
+              "type": "url",
+              "url": "https://icm.aexp-static.com/content/dam/contenthub/us/en/images/us/small-business/openforum/wp-content/uploads/2017/03/open_forum_tax_guide.pdf#page=4"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-filing/how-to-find-a-tax-preparer-what-to-look-for-in-a-tax-professional"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=UBcqbbuFdUg"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://ald.nasba.org/search/cpa?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://irs.treasury.gov/rpo/rpo.jsf?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/taxtopics/tc254?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.taxpayeradvocate.irs.gov/notices/paid-return-preparer?utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0d07fc00f2aa9d04006b28687ea79087d1b0164e0d4fb3f1b5",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGiSpUqXnzaMa8e_0LhZRFfw-zY_IN7OV_wGtmv7oJ4kpscG4gNezNrmTmxc-tLOAX-frhK7K3lNnr8LbdcuPgc3n3uESEIUy8BE_CeeZSQ-t58vh_WUmEMH6BfMGB0FBGbCnJYu-YYPDKay7V8SASOOxBzo1F95G3THBPFLecg3qddzYCj7zOStbLjQENK5Iig5qebSiJnJ7oeBjAD0e5umzsMdX786Zq6MdIq5zvaStoTCKd-HlJeLFc-K0wUpPUPQLPXZ8mUrFJ1jYQAJhabmr6CZY4WbtlG0rcRzWnIdvMQwMyspMsqblNxyAV1N-FQBhiLyU15AIBNkCiltuV1zeY3XfrzmLk9xgc1PGTaFF0U5D83brkZjrd3HWU4aAboZIz22NR3DQZSC2h8ZE3VFUWl6LmDnIfJl1O7DyBZ3PwXconLEzPOTdKHhhvIUt1R4_cBTd2HMU3MUnkwvmUaX9q7LNHMRJyGK8J35sphJZfkwJxCIxaqcx0XDe9CME3kAIVPJK05FLnn0JuwQQ0pI5htlL2MIkyh8gyvSVtXbdiOUGe2RHpCLvdUHEFOV8WmuVQ1eBhGK0HNU7eRs8VfUc6B_WnSwJ4O9j2ZhlMXK6O06AplKy4POral7sK3r77VX6XqdEKiOADhVkqUImscvb1wVQVAY6kORf2D4rH65iuWOkzrXfFjxiPTXZL1j_CMPoJeRYPmHwV6UOWSfrR3qf3089OyndZvFkYUStT7tcV8fuPO6YPwHM1QsEIPXIFJwqYXYUDpZLnx-5updyKhqZwLu4tVeP3Jfh_QRC6YJWrdcZxtyvNCd26TDroSSg6wE22vP5L6LdiEPxfsKdnfvJtgme_DmjXEN-HgugCDpkcq05oy6k-Gdu1rAJQH1MTZZgy2-kHcqNKB8frK8IezFtvstMtKztl0Efnv2Tezo3zDOrtzQFUkXLmTDrd1ZlMLYwoUO79LUx1_faSgw5n3DA-h7h9S2VNFDT8639bOSS0MUh60oByhNBe7Ae6A43DFsYW5vmJBJoMMl6NaaXwjn5hW3lB_qe3hOuKH6WC5lX5DW7KWxvYmnJySeYzfAMILEWiuoEmOvZKo5ganiCQTaDu0hFxhcaYMAGWFDsr-13BLDT5mGZwYNi7vXD-dSL4_31HINiJwHweWdyCSExZl-dMTTmPfXy2MWslTeWr8R_wtTYqCg7l2WwCAA74h_pe5MryX8krnbpCl-hOKa3VnqLmKIfPoz7SverIdQjRrhztRnM-2IJGLCN2fyi2pKsFKivdkLe-WlXfd5jLvSAJ4tqyvds8HOSZ2OMYUmkgN92zS0s8XWrZcTKPfd0B67Azw7A6uoZYWXcJTjUiOajBALsL8K3YEUxuqCB0Mg8vYW_UsPopFWNUtfqzh6R-nw-kQ4h2MF6vbvGZZbqPJBo4vo8IZo8jIM54ZJxKRRq60j6lE9nkBY8w2xcsZItGIVE7E3YEC_N44i4UY3Jod14oWf0GuV3aEHKrtPBxOAvk70eSNhwo-VOZdDOQc30n2TDUIh3_G5E9B3ggV5FGe5QNjWlF2U1KY21VwIBwBetYSk7uiJd9qIONJ6prcONDo2CImB7dF5s9Qn-ckfGgSjGWQNSjwT42eURLgD0awj4YVL4FLDtFNbqKZogNs4aZoaThbw_hxJcUMFgD4rowc42EgAoJ2GjF1VXMlNuaAXVn5jCsg0KrkveUVzGqTCzKI9Gb8snidlDyN-pWCpCLYWOHYao7U7JPQHL3o5liUIZGpqZ41EuczQG1U2rYaNPZ9ioOAoBtkZl05jXcQrXbHxYuwmDeC9rTu_9tyaRBq8jUk3iF4zEy9EXxpMFqqXtsNOYgjSvhmErtBiPUO4xVXr5vs7ix1GDdRjXtDL27T_ahDqIfUNHY7yI_AD71j4HVQtS0wPem0SDScK6YK-HG_O779CiEnoWksNK7ho_ZHUUv12QxkFlkGapfKRCffvibsJCTPQcFT8jQAJza4HS6y4YY5mTNMJ-RPQGDx-8bpgsCnuRsEH7AXH1t-1yqZbU65lbx9JreyTWBcIhl8-cjWRocd7wSxvmAUyzMxwnydz2PjDcFpXytNROGtBilGoIaeljaYag89x_IQcU1r9VqFxyEg84vexJw2zGfU4wgzJ2RTyJteF9a6RgYImG9KxcaWfSVr1lL4WtI27OUEAbgvtmewmqNPO9OKEZzFdtq3BuFhV5iXkCEgV2STYPWhMFyQam5T0N6LHMS98F-0zHYZ7_03sUDxHfJUL4MOW55Rrx5NcZbAllmoWwOXUipIAVjdV6rAUzF_brwWEx1YubD613O8pFA56rchohlF1bqMiPo0IUEr29npD3d5B-v0kjLKsu_Y51w2TMoxWsQyWnTNBM_VwobMD2sCJpzwGesBxt0sGZH2-LE_6kHKz87EpUSZL4Ip6Rr0SffYEk6gvHD3hvefQVntKCSn2qXnENsBxWwQN1oiRSoA-ox00VpKujFunrmuZ7yTxYIrrn4V6z3JNrnwd0Eub6-b6b2HhICV-eOW45qAKDk_7_VhwQPbPPPxfVJUBhlEIvFIxu7DH6BBJg5Sw2R_ygqFRhWzHoGbwWOKoA7PkYtt2Ixt1pfZDs22c7yKURreV2DeoMvenONJTfTy9tCyd4tj1plnxuZ8enUxd89d4SpgBHo28sfRQs0wlCfD1xH2w5CUrrkBR5piIn-tyMKKBRMkPCNg2KXTY5eomhOj4NqC5SzEHPEDcUBfXLLq033u9mw3g5pQT26aFRv49d27vFjRhG5hY-xN5_RClVWEu1jPrdocxOPKYbrdrub903eluJz5I91ZR9LLnVfrCPNrca9ObuX2eOypFRkgBDtoCzWmfVHoW7JF4bn-pHodgdBruyY80zqVjIjQJQfH0fwkEZfhhdTYgswyydOeHLznEk9ny7aDGCNlO70LkKnIX80u7ocRK92IOgN01UCBbNoOCW5rEoTZLK6tW5hy2GtIvR3UgBQ9Fy_9AVSoAROdTtYHGXKMn-7s0j9zh8Ph32NDqu5quHWxUZr0_027LFQuw3oAqLKqQlR6YN3nYotuvOxfHLp0uAKIFm666sdzHOec9ErTvD4bDmAwz9EWWr4oOIt4O4dF0ASAJ2jpLzHGExOUA3JnBSXCabV-XFHzD7LGnS2QvKZyErkx2CAKaKhSLAh6yzguBW2jhrZxSUlW1RuYyftJ5yz0RlP5OJf9wyw==",
+        "summary": []
+      },
+      {
+        "id": "msg_0d07fc00f2aa9d04006b28687f5fa887d1b0e0ebc505314e5f",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 903,
+                "start_index": 770,
+                "title": "Understanding tax return preparer credentials and qualifications | Internal Revenue Service",
+                "url": "https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1966,
+                "start_index": 1897,
+                "title": "Search | NASBA",
+                "url": "https://ald.nasba.org/search/cpa?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2387,
+                "start_index": 2311,
+                "title": "RPO Preparer Directory",
+                "url": "https://irs.treasury.gov/rpo/rpo.jsf?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 3695,
+                "start_index": 3629,
+                "title": "Topic no. 254, How to choose a tax return preparer | Internal Revenue Service",
+                "url": "https://www.irs.gov/taxtopics/tc254?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 4947,
+                "start_index": 4881,
+                "title": "Topic no. 254, How to choose a tax return preparer | Internal Revenue Service",
+                "url": "https://www.irs.gov/taxtopics/tc254?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 5126,
+                "start_index": 5060,
+                "title": "Topic no. 254, How to choose a tax return preparer | Internal Revenue Service",
+                "url": "https://www.irs.gov/taxtopics/tc254?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 5662,
+                "start_index": 5549,
+                "title": "Paid Return Preparer - TAS",
+                "url": "https://www.taxpayeradvocate.irs.gov/notices/paid-return-preparer?utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "Here’s a practical way to find a trustworthy accountant for your small business—and avoid the bad ones.\n\n## 1. Decide what you actually need\n\nSmall-business “accountant” can mean different things:\n\n- **Bookkeeper:** records transactions, reconciles accounts, manages invoices/payroll entries.\n- **Accountant:** prepares financial statements, helps with budgeting, cleanup, controls, and tax prep coordination.\n- **CPA:** licensed accounting professional; often useful for tax planning, financial statements, audits/reviews, business advisory.\n- **Enrolled Agent:** federally authorized tax specialist with IRS representation rights.\n- **Tax preparer:** prepares tax returns; paid preparers must have a valid IRS **PTIN** to prepare federal tax returns for compensation. ([irs.gov](https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications?utm_source=openai))\n\nFor most small businesses, the best setup is often: **a good bookkeeper for monthly work + a CPA or EA for tax planning and returns**.\n\n---\n\n## 2. Start with targeted referrals\n\nAsk people who understand your type of business:\n\n- Other owners in your industry\n- Your business attorney\n- Your banker or payroll provider\n- Local chamber of commerce or trade group\n- Your current bookkeeper, if you have one\n\nBe specific: “Do you know a CPA or EA who works with restaurants / contractors / ecommerce / professional services / S-corps?”\n\nIndustry familiarity matters because issues like inventory, sales tax, job costing, 1099s, payroll, multi-state filings, and entity structure can vary a lot.\n\n---\n\n## 3. Verify credentials before you hire\n\nIf they claim to be a **CPA**, verify the license through your state board of accountancy or CPAverify. CPAverify is a public license lookup populated with official state board data and can show license status and disciplinary markers where available. ([ald.nasba.org](https://ald.nasba.org/search/cpa?utm_source=openai))\n\nIf they prepare tax returns, check whether they have a valid **PTIN** and ask whether they are a CPA, enrolled agent, attorney, or IRS Annual Filing Season Program participant. The IRS has a directory of federal tax return preparers with credentials and select qualifications, but the IRS notes it does **not** endorse preparers listed there. ([irs.treasury.gov](https://irs.treasury.gov/rpo/rpo.jsf?utm_source=openai))\n\nAlso check:\n\n- State board disciplinary history\n- Google reviews, but don’t rely on them alone\n- Better Business Bureau or local complaint history\n- Professional association membership\n- Whether they carry professional liability insurance\n\n---\n\n## 4. Interview at least 2–3 candidates\n\nGood questions to ask:\n\n1. **What types of small businesses do you usually work with?**\n2. **Do you work with businesses in my industry?**\n3. **Are you a CPA, EA, attorney, or other credentialed preparer?**\n4. **Who will actually do the work—you or staff?**\n5. **How do you charge: fixed fee, hourly, monthly package, per return?**\n6. **What services are included and what costs extra?**\n7. **How often will we meet or review financials?**\n8. **Do you help with tax planning before year-end, not just filing returns?**\n9. **What software do you prefer—QuickBooks, Xero, Gusto, etc.?**\n10. **Will you represent me if the IRS or state tax agency sends a notice?**\n\nA strong accountant should ask **you** good questions too—about revenue, entity type, payroll, employees vs. contractors, sales tax, inventory, loans, and your goals. The IRS says good preparers ask to see records and receipts and ask questions to determine income, deductions, and credits. ([irs.gov](https://www.irs.gov/taxtopics/tc254?utm_source=openai))\n\n---\n\n## 5. Ask for a clear engagement letter\n\nDo not start without one. It should spell out:\n\n- Services to be performed\n- Deliverables and deadlines\n- Fees and billing method\n- Who is responsible for bookkeeping accuracy\n- Tax return review and filing process\n- Data security expectations\n- Termination terms\n- Whether they will represent you before the IRS or state agencies\n\nThis protects both sides and prevents “I thought that was included” problems.\n\n---\n\n## 6. Look for signs of a high-quality accountant\n\nGreen flags:\n\n- Explains things clearly without talking down to you\n- Gives proactive advice, not just historical reporting\n- Responds in a reasonable time\n- Has experience with your industry and entity type\n- Uses secure portals, not plain email for sensitive documents\n- Is transparent about fees\n- Encourages clean books and documentation\n- Tells you when they are not the right expert\n- Helps you understand cash flow, tax estimates, payroll, and compliance deadlines\n\n---\n\n# Red flags to watch for\n\n## Major red flags\n\n- **They won’t sign the return** or won’t include their PTIN. Paid tax preparers are required to sign returns they prepare and include their PTIN. ([irs.gov](https://www.irs.gov/taxtopics/tc254?utm_source=openai))\n- **They ask you to sign a blank return.** The IRS specifically warns taxpayers never to sign a blank tax form. ([irs.gov](https://www.irs.gov/taxtopics/tc254?utm_source=openai))\n- **They promise unusually large refunds** before reviewing your records.\n- **They base their fee on a percentage of your refund.**\n- **They suggest hiding income, inflating deductions, creating fake expenses, or misclassifying workers.**\n- **They want your refund deposited into their account.** The Taxpayer Advocate Service advises taxpayers to ensure refunds go to the taxpayer’s own bank account, not the preparer’s. ([taxpayeradvocate.irs.gov](https://www.taxpayeradvocate.irs.gov/notices/paid-return-preparer?utm_source=openai))\n- **They refuse to provide copies of filed returns or workpapers.**\n- **They are impossible to reach outside tax season.**\n- **They discourage you from reviewing your return before filing.**\n- **They don’t ask for records and rely only on estimates or verbal numbers.**\n- **They pressure you to file quickly without explaining anything.**\n\n## Business-specific red flags\n\n- They don’t understand payroll taxes.\n- They ignore sales tax or multi-state obligations.\n- They don’t reconcile bank accounts monthly.\n- They tell every owner to become an S-corp without analyzing salary, profit, state taxes, and compliance costs.\n- They don’t separate bookkeeping, tax prep, and advisory responsibilities.\n- They say “just write it off” without explaining business purpose and documentation.\n- They don’t discuss estimated taxes until after you owe penalties.\n\n---\n\n## My recommended hiring process\n\n1. **List your needs:** bookkeeping, payroll, tax prep, tax planning, cleanup, CFO advice.\n2. **Get 3 referrals** from business owners or professionals.\n3. **Verify credentials** using CPAverify/state boards and the IRS preparer directory if tax prep is involved.\n4. **Interview 2–3 candidates.**\n5. **Ask for pricing in writing.**\n6. **Review the engagement letter carefully.**\n7. **Start with a limited project**—for example, books review or tax planning consult—before handing over everything.\n\nA trustworthy accountant should make your business more organized, more compliant, and easier to understand—not just file forms once a year."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 10886,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3712
+      },
+      "output_tokens": 1763,
+      "output_tokens_details": {
+        "reasoning_tokens": 224
+      },
+      "total_tokens": 12649
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

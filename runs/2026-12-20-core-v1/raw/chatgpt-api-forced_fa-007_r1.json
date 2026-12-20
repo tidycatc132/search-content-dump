@@ -1,0 +1,260 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "I have a W-2 job, a rental property and some stock sales. Do I need a CPA or can I use tax software?",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_0441a58d21b4a771006b2868a3c03087d18ba5d01d8fab62f9",
+    "object": "response",
+    "created_at": 1797810339,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1797810352,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "ws_0441a58d21b4a771006b2868a476d887d19a8702afc15866d6",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "IRS Schedule E rental real estate reporting depreciation Form 8949 stock sales wash sales tax software"
+          ],
+          "query": "IRS Schedule E rental real estate reporting depreciation Form 8949 stock sales wash sales tax software",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i1040se"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/faqs/sale-or-trade-of-business-depreciation-rentals"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/faqs/sale-or-trade-of-business-depreciation-rentals/sales-trades-exchanges"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i1040se?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p527"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/forms-pubs/about-schedule-e-form-1040"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p527?utm_source=gemini"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i8949"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p544?trk=article-ssr-frontend-pulse_little-text-block"
+            },
+            {
+              "type": "url",
+              "url": "https://www.dejavu.org/cgi-bin/get.cgi?url=https%3A%2F%2Fwww.irs.gov%2F%2F%2Ffaqs%2Fsale-or-trade-of-business-depreciation-rentals&ver=95"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p527.pdf?ref=making-data-security-easy-for-all#page=18"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i1040sc?ref=blog.limewire.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p544.pdf?ref=blog-invity-io#page=53"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i1040se?ref=landlordsheet.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/i8949.pdf#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p550.pdf?os=vbkn42tqhoorjmxr5b&ref=app#page=101"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-software/taxact-review-pricing-features-how-to-use"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i8949?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/faqs/sale-or-trade-of-business-depreciation-rentals?utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0441a58d21b4a771006b2868a5f6b487d1abf2eae3747623c3",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGiwcl9Wn5Uur3nZ9F4EEYr3JDRIzZxOG4YLIHWzAapeLIgK1lTcsiA70KxX9rhzVb5lkQKoWfRE5J06D2DUhS2bgw-_uvlGjo1aBwfCjrTxXlSknhrqi9BWuvNt9dZJ94Ky6yM3njP6nuWpatP9meEsRFbpCRSND6vZhRi57ogKim0UE3wiWJb_jyBqpxh3fHIPgU_1hKYZLOxl8fhki1VbpkxnfzGprln98wQBe11HF_1RMogPQInqwxA8IwF2ehaU28Lf5xApCYBmpEKy39u_vpmVwzYsV_9cEqp15qeDSiMJUt7VtaBof9t-F4LSJOEOxpLBWCw8K16xhQI6IsU8Xn7bDezaliphqbaPYmB_oGafX5hOnG-JB8L_-ICgQLl0MHsM7JO9NdqMyF0OvfkoPojEDyvCM8mJ3ZHHRXqqiLAlxa3D_sxcI4tY0VKRquZ3hKIbSS14b8DLp1-SiiEv4AYqlDZKUC0nqJyi4IRh7cr906lL0UKRxGCmoIe0BU8vqExrGI9SwTcNaW3CKR5bWH7Rk4SlBfg7YSzNqyWDz8EXa2xiSqUgRUL4367jlnrFCttU1Wq-fd5ObT2Qr2UFyegpmfD9bvBInx_uxWoh8GQmGQ9JME8LuHee4hq2f2h5woM11FgJ9cbd2rb2XcVUBB6B8lE1Lh2WivC-f3h1KwGZ7s1j0cSz3eD_0fihaUOndza7TnkCQxE8_bdAFuFTr7q5Wn-eOF_NWblxwyIe5VNzW9ZDXvIEo-qHJYpaQqC-A4rQ_H0VU0nMDX8p05w5Gu4qeADjMkwUli7V_ILj-BJWtWLCmRKlCgGko_cpSBWE9Un_EMbKuOSXL7UC4LBR_dHNgU-BgIFJxnXyvVL2yZuR1QE5jA_6ydPOgDGDnZ-VPUgiVp0KH5-m_k4CseuqwPqcAme_U3DND-IFxAqDRjgePMcYlwPhqD8bha7YNn7MYa08ipt6PXJyeWO4E7iCgkqxVtb9cg8feFoCSD9qFLGh3auroKh2_qLg-RfpJjIPLks5L7btOTVT6ABA47IySzQaGru5beSx9clHVj3VxyXOXTvWdG-zndAWzIdzT2Trm7EkQf5A1-H4KSAYtCdgoD9JsAbg2sxxVWtHCrvry2-vmo2-iIcRncAB60nx9HakXJWVoKxKwqi6Q8EXibyd6rh9rxuvkyJxzSl47ZWhNKMKPAx_EPvayMaIHvVIxxVBYxJY6MOjQG3lkLf_oUQjBlwFKkFSXx8dHt0S19xkreJIN-G_HmHGAQGxFlxoYlhDV5Pal8AEpc8QiV_DM5Cz_TnJBU8rQvuLMniWoA2S3GMQdY4XzR28DS2KSrp7rY8TZC46u--CBxMX0YlmvZ2G8EQ48jNV8GUX12zOEVQJ0yC8Xh8q656VecInBv6r1YpM9XTQkZy1xvoISTwGSmjrXJscJJhY63dZ0MMbDoqz2eMEFRQ54zLOmH_47YEaYUABA_iAupoWkIJQIdoxCSrAYNm5f3Ny9GZ7xGEvzdriIMpThBUGxiD_sKhItMVjKmStDQE6eHe4CrujNviMQrSbWFZqYRmuELE9XbsCbbCl0XmfEJGQS8UwzxHB9n_zNGn3R3dUF7KVYkOdtRbVRGSvsGbs_mHXZxgBhH4WBhqUKWLIIF1QqCaonRBs6a6Pl2eb4PPkDLz126uKeCFHOheRbbb_zmT5FsVZwbfq918SVEjXKlNUcubBlTGGfypsvEuSRhm1biT1pIBvAdg3NyjfQcHfVEfnRQdQC_ZgzL9wFikeWbsipivSvqci7fU_P7uY76nCUTxBBBn3G0u9gue5HWQn1mtfEc3DSoLbC7uWTXw4AFXMjh3mnWxDfK6Rdqq_n2gX0R-bn9O68aQBHuhNX8DnhrNksAEyXIUiOz9xrrSACyPTc0j6kF1BPvl7WP8CEiMHCDMPrQJOSxfyetveFn1Kwg3aMoR1KwLfkQ7oahh_6fVHvr1tQ4kfk0XsiUBCf3qHlGMlWD85Imq0uA1UE5uX_rbo4wxbAoM0qt93vzEUhhM7HAXJng90InJsmnJDU_ENd3sDbk9PbhHxqkpJ9dkinso22mj0-5OZLUPDTLctZbQKH02pxK2IYTyOb_pE0W7OVlBNhIdOnGm0LZ57peduYJHfZsSiledMFGaFpeUlFYKKMTLiPlSRZ8W1dK2amX667pBRR5Jr1n7AJaeR8MCrbpGkNMHik1HalDPSguNIlUDnOKGfsnr2qBmC8LxrbGSE9PgG9bGs0jEIi16fGGXXmwwsz4S_6eUfiLRj9ragFTOTRo-2NDXrabcsEp2CSe2p7_hHMzDvmPzNraHdczp7QmiI4_1wnCExWQDOCTOF0VQOowBWIwCBLG35dsfiJVhj7pZAB5mj-CpiKa4upGnRya3zziRxdPRDjhvRR5At-S6InTpVrlmxubeCJHAGkvp_3L0GwhpxVFJ9Hqh7hJEGFQgmDKQm5Xd2wB7wl1upwaYCi9hmITENAZZKMQBEwiOnqwblp2TKQshhyl9-Qr72vydv0N1FpXEYzm16zZduHngXmJI_Umj42atf6A1ubq4-yw0Ul32OZjDlLHnaNmYnFLhJdxZ37VXVFG7ULK_aLfauyRmvBnBjnsyb0QC9mkHYC-rFAtgpjMS3hPCvYz0tuki6LlAzTFqus-HhaytXJWrcT2gbFlXBF9whT7WHDuWgzRGAJBy88D7krRXKN4r6Q4GtiypFjMjwHuiapEiErfTeLZjVM0GyFepqsioBHCRwzBTn3zTK8cLi5TvS8VPZWOr6RSSRVSaSj06MnUVOLEXEuj2A-qAwEzbvLuX41DnRdMIvnSxx5YWtKYLFrgYtef32Hw_Ry9fUWaqJ6LHDYo72NP6a-HlPRbTbgwQiPH7ZNz_sPAh4nCbcxOU03e00XleIH5Zhlc7YXDbM2T_nrVBm1A-2T4898iX-4BfzaaFU8oGwnxFPQbBg6QYnfM8cn30TUbND0AYhfT0zGdoWPaUGweIyNLpA_RWtK6xZogG9VUOTX60mXVvlzjGCKu5rxlL8obcQjugNobiuEq_klCqd--AUsLvHwK4MnMhA_0jQ4ysR3vlYiUMBBwf7JgJ84yT7cGyC3r3h6hfY7tZaCUpya-LCmrej0ecypcwazeu5Q0-6ZM0FlyoiQwO227ynE5JkmovnIdQokFcsHuitIGBBmKHBFvMIwlyDXh2pKNQCbRL2MS_NAks8IXXf0cE2Iey1vkqkJl9GMWvScGKQwsugmEi0uU5cXcDkLJes",
+        "summary": []
+      },
+      {
+        "id": "msg_0441a58d21b4a771006b2868a6f27c87d1a6c5f857a0336524",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 1320,
+                "start_index": 1249,
+                "title": "Instructions for Schedule E (Form 1040) (2026) | Internal Revenue Service",
+                "url": "https://www.irs.gov/instructions/i1040se?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1564,
+                "start_index": 1495,
+                "title": "Instructions for Form 8949 (2025) | Internal Revenue Service",
+                "url": "https://www.irs.gov/instructions/i8949?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2739,
+                "start_index": 2637,
+                "title": "Sale or trade of business, depreciation, rentals | Internal Revenue Service",
+                "url": "https://www.irs.gov/faqs/sale-or-trade-of-business-depreciation-rentals?utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "You **may not need a CPA** just because you have a W-2, one rental property, and stock sales. A good tax software package can handle this **if the facts are straightforward**. But there are several rental-property and investment situations where paying a CPA/EA is worth it.\n\n## Tax software is probably fine if:\n\n- Your W-2 is standard.\n- You have **one rental property** with clean records: rent received, mortgage interest, property taxes, insurance, repairs, HOA, utilities, management fees, etc.\n- You did **not** buy, sell, convert, refinance substantially, or place major improvements into service during the year.\n- You know your rental property’s **cost basis**, land/building split, prior depreciation, and improvement history.\n- Your stock sales are reported clearly on a brokerage **1099-B**, with basis reported and no complicated wash sales or missing cost basis.\n- You are comfortable reviewing the software’s entries rather than just clicking through.\n\nRental income and expenses are generally reported on **Schedule E**, and depreciation is a key part of rental reporting. The IRS notes that rental owners can deduct ordinary and necessary expenses, including taxes, interest, repairs, insurance, management fees, and depreciation. ([irs.gov](https://www.irs.gov/instructions/i1040se?utm_source=openai)) Stock sales are generally reported on **Form 8949 and/or Schedule D**, and brokerage software imports can help, but you still need accurate basis and adjustment information. ([irs.gov](https://www.irs.gov/instructions/i8949?utm_source=openai))\n\n## I’d strongly consider a CPA or EA if any of these apply:\n\n- This is your **first year with the rental**.\n- You are unsure how to calculate **depreciation** or separate land value from building value.\n- You made major improvements, repairs, renovations, or casualty-loss claims.\n- You rented part-year, used it personally, converted it from a primary residence, or rented a room/ADU.\n- You had a rental loss and your income may trigger **passive activity loss** limitations.\n- You sold the rental property or are planning to sell it.\n- You have prior-year suspended losses or don’t know whether depreciation was taken correctly.\n- Your stock sales include **wash sales**, crypto, options, ESPP/RSUs, inherited shares, gifted shares, or missing basis.\n- You moved states, own property in another state, or have multi-state filing issues.\n- You want tax planning, not just return preparation.\n\nA rental sale is especially CPA-worthy because it can involve depreciation recapture and may be reported on **Form 4797, Form 8949, and/or Schedule D**, depending on the facts. ([irs.gov](https://www.irs.gov/faqs/sale-or-trade-of-business-depreciation-rentals?utm_source=openai))\n\n## Practical recommendation\n\nIf this is a **simple W-2 + one long-term rental + ordinary stock sales**, try reputable tax software and be careful. But if this is your **first rental year**, or you are uncertain about depreciation, passive losses, basis, or repairs vs. improvements, I’d pay a CPA/EA at least for the first year. You can then use that return as a template for future years.\n\nA good middle-ground option: **prepare it in software yourself, then pay a CPA/EA for a one-time review** before filing. That often costs less than full prep but catches expensive rental-property mistakes."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 8580,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 823,
+      "output_tokens_details": {
+        "reasoning_tokens": 100
+      },
+      "total_tokens": 9403
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

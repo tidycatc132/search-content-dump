@@ -1,0 +1,148 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "how to hire a bookkeeper for a small business",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_0f22ebe014c4d46d006b2866430d7087d19c3e216bff67458a",
+    "object": "response",
+    "created_at": 1797809731,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1797809749,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "rs_0f22ebe014c4d46d006b286643c66487d199a4f5bda20d6a16",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGZVRdsp9rff3tWANMvsESU88XyB389b_lrAA97vwPadv5RjG7RYqSlWcueE1-T-KghxdGAWJd9G8rgfugvG6AG8KVBchDb5qwqOQ0Y4T3Fqjrqu4_vSbG5A9_4w7VAPuwNGPwi1-Hi_ywj2d9Bn6Bi5pL1QnN0KatP9xC4QaZqruP7_REj4E4tSa8QsnLUO-XclpIxvWTYpAkI6KhAeDsgx8dp_0Sjncnwj_xmBdOTEThzAc8aY0TqulR7FYnDG7UqxWrr9mO9QlmBezCKsHTYBZhROHY8_xmofOCDjRxg3XEOrhWXmVYVdG9PkBdXy3t3nrRRFuPXeOVMlpGS5FJp08ngCFG8X6pHseToqI7zkjcVtLOX5B9P7vP4O4Wc2o1fmpEnyPY9L11oBsvR3VFA8IMf2BAdwzTZYzk--ip0Q1m1KgughZsRVW_0thpAKhU6Vtwo6CeFzpQqB6CZ77akXEwjIuGPwTr0PJp7L7iDimSVeEPSI5b9Bn-cDe3cl1gKGosiYd4SiuxiohD8hdfJAXoZR3HKeiHes7v1xgiXPXZDHdZubldquGxRWMjQMfndPxpSDcoipm5z9_1OWqcPubo60PJHByfLn4-dE9BYkEmjC3yT_QNia4VbWHefqvirCXic_QyzmFkYoUJkfFWSBudnMJQxjgMG5jhO0QNLr-f4y7eOXY5dK_qI7nGQYzMMIQrDxtxKJ0-faKQMbCjVOEhF_-VELNftCNOMYvOwZlhllrj-QIFksNanb75MYFxCQftS4VWhEyddITvDh6GYC8_Z2WCsz1oZCRonwoi5xPpsXSBu6nkIYf9Wk_PHxk7TTZe1jMMCEeBnu3e4XWF8WL8GP6E1Z7py_fe-aXlzNlS2tPFUBApyr0gw_t02Vom9axGvxXY5uzKCHB06MFkNc9pL7FUNwpGJtcGAGhQmizU3SlDWL2Nt75prQbnEu6sfms10uDCJBMC3YnRB6j7MbnTulcZNKm7nMQaDgy_JVMiuSza4f6gbKmpVDyIzeylTUfvh5MKQ1zeV5xB5WBmw3Ykj9lp8n_TNulja3c84gVz_szaHt42z13R37WhKTiu-_QEs_S3aRGmbpEHcWaGcpBBHZ-4krJ53UZRTJQS1S9amGAHxMadMTImJHedEg326DSN_QCaTXUKlYGd7ixbHrJ-YIl5iDH9TXCZLgnx7u8WOp6vIY6aJiY2yJCgx3UPKUlcstoWgm2XE9aWY2wFCJTgwzd3ffVEAZ_oHlCMQwe_Nyoz1GsruzBNmG1GTpjuOy0MNfCdHkbmazGZf2a3kHuOdfhG_nPq3Ni0EuBSbQNnMfsza8cUCChkG2wXLZSvehfa-jMY2Tefw7F-Du0On9DZlvsbx_c0NScYr4pocgco93tLfCdyg4lbsjbs25auxW5OIwTbGLQZDqfZHaE9aKlZFBBaZ6GPMjuFs8OTKX8I16wD5s5oFn53xVj85ee0O1wlMdHPAReIoXLdYqv5LzqVE0QAu9xVXl0Kwo15GOqt9MwK6DZr4LJqii1r8t5p5HxuORwCVrXwDUOR8QArMpX7lTJYaqJDpvoKqoe-xocbdheg_Gz9XL4-6L87uO6W3qaEEO2nxqawRDefprmFOvb7uu06xRf74qjfl3P9FPLFPEMN4xWa97RF2vRfNGDPQDVVA3KLNNwLYb6-_jzQyFvmGr7uL8X0RahmV3EHaZOVi4Z6RnkXt_1YmtkaSvEJdGq6K-95-ZA92JWVzbwNEBRlW1tpYqsWdpfcXxV9LNyRKxrDzMLFsBhB4hFBzCz38xa7M4gUGL6wqzfYbo2xu-Qo5uQdfNtOxdea92-Z0EpXbsa3FDoK3zI6bykEIwBADluR2fzRT_OB97mrSosyYR4rQag3tXr2XcGPgS9kRGA0l3OuzjamAl6pflNTq3-gWUsVPa99DdYhvy1lBaJjQ3F1Szoro6XU_USEHmfRzNlFOIbm6r8Zg0J_2yWZRiQHQ1aqQKZXaaFm6rVaW7HRzrMru0uaEHDwsBwaTN6aL-xU2j4UMmC1t0EluflZ0jhuRXl2nM4KDZNjilthjNFqrJ89U9fVcgZP4bsiufuuUAarB_RjSVBxSicXZkvNQJGIzkHtRgcWrG-Bzy1DdMjlnpcthdG36doxVciukECOT8KRNP0sfInXOOe1zJH4JXrY-AJ4MLjeQ9pw4U3yRp4wPr8HYDJ-zaJd-iE8HBsFGJrqz93opH4omJUVute3k2ucTL8tGAcP4KnlQ4pVwuudU9oHo_BQ0GTgWStF_nXdl8LrJg_CKqGa27eT7RJpyfbU-O2rahqHOUCcSbHM3R0afLwJxNFcMmiAx6IQA7C1Eum2aXKrgj_fo86cUzIwyKCcbYUOvQJIcW6d319ovAlg3xm9d-pq90MDZ5rIcDG5bmH7CWcPnopolBmrKAX2zoXdGhU8vve7cuTn2ClstYhDx_uQ5nXWdcPc8fCPd1u_UoAuaoW2wYMDV1lSGYh6o_Zw8rN2hG_30z5tLNH9CLlwrVQNnAXAvbYr074ukwY2MUoOp9KcL84tgClAcS-4aJSvn3vZmmfzepiga-2b0sDh-TFLezDGqZOV4JgVBxBmV2Lm22qypX0tQkw1hKAJJhCCD2NrApUHWhhYEqwGnGNOsJqSefKvZJhJ5PprqdMnBxtVFBV5ZGCEhra5Dr3r9FjPkc77u1nvwQ7xcJXsj2QimIEJRe8pPCBdG7JKqQT1OxhRPelmmA2jO9FhLXnFt6vM9Vus196vRTkLOcHgjx6j93A-XJnfXaY62I4abSB7z95brJdcxi-BM7UeFNCE87ctGpKz7kwD1jGUsK_Dmo2w4ifIKTm1eSd5XA72n1vn5uR7b3e7eu75j-tbx6mS7onKBbCn5i71Q4nW_0oasfkTyJJhjM5e6mA4cZZl0WVWYFtuJHVTy-EqxOqjzV_ULVIn7gKci5IZ12q8U0HB_Ja39dA7pCTnrKAjIaTOBdOQC3rPgVQwQvEzRVDF0gDMrUgCuZDjqB7cZnNA1EAfogfGWusKZwve1S26PWNqrjwShGu-E=",
+        "summary": []
+      },
+      {
+        "id": "msg_0f22ebe014c4d46d006b286644765487d1b988710d2d59bfa3",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "Here’s a practical way to hire a bookkeeper for a small business.\n\n## 1. Decide what you need help with\n\nBefore hiring, list the tasks you want handled. Common bookkeeping duties include:\n\n- Categorizing transactions\n- Reconciling bank and credit card accounts\n- Sending invoices\n- Tracking accounts receivable and payable\n- Payroll coordination\n- Sales tax tracking\n- Preparing monthly financial reports\n- Cleaning up messy books\n- Working with your CPA at tax time\n\nAlso decide whether you need **ongoing bookkeeping** or a **one-time cleanup**.\n\n## 2. Choose the type of bookkeeper\n\nYou have a few options:\n\n### Freelance or contract bookkeeper\nBest for many small businesses. Usually part-time and cost-effective.\n\n### In-house employee\nBetter if you have high transaction volume, inventory, payroll complexity, or need daily support.\n\n### Bookkeeping firm\nGood if you want a team, backup coverage, and more structured service.\n\n### Virtual bookkeeper\nOften affordable and convenient if your records are mostly digital.\n\n## 3. Look for relevant experience\n\nA good bookkeeper should understand your type of business. For example:\n\n- Restaurants need sales tax, tips, payroll, vendor bills\n- Contractors need job costing and project tracking\n- Retail businesses need inventory and POS integration\n- Professional services need invoicing and receivables tracking\n\nAsk whether they have worked with businesses like yours before.\n\n## 4. Check software skills\n\nMake sure they are comfortable with the tools you use or plan to use, such as:\n\n- QuickBooks Online\n- Xero\n- FreshBooks\n- Wave\n- Gusto\n- Shopify\n- Stripe\n- Square\n- Bill.com\n- Expensify\n\nFor many small businesses, **QuickBooks Online experience** is especially useful.\n\n## 5. Ask the right interview questions\n\nGood questions include:\n\n- How many small businesses do you currently support?\n- What industries do you specialize in?\n- Which bookkeeping software do you use most?\n- How often do you reconcile accounts?\n- What monthly reports will you provide?\n- How do you handle uncategorized transactions?\n- Do you work with CPAs during tax season?\n- How do you protect client data?\n- Are you insured?\n- Can you provide references?\n- What happens if you make an error?\n\nYou want someone who is organized, consistent, and clear in communication.\n\n## 6. Verify credentials and trustworthiness\n\nBookkeepers do not always need a formal license, but you should still check:\n\n- References from current or former clients\n- Experience with your accounting software\n- Certifications, if available\n- Background check, especially if they will access bank data\n- Professional liability or errors and omissions insurance\n- Clear contract or engagement letter\n\nUseful credentials may include:\n\n- QuickBooks ProAdvisor certification\n- Certified Bookkeeper designation\n- Accounting degree or coursework\n- Experience working under a CPA\n\nCredentials are helpful, but reliability and accuracy matter more.\n\n## 7. Protect your business with proper access controls\n\nDo **not** give unrestricted control over your finances.\n\nBest practices:\n\n- Give view-only bank access when possible\n- Do not let the bookkeeper sign checks without approval\n- Keep owner approval required for payments\n- Use separate logins for accounting software\n- Review monthly reports yourself\n- Reconcile accounts monthly\n- Have your CPA review the books periodically\n\nA bookkeeper should record and organize financial activity, not have unchecked authority to move money.\n\n## 8. Understand pricing\n\nBookkeepers may charge:\n\n- Hourly rate\n- Monthly flat fee\n- Per-transaction pricing\n- Cleanup project fee\n\nTypical pricing depends on complexity, but small businesses often pay:\n\n- **$300–$800/month** for basic bookkeeping\n- **$800–$2,000+/month** for more complex work\n- **$50–$100+/hour** for freelance bookkeeping\n- More for cleanup, payroll, inventory, or catch-up work\n\nGet a written quote and clarify what is included.\n\n## 9. Request a sample monthly process\n\nA good bookkeeper should be able to explain their workflow clearly. For example:\n\n1. Import bank and credit card transactions  \n2. Categorize income and expenses  \n3. Reconcile accounts  \n4. Review questions with you  \n5. Provide reports by a specific date  \n6. Flag issues for your CPA  \n\nAsk when you will receive reports each month.\n\n## 10. Start with a trial period\n\nIf possible, start with a 30- to 90-day trial. During that time, look for:\n\n- Timely communication\n- Accurate categorization\n- Clean reconciliations\n- Clear questions\n- Consistent reporting\n- No surprises\n\nIf they are slow, disorganized, or vague early on, that is a warning sign.\n\n## Simple hiring checklist\n\nBefore hiring, make sure you have:\n\n- Clear list of bookkeeping tasks\n- Accounting software chosen\n- Monthly budget\n- Written agreement\n- References checked\n- Access controls in place\n- Report schedule agreed upon\n- CPA coordination plan\n\n## Red flags\n\nAvoid bookkeepers who:\n\n- Refuse to provide references\n- Want full control of bank accounts\n- Do not reconcile accounts monthly\n- Cannot explain their process\n- Promise tax advice beyond their qualifications\n- Are disorganized during onboarding\n- Miss deadlines\n- Do not use secure systems for sensitive documents\n\n## A good job post example\n\n**Bookkeeper needed for small business**\n\nWe are looking for a part-time bookkeeper to manage monthly bookkeeping for a small business. Responsibilities include transaction categorization, bank and credit card reconciliations, accounts payable/receivable tracking, monthly financial reports, and coordination with our CPA.\n\nRequirements:\n\n- Experience with small business bookkeeping\n- Proficiency in QuickBooks Online\n- Monthly reconciliation experience\n- Strong communication skills\n- Ability to provide references\n- Familiarity with our industry preferred\n\nPlease include your hourly or monthly rate, relevant experience, software expertise, and availability.\n\n## Bottom line\n\nFor most small businesses, the best option is usually a **part-time contract bookkeeper or bookkeeping firm** with experience in your industry and your accounting software. Hire slowly, check references, limit financial access, and require monthly reports so you always understand your numbers."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 4452,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3712
+      },
+      "output_tokens": 1336,
+      "output_tokens_details": {
+        "reasoning_tokens": 48
+      },
+      "total_tokens": 5788
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

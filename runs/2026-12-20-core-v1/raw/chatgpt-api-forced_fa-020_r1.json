@@ -1,0 +1,769 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "What are the best online bookkeeping services for small businesses, and how do they compare?",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_0bf6c5439509e09a006b286877ac1887d197db5a07d414d6d5",
+    "object": "response",
+    "created_at": 1797810295,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1797810335,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "rs_0bf6c5439509e09a006b286878403887d199e3578954429835",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGifPaLh7VbrqohWIu3DG6XBxMoMHXszj6REjTxzmrTxXbrpQCvnbexYyMFbgEQGN74RK02ZOrDkmx-ClZ2En8Sdz72qgWhlBMiqJ_cU-5JAiUArN02auKmQJ2Ws4BZHnou8hkvdZKewdmYxqsgArsbA780Jm2JW0cdahe9wYQL0D2mEzrkby1nm35DExz-J4L3q613VdoxvMcu6djwA5iYup_KsvsutEPGHdjL4Nd9tVNsQGiV0aJiOAHYInaNdoQUO1B2xR4j6UXNAZ9XT2FGLu2IOp56cbEHcYMTYiSrOqoXq6bR4eQ3dVfpjiEJlH1xxqHh_C2FItuXTRa_ITsVwrwfr59YpwFXaMaea3qOxiCvcPbsQKUh08PGiSDsWL5Sfwf0GunsC2gyRr76JsmrYQMhPEnZKeOQAS6XRVvBJeA9-7gBdrzgq2DFvEmSQ_WdHYt2vQcUXsTZBiVejJt9B5qvtUKgpatAUvQjuthQrqhcV6foXQIhR1a50wdRPppuPJsN-1P8uOzdPMgghSDblXzd4Q2S873i6ZxwDay3fnecLUD113gNElZ8jVMfzahbBVYQjvsTFNjEYyanV1Eh08xLG-hHqPkRwzu4Q0oG5jjrxelgd0BEphYP_7zXqUhrcZJJR2c5YKNCZA2D78Mv3EGllU3K2-LVO-sJDp4qvw-9pfxrfZBECKW7B9pZ65aOBZJDYkH05U9pGFyMbR9IbtC82Lvo6TrDV59qGL_VRA-5XmPf8H1ba8Ugg10LgaQ01-c1EIBZMXF5xvtudnTeM0eERkMijLnBkS5d98hAxHFou1OGFJ-PQ1sNDxxLk5G9jKAAxp98JtapQPTmwZivjI92MfwqAbLFs3DZLpu31qAbyOSi1yZ9o4US_iAkTV4SjhzOtcD9rjtRNMftr4VR0K1IiS9eKezX-f0FBrdlQwvFlCj-a7M-Clov6fpZwfkirMFEnBI9mNF9xlBzVaWAheUeAdMlprLzhtPENAFG4YhT7kjojZLM_8kHU9lRSAuHnt82gNQixznE24Gm4Bse9-yq5Nb4IOcNodUUV-bkzL5exjNFdZe80-6OLNTCJNdbzPqVjrZ2dw2fBMvKcphVSydbFfUadWWZ5QpBAW9Atl4oFyvwPgNIIqHUzw51L2PsL8734bQfVICS5VNagOIjeuWbEXRFQ2Ko9VD3sLv8nxTkX5dN1Jk9CDQ0ltiDbs7kzF9G_ps3vDtRps2uBnhgiT7TuRtdXYKO8h57lLznuYyqbOtOgkdX4HajRND-g3vG9UwyH710fjaBnWU23sR7PFhosC154zqD1vOQgwoWmlIiGiyN9F9mD5smwdSmDHoUALp4oU8RFFe314AnqgI0CSKtidNtRZ8TA7Cx9jbt5O1MwteawTe3P0QrGiZljw5IOvePB18J14jTQqLF_j2HWKEoVKAhQk_eTGjXzLxcXY9SYQTmCxtB3ilWl8QMlXQ8iWyOivCXpgVD5e9FdkzVeA1Qy9Hu-R8zMcnndNZnjOEp1rfhbBlw58D4G0SboO4NM3GcY1OIQgI5t0gwo9qeLDFm7pXiS959lRsj4HbrlsGjH7MC0uIs7lr5y02uRc9w85A1BHX3LJT0CjLDA5IvsfSORnzo4S0tEg99PIlpwh1C_Re9fXzA7Y6q4c2WmtzkbGh2zB58JRBi9LU2hd_Rnnf9MDBvh_X0HPXo5EImgIysta81YJgyZZY7WhZCar8mkqMChBX16Ee6A5XlSxG-K2T4rkZQNsZzQjDkv5fpau1ifovzcD0Yg7EUPFhPlTg_YqWhS-XSyWlC4KxnSB8KBYARUteXJNkrvmZ3TOpHB58yU-2HyjSWspMRDfBl_w1wzm8quTgkIEfsJMxJltYIgqfekBMVNgLJ2Nf4jFROGCyBQcsqbaQp85YTtSpExOGevwYf1B_zwgENgslpFO0FuU3OnV1YIMf9gSGqxOr34LBQXfzGrSGiAjBarTkxOBTrDIqaMflJ3ye9sXyoZPyacDqeobwbLSztLpdBJbLqVKwsKnkJmaOTPbwACww-F-C0nJRtcXOkcqzDKspFQPz38GHQRr7i2lDkjsHwf6okSiOYHSczxdj1IjdIMMp08d8RJzeJd-gN0UDcnLGrPP4jyUuCo19PPpQY6nPkIeImCo-guwXYitfNeKb5AeRcPq2m1PGLebzkyLCQhcwQqOmoVG_7ensA0KRkh34xmyNbC-0HzMuHD_BzKp7SIQSbjDpCt3kiPi4w791SFK6fMgcXiMeIanGKo2CCpiiCoa6xrJZr-oEldA0d1LLsIYCizr4D5mvytr529bLSbgfHPOEteGPvv2lubjNVSTSvDfjzX3pRmdDArj7VXdPa4bQrEGdwEXowipX9Io96vZc8rv18spNX0RrN0DtBNlogxs-so0VUSpkwPyGnsYiqZkLMr3hageaP9PERxBM8gewFLsUUW7vD4inLwJ9axN3r925uPa6Qej6T3ecuILjwtPxhvBGgZxQLc9ey5UpFo_VIfCjcNFgZSbCcp9CiFcgP2GOw9Vqaaotykbpqgk0Ig1Xebv41lE8nNVc3NBdPmvyj-oTyWno_B3KGQt84uTf5XpiXMq0Iuo13rjaIUOvXbUQkqmEEQSbLrcpS74VXl03aPvTESzENM8AquVQy53_V65hZTxgVYTr9mS1o9btDNX7yqnxt0M90kJUItMpJI51RUYqar6g==",
+        "summary": []
+      },
+      {
+        "id": "ws_0bf6c5439509e09a006b2868788f3887d183c0884502e29cd4",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "best online bookkeeping services for small businesses 2026 Bench QuickBooks Live Pilot Merritt Bookkeeper360 comparison",
+            "QuickBooks Live bookkeeping pricing 2026 official",
+            "Bench bookkeeping pricing official",
+            "Pilot bookkeeping pricing official"
+          ],
+          "query": "best online bookkeeping services for small businesses 2026 Bench QuickBooks Live Pilot Merritt Bookkeeper360 comparison",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.nerdwallet.com/business/software/best/online-bookkeeping-services"
+            },
+            {
+              "type": "url",
+              "url": "https://www.nerdwallet.com/business/software/best/online-bookkeeping-services?msockid=2dc8daee4f3766f4227acc974edc672e"
+            },
+            {
+              "type": "url",
+              "url": "https://fitsmallbusiness.com/best-online-bookkeeping-services/"
+            },
+            {
+              "type": "url",
+              "url": "https://pilot.com/pricing-software"
+            },
+            {
+              "type": "url",
+              "url": "https://tollbit.forbes.com/advisor/business/software/best-online-bookkeeping-services"
+            },
+            {
+              "type": "url",
+              "url": "https://www.lendingtree.com/business/best-practices/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.bench.co/faq?trk=public_post-text"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=BRM9hTH7nYs"
+            },
+            {
+              "type": "url",
+              "url": "https://finpresso.com/reviews/best-online-bookkeeping-services"
+            },
+            {
+              "type": "url",
+              "url": "https://fitsmallbusiness.com/merritt-bookkeeping-review/"
+            },
+            {
+              "type": "url",
+              "url": "https://online-jobs.org/best-bookkeeping-services-for-small-business"
+            },
+            {
+              "type": "url",
+              "url": "https://software.firstreviewers.com/best-bookkeeping-services/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.bluenoseanalytics.com/blog/best-accounting-outsourcing-services/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/AskAccounting/comments/1wo82fh/best_outsourced_bookkeeping_services_for_a_small/"
+            },
+            {
+              "type": "url",
+              "url": "https://en.wikipedia.org/wiki/Bench_Accounting"
+            },
+            {
+              "type": "url",
+              "url": "https://iandsaccountingsvcs.com/reports/is-pricing-guide.pdf#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/smallbusiness/comments/1hnqv0q"
+            },
+            {
+              "type": "url",
+              "url": "https://www.techradar.com/best/accounting-software-small-business"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/smallbusiness/comments/1buhb74/help_best_bookkeeping_services_for_small/"
+            },
+            {
+              "type": "url",
+              "url": "https://obiebookkeeping.com/downloads/desktop-or-cloud-decision-guide.pdf#page=4"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/u_Intuit_QuickBooks/comments/1v6g87r/big_updates_to_intuit_experts_heres_what/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/Accounting/comments/1hni619"
+            },
+            {
+              "type": "url",
+              "url": "https://quickbooks.intuit.com/oidam/intuit/sbseg/en_us/accountants/web/content/DTM-QBESvsQBOAV-toolkit-QBOAV.pdf?CID=omni_kit_US_QBO__Prom%2FEvan_pdf_#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.techradar.com/pro/launching-a-business-in-2026-use-these-7-ai-tools"
+            },
+            {
+              "type": "url",
+              "url": "https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-26-000037/0000896878-26-000037.pdf#page=8"
+            },
+            {
+              "type": "url",
+              "url": "https://irp.cdn-website.com/ed6ad6c8/files/uploaded/QuickBooks%20Live%20Offering%20Update%20-%20QB%20Power%20Hour%2001302024.pdf#page=8"
+            },
+            {
+              "type": "url",
+              "url": "https://www.techradar.com/pro/website-building/wix-and-quickbooks-team-up-to-streamline-accounting-for-smbs"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/smallbusiness/comments/1q2tlrp/bookkeeping_recommendations/"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0bf6c5439509e09a006b28687a8ba087d18945a89d2e2b46fe",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGifwNWE73upnYpI80_gJjpkrrP04kaK2Jgvsl4DpqhoW3DYvqKea4g8Wo3PmLGVT0GVWqYAxfxlYIpltltvJBcwOV3hf43EXY5P40po4dMyLogZBoOK7NgT7Jfue1pmlTBmS3FSrEPQA8XzXwdDPcCeA-SxkVN7ivFxQcrt2QwwD6N6PueSuHcEkCE95R1fKuIs5riN-gyStJbYn5YlAdAXpIHXEN3p30ovvOTe1tK92fMWVewCKpLW8KTCKVm-HOZA4ldpAh0T1jXGZ49t65brE7kwa9DyKhlMJJbpX_f5ZgHDLoiKE5VXb39E39tI6MBwYTzabMKnYEETVpbfWVXsFJ9qNOyBOZi7Q8cI3pC4w4ath1MqInykkg3OFCEEpmPGgs4pz6hzeaInJcr4du0kGfpYuzLKfG4TuFNfmXy_YeAksgMApaekKySmtFzuP5bCu9WLO5ej8AeZRsY5ZuvmM0nFA2vz4UZgA84GARHyqfZdxbt6EL-2dL6nFJrUtIyKZNAgoy9ZyeRvsoWHoLffvoWLb9LJrq7iJSpGHjtr7v1d7itCelmdOruT_YEZY8JN1_iIh3_gOl6fs1htYqZwJHYBtXgSS7GlbtvskAA8KRKFf89S77oGvy-D0qut5Ne4h4-R0nBvgAEtBeSsvJzFShlYR1CaQUOkht88olR3Yo-W9SYTCY49QJQZID4rlUTFSQSHIb9T5e_hrk0xhdTuYeLNuNPP2C6qkuKo8UQJpINhFSuj6CRyS10Gb0WL-qk1E2wy6a5GpzDYG642Lv1ucvozL2rwgFdBGss_gWVtYgHxLAQi7vlyA5Xc9wuNvVEyH8Le8krGHDKXVTPYHgJR3JYXkO4D72cAEZQgC3qFfVAgH9vp0eHCTfFmOLT5WmhAaFEnvg-c8US-EzJFT6kUxDiqTt9_-M_qHQRDHBt2RR2RLwGQbfuw3cB4o0u3W7UPlEugh-jpVuXnfJynSU4M-9A4K1yzHelXoR6pIxK7suPDBqGf133fRi4m31h-k17mYQx_ukJ4AzfC9eMeAJ6FCCgxfRpvSJ8LXqbxPVyaAi2q7qhCRoLtoTGIjBvUAPDG-FD0eyB0BpLldeb189D4eL2j6z2qynMBEQOH6w8Y1fnGBFUyKj0iA6l3QElY_bl6M_9dUSEuzePlVNSA10U-yIFyUaul2wsnlGaFUGU5BNdM7PVKi4WZwQYx_IYxkitJEqB2EaPeaRa6hrd2BLFHg3bZu3a3kH2-nB6DfxlOWZuJaD78balrMdespLohpzUeftjYbpHIFKxxS-kjzK_MpG0bxCADoR2WQS6tpIyAeaOcpGkUbyOO_hjRx3n7zjGMV9rDCyOUtxxghYsDXDa-JYA9qb-46voa5E5fyYW4bTn5A_aVIdxUynHi--_l93NiTAp7xXwOrx1V88wAxrxQRu_MJZIhOt9mBH9ZGn3fj1h_dKG8trOvXUalmlgkQ4d3Vg0h66JOxAKAXKQdk-HTUWU-v0ku7MfpbzZoyDaLfQ2Nb6mGTyXr0tgms0gxBsSTtHZkTVXxx4CgS7N0Vpsnm4QkMpz48KYOQpHM5GoxgBsO3-vj4mIjCDuGgOMQxFsrn2y50WlLCm9xX78Gh5IiwsciqcoCjB8yvZ47X_m8Ec9ptn_VcI-_K-HUOYZWWodtNgOfXK6p9NMeR1ff2qnPUvjqoNAr2RI9KsYgLzViBRX3YLeZgBzEzP3U6w6_gH6aMFLGHxemmh_29Mv_JAuaQqjzwFLFsTFnJBr-JLRdHkhVT-ynxi6E4WQe7Bmk52_DeXExBCtt_3F56PxfHPoUM3DKWdQh5eLGW-cVmX_UJrGlj4yW_CF3VVdPEEwyleBvbHAZt4pHd5fk1cshNSqZRzHXw8y1gzhEMGcXjK7dW1GH2MWMXa7epbXIQkAm85U41_IsNy4kphzSqregxHpZuoGYNOVIkptEQcmkNZMRDb9ltKZJfuifQCReVQWbiDFgiA6FtHAMZvBHTTOlvloaR-TEyLfHpL9ExSeevjRY7Hhzs8y_MxIbhXq5a9xIBG9Zr85RWjytY2HEPp01LrrNntsY1B_aWg1XWq1pRorYGVoJ67_99zK1SZ_6aFGeyWoc94LewfzG-tyolrk1KggR0rMAPzqP4uQEg4Lc3VUa6ySdvT68lgKrT3s6CnU528SfOwHnahWuQWAhSxoO5cMnSUpY1UEw2bqjsw1RcNilnjiY6rXBL6lyQBFuC3ydoMQ-PYyW2v4S94HD6roZ1qaSWB9Jo2C3mSIsnxQrrjLT12FzPNMgO1mX6zNMsGtbilbzQcDh0tIwCxIoGSBqt3UVn-21yLLtg3G7d9by3BJxaT4FyKNHNlzcKEEQT33_yzOFY9O0uoWrjEwR1kR5ul3XTZX25BLnoMMUjMEBoOijdiTCRUiq40R4wgDWvIvvVfxNnzR72i74V4MinJo2avQnobR13tZfI-iIbrpjl_TMECjMABqFl5vchNspjO3Ef55BMv1e5NC6JoeBIfjzcs_odLp0Q6jxP5f3kBaSWliu-aV6e69pok8x0c56F2Hi5v0CtLB3U_cOmTAps093SKIkRoGRlR6AiRC-ybYe9vKaoyiSpd3212fyJNsW79W8NI7IL_66xtcHhNI24yWqxCCPliJuzGxhld-5dGyYiH8LjPHg3foq3rAfypuZOK8IMzfpNIlSfsrZwmQLJtmDzB9j7xfYosNaOVTlGWMP58yr-usRUvTFvlwUounNLWs-IvR3DghzAqumJTCtaENVgInwuFCx2HMUGWDWFv6ruFMkzhVVulRNN9zV_zJKE-60fg8D0Z8wBYABf0NS-VdmBRtCzAC9g9QZOB6Jn2jqf1JF7L4AFygbEOLMAEP2CRB4R4sshm3_Qb5Xu2wvzNcz5uYICUgAP6KxJYkzq7IyEPExyl4=",
+        "summary": []
+      },
+      {
+        "id": "ws_0bf6c5439509e09a006b28687ad57887d1a9b820794423e169",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "Bookkeeper360 pricing official monthly bookkeeping 2026",
+            "Merritt Bookkeeping pricing official 2026",
+            "Xendoo pricing bookkeeping official 2026",
+            "1-800Accountant bookkeeping pricing official 2026"
+          ],
+          "query": "Bookkeeper360 pricing official monthly bookkeeping 2026",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://xendoo.com/xendoo-pricing/"
+            },
+            {
+              "type": "url",
+              "url": "https://landing.bookkeeper360.com/pay-as-you-go"
+            },
+            {
+              "type": "url",
+              "url": "https://lp.bookkeeper360.com/services/bookkeeping/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.nerdwallet.com/business/software/learn/bookkeeper360"
+            },
+            {
+              "type": "url",
+              "url": "https://www.nerdwallet.com/business/software/best/online-bookkeeping-services?msockid=2dc8daee4f3766f4227acc974edc672e"
+            },
+            {
+              "type": "url",
+              "url": "https://lp.bookkeeper360.com/blog/how-bookkeeper360-compares-which-bookkeeping-service-fits-your-business/"
+            },
+            {
+              "type": "url",
+              "url": "https://lp.bookkeeper360.com/pricing/"
+            },
+            {
+              "type": "url",
+              "url": "https://merrittbookkeeping.com/small-business-bookkeeping-service/"
+            },
+            {
+              "type": "url",
+              "url": "https://midmarket.1800accountant.com/pricing"
+            },
+            {
+              "type": "url",
+              "url": "https://merrittbookkeeping.com/"
+            },
+            {
+              "type": "url",
+              "url": "https://obiebookkeeping.com/downloads/bookkeeping-pricing-guide.pdf#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://xendoo.com/pricing-calculator/"
+            },
+            {
+              "type": "url",
+              "url": "https://quickbooks.intuit.com/app/apps/appdetails/bookkeeper360/en-us/"
+            },
+            {
+              "type": "url",
+              "url": "https://iandsaccountingsvcs.com/reports/is-pricing-guide.pdf#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://www.growthforce.com/hubfs/Blogs/Blog%20PDFs/How%20Much%20Do%20Bookkeeping%20Services%20for%20Small%20Businesses%20Cost_.pdf#page=2"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0bf6c5439509e09a006b28687c3a4487d1875a1a20428e165f",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGifVMDuWwKP6NRI7GBFIcx0IJbkBu-Gw5U6b9e8HjSHPnfNrpDyu0qkuvoml4srmAN-sSQKve2Igmi29TN955qLPQOIn87TUoejpj7QFRZIbF5_05d9m6rpAuy_z7beWH6S7op-wGzTN1WsehffWfG9Kcd1dyTGA3Ytf3iFjKDD4hkfwhcxwYS3p-dHtmbBdOrBJdPr13h9CIF2L1qfFqMxSD6FRCcClnxMm8-GmFaJePR1ZDW3kuwYipyXz321uwRXu1A_RB1__4wGgxo2syXSCpqlCWXJ-g-04LikCnkONXru7GzsSMhWudA3RqukG9HtQ2BJ27aaxPO5NgvO8UcJ6onx7dga7OjHojH69EJj8uQYzY568IUNhYzRD_VQmQj54ZXx0mtxd2zG34dpXaYN7D3N2wSn69JQxJvb9xT4sgx99cdODHM43lBHBmcj_OkPUOktTp0JopoG1qPEDqtjf65a_GEiWr_U7LQzfVHNSLwcErIFHYl6sj7msLHbA1Yhfvb_ac0LoVJFaeMX2TO_KQ62QOhktwFDyb9YPsNJ2Pve2wL7RALFR9UTh5JlXx7EhgkbWomTsc7Hekv5zoofvkUqJnMAVPrkwhlLia-dNyO-jwHdUEs3T2bZITVp1aDfMBr_07oWcCiaWumfF3A_aORJBcZMOm4xM0hO5hAK4iwQxYez3-qtfUPAOkG1q9h5xPebO7HAUt0Q5yHaWXNXfrj_W-gfbcINdqFlCrQ4-dJMIUZVU4f_SRmlfKqRJ6GrlXIlrCuLSP_vhW3HtzjBKfplI-6vn_FPAPLniGxKKYTUfMaOABkGP2IcOH_m33dV9txKX-SjhV7Z4N7RDF8J3RqpCeWuORJ8I2TEjU5eJSw5Mn4wRD_yo4ZSQd9ozuOTXLYaEMO3lO1noyFGmZQOOLpw0BnMBOh0ATyK63vzDba_BEwaN6ztOm84ESmSq3oVa-7zsWeRUBRlbAhiPD1j0fsw1WQV2MxcV_xN-euig1a3BcAX7V9dlwvgSxvqVlsTctEFZabQIYE8q0oaX3LDUomM5UHmcHViQZaQj-iFuCubP1ImrIlY_wlEI3JZ_6ORgOBs5QkCuWEcHUF3CYOOKtuPeKC74NPNUgnfkWF5HqQq2bVbZ-vtUdTr638hmES01MlWYFEE_I-sLC1qAwa1355GCxB_bOvGzwHUlCHssYyI_5x-Qmj--aV2OiJoHjzMNDx-xaREhtJwvbSGVDxOQNANDg3TgeWj5bQOOpnPI7J2aLtdCwy95_3uY7WIczeR9r5tUc0Le3p5RVlLIA33iVZyKmZttZjhZSNLCqMEBqIJBPW9_BOqQH8kpWp6dkKxn57JLapiSRHQdKdGMYclm5SAL7lp_nOKowCYQT7_wqmPOrrX4sfLFx-CnHKLxhuwfhUuL5YjWGBl3LPmHORq3zpxaY22Z1ZMhiRCkm6FNTjo-tNpy4ksR6kK97cfY4VhsVSSGptNG-PKt5aA_KonqB9d4bG_CKBIe4PfjRVZ-e7AsJ7PU4nxJFXM-QDye64RJbj0_CuRh3Da1vjgbrUXnP69RIPQbc6HJ8kziBKh6n3QXVpGbXCHKDs0Awk8oYtsYiasequx3sVIOjtySwEn7m7Fs3ZRTU5RNaQq0-ntCgY0jetfckr8Jt2Ros5l1EmybxjyGl1Cy5w1r7k9UGurl7QzQCB_hUCf61_wM-PTOBQD27ciz13ATpq0hargbaK_wBGrdd35Pc1WCuRlHqu0_x5KA79pG0OtFX0ONzeQsjSeQwIDyzjXNuWBpeWnY7z6dne5Edj2_5iH8ICav9pN6iaIT87jag7KK8c31BydkNi8FWM6QsG6M7dNqc-uVITFu0_PDF_ecC6kTvDFpgb8WfPbJL_zy38mGzfzYVrZHtsswzOj_-5SlyK-cakKKRhNx3p--MJUlbH8ZwFwGdjXg6c-pF0F8dHChH19x_nrl4RaYPdjMcpoMA89JFcrOj6mlXePgaI6apSVWlJ9ZgJB6oid4kH3cGjUaGZudrLTDfuy3nUiEh3qYnEBsXh9VaAe-fipZCqjkufzS3j79-aiR9kyQZDyk-YPHfwoFVkMEHWnWgRPP-WJLxjDHRthfhv_WKwINxYo9sIgwU4x_VwuWK75Je8NBKlyRguQ2ZwL5vfif32qrf4FU3Vm1VzRxzCv4mPkGrQU4CXIkU5TYCYLPDSMmhh9tg6zAr1HFH8Qw-THLX-CJhBJK2Kb26DmrewthzMAtRdQrLJgLfGLssnM0rnZSx6fjsWG88zAf_1S0Qel3jGLvD3V46GlPaudms5H_vqj6rxl2ruyrFnwT-jpQSlxY5JaW_RJHXemCIrnfHNP2R1zulQg7MxxLPrmWwMnsaqjOgwF5MmrNDnK7Bvi3JAvb4jcApQXOqwtg0aCsmO2kFbzyqSPJlSLopYm0yG8s6vydni0J4ww0v4C0r9iI1UmaoKY0xW4EtuROGFfif2ymPHtVZBcHnlGCcJeNpHuU-uZz7MxprwCjn6bGObfcLlqyNoQpOkRn3HDSpn6mUTeoU3f2ihLTuXVBueu4YO4tokMBOp2DDZ6J2Gnwd8MrO0dlEXoxRSZKgFiE4OnM5AMi3fu4vNk_XSionNZ-n3Qui8I_tJ2utDJ59CwihkRgKhV0_NMfClfpYP1L6nRFlaLlDriPz71zhA-k6XaNPqbfgJ0bkzejo0p8jafKjK5tnsppJV_UUp5s8HSvRcPT4vsz9_EcSoSBtgfaiMbzGXh7P2tde_YC0BjUypJ-3a5N81XStTeJgaw68SCUwWI3L8jO9Cauv5SeT-4NZd8bRj6hslxnoRpfZ1WMK_jSJXNFA==",
+        "summary": []
+      },
+      {
+        "id": "ws_0bf6c5439509e09a006b28687c5c5887d18cb4ddf4f6fc0a5f",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "site:quickbooks.intuit.com live bookkeeping pricing full service bookkeeping starts at 2026 QuickBooks",
+            "QuickBooks Live Full-Service Bookkeeping pricing starts at official 2026",
+            "QuickBooks Live Assisted Bookkeeping pricing official 2026",
+            "QuickBooks Live full service bookkeeping monthly cleanup fee official"
+          ],
+          "query": "site:quickbooks.intuit.com live bookkeeping pricing full service bookkeeping starts at 2026 QuickBooks",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=BRM9hTH7nYs"
+            },
+            {
+              "type": "url",
+              "url": "https://www.nerdwallet.com/business/software/best/online-bookkeeping-services"
+            },
+            {
+              "type": "url",
+              "url": "https://quickbooks.intuit.com/products/?msockid=1112285459256c6a1ed33eed581d6da6"
+            },
+            {
+              "type": "url",
+              "url": "https://quickbooks.intuit.com/learn-support/en-us/help-article/new-subscriptions/learn-quickbooks-live-bookkeeping-service/L5lZiwlRS_US_en_US"
+            },
+            {
+              "type": "url",
+              "url": "https://quickbooks.intuit.com/products/?msockid=0b64190f36e26cdf26bf0fc337066d15"
+            },
+            {
+              "type": "url",
+              "url": "https://quickbooks.intuit.com/results/"
+            },
+            {
+              "type": "url",
+              "url": "https://quickbooks.intuit.com/learn-support/en-us/help-article/new-subscriptions/learn-quickbooks-live-bookkeeping-service/L5lZiwlRS_US_en_US?uid=ml9x2gb3"
+            },
+            {
+              "type": "url",
+              "url": "https://quickbooks.intuit.com/results-save-share/"
+            },
+            {
+              "type": "url",
+              "url": "https://quickbooks.intuit.com/pricing/"
+            },
+            {
+              "type": "url",
+              "url": "https://quickbooks.intuit.com/t/qbks-41574/pricing-customers/"
+            },
+            {
+              "type": "url",
+              "url": "https://quickbooks.intuit.com/product-finder/results/"
+            },
+            {
+              "type": "url",
+              "url": "https://quickbooks.intuit.com/pricing/?sid=f76d6f5c-a350-4dcf-81e0-0e69d28b71e9"
+            },
+            {
+              "type": "url",
+              "url": "https://expressbooksllc.com/monthly-bookkeeping-accounting/"
+            },
+            {
+              "type": "url",
+              "url": "https://digitalasset.intuit.com/render/content/dam/intuit/sbsegcs/en_us/quickbooks-online-accountant/documents/Standalone-Cleanup_Standards-Scope-Service.pdf#page=3"
+            },
+            {
+              "type": "url",
+              "url": "https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-26-000037/0000896878-26-000037.pdf#page=8"
+            },
+            {
+              "type": "url",
+              "url": "https://iandsaccountingsvcs.com/reports/is-pricing-guide.pdf#page=2"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0bf6c5439509e09a006b28687f269087d19d202d92888b2e23",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGifZQM7IIimovBm8q3zMl8eG6nkKCGVm08sRgCcAlt7Jf0QAfdVa5NF-NAVy3vVOajvUBiACQhqPQu03YHOrmX2knymOHD0FrWoYE2ykZF2oikP9vDCiXXCldnGh0WXgdJIkWyLXnC3U07zu9B_4tg_ZRnn9EUYYrp3pM2seqNLEpKIHUDVZz8MgpJMS-GGyXeureJKTBKAgScH3S_TzxkRrbfwim96_el7RLl-Gbk1dLSS2xO1JonkbUJdtdCOAbG7DN_WvX235qY1-jgMaLqQSwFQo8oPsbXMc7ft6Bb5-WwnHckXWHVotdolgagswG0ZANftCtPy3Mk8g_XONv1n0FlmKoXUBpDo31xwPlN5xlQCXphLTjOfGMWdKRtgIZj106KxJrHfWF69OwleZETm1qO0wMpOqQAo177L9oW12d55o2DUK_o_FDEALAnrK6XQteJZ7B8ljESTgEBiq4_uq81esS9NJidI9Rz_IQj37U7knh33uxRrz7Gn_UCvDouy8LiI8kNr1B3u3aB3gCgjLNFikfNadc-cVeqQfRhlSjRB8SCOv86zZMxAAoMowOCamwNaelHkNgw4w_mTBEl4qEJTcLZ1V_i2dHZz4FEf9g0lyu6qHSYTc_Pez8nMd6x1JVoo-rzBakHqpondHfyeavglakZT6cUvLsYoUNeQGwt7hQ3bFuGrMlO3c3UpTQrn1SbQuOM-JGfjNvTfSNd6DHNz_7njjnyybOCXvyTL3xkzsHZgoq10hzqC_U_hD2mUIldxITSBet6IoUbM7ZmWwvG2IB6l2wB3yHDnCPHER52Atctc8y2Z21J7em5f_fFRbLnxMvhIf1NgAti88iWD0Lm9O4gTwryK3JZvQy130b482AbKKk17NxfBAAqbuOxUzrfdetvNwwyS8NqCdcmG8gSPo04AJ4vvjEH4-nhqJAFCFf6Sm-IHJsmoU4qaN1q8kjyU24uYoPfFeaJYJdXpPdO-5NCdtxOw61fi6uIOiUczHAs7hzVRdnEoyZFVIQRs-D01NJym8WRWocUFVmamuwbZolzYUuBjG3hbMTqzQNgVi2SbDPegJpDzdIZJZl-dL12GY1c7BokznCuON07ujHwOxj91dLB5_dUDzcgs5DmG4q4SNBPX6P-z7hEtUAYlqULdruGXacnetwK_EwhyGBHyyiZWWvof3p4PpLHbinxpvSUHfD5UNxyV6nIaRE4j5w_fCFBumKqLm_Yh4ZQJO427yefOcqLIHCuOig9O0eBUDr4cCWx4yoFKr7asKwntyN8EbO8mTQO5JiqGph94TDG8DvBTtWcAZ_9PPWwT-QfDLEcXEq-gRSRtA90bPhrML93priyj92VA4VLVU_j2gKk78tuLGVs2Mw50HjBmYfTUjI8mJOniK_oukmN_kdhIdlgg16w5zdz9vW0r1zOvADstBA12_ygfZRMgZcZIHLeVTgFzvhy8CV2_xxDYLl2FXdj6b8uFVvWcvMCFW-bRqnE5mifAXpU-fcm-t9yLty57O25te5_MV5W5iFz_KO0I0MJuCHV4rZMHAwSaCHkJZ78jF4pWR0VANl4YXFusGZh3n47aeQRNFJ7noRm5evmbrKi-Scg92VVvhKGnDFIQslXzRISLVED3TlvdRRYpl1ZAwH64cnv6aX691uV2dc7iw3Tbije77AQYwpcDoG-Ueyp-eadzrlWBOI9A-IoQ44FH4GVX3c7vAXpjU37MOniDStCXi8EfIxtvDl09AeBHXbyvMSUXMuKRKa8dNiXbVYpBnfBovaUMYWZKFXV5rT8I1SJn4Npdi71vs7gJ0jEXg_97z6j-nJOHFjyJv9PegAFNWaZgNQRSSMKgqPalPG3GXIhUJ7hBnHQdrUK32Qu9GgQLglbeBlONN21EVpRVqI0DBfLE18NI06o_tza_iTtIpgBHRp0vtv_3nQaWj6NKPQ5dRg4slsX7Wecnek6Y9KGbWZi-NHIu78pEB5-oImlo2QuA3F4MYX55cPCkD-RPCRi4Cp71yo8wROhT7ybu1MEXrv7UQ3Z4fcAAQxtAwkFk2W_sSZNYXYPsXK6v3uHLK1KIwab_Z02a4tWvmDZ9CeaBKzdUFsRwysjUA_xeVM7ettAp0eWbKEVZDq388BYrLp9VkaDQ3YpEcYWvFsXenYCyR67wPx9ljpNw7nZq_rAdtpZdx93OPqVDPxBWudr2CQY850KmlV08kyjM3AzAl2x1EnooQdRrVWA0f2OiyDzHlxrc5uMH10HY6wmimEjsu-SlMeNovbvxzKFmHipDTrPhZvuTVMM5y8zt6gASasdZ1zbPiVL_aRjAH4jL5kUseI9gMPLPRYexKAYotu1VDoSjxF50WT0tvQjuG3leKHeMCNhzKUbni34bRAa3_jCm69tcY9MhcSynuIo5J9hfALH546mVc6rNP8nlf2024mEDa9nJ6TgLX4T6I_PdFI8rzkCJifQBDXdwnwYqx9KHG7CcZglV8MZTKfbBPcPYIbcJRVp9jp5wTeA93X6wrTIKwmAG_CyZYZOP7H82rYQwo07zQmF77r33G8rSxe90nHMV3_bRdgh_HH5nlwgYNX88sCYMnOXuL-1GY_pH2JTsscBbC-oFfb_bBdL7O9A6GyfrkSueZkdjdETQK-AHAkvU4XPoZdoCie0oNYHLbh03mKdAX_m3lByMalMqOVG_kBsJTB7qX-0Dvm2tWVJ6BSxtnhqXcLzGveMU_e-qOA3ALJ04wfHgvEkA-8gyNYqZ5VVx85o0NkxNXXPkujiY4COUksVkvo3bDsEpZ0apu-tuPdHatnSrjBsedCiAtOaZ_QvDpd-7KVmnyFhXnvGIfhOS_aEjqViuA9cdBepoYW5ZJeFTsPaieMZSBXbwmPmgpVQ49LzESunUHoS5cTM3npXZ-lSz9o6A7Zl0A-WS6hA51X16YSNWJ1WELCzR37tTYs4BiVYhk8nbqJYJUDqnDRmGsjh1IJvYoraCOHIxhSkCJFY4PltRX-LapUgJR6BhJC56KEkBisg2HaF7FkEp1LbaL92GJ_uzr_rinlLMZ1mkKoiohsO0yPcAlGs7v1aZ4Wxsh_zwcStl7I5N_KothEX4tb3-HIrYF1dx4s3hWflIyIVnsNK7pXTxZxLiMfoRhQl7NQzGqLMBWSqueFmyuzW8LfFkiSNmibGVj84r4QKpckL5ZrdlxHlhIqTXWurku8Ies13jto3dK_SgBGvw-stax0sU_bO1Da7K82-W-u_FSUk=",
+        "summary": []
+      },
+      {
+        "id": "ws_0bf6c5439509e09a006b28687f917487d1bfbb5a2544d6c2f6",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "Bench bookkeeping pricing official 2026 monthly plans",
+            "site:bench.co pricing Bench bookkeeping 2026",
+            "Bench Accounting relaunched 2026 pricing bookkeeping tax plan"
+          ],
+          "query": "Bench bookkeeping pricing official 2026 monthly plans",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.bench.co/monthly-bookkeeping"
+            },
+            {
+              "type": "url",
+              "url": "https://www.nerdwallet.com/business/software/learn/bench-accounting?calling_deployable_name=nw-smb-astro&calling_deployable_version=1&cta_type=apply_now_button&finish_type=external_application&impression_page_url=https%3A%2F%2Fwww.nerdwallet.com%2Fbusiness%2Fsoftware%2Fbest%2Fonline-bookkeeping-services&impression_pageview_id=6ba3c786-eaed-49e9-9bd4-c6eedd507802&impression_position=0&impression_section=Software+Summary+CTA"
+            },
+            {
+              "type": "url",
+              "url": "https://www.nerdwallet.com/business/software/best/online-bookkeeping-services"
+            },
+            {
+              "type": "url",
+              "url": "https://www.bench.co/faq"
+            },
+            {
+              "type": "url",
+              "url": "https://fitsmallbusiness.com/credit-card-sales-intuit-merchant-services/"
+            },
+            {
+              "type": "url",
+              "url": "https://en.wikipedia.org/wiki/Bench_Accounting"
+            },
+            {
+              "type": "url",
+              "url": "https://catchingnumbers.com/blog/bench-accounting-alternative/"
+            },
+            {
+              "type": "url",
+              "url": "https://fitsmallbusiness.com/best-online-bookkeeping-services/"
+            },
+            {
+              "type": "url",
+              "url": "https://apoform.com/guides/finance/best-accounting-services-for-small-business/"
+            },
+            {
+              "type": "url",
+              "url": "https://m2cpa.com/guides/online-bookkeeping-cost-comparison/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.bench.co/pricing?partner_id=WyomingLLC"
+            },
+            {
+              "type": "url",
+              "url": "https://adlega.com/compare/bench-alternatives/"
+            },
+            {
+              "type": "url",
+              "url": "https://fitsmallbusiness.com/block-advisors-review/"
+            },
+            {
+              "type": "url",
+              "url": "https://obiebookkeeping.com/downloads/desktop-or-cloud-decision-guide.pdf#page=4"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0bf6c5439509e09a006b286881304c87d18c0ea71f36d990f0",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGifYEmVgl9qZhuqA5h8Y8J5soyyBJ93hfGaoFE-R8OxSrMQZk4FdksNkhXx4GGsalguqjboU7NUsa6_biWxE9dofJy6_uVhVBhz21Ij_XWEkyqBHZJgucAOSPcan5-f3dpj8MH5FTyYjY0CncR9SEIBdLI9gewOsjqz1LF5Ccc6aIWjtcQXZNhsGTM8ygxlnpMuwBLgYy29a4J5TlpyUbhQ-gzt96KwySswodN6ouARXusllZv26KAWL-45HW0YHIH1pIcHs8aMWk8mQFfm5asjLhVqgvKpBxXLRd499lwf465eEFI2zKqJRE35PVkBgFpx2D5jl8F4pACm9MrrkHdIBUSPuzD5o4ZXiNl2jLVYwdENn6GYhT5VyORR_9gYZYUMvumdlubU1RLxYjTFOD54p9GX-s79itwfK2fGvQUjRpU_clbgE2aWJPyqy7xlAbaqocldljY1oxYyXxGw33TT4RXTGVkxxLb_wiVi9Y7FOpxREl-_aAhaqpxs33-c85dQVEWs5N4ZNuhnxRfeXym31Sr8_rx9p-RSSh4pYYqnVTIOJz3pHfX5pjiVRfVYmQ6zs8KIV3itoL9NZFHcAaHENBigWA-jfuQc0vd9a8jlijZizZ9YJ8nMeNY6Z8k7A1M7kApcwqYWyJXZf6Zvao0T3f6v8xekfXdvCpXRxFCkDdCYq55CXQ1m7iNIBU26vOOiOEn6KpY_NdTpLRs1Q4G4h7exhcGnel0rWJW5G-jv19jrMiAn89hRrowLlDVhmJw3rxIGVt8JWhME8B5LX8A4-58Cz05TubR5ws6kaHy9KysM8olemxru_gDtfl4mGuB73ERwJEBt2UAmq8kuCkr--JsH6ys242LUI7mipKl-gyWNX3JKmRDwxexoD-NiTKNafc4fTgroWB6K-0f-VDzG6LJ-RiKYw4ZOVBrnMio1GTpggxh-ROPo20W2pENm21QwcZ60yjuDbS3W2nqXMYaIjPcGNPWpPX50-ukzztrC9qGep4gb9ZTr_yQHnwo9ewQwuh4cvrwdtmYog7QK9CmiwJnYOGDaqUdOI4XPOVe1iAJ-sQb9cYbueY59uLg2iundZkkgZXU2VZkQy3ltL3h5h0bOcEDGOB0GBvFFGNbE2SXZ_7OE-PgzVNYUyudwO0GlDdjXAd7PvbpY_6W64VWiBLxCRCDubsE-_opX97ML80M4fRAVyFGOvWl7kQXnoFz5pk_p_bcPopY4Rfrf1wiLTroMJu7lozzVU-Ocvlwick-TSEmk5KBhil2g7Tp67AQgyHnUH5lamj80PbdVuEksMD9YEbR2IeJ6vCbttwhKZ0dx1gnlMcPi_Wp0pqjqbN_XYOy1ZyK9hH4opyNbsbrwe1_o6FfnmDdRvQT2YCOTJO7zygtygIgsB6KxUKXpPnqgjqlHazaNXXRv4VTxfUOObf8r5aFCg2wQq1eh2WmGWarQ3lnqLdJianMjKREEIMR6iNWiGB7pFt4FInRadH3xvwaluy5srFoswO0sshhzZxZgMOL7co5fzxvfzBEguofWvHdRBGo_0f0qYHtZdHteEF1WBES0pdzYn4IpO-C2tvIdFWqBT-OcrkJ-jduyrIfFlFnb2D2GsnQS3xLzrEUNHxxCA6D5wuHD_US5I0iGc9ecPqPA0UsQ1r1eGygqhtrdp1Hv0ned6gZzWoYVJKBXC_LPhEIal6IFDbYD8ILBIvn33z6naRj7M4soBd0b44x9VregaF4lNolyI-W_wgbNIJNifwPfQiNRUqKgapStfp_JpChJKbnad4l7m_5p6GxY10TGkBjb5RH0Haxh5LdXGRUUc01x1yStgXJe1CXwCb2zvF7BY-AdftsGk1Pvrpet92VLAmp6uVuBPR-63Ef9Dl2Q26UcZf96w6dGDm6PCWi1qt-2CjlacbXxCjMjMgeUZDeVQuRDRlfuvhOADYEt-5iCRaZnFveedrRTSXQiBGqFsW0jbRl9iOIbYqGPWiZ39rraQLjKXRZXZ4IqhUj9FlOSShxMkYmlXBeX3sQfx2qdlg4waCr_iY7QgCTqFKpZmppXsmJtmz_owWM6MKwVLq5fIB6ZVNjUrRxxXp3QTNUIWLryui38SAr5B5PWEm7_Bed1I39zFKqD52MysNJYqpSj7WpqKdcoJzW6tezxm9oMS8qsp4eozA-kzsjL9PwKrU9nPrZa4DSIl1XsStHHJ9Z-oqyRio1nFz8JYV9uI6pAebtarwMQgAEGATts_tEYO_wWzQsNlaYXVNaN-FEJqJqDWKBo-55i25WLoic3M9L4fqinl_QoqMcREEiKUjv3Xf1oCMlNACdZoNjEcvR_arbIKFU2PKzO74qs2BUWu-KU6iW0hJ0TctH42EbPcbL3wJJ38odKjP_CbkDTSDS6bNn-f2YJjrJLtnq_57Td7-9GLHzOUggt1CVf7juFOi6nbXpysUIrbKzD3xLk5vVs_DjmpUo51ntcOpS5txzZpjEcj_DGS61UlKH-hmRQuWbwn46mudsig0w1uW7ATJr8lfac9hHdx8JmQAsWiBXRAV0esGIgCuD9_uPw-6t38xeBWTMkSFBtrrrRTveL8ddpUPacJ3RmGHaTuiBdhmkyK99BfDPS2BHXRVCVBVsITqhI1yH7vbUIkYyyHaU5_DxlOGNcSeVmTKCQRNBZu66Y3KzaH6QWgb-DigPcmAXTEFk1eG_ZvNcLU4fXLGYwKw1zt6BFc8dMP89UyrAGZYqzGrDTQEaK658QaOqcRvWtoUBUyFAgOeq2hxOxhNwS10L9rDozIEco7_aqrpg_YgV15qSnxJXNVHduhkeJYkXUs0w92_DiZAD0YrjWvD2U8KB9Q0KtsOnzSHN0TAbnth8zjJC8vYFFPfUPR-4y1ridWacv_5kUMc-_RTK6Otlx3C9LIJnt7esh2JKFAV2miX8hR3H5Iy5pQR8-20U-URieZ0kZ5ddZmklE5M3N3iV958f3SQdpAyRJJGDUNLobISyzxuDHlk77-i7A_5gjJkjmfWE6J3bHvAdvFw7RaRU7YQTX-hYUhJclAC8DjIJIuFPljIdqVGE8J4qvXcLUwi1P8M6PySGhlbq_Cb2DeJfbp0-5ag==",
+        "summary": []
+      },
+      {
+        "id": "ws_0bf6c5439509e09a006b2868815d4487d1bc4263803ed116e6",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "open_page",
+          "url": "https://pilot.com/pricing-software"
+        }
+      },
+      {
+        "id": "rs_0bf6c5439509e09a006b2868825c9c87d193a76888b84b043e",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGif3LtbhbXaZOz48Wei1yKargSgalVbVhvDaG-zN4TbsaQUx-q742ovk3hAS4PdCHLqzXDzlIj9xUDZiCnKUvflwpprIH7mDiFN--8whoGw73Qg4c6A09BWUh581EwzjpdGmmwyHR1L05EOlkydQJIgNttofOqovvsjN8YUeo83hadrNx0mMTl6z3F_T7YwEjDoww__FFvK77D5potoUkyhZoTbWR8YVNi30n0VzaQ6FSScJIlEi6OPtgeZhsovoobVT76v-7-edpqQdF6xnEPIhdNlZPnBzh6bfSh4YLe33BwPtUkoUX691mQOi4ay7hDp32wXWQCEdBgtecK_DgR7sQKk0D4QQfEOGYPoOGuM7oKKRye7JShV-xb-AIEVhWmeDqZGP1GufHvsBPFVIzfYQm3RXBbwNsFb-zXvmh_lYI17ceVI0VOhXgkA0W5OzMhcuVwFo4bBx2yXMoBfltvUvNCmH-sV6pe0a4b17nhHcKQIFUNxvh57zq1le3Rt_tK7GajFfyq4a_iKFjiHCheZx-P51LYQHiCPx8ImpDws2t0LjTO1-tHpvDGFUzwOBdRmT2VhkvQELDKSTsx_n_L_iZW63jREArNJ_9Su7PfVmHcMVKae_RhMInfF6HbOGX6-6ssBgrYC4aB8IxGchCGb6kXq7Icj4Eg4gS7sDBu_JWirlFDr1OLUhPQgk7BypjY9g7prne2EfXnXvobZgU135iXxQ3V-vH8T1_UXqXDvBvU5wm_7SqWx62VWnypWSXAagikGN1XlYiaugPhGdzdhNoWHSbj65KvPO6uPIWmIzSSc_nsH2gi6YvVmWS44lWBq6StZ9-Z3qhMY-w6lT4TuC8U4GXjL_WVr1mUvLsDqM8AYHKyDM8AuF1XVljnl4ye_irUL6fEJxf80YTAxJZri0IXcJS21Vj3bY0hqhv2krCjnrob7Sg5HZ070tgW9zOM77aFLeargYLuGyGtnYdv5JlMty38Jd0rhYt7t50BldZ3stNt8smELXXvqdcIMXiLu9ZuDrjxrRR8T-2vUxRB_9CgcmdmuRi7D5mP7nHJ7I09kFXXA-g208kdSNqzFLYxFxa_IMmF6xiiZBfG9FnYfGtXHJXvnX2VzNzBhpZcnafFMPk-Calr1Th7ZdTZcRK0sHLKylF9Er1bPhaZTpdfP-hEShdesVMRwQFntOcaE4VAjL9gvbti1tLXhBj0VCAl9nGbTrW_Ohafip66grK94yw9N9auyJeVJu1cAfMrH05-mhnMz_rt7ma0i5IgSc0XtlCR4qpzb2CGHtoJoAiS2gTTvUzG2Tvi1ky5bqFGQa4UkCiNFYM4q6tTSL5c8o9tPGrMgVXnCITi07phHl6dwpGP8ya0Xe9npdiIGUqBdVIkb7MAwL2gzDEGS9H7vK7Cg1dLNrbSraMzhPjltyaNrbbamqciPe6COX7Pi2jX3v5YLl8EzMyrE3R820DAuvzfqsiJVgsJsMU6Ipq2uRSOJHPc-6iyd-N49nX_HkSpm2l2bu_H7JMbvFgvn3ZfNrEj6mgc018NuFnabDteqK8yYOnXDaf-Q2zYemqZPNyTuQnP6yg5ChHG1Q0vbbpkL4wd_RwJwx2VG_Lv6PuS4LuUAgfi8Y63k_cWRqKfOGgZ15MKsI8JK2HJ_JE3vS3ANz5164Va_JMlunQrl8SJgUAn5-WhE7q9kCeEM2feOCdcZ0rMwgiXSbhI-xkpXRPuHB5oOmrfP3akNvU5Wq-2CmxyakXmr3h6wLNdgZojOT4VZK-fRH38fB9jU34tKBQUGvZSQZC29CvvTGAEbocmMovxvjdlg7Oo9zCnlfp1m0_LWLYayoquo6I0fiT2gSewOQizx5WEo3UNMh-9rx0MmUtrTzPTov-iwrGetAtZcf_6iMToVKnHFFraHmMnJi78i2Coc6Uw4BaF5thgthbG-7NvI0dAkXYReR8Y0Dnl1NA0i41wQINeZu_egWfTAu1Ire0_OBxKf1zTP51x8BvyuAuv5zLcmJyfvtHrV41YbfSHUURWyTaOh1EZ2FVKvgLzVCLALo4WIaVCgvSaCnCt-xAKiOUAhSM_c5c2Cn-QDvUwDqwRv-3TWemPvk4otugjpoVDAgvwhloy4UjUNHzwixyifoPXT7YbK2lG1jeWXNdl47t_dnIS6jHJ4iYV9Bb1VA7IsNc_3iu57mgeBi0GUPw0OjDZNkWoA2_HaXlDsG0hZ_27AjWLAO-pqb4hOcgbUYuFR1vJtt85jY68d4ipm21gUCXeJ3DKWJ7KGyvzg3GQYL5OAr8XInB4yEJ-NCPy-AdN5a4KaOTQ0EF-MCF79sSed6jfdK7OtsDmEiCsZ2YVuSYKNRtemBLkvy8an-vEgzC4Khr5r9PRtUNoriohg3OsGk82MmqnXP_4e3XU_sLSHAYf2GPmqrD_puFRnRJugj3CVMJfJja6XbM99JTJNWMUkQ5WIY3pt7WjjedbbEYWNsyWmyPDCaO0kCwz2c7vDm92sgjjQuBwwlojx-IH-bmxoUMT92sJuIQZcJCNfPkwy6r-VFs7ou64DKnCSypTqZqBhSFLt16plhFfWw7gSngtXKP_jAKap3rv8RbmdO9uUWCWz0v9mQkTkHd4IDZKed1F5MfLuYIJVNSJ8XdKh8_ReltJ_8wNFc2YS_gHI-8CM7oSWhADC2CuM9_9lLExynfc2e9cVAaS3-VOhbqPty0jwuimd8KwzdTU6EiXZrf83CzG6cB7N2BEsINr9KBIdq-CrRG3S83VayDNjv24pxwt8u2QUjFf4LPhzSH0TJSZXvAVq3gmLwUyltyhKfTI8qGlcqBjGKTkZXTfNEdYpbwepK0FSAIMqFoNvLZpGamYhZh7Fy7bvUD9juO8LaV6mke2-FcgKVMI8BRhfbSzXLUDT-YJCiSbfXzg4nEq3JxWWIqDaJ_EO81Tt-CqvMnsgkGdTK__cNXMGP2pqS2ycXkdlAx2k3fRcoh5MQvL2yULi9vYiGBpRRGaaha2VcU8L_VTCTOqUqxqcBiY1lnagH3YrJQaIz3uX8QyTIAbRVE18p0VroCg8yNt3y_D0V4SxVBfZar23JhJKLY2rRYcG3UIY8-6BUtOd42UMuxl3xhsH8G-D6wk8ltOsDdy4uSC13LApOZlY0GGWIFN2uUJ0aDKDZbYdmWbrdTOcQu4JAZJjIPus_Mx4kzzRVwb3S3OE-_5N4vByckE8TvxQNcygH0fAmJ_KLtot9sOvRyk7sJ8PvmakqwF8-g4wwg3yCT9Z5sbaZ1HD5IjJBkP8numdTFut8evvI53h5kNSXgHv5Kt-WRyiSRrMZ1LMei-OiO8bXtDi_R6hT_owYHlImMpvgsvhjNVC74GhNOsBJgl5khRFtXLMHL2T84-EXNqXz_jruRd4NaPaA9aB9MPLjYOYcwNwfTlcmgejdknZNu3J8E594wmiGRCO-GH5DrdebgKGTkQr6zXw4ssqYbjt8gduZJj_f2PfWs4mxYvPE4yIzWsFy0HZwpYGfSBRqUIZvCD6LfVmnqrHzk2dsc6V9CNAxUxNWK3LX__xUXazgXi87kZR8D9TirLqTPEqO93r6fQ1lQUG0yWNCUZ_YDGGycq6BlTPlBL5lmyis1J2tIMMjtECRNHS3czF3dNE6VcB48YrOGaXBVvL4Sc8HgHIVfOECV2kOo2xLij_ktsyH4H8P46jPeNVKbgx9YnARWl9toOS3Xd43Xmf2CY-OqEbBv9bLg33a__WETZZOd-jxEE8PQ7zrgl4xpRNmxa1njUShrpfS0Zm701hUcOyB4alLQXym76-ON_XJwSgd_zJpKF0rVuEoqVru3d8Y52R-uk56PzQQzi5LSsBGs-2oB_D6kwwzG2BDomlYOXR2CZMVr_JU7Yp6vLoVoqluNpW4j7AiPZuBKJUEtIuJlzowGwqzd2sQhHR7iS5xVMA5BiybUm7HAjI9D8BWgyTcejuj_WeClo5oKFt7FauCQKbpfdVzp_Trgzo5Q5SKMcBLJflxziqLicBO6-9qNXQJfNDk65FXthspT-3J9OuNY4kTe7ms5nWL8Ffs2YOsmVmHOi2jb2TD1sBhdyOPb5JyAnxPROvn-_EHMykL3GjL15v_vqkgAb3Y6R9CcBrtApkQo58JP9oPRWprjrtXimmot0dvgU-a6MCwBXaE9ijFzazshA2Nai84tLc26JuG3_t-82AI-v2j8u7IUelcmFGD1L9SuYTJBIHwKB68_Znhoixj2197yDw1MMFCDh7m0dLMKz6tXid0FHx5FiycW3E3_RqHMCt87-L1zjWO9e-rHjVMhM_CJYUod6b2Lrg8FwuxKAjxmhvbIXdwlVm2SpfvTvf9VIjRyWUHUxgsWqBAG-lH4Adp1WwPIPjSLoqW_6yt_9IfbKpOKrastnykimoyuvr_xxUbkbI6pY4CXPLvCxb9GH9wa4RDNLrWWg4hLdAakW0mRgPSQ28dsaY78Fe0Z9JFJwsLym7GEmbq4rxtQ7U6irLrzxEJfGfw_0w68WXVnIJ--_6ZmvWUpjlrYEzLs2PPdQ3viLk1gjLUuHuRbVtVAdd2cZIVkGefsfh3_LE623LE8jj-Ajl__DebzfSJRPHHWK72hvB0_dfjjFWhelEelENe-GuRtxjBCE2zF8sOexNvnXeIiDtPZbuCNOgkYgJ6X5FXwMR17ohbqqgy2BrsK89fy7shv7MvBkas40EWH1nuLayQcaZgi8=",
+        "summary": []
+      },
+      {
+        "id": "ws_0bf6c5439509e09a006b28688435e887d1bd313bf8538143c9",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "Bookkeeper.com pricing bookkeeping monthly official 2026",
+            "Kruze Consulting pricing bookkeeping startup 2026 official",
+            "Zeni bookkeeping pricing official 2026"
+          ],
+          "query": "Bookkeeper.com pricing bookkeeping monthly official 2026",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://kruzeconsulting.com/pricing/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.zeni.ai/pricing"
+            },
+            {
+              "type": "url",
+              "url": "https://bookkeeper.com/bookkeeping-pricing-copy"
+            },
+            {
+              "type": "url",
+              "url": "https://kruzeconsulting.com/startup-bookkeeping/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.zeni.ai/"
+            },
+            {
+              "type": "url",
+              "url": "https://kruzeconsulting.com/startup-accounting/?keyword=startup+accounting+services"
+            },
+            {
+              "type": "url",
+              "url": "https://www.graphitefinancial.com/graphite-vs-kruze"
+            },
+            {
+              "type": "url",
+              "url": "https://www.themodernwallet.com/roundup/best-bookkeeping-services-for-small-businesses/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.zeni.ai/for/small-business-owners"
+            },
+            {
+              "type": "url",
+              "url": "https://medianfi.com/blog/best-bookkeeping-services-startups-2026"
+            },
+            {
+              "type": "url",
+              "url": "https://bookkeeper.com/about-us/faq"
+            },
+            {
+              "type": "url",
+              "url": "https://obiebookkeeping.com/downloads/bookkeeping-pricing-guide.pdf#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://kruzeconsulting.com/blog/how-much-accountants-charge-small-businesses-or-startups/"
+            },
+            {
+              "type": "url",
+              "url": "https://kruzeconsulting.com/uploads/Kruze%20Consulting_409A%20Valuation_Letter.pdf?_cchid=9115e1b274d61d95148addf7bed2287b#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://iandsaccountingsvcs.com/reports/is-pricing-guide.pdf#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://www.growthforce.com/hubfs/Blogs/Blog%20PDFs/How%20Much%20Do%20Bookkeeping%20Services%20for%20Small%20Businesses%20Cost_.pdf#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://lp.bookkeeper360.com/services/bookkeeping/?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://quickbooks.intuit.com/learn-support/en-us/help-article/new-subscriptions/learn-quickbooks-live-bookkeeping-service/L5lZiwlRS_US_en_US?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://merrittbookkeeping.com/small-business-bookkeeping-service/?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.bench.co/faq?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://pilot.com/pricing-software"
+            },
+            {
+              "type": "url",
+              "url": "https://xendoo.com/xendoo-pricing/?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://bookkeeper.com/bookkeeping-pricing-copy?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://kruzeconsulting.com/pricing/?utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0bf6c5439509e09a006b286885ee0887d18457487067afc2fe",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGifpEITDva6o5xp5JcLuwY9s5ad4P02AWh4GFemxITsm57GHgI4TNNPT3X0m72BXSwh4mTalOEYx47q13DWQKma94iNWaDrZMVflfGMN66cdOH3-5JqCVWxE5EixGVMis3A8z02CRBQFc3p986X1qKYoip12pN8NEQKERM_35E67J9wQo-o0V4z_kPfJYKsp1baBhqyGmS_ZsYR4CEJ1vMqSCm-hfYUfpi6aFxrGiAtK025Xg9TdhfxTvX3-pXAQdCzAIEKZ88cIuazR-tr9XRuEIHkl9WNPxhab5e53bZfQuD25bH4lkjDuvOGpsMsUYjC33vdyoHjdfebqLM-dmkNTku3vmbRS8kc65Ze7Dr2H0hYWIHv0lNXRe0YwBHHWPl2YfRVSqBo223W5kP1aqPiPUF198qUJT_hjqyF2fo9fG6WoEgx7FBUCrUW6nSNmFiHaPaGwgD2z2eu1NTPL95-aDesxPzxfAEzsjx8Ae670bslH9g8sIHZUFBnjeZuB5N9KktaLriWTO6UMhFIVuOZzxUU2rOoko5b_1jEaaZQAHsGSSXr1Uhxao1kriamuKfKUQICH_4rtlKVOS4o0RR-qtL6qhXNfngV0p1kopsgZ9puuKyHMojikKfsc8fD8x27CKgfq0IHGasNWXRGI_znjDPD4PYNG42l4Ra5GKRgvYGH2N4E2vs9Ll7A9kzqrp96M1Fk4tHpmn0QMSbmxvJq-RoG2PmVDlUA0_q2UPNVvh6Q6zHF3hyntf0F_hxJY8Vw2g-XQ8upossRzJo6BP-YbRZqsIr8ZLOTZI5AIFPQ0eVd4ZPGSJ50wOAvn2fwAbYsASrppl0vrrrZYWdqHMYndhgX486zDezaY4A2l0RRrhXtTE9_HofMPPZSGN4okhiysSNrhhQjq4ZUjmPssO8uBUY-g5BaqLfxzM2VpCnpTgMLdvSHXmMZnmNtMlL2mqoE2191rxOsvl8RiFlNTiMwvcE87Xnn0HCV2Am9bISdc9k-9l2sLzXJ9EnoyeSdAVLwOVZaUm_W0OfO9TqkU9CILYWv4lTf4D3zuzxm0I2l_zLspAlyZQHyTC9SmHYm7ZNF5Iy85kK_wcopqarnz6iMwI-iygxQsDVccUI4wCbTggw7x-YhBto25rqh0WDwkliK-ukIhm-DH6AZPYljvNkmtH-K4wOoDEE5RSvMyKXeko99ub19ef4JWLc3V37Lp52iC_N6ZCe3DSROyPjXunXpR-bV4M-dPx_SYcnKHtueKk3tB5tyfhVegpHCbE5UtE0NadteSGCqe1DZ62asgqIfU65mk9MU0RwqpO3p9cxcfTph9hW2pTLukOjq94E2H1FVPgbGld3Y4mkN3dpUI3PDVL3AUurx2UCV1gwpf3KWrYmq1OoZJp4lI7wXseIwP7-axhsJntAuN563CTpU1AAy19lUFIZjWax0a9v1_uvjRTid_hg71GDPD9mjyYaYJTneZ4wntTljXEoKJIM0Ar8NJjlCcEVQTtjQj3dcBXDFgd8X0_OZV1r0kjsqaJZfu38UiJOZN-6pAa_L7_6OB2SxKo6Yb74Id3C1Q7OrhiMdb2bPul8sXkKtiempQSP8DEEmF6P7iym92UNIDp_U8Bt2W8EshqT5CBnWzsXuCggAL_zQiPJbAUDUWQscq_0V9peSsIuGgS4wv7fEAg_zVxCgB8F2Nic4XXEP-JNIZW7TWkKPtfMS67PwM0JCMCFEnWIM1bdFDpHbGhiDo7PQ5PTAbhPFadlVIqzKyHssMXcAq_ABfrtVZpIkI-KUpUM3bXizC4PkE4r4J05k-A98CgE1znravkM5eFIyswgxVgMLJt7W4Eeofsokkqs512RjWYsAWJHIpZIGNHqrcsdTWMbQhs9g2gOB0MWxYreUiq3Fyz_BZ8uN3jX-nh-wQaWedq-F2MxW1MhIWySCrvnb_D3qMhqswgIFYwT2AX6ci8o1G40I4fvTAetdvLoxnnksnQexylheDGx1aQyPl6cXte2dtK9yKNTBdWwwar3rk-2MM65TFCpdWSh8t8ngDW8uLPcA8uQHy2RhWiHg9O0Y2R_afwsmnvg3jQSvMtCfYK02buVNtFt9AJVeaIfVp0KpRxtxcbyWT76c2eBgWfxTpq0fwP1B6g_iQc9Fo3GS7QvAXClrPs5aaQFGcw917LZE2pZZDzKkGoKJPgG-rWKA9JQAjhHfvL_dDcLIkwX2Kz10Vhrgmv9KqY0Dg5GdmtM5LRYpQDkwwoL5k0imBQ1m8i3g8PnqwmO5ZEr1lruoeCctK_jyPq70Zj7qsvfXPp6Vh7NfVbvtRnyC20L1Q3FeLfCwfhBAV3a7FkQelyZeo4SLupVRyFiA83TOLAHHGM5xsMnEdBbp-LOq1yjvENy-c5T3r8FGqIQieGzZqfbpVdU1FtHCINvakPLsThPJ6TK_Zf8w1EqrGVEHCLNOgxuPlUUa-83Vcbks24RA4V44Dg1l0haptE-YOpkSleHJc0iE6qd4CQ1Q7uuDM55FVj295g__ZgHr2nAN5sT96itOS5_WMqg0Hk7kP-vHTIVjOBUxcYkYFwfRaGULSxHHbRQx2XkK5Tjugd6l2JuZOtRuNZksZs6wVAbXoLhOVx9JxpUy6nfGWluMsQiJz4yZGnVGl25Xf5JxV0XwmpQ4BFG1jmaELw4SOPkBNFCBKJ6aje8ssLWgRleHx2SfZwBRkenBCrU0ey9xVqzKwjhMotjcIB1uIKsT1pa_TXNP_H1Gj6GpJJd4UJT4FPtFdSIsvGjzYmcyWc6dhhYXhKYW574GEonT466f30EEsn5aBmYpqmuI_BzCR332GzYyyk0ChxPdY8Z4NmyCBbGkNCXpMKXtftiEtquu77HvYVbm6rBvY1C6nZLzyzvU6uoOhj5v-DgelrnGWIOONJsvu0Z235yZGHnhmdmaI7EL0nF7W3F8zfTaLe8G0ObiddQcYjxk26SpyhwFs4cDvzISnBPvDuF1B_-zFpMr39olsYiZrn76AN-01_m8GS5pFUBlX7jKJSuuRWruuoCqw7-_IafLCP6QhqkmGE2lIVrsVeXcZH9JWwd3fxCX2w-ip9I4TnO5Dcb0jjK6MCyildtcNGKkhPTag6zDtaoNFQQ4HkuDJk9IBxJeI_kpzluNkCvFMhMmD4zHjieFk2xfMIn_t-U7uW6J6Osk92LtmKL5fhBBESxN3nsxfonhKWSD06jsBgVLkiU6OAfFz5ZDng3Tz0bZ9AepNWJ-ffVND6o23d8BR0rUUB-Z6wqxcMoGNOUMBmzEz55XXC5nrdm81XMegEpyZ0pK6XJw2t1Kle31INlsfddghwoFp3rZfkeRNRxAkgaphHuySAvNiXH_QLfNEcG5ihsZBqf0Mhc-M2sxRTt0-oXiL0Ulbw2j04pZZP701DxdqCUNj_0WbXLSiRjorfjSbbzWFnXRdR_8RzO-eqnDxlr1fEAjR3JC4pe2C2JOwgodSiuBpjXyzFGlqyaHCwNPLDLV1SIx-YBDzmqhR80pm7ZCzI6lrbufLP7SVcj28wX8rI3U2nlk5hXAPu5z3IK4ZuD0rtypaiohVwUUp6BCkGWmb5eWpHMW9JAlRZQTTaMX0kpw88qXGzlT7Log6ShkSTX0hlsmr28OxmZHiQYqT0zd44KM0uYLWyn1EwqKOspxa9KdxsgZYR2sPbZBcl5d4OWcsqeRaRCoyegMciQjmFOlshl2uK7ykZ7mMFQ1nr9bvUyTHHEZQ97o2OsQ3GcSTCRi42nwHD9CbY32imNYxZxxou9M5unmlDWJuQNpOtUs-muqlTNxCZ5RSJPN812KqHhnNxvGOIkg4m7QHpieyR_R99aWVJjWT7j1Tjgb_fGtIhEQXMIaGsSc8SJXZZTWTVndKvxZnH2zHXCj1dAjBaZzVPGuE82OV9NTT00V2MJgPUc1_JhAI-lnxMe6tmi1DOWy76bNrP0kkYYZg9JWLICXaP397lJptPvrBkypyhV1gye0CplIxndeusE7Gb2V1K0NFz_IblZohlWNgHmG6JRzVGGwJ0SsWltlVfpJG8evcd7STnkZTxmxomN8LwilfF5drkPE9o8sZhmdPxGLlZYI-kx9l-c8mwpCPWp7aY_xpYei7JZDjgzzDZDh3TblhCMMtH30DuAmtWM-GUs1gqjdf4PBCcp__dA3jX4M69pO-JE8JXkASk-E7NKDR2R4NVdxMW_U3xRYlGySbAwfBtrieYlsk6wEl2sp8LenLMRTLQforaUBT76sonbX7qZ0XjEmAZUoD6sk97EzPcHsB1eBpcLXho9bIWra7SsibMQ9L_zpfG-Bsfhr0QA-JEhHbjU4q0FYwuZpRDxLPzq-xmOTYrreBz8kiEhU--RDe2vdT8Fzc9wDVOirxy8bnfnhLW-F0K-vniZfAqWFEOIguxpzW8F0IvXcKklH_vul9qh9DeXcfQllua-UIxNDwD2gVTTgq3t_5zViakiBzWXHgKZD28F7Wpqu-f5UO9E3kprfK4BF-utSMEJQDZ_NrBCy5PZCFL1TQs46YDaUgntDCMARobhQZF3XxBZdYlhUsVxXwqbOSNk6ox6m8j5pZfeaf37AHfygimFg8Dx0GyEpBPWsXA9VNUUv2y-aQYC4F5M3_7J-Cuu37LD7cKN-17ufiinp1dN7Qfo7vkhMCDvZ48_Gqt9c0h-V6dpd_CFkuuc-HEWmatELVHZuTP24JfecTDDbwJ5wV29ngdwc6N3Y03WueAP97HI0NsV1ANHKNOxA6i19XP3TUoSiqeo6L6qIs9CwN9kuN9f2UX9sMQTSBrB0x1DmfyL2PHPL9lxLBHXg15tfzyItOdn_M5p2O_jfsai4MX9a18T3Zry0fx_wQJrZWTGAbM3OQ_33VyPH62YDKM7yRakXxIvbhqL71q2p8Sp0EFl0nsDHpKWXhndO7XlY-XojcEkD03kvtMUu0DMAl8L_oXbne2Dv_tPgsXuZCWJVpJNQvKOlHo-O2fI0NH_qLiUb6JF5fKT5DamZwTclkEQiZFS0m17cO9YL4TXn_LpjETscOMgYJ2n0zWj_IG7dYP3srfmtYkpJh0XC9sDGQ1Kqf9KzMwZzJH4GHmnBqtsBUhlTrSYtm5S47b8zMLoYxjy5aiI1n8TYLa0jMw7j378Xwlsb5KQyI4Eo2_fS1EyuUoQkybv-OIrHSR2vSf80vEwLYA96CofByyFxSTkAlIja6xOFixUBvcsCguxfava-YlOe4aIuXMg-Pj3vEqw91Z5bKxyW039XmtXkSy0PAcEISqGHHy95lSpDDlm47jPqvFbqufc_u7G_dzwdh8LgcZQ6gBZdwKwwU1AssLItV7eNA5aaW1QSJ7MfC5IkEkTDRLm6yU59s-jKBwXpAsnwjGve2COM2MvQ24D1NQsVKI2rxwhe50a6OHyjwnQ1PEgAF8Wd65TCrf-P_AWpcyrFjxBJW0N1uSwAPFAXS8zqrpLnK6pvZnVKNiomm4qUBo6jg4SSkPRzMkdmYopdbDogth0uIX-QM7ruWkZGNBhd2ASGIAGqrKGHq7Ki4KqwjzmpuVUewtwoTiTk9RYIrZbRjO6AqMR4SZydRy3XTLCU2eQDXkSUB3CcjgL1qcCCxF5T5Dd8btc9FQrgUsxBqyWi_6YbZn5Pe2gyY7U5k9FyATjjZEALDXUwyzKf_rLleKQu7urylbbt3dHKKWsBCZBtJcT-7t8A9HzAnJSUmfZFzu_k-1Fvg6E0QVgAxr6QHIatEElJDfBIpLEvP0lootsZm0K89ZW34IZFtcG1N4bdKbfDvcOmukTcf1S8P_gAMh8lcp8S8FqSq-iWBNads7JhqF80HXteu1tB8JjJGty5c4cOM2_JNMeZANipvKEmYSkJ-3aPGTJLhnjKF-FctYsJBboFUNauhnMZynewJD7sw5nUqCK6i4EI26Mq-w6v-_IDpvZNYw4akAmlWgvgzqRuPBXZ2U59kPeUQmIw7qpctC9nD-8bPXVUl_eAJyM6Zc4v5DJ5WbLxuk4Uex7t5Q3chU-NaH8Z2VLoVVSNNn7sw6g3I3Z_0ZUbG1qslQxUXGtDuMP4K3upIAMWESBYAu5SSApfS6k8_ORobpiTtB1bMXlmQbYriOR_NkQSyHAqknj1zS9lQqJFtuNHmhx7mm2zV-9uaKfPodFsAl0WxziSaBgdKErMFjcIAYJhtBwL6SWdx8MOYWHSmAnmkwYWSoPvojyErdMEMWbjdkSfhhU0tBJpB7ol3kR8UAuiTllwCiDd3AXDzFjg2mUP549Cl0CqTaAU5OvGs45PiznQB_3qERxbCH4ufljMBel1E2hUz3bK_a7xjzW6BBU9Nfnr_RSB47RBaKK-apgrqrcNQqRkb-fUY8G_01U31z4h1zbOK79zMR-S0KsmdsYIoS9pXP-KcU8b61-fnFYGrVVia9IZsgXINfuSAUt560Vm3VIGk1TA3ZQvODRjFOgwIUtIirtbuzqjfDUsmAiA7avIdWyg9UwyTameegsR3413u7kpdjONgcBeboL8va_2LNqDcWF1ByGRikq9REwKUl9L5BmtlthDdQzhMtsHwq8I7Hdm-yOL3YwsoQgA-4LxbG9o7q__V_-h-s5LLlw2X2oG2o9bBAN8u3lR0OhTqf-ZXqx74e1lumJ-v8K3ewZxRm0jxeRsM5ggQfo_3KKhstW7R2Ryi9kYPqC_ijibaxwSBjbRMGdyisGq0ZK2xOzHH5EQdT_xi5Fg-ikGzlYTd3yp8RcRA_aSh_XKtj_UmSQ5nPBpVgte3EaXGcvZpFLb9MXd1S0Zl6qejXgWPUWsWWwRy6nu4g-SFBrAFyONYr3H-lADY_upgB9DgIQZueItqPWN50NRyM2qF1t5faozQij-cQDKPyVStYWUtpK8RrvkmOB1I83tzMsNVOI-1tQUUvRu_HwsV8m_cZuCKlDulVhjmIyC6pU0_zRTAbAisV0ySTfcg_gwmbTF9vLcdLGpJYYwpHxnh06w2BYi2nTgCCWFxZAYsJ_Zz4840kua38JZjPALuI0LN7xyWsw7r0MBWOZLD1IeoZuedonWJ9A6vQRT27585gT5UYI2Tkjip_pDcLVXSQPlQhMqcVJ-7828ovHnBDIQwZ45-cVCMLF5YShS5lUN87U66720NU018eG8ATYUxSuqKibdNDKp614xlzwaz64u4QQ9thNH3olxVb2_Kga6avYtXbyNOPfiy3ne0lLw58gqKH2TXvMkD0rabduZFPs-CPsfClbQh_3WLoyFvQ3sFqTnHaGFmoMGC2Kif9suVTmZXJKC0i1zLpN3t9_5-ZVeqZi15W5SXB7RNTF5Zve58JkdNugAmbU1r7pNqnH6egzaJMnlk9b3sfU1mMJwZOqbEexjOMMgeEIp-pYnxvw4D6EH7Zqq9CROw4Sh779UYlzTNONH-2OSDelCWWuArR2qZv-B4NO_hGQoMJsHIfm-Q-lVXStwQMM2sNqsRVyPpbkcuXTDiCaMEMXXalxKgymQ2_IAoNBt7GzfzNZLQTSkMMSSkrKLDvMHsa338-lZL1a3HiuPhYaK4_0AbAfhkjmODlzXoTs91zPABpnF5hEmDNjXYzW6dFnPxDq-ri3b9qIjUAhnkDSQ9AiQBR5cf4cknvK6jJ4wZQHPP6Gxnx3tTg5ijpJFUC9aMrNm57t4vujPE2wnAfXrkjzxGHaku_6qy-T4yYGiXe8fDJXY9wGfAhGB-9z01-bJWib-W6JTy8U8zZVEocWH7XtYI7e5C9t8IRZytMKNBpkKIGRJJxl771JxmWUmc3mdCFS0etskAFxIUE1E1NDrvhinihcb1kMY1xmcX3s3M2JloAadsSIXp6EgsBVBPyzZS-oO0jXfxWcs-mpZWEB_qQc5PVe2C8AlvLB7ieIChYL5mR_5zU8UzR4v03LTP-ljn6pWolqND4Ysqwj8AY5YwFcNMX6cwggaXkgYWKyfBUtgbxRxdHQILYcoBvK9k1gKNGo0vQHnS0BNDaTy8aVhE4vFOCxDzrUIrdjP2kN28TY4w7rrxRz6xJutqX94VqrsbJwRL8UsPw-IlbDr17Lec-_wGkHcbMJeg6lq_OYwcboroGYLdFlv_PeBFeRrGMuvG4Iocdr5TAIA6aZBLw1-LbpGOjEEE78rTtKzew2p7Bj0qzucGjiv7mIKnq94r4f11oORPssKEV5nMxHPlQ1hHLUCbBJFDVRPpVemOSZzQZY81C3oznP9vFO-ZkPtOTH-Eq1Pl3SORKklv2WPAnWpaaYnUHjMqQGAjtexD7dRu7suE4VcrPqq3RB47bEhvVLkwriXlyB2nm7BhpxikVd8LblYNkKEW6qOy5CAIxA_-0_OVcFo9_t46DK582FphPdF73GU9rp2RiL2AbB-TNyk1JekfXPg0jesISLvVePuiH0j6KXgoxp8UXGKMIl6cfGUtZsLcmZkymU-ZdJ3cbWSeYXzhENxSVtNGSJlo_5dQRwiK35pM27Gi8qnBrtq_pz72WgXcrEzdg3PXX7G6stWMSjI6F1JJkuOZbx6Y2yfPwYzxEAPyxVsQJL315IbOC9nKUHfnVxVbtsDPH7Twu3oOf3xs7SH0kFivNwQ9sFKz8ERyJLCd30NBfazln_onjD7CEtsp0LviVccA5LvctK9XWH_XYP38XWBS-DMRN1MVirshpe8OuBT5oFt5j2wuYva9-h0CRyHAwuiKsQV64itLIVl5uMN-QmWArdwseG4_c76iWCflrBK8EQBRuGII3UI5OAsftg9TxGAKrcARCrefoiQ8-kdRY4pwRuEln9vbpwlZ4aBfRVKBeLEEtZGn7-EsL2TjS95wozz9uFgMK8p6N3P6iuGul7U3xfa40sXeMtZ-21BKbKNHefUK-jNRRDZzwRnagC6SbpfdAkSIuqi6doJ8i_GNyEEFuytC5gq-f74Z_leOpe4mVJbcwA7aldnWYriF39skaQbbOjDo6eXOlbeMgSpHG40Lgp6wOIMgudd8JyTTN0NP_daorf6yFXJdGpp2bkgOZI4szDeSd8g9Azw4fbiWM5XCftcEEzt0XMAs9YrL83I2QEP3lH0jklK0vv1b7J4-4zK-3mCnyMpa8ixiT-TTbYOjQ5XYTg-2-ujUeuMW65GQYRy8NEvYlRj9chpqBOZYF6QsX1vKb5d7UQMKLftEpF7XeHc5SUJZ5KJ2fBUv87yXHZknp7YdLLgyxzOuqGXzYk--sPdlyLyTANGK5zkIhvRiKk67olPqbdDv2Becz0mg8Ofs3vtJ7QFhRwQXWMmUCMn1omuZgQPhc1wDDi6sCMDkFtVCaW42eU7P2ilsniOoSC85rdRi4LtFxK1UviCpaen5QcHwaVc-QAoyNN4D0HW4CJX_BZCswU9vizzyqsoaNrigBURzRFz_p62olFS9_fK3ePXz5r2EYlmn5KPQoPn5UyMc5RhNvvIOVux5Bxb1Btngem4QHfRg1V-N8BvkztFB8mWfZtzdlF2dxZyuwoMvmx4BSmdAmpmVF_5WgaazpLxsyNCzGf8bUzBbN-VVyDLzRVxM-x6DWSBgqyVXA2H3iOXv0kW7qCuCVRQz9eJ-1ZcmnxP2Q==",
+        "summary": []
+      },
+      {
+        "id": "msg_0bf6c5439509e09a006b28688c07f887d18002c5e67bca56f6",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 1392,
+                "start_index": 1298,
+                "title": "Bookkeeping Services for Startups & Established Companies | Bookkeeper360",
+                "url": "https://lp.bookkeeper360.com/services/bookkeeping/?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2081,
+                "start_index": 1895,
+                "title": "Learn about the Intuit Experts bookkeeping service",
+                "url": "https://quickbooks.intuit.com/learn-support/en-us/help-article/new-subscriptions/learn-quickbooks-live-bookkeeping-service/L5lZiwlRS_US_en_US?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2522,
+                "start_index": 2410,
+                "title": "Small Business Bookkeeping Service: What Do You Get? - Merritt Bookkeeping",
+                "url": "https://merrittbookkeeping.com/small-business-bookkeeping-service/?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 3145,
+                "start_index": 3089,
+                "title": "Frequently Asked Questions",
+                "url": "https://www.bench.co/faq?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 3732,
+                "start_index": 3683,
+                "title": "Pilot Pricing: Transparent Bookkeeping, Tax, and CFO plans for businesses",
+                "url": "https://pilot.com/pricing-software"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 4216,
+                "start_index": 4148,
+                "title": "Xendoo Pricing for Bookkeeping, Accounting & Tax",
+                "url": "https://xendoo.com/xendoo-pricing/?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 4742,
+                "start_index": 4657,
+                "title": "Bookkeeper.com Bookkeeping Pricing",
+                "url": "https://bookkeeper.com/bookkeeping-pricing-copy?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 5219,
+                "start_index": 5140,
+                "title": "Kruze Consulting Pricing",
+                "url": "https://kruzeconsulting.com/pricing/?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 5662,
+                "start_index": 5568,
+                "title": "Bookkeeping Services for Startups & Established Companies | Bookkeeper360",
+                "url": "https://lp.bookkeeper360.com/services/bookkeeping/?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 6238,
+                "start_index": 6052,
+                "title": "Learn about the Intuit Experts bookkeeping service",
+                "url": "https://quickbooks.intuit.com/learn-support/en-us/help-article/new-subscriptions/learn-quickbooks-live-bookkeeping-service/L5lZiwlRS_US_en_US?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 6648,
+                "start_index": 6536,
+                "title": "Small Business Bookkeeping Service: What Do You Get? - Merritt Bookkeeping",
+                "url": "https://merrittbookkeeping.com/small-business-bookkeeping-service/?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 7042,
+                "start_index": 6986,
+                "title": "Frequently Asked Questions",
+                "url": "https://www.bench.co/faq?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 7423,
+                "start_index": 7374,
+                "title": "Pilot Pricing: Transparent Bookkeeping, Tax, and CFO plans for businesses",
+                "url": "https://pilot.com/pricing-software"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 7798,
+                "start_index": 7730,
+                "title": "Xendoo Pricing for Bookkeeping, Accounting & Tax",
+                "url": "https://xendoo.com/xendoo-pricing/?utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "Here’s a practical shortlist of the **best online bookkeeping services for U.S. small businesses** as of **December 2026**, with the main tradeoffs.\n\n## Quick recommendation\n\n- **Best overall for growing small businesses:** **Bookkeeper360**\n- **Best if you already use QuickBooks Online:** **QuickBooks Live / Intuit Experts Bookkeeping**\n- **Best low-cost flat-fee bookkeeping:** **Merritt Bookkeeping**\n- **Best bookkeeping + tax bundle for simple businesses:** **Bench**\n- **Best for startups / accrual books / investor-ready reporting:** **Pilot**\n- **Best transparent tiered pricing with tax add-ons:** **Xendoo**\n- **Best traditional “outsourced bookkeeper + bill pay/advisory” package:** **Bookkeeper.com**\n- **Best for VC-backed startups:** **Kruze Consulting**\n\n## Comparison table\n\n| Service | Best for | Starting price | Accounting basis | Software / portability | Notable strengths | Watch-outs |\n|---|---:|---:|---|---|---|---|\n| **Bookkeeper360** | Growing businesses that may need payroll, tax, CFO, AP/AR add-ons | From about **$400/mo**; weekly close from about **$600/mo** | Cash or accrual | Works with **QuickBooks Online and Xero** | Scalable; U.S.-based team; tax, payroll, sales tax, bill pay, HR and CFO add-ons | Final pricing is quote-based and may rise with complexity. ([lp.bookkeeper360.com](https://lp.bookkeeper360.com/services/bookkeeping/?utm_source=openai)) |\n| **QuickBooks Live / Intuit Experts Bookkeeping** | Businesses already committed to QuickBooks Online | Cleanup/onboarding listed at **$500**, then **$200 / $400 / $600 per month** based on average monthly expenses | Cash / modified cash; not ideal for full accrual | Inside **QuickBooks Online** | Deep QBO integration; dedicated QuickBooks-certified bookkeeper; straightforward expense-based tiers | Doesn’t handle invoices, bills, inventory, AP/AR, payroll, financial/tax advice, or tax filings. ([quickbooks.intuit.com](https://quickbooks.intuit.com/learn-support/en-us/help-article/new-subscriptions/learn-quickbooks-live-bookkeeping-service/L5lZiwlRS_US_en_US?utm_source=openai)) |\n| **Merritt Bookkeeping** | Budget-conscious small businesses with straightforward books | **$250/mo** flat fee; catch-up pricing listed separately | Cash basis | Uses QuickBooks | Simple pricing; no tiers; good for basic monthly categorization and reconciliation | No tax prep, payroll, advisory, or complex accrual support. ([merrittbookkeeping.com](https://merrittbookkeeping.com/small-business-bookkeeping-service/?utm_source=openai)) |\n| **Bench** | Owners who want bookkeeping largely taken off their plate; bookkeeping + tax bundle | Bench FAQ lists plans from **$199/mo**, **$399/mo**, and **$599/mo**; its QuickBooks-specific plans start at **$399/mo** with a **$1,200 onboarding fee** | Varies by plan; QuickBooks plans include cash or accrual on higher tiers | Bench platform and/or QuickBooks-specific plans | Good for simple managed bookkeeping and tax-ready year-end packages; tax add-on available | Confirm whether you’ll be on Bench’s platform or QuickBooks; portability and scope matter. ([bench.co](https://www.bench.co/faq?utm_source=openai)) |\n| **Pilot** | Startups, tech-enabled businesses, companies needing accrual and investor-grade finance operations | Essentials shown at **$99/mo**; Core pricing scales by expenses and can be discounted for pre-revenue startups | Cash or accrual on Core | Typically works with QuickBooks and connected apps | Strong startup focus; dedicated U.S.-based bookkeeper on Core; CFO, tax, R&D credit, stock admin and operations add-ons | Can become expensive as needs scale; Essentials is more software-led than full-service human bookkeeping. ([pilot.com](https://pilot.com/pricing-software)) |\n| **Xendoo** | Small businesses that want transparent tiers and optional tax filing | **$395/mo**, **$695/mo**, **$995/mo** monthly tiers; annual discount available | Cash; modified accrual on higher tiers; full accrual custom | Cloud accounting integrations | Weekly bookkeeping; published pricing; tax return add-on from **$1,295/yr** | Transaction/account limits by tier; complex accrual requires custom plan. ([xendoo.com](https://xendoo.com/xendoo-pricing/?utm_source=openai)) |\n| **Bookkeeper.com** | Traditional outsourced bookkeeping with bill pay and advisory features | **$275/mo**, **$399/mo**, **$659/mo**, **$879/mo**, then custom | Cash on lower tiers; cash or accrual on higher tiers | Not as startup/platform-centric | Dedicated bookkeeper and account manager; financial statements; bill pay/advisory features listed by tier | Pricing caps by revenue and transaction count; check whether your volume fits. ([bookkeeper.com](https://bookkeeper.com/bookkeeping-pricing-copy?utm_source=openai)) |\n| **Kruze Consulting** | VC-backed startups, especially Delaware C-corps | About **$650–$850/mo** for basic startup bookkeeping; **$850–$1,500/mo** for scaling startups | Accrual | Startup stack, typically QuickBooks and related tools | Startup accounting, tax, R&D credit and CFO support; diligence-ready reporting | Overkill for local service businesses, freelancers or very simple companies. ([kruzeconsulting.com](https://kruzeconsulting.com/pricing/?utm_source=openai)) |\n\n## How to choose\n\n### Choose **Bookkeeper360** if you want one provider to grow with you  \nIt’s the strongest all-around option if you expect to add payroll support, tax planning, sales tax, bill pay, HR, or fractional CFO help later. It also avoids locking your books into proprietary software because it works with QuickBooks Online and Xero. ([lp.bookkeeper360.com](https://lp.bookkeeper360.com/services/bookkeeping/?utm_source=openai))\n\n### Choose **QuickBooks Live** if you already use QuickBooks and only need monthly bookkeeping  \nIt’s a natural fit if your business is already in QuickBooks Online and you mainly need categorization, reconciliation and monthly reports. But it is not a full back-office service: you still handle invoicing, bill pay, payroll, inventory, AP/AR, tax filings and business advice separately. ([quickbooks.intuit.com](https://quickbooks.intuit.com/learn-support/en-us/help-article/new-subscriptions/learn-quickbooks-live-bookkeeping-service/L5lZiwlRS_US_en_US?utm_source=openai))\n\n### Choose **Merritt** if price and simplicity matter most  \nMerritt is compelling for small service businesses, consultants, and simple LLCs that want a flat fee and don’t need advisory, tax filing, payroll or accrual accounting. Its **$250/mo** flat fee is one of the clearest low-cost offers. ([merrittbookkeeping.com](https://merrittbookkeeping.com/small-business-bookkeeping-service/?utm_source=openai))\n\n### Choose **Bench** if you want bookkeeping plus tax support in a simple package  \nBench is attractive if you want managed books and a tax-ready year-end package, with optional tax filing. Just clarify whether you’ll be using Bench’s own platform or its QuickBooks bookkeeping plan, because that affects data portability and workflow. ([bench.co](https://www.bench.co/faq?utm_source=openai))\n\n### Choose **Pilot** if you’re a startup or need accrual books  \nPilot is best when bookkeeping is part of a bigger finance stack: accrual accounting, investor reporting, R&D credits, CFO support, stock administration, AP/AR, or fundraising support. It’s usually more service-rich than basic small-business bookkeeping providers. ([pilot.com](https://pilot.com/pricing-software))\n\n### Choose **Xendoo** if you want clear published tiers  \nXendoo is a good middle ground: more transparent than many quote-only providers, with weekly bookkeeping and optional tax filing. It’s especially worth comparing if you want predictable plan limits and don’t need a highly customized finance team. ([xendoo.com](https://xendoo.com/xendoo-pricing/?utm_source=openai))\n\n## My “best for most” picks\n\n1. **Bookkeeper360** — best overall if your business is growing or moderately complex.  \n2. **QuickBooks Live** — best if you already use QuickBooks and want simple monthly bookkeeping.  \n3. **Merritt** — best budget pick for straightforward books.  \n4. **Pilot** — best for startups and accrual-based reporting.  \n5. **Bench or Xendoo** — best if you want bookkeeping plus tax support with published pricing.\n\nBefore signing, ask each provider for a written scope covering: number of accounts, transaction limits, catch-up fees, accrual vs. cash basis, tax filing, sales tax, payroll, AP/AR, month-end close date, who owns the accounting file, and cancellation/data-export terms."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 5
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 40057,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 2985,
+      "output_tokens_details": {
+        "reasoning_tokens": 1126
+      },
+      "total_tokens": 43042
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

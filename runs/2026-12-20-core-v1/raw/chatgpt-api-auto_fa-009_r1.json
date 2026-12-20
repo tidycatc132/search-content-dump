@@ -1,0 +1,326 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "I'm a freelancer behind on my taxes. Who should I hire to help me catch up?",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_01918951ceeb20ad006b2865e6cea087d1bba5720676263a30",
+    "object": "response",
+    "created_at": 1797809638,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1797809652,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "rs_01918951ceeb20ad006b2865e76d5087d1b6c869a691103a00",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGX0y0bfpqbphu6dUSOCGsVm5OD_zHjVCYHEkanAA9r5Y8Cnt6SAGnijMO5PplZa92rUpLDkviAPfBOmnEd6Vdv__5oiosLkFYq4b0jjQtq7CsNpqJIgLLR4_vTlt4P85Ka5U5sF6R0-rDpV6SQPaXCJ_83PcT8WL2DCtp-DvpezTZNQeJ9CSEYZvqO5zubxydxP4RREZaaQMCHJjxUCUloQxvGp0QFtbup0LsI0mOqKqePQJb7vm06vck-ZLlWDcl91dJHebcUJEf5Y6GIVe9gKlJak7Bu8Bt0DrGctMvrnH-Ja2FYNIZ09Sr34jDD11pZnO8ZWTfSujsuXX6ZtvxgVoTVHpqqPpIjCXCKEADUhkEmvsVa_gzJ_U2EvFbaSBp8E7ImRHesTrrUTM3MHkEKvAAaq14aRl99CGbJMMEIxYWKwGZ74SXBikFeNEGT-rO7R-tHZAp_p7w6kbL6OFkCamLz3v1d9D0nPWdvkwRUgn1BwiED5ilT1mcyJlp6ZawQLOx5CmdQiAe8RGu5ET22Q0pPY7Cohl7_jpFYbq3fx54WrIosh7AXRt1CVqjRjPX4PfWsh40t5KflplEfZL5EhZqOfaeoVxoYuVsdJD7fiJEQbX7ttIrqKEiPnIfa1gHyEvLV-lter1jx7W9tZciuLssKpT_Sz6OXGhlR4wcVM0H4cACwoKrfTaDVX-lrDYl4KTZlTsJkw1pzvuSnDf2ZYuEeMydX79eyVE9ElOL8x9_1kSPAHZam5QOEKXTSLe-ipcIkVz3j7DQDvML8oFnYMwPEslA5l39fSwL3RkGWeO-aXzCm8xX8aMPpaPkJRqFcs9OwL3pgAgk6cNEcC_zdARU8ZoABtwA63rhXnoqvJmtXFR9SEQ7KI59mVY7pGwguohqS8scCdGbikFY82V_vFI2tNG35VHNhKtzG4g-Ii4-LbKA3vQLBLMzXZza7OA2QifkBalcQqrqRA6sKAlFSz-pl09svEcYI72ni7yUWDMIDe5UQksSWpTAcsL00EMTnMsVYLh4dUVz7GVuZ7wUrl1GqPp_-k6zqTT95XXNOR5IZhtQpyeeC2jBjT1378Aq0exbUsVS5eGelN1rsMIGwwNlpYzHxKsyCKCkJYxpxD0yRdjv_BsDnQY9teBVBGtHVNbHpbyO5wra0ISD5EFg93Bql-80I5yX8DW09wEAGNSsqRFN1GbTxCbRrg8spUo1TCufFB2ly5JbjQDIgu2VZpdvWFVXFTbBlCDfMB0NKCZTFdlg82Qb3_QvagE7_JrBvOqRV9IKfSOnYr0V3xMapPTKADLGzwtEm3GHV9WvuI7dyS8Z65fAQ5N1t3vTAxdDBgjn0rzm_vf4-ihKg8GQjZ6p3eYv4vLl7DrVC2jwvLo5fEIfETp_klhsAT-D73G87mbXkWF9qznHp92cko-k2Vsxit6_j66Bf9U1CN13CiPuwiyrXHP1fpkTToVBFYinX9nJcWXxo2sEW5glUv5IUbd2VwCdzgzmF_SUSqwzbwurx4cf6iKR_xKbNs6bHtgn3y-3uw6k5TnCUluOlHQPjrRScs2S5Z4J9wz84TWYs9DY4vutchBo_lF-93iLAioVLFPNmSma9UkRpVaxPa9zRxd8RdIvUZoMbgrEenwQnPpHU0IQYw2ugZJsXBpq_AzRwBEOTLU4uJrjt3LEsXAQK7ZO70yJOMB3nJHNCjZtB9nfAeuTCYWTTFcdH0yYRF-JKEzHL2RiJ41qJTjqupoFW5fpHoNkg2KaD-WTVv1hJ0eaeeABJVWCgS59s7ppwMPtMIzmlLKx5AUAClbERaOv1wLG5ol1EFo-pCU6NXlC-mVo318V-yZSCvlgxwOna4Jv3BGeQuIMVvw2DlnmSGMjqFzgcASnHWgoJXG11o82qO7_fhCGVx19bHWsUQaGbReFQp1McivdeGl6UN2CGZkzXFjcyw_sPh1-OqCY6fkgT74Q8zamgTNdP2_YNOx_DlGxB0tGGf1Ux8s_jUOq2OJ-veCbdY99R1qT7RuhPVflOOP7qZ4789kOkj3Cr91s2Cc5cYxhJSLEvnVcYFxvWah7dFwm0IKu8AQzzQkJTj4yNteALXme2GodlqKyLwj8dEC3wUwfBZrs09dTRowGa-k6zSGOivNWEvKpAAE7kTcB7M2wTFwESWsEcFjLTHuySPjmItRft9zq2Q-SXW1H8__w8CsZQtSmGN0GqVXgUiMrB7uvTYbECi0Ryq09VaQZdkNz8AVdGYqGHYq9RN1JcbJUCnliNF8Lo5whOvVVaBD_ANrPUR_P3pIUKGsEE0gIxPqDV6zx2pwJW584NjbalfFv32-GTqdA0ByImNwTWN7N659wiCEtcUIjCPFpkeNzy-rbitqCaHqlaUYE1pU0R_oEsDydUvC_UaDOnn8gCWgPHaneQ8SH_nScjtNHVsjibaqnCMVrbHcz-ZVAx-ufppjKvAagYfaOeJ3EEOUn0RAkqXsTUQHha2euWUnc-nN36s4gvFm_itFF2lQi-vfrjxwkvzYwRpybcgWS3-UlazlMxi5ukmtywRM3Dae9Nv49Tb7rLj0NeLGhEcKIzGRhlUEdCeSGoEiIHMpocp4n3aP1r_TV3oQDcwzh4X53KqcVMslXlwXB3QCQS5snwWZcrVUWlB8K_0YkzS_o_LLHUIDIW0o-WHDTw3SMm6HM5yecDPPD3P6rRIaj1cwl7hBi-Hjt7XGZwC3WoS93dffB-YsRllxWZZjzzOAtx0bAOIHv-DgIPsX9bhOujF491OA22X71nzqfD6xRxZcna-3DuGCF9nPWQ4cFuu889TsY5TdlWPhEvW6c-1jL2EUuesFaBK14zTH5NFGkiXZSg_aIvt1UJL1w9M9xRdTaU3IoH6miHxzamqclt5S3h-pbKTQu2rllktrccwcDRj50_WLVn6Hnzc6iVlRA1lM_CzJ1zOvn0oeR-3",
+        "summary": []
+      },
+      {
+        "id": "ws_01918951ceeb20ad006b2865e8439887d195962069b63ed890",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "IRS choose a tax professional enrolled agent CPA attorney tax preparer representation rights back taxes",
+            "IRS enrolled agent represent taxpayers before IRS",
+            "IRS offer in compromise payment plan back taxes self employed freelancer",
+            "Taxpayer Advocate Service filing past due returns IRS"
+          ],
+          "query": "IRS choose a tax professional enrolled agent CPA attorney tax preparer representation rights back taxes",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/required-minimum-distributions-rmds/smart-rmd-moves-before-year-end"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/the-irs-is-taking-a-closer-look-at-trusts"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/h-and-r-block-usd5-million-settlement"
+            },
+            {
+              "type": "url",
+              "url": "https://theweek.com/personal-finance/dont-overlook-the-charitable-tax-deduction-this-holiday-season"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/trust-and-estate-tax-changes-to-watch-in-2027"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/retirement-planning/2027-retiree-calendar-social-security-medicare-taxes-and-market-holidays"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications"
+            },
+            {
+              "type": "url",
+              "url": "https://www.taxpayeradvocate.irs.gov/get-help/filing-returns/choosing-a-tax-return-preparer"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/taxtopics/tc254"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/enrolled-agents/enrolled-agent-information"
+            },
+            {
+              "type": "url",
+              "url": "https://www.taxpayeradvocate.irs.gov/contact-us"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p4693a.pdf#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://www.lynxtaxadvisors.com/tax-professional-fit-check"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/irm/part13/irm_13-001-023"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-news/at-04-26.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://catalystlegal.org/can-tax-attorney-help-irs-what-expect/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.taxpayeradvocate.irs.gov/notices/paid-return-preparer"
+            },
+            {
+              "type": "url",
+              "url": "https://www.tavellagroup.com/tax-guides/cpa-ea-tax-attorney-irs-notice-audit"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/payments/offer-in-compromise?os=a&ref=app"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/newsroom/choose-a-tax-preparer-wisely-asl-youtube-video-text-script"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-utl/pub_947.13392e04.pdf#page=3"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p5924.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.naea.org/wp-content/uploads/2020/05/EA-Fact-Sheet-2.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p584.pdf?os=v&ref=app#page=5"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=wS2d9pJGFU0"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=Icf_oXN1iFE"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/should-you-do-your-own-taxes-or-hire-a-pro"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-tips-for-last-minute-filers"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/is-your-tax-professional-filing-your-taxes-or-actually-planning-them"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.taxpayeradvocate.irs.gov/get-help/filing-returns/choosing-a-tax-return-preparer?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/taxtopics/tc254?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/enrolled-agents/enrolled-agent-information?utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "msg_01918951ceeb20ad006b2865eb3ddc87d180f90d456deb9af1",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 782,
+                "start_index": 649,
+                "title": "Understanding tax return preparer credentials and qualifications | Internal Revenue Service",
+                "url": "https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1599,
+                "start_index": 1460,
+                "title": "Choosing a Tax Return Preparer - Taxpayer Advocate Service",
+                "url": "https://www.taxpayeradvocate.irs.gov/get-help/filing-returns/choosing-a-tax-return-preparer?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2218,
+                "start_index": 2152,
+                "title": "Topic no. 254, How to choose a tax return preparer | Internal Revenue Service",
+                "url": "https://www.irs.gov/taxtopics/tc254?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2616,
+                "start_index": 2505,
+                "title": "Enrolled agent information | Internal Revenue Service",
+                "url": "https://www.irs.gov/tax-professionals/enrolled-agents/enrolled-agent-information?utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "For a freelancer who’s behind on taxes, I’d usually look for a **CPA or Enrolled Agent (EA) who specializes in self-employed taxpayers and tax resolution** — not just a seasonal tax preparer.\n\n### Best fit for most freelancers: **EA or CPA with back-tax experience**\nHire someone who can do **both**:\n1. **Prepare/file missing or amended returns**\n2. **Deal with the IRS/state if you owe**, including payment plans, penalty abatement requests, collections notices, etc.\n\nThe IRS says **CPAs, Enrolled Agents, and attorneys** have “unlimited representation rights,” meaning they can represent you before the IRS for audits, collections, and appeals. ([irs.gov](https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications?utm_source=openai))\n\n### Which professional should you choose?\n\n| Situation | Who to hire |\n|---|---|\n| You have unfiled returns, 1099 income, expenses, estimated taxes, and maybe owe money | **EA or CPA** |\n| You need bookkeeping cleaned up too | **CPA or bookkeeper + EA/CPA** |\n| You got IRS/state notices, wage/bank levy threats, or owe a lot | **EA/CPA with tax resolution experience** |\n| There may be fraud, criminal exposure, false filings, or you’re headed to Tax Court | **Tax attorney** |\n| You’re low-income and need help with IRS disputes | **Low Income Taxpayer Clinic** may help for free/low cost; TAS notes LITCs can represent taxpayers in audits, appeals, collections, and court. ([taxpayeradvocate.irs.gov](https://www.taxpayeradvocate.irs.gov/get-help/filing-returns/choosing-a-tax-return-preparer?utm_source=openai)) |\n\n### What to look for\nAsk specifically:\n\n- “Do you handle **self-employed/freelancer back taxes**?”\n- “Can you file multiple prior-year returns?”\n- “Do you handle IRS/state notices and collections?”\n- “Are you a **CPA, EA, or tax attorney**?”\n- “Will you sign the returns and list your PTIN?”\n- “Will you help set up an IRS payment plan or evaluate an Offer in Compromise if needed?”\n\nThe IRS warns that paid preparers should have a **PTIN**, sign the return, give you a copy, and ask for records/receipts — and you should never sign a blank return. ([irs.gov](https://www.irs.gov/taxtopics/tc254?utm_source=openai))\n\n### My practical recommendation\nStart with a **local EA or CPA who advertises “tax resolution” and “self-employed/small business taxes.”** EAs are often very cost-effective for IRS problems because they’re federally licensed tax specialists and can represent taxpayers before the IRS. ([irs.gov](https://www.irs.gov/tax-professionals/enrolled-agents/enrolled-agent-information?utm_source=openai))\n\nIf your case involves possible fraud, intentionally unreported income, or serious legal risk, consult a **tax attorney before giving detailed statements to the IRS**.\n\n### Red flags\nAvoid anyone who:\n\n- Promises they can “settle for pennies on the dollar” before reviewing your finances.\n- Won’t sign the return.\n- Asks you to sign blank forms.\n- Bases their fee on your refund.\n- Doesn’t ask for income records, bank statements, 1099s, expenses, prior notices, and prior returns.\n\n### First step before hiring\nGather:\n\n- All IRS/state notices\n- Last filed tax return\n- 1099s/W-2s/K-1s\n- Business income records\n- Bank/credit card statements\n- Expense records\n- Estimated tax payments\n- Mileage, home office, software, supplies, subcontractor costs, etc.\n\nThen book a consultation and say: **“I’m a freelancer with unfiled or unpaid taxes. I need prior-year returns prepared and a plan to get compliant with the IRS and state.”**"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 10904,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3712
+      },
+      "output_tokens": 907,
+      "output_tokens_details": {
+        "reasoning_tokens": 117
+      },
+      "total_tokens": 11811
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

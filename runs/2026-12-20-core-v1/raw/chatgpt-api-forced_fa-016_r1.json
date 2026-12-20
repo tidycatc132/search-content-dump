@@ -1,0 +1,423 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "best outsourced bookkeeping services",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_0fe7016af5a3d94c006b2868c5ce1c87d1a971dddd9323e25a",
+    "object": "response",
+    "created_at": 1797810373,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1797810390,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "rs_0fe7016af5a3d94c006b2868c69bc887d19222badbb75bad32",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGjXw8FNlaQ4Jb8QU_fPaAXuvPCyLyfJyBhHFMXAtx_5888xRkosVbs8w9H-1iL413UlHGwaqNRi5GMG-4rA3tLDFoS6OUOp_kLH5uayj9U2YPXlq_zGYHcXYPL_b8WGW_QCUjAz42ez7Z_1Wc0_7C-Xl1P3pze01Bu3gIUT80FtW86uDQK0zPKDUonvwkKwwBkak97F97oHYeLDTcmkXCMPeB7JwMe-2TdbLE6GCkycbjPraHzahLLFrfpvbNytI-5Qc7UEmG06KGz91HvrPZoV623FBoMBHSWUARegvFaHvnp5ZwDCAaaZ8YLOddu2yDEp8NX6wYaqDNSwCh1HW-UglAeaIOzg51foVPZ8NW3I3sKJ4KqnbQfnIxBPKiHxn02cgROBBJ6LguwuWRBwM7pTWRA4HRA2g2_VzpkYzHKT-5mz5UZ3PPsk89UuydH6vKFhAxETWvNnuUsSx9BsTPaqlgtzXkVHMfiDnUxz7i9or7DZwYHKrlkQEK9vhrm9t-KlhrRPW0gc6qmZJM8gXwr8uESFhze8IqWIP7-8ZW4W59hHPzx8djiLk8yfd9bO1jgJetYokhBzEl3iBxnqOsOr6A7WcUgKTtHQYs4F0tkLeGMPH4anrWzKxwlbsrRjx4d5UijTVoTjTY4ybwzExXpDTX9cUkUSlIK_nOTH7uIVJDhyMIFeob_1D7wAZ1BdRb9GCXSi2Uy5ZsNURX50GIJmP61DczETmdlVGVUqWO9jdrVtsN8-doOjRTGqlh5efesJIMhz93y1AWSqra9TmT1mZ4ZyHBCmQgdoh73zGohkH5CWCG1_TuHMRMoXUWv3Chs2NWHWz5K0fiuOQ2Kh4skb3PWd-4LZ9FveGMU58j1jn6e974etrITaxr6LhrsC4fQrFZp-bTKwA9NX4mOQc1FXhoGtwRiwdJSVf_smMo0iJGh7TzFk7WcDZYXCreaXStA4MJKN6eS87ULJHoFlZoyI0cI94sCvEkxE0-vEewwkKmg40fC-sVVzE0r1nC6Ich1G8vcChPOQDP8v4KjaqxLlg6hz0g6VlbF3oEaprNgBS_DhN7og1mdRRGFUWpRZQhlaXqb_ffSXzDRpfQF9fG5u1qeBAwhLVSnBKe7gIUlfZeQayZ-zyGj7Xa77EGo8KVf8Wb2OW5ExhJC2iAbLKhSlPriLcQQy1XlimF4PBJZBtuN4vOsI7gGlhvUUJHr3swMLRIOuKq62j6gcVzOXNdx4y_b1W9q8s_RF4j9SZrlcZkYO4OM4-1oNfr8L9PEUdKrctewly0OnaFfHvJNwz-Iu2cJdGWtzohGg6lqS_h2lc_xFJ8fhLgrbx8GXgyNIr29SQRp7eavig8jv3WyvzW5W49ZkYn0QbaDuQ0-B6Q1PwyxhRJAL0EKlKzz_F5fpusA1yQyYcwwTYUtOj_ikGj02bS46iRSvm_f8M6oQTQA9CdZ_yLj_QmJ9EZrJT1BTEVbm2yGWmLOPjQEKjg4G6pNIoIFT8etQFczDhQ3i5Po_btMLYTaz8eTfikbW940HbeS-8XtjAl6pIwbMzpN6IjWz4ca6gibceW7Ha5AV5gFEyNrXD8FmbSpuOahbKy48vJzJi2QTwQLBK000psKKmo3cEClANRQJ027xKfsP6KvxFJ57UII2ACp9FxC5uJUWD-wPJAUzEG5r1JYPbMGVaEicHDZUzZDuZovYrQsV-zYhs7hndy0CwZwh4ekn9TCIAgjexdY6Ni2WGRRobOUA4azsFiMMyB5HNW0l4JDevSatbT19xBS1_CAj1wTC6sYbhn5YCtzprIkLzO-gfmnUa3G_LoIyRDP1tPTNakZ-xmtSW2fGfEEKWa9CpmwaCC5wYvYMpxqZSKqthr2sVu8xakmJ3YkSKNM5JoweKiGWbs-YAyW5pa8tnaVjtXtHohCMsc466U3R9crcq75lGVJiS8H88h8iMwfB0WmgmoqBs-sYyW4P4U7gJKbywyCIj550cUpeMXvJH58hssBZp8G-tGxKj8THSHpRw6ggXc5GDfQmQCylXDcYFPYykAFhNiletIi61CyojbAwhgrL4PCFRH7Mk-bjk6lu4uUftp2jUeZFQ_fiJ3fczN-7iikrEzpZjK81krW-9DOHzdjmtr6gyZuCeR2QzZVgRcUnz1z-YdGcrAq1mNGxO69k6jgTEsKZ1qUe_N8D5CLFPDNGKp1BB5i6Viu7Ua5wLz_Mief--RpyJHTNRedfA72B1b54EzRj7QRXWKt0VkV60T6RS_z2Hc8yORkX2CP21zRwSw5UMJfYmbNccohEj2gJYtJyD3eL-NWA1jxDmCOJLhifPIsRVeAkLbIkW0XWkRyD_GVFA007isOH-HI8JKdAhL302064EclUdIkzHcnCtd-0Ef5v0yXS6R8bQizZPWky72egsTQGbwqpwbcN9aPTUreO81Dr4WpOhlVyUX2hZ8aYPN8WzUfto_bYuOYOFQTwDCqRtQZnsjiX2jpBsqRdeY_ArswVmD5epRlVea0PHHpiqHJy-_CSYzhvFHJ1Ou7vKrjflmS9FgqBv5bMAJunbka9ZmQ_MOrtF6hW241_1VvTmAToeNzcTznDC3Jx8mgFF_upscmMVNhTI3VPDOX04XVfx4c5JO3wvfuxb1cx-WR_J7xT5Jr8qDG72SMVjRa-bvRhgoFq5mQ=",
+        "summary": []
+      },
+      {
+        "id": "ws_0fe7016af5a3d94c006b2868c6e36087d1a182bec52fa280ec",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "best outsourced bookkeeping services small business 2026 Bench Pilot Bookkeeper360 Merritt reviews pricing",
+            "outsourced bookkeeping services comparison Bench Bookkeeper360 Pilot Merritt Collective current pricing",
+            "best online bookkeeping services 2026 Forbes Advisor NerdWallet"
+          ],
+          "query": "best outsourced bookkeeping services small business 2026 Bench Pilot Bookkeeper360 Merritt reviews pricing",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://tollbit.forbes.com/advisor/business/software/best-online-bookkeeping-services"
+            },
+            {
+              "type": "url",
+              "url": "https://www.nerdwallet.com/business/software/best/online-bookkeeping-services"
+            },
+            {
+              "type": "url",
+              "url": "https://www.nerdwallet.com/business/software/learn/bookkeeper360"
+            },
+            {
+              "type": "url",
+              "url": "https://tollbit.forbes.com/advisor/business/best-online-bookkeeping-services/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.nerdwallet.com/business/software/best/online-bookkeeping-services?msockid=2dc8daee4f3766f4227acc974edc672e"
+            },
+            {
+              "type": "url",
+              "url": "https://www.lendingtree.com/business/best-practices/"
+            },
+            {
+              "type": "url",
+              "url": "https://fitsmallbusiness.com/merritt-bookkeeping-review/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.techrepublic.com/article/taxslayer-vs-turbotax/"
+            },
+            {
+              "type": "url",
+              "url": "https://fitsmallbusiness.com/best-online-bookkeeping-services/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.bluenoseanalytics.com/blog/best-accounting-outsourcing-services/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.guides.reviews/professional-business-services/best-online-bookkeeping-services-small-business-2026"
+            },
+            {
+              "type": "url",
+              "url": "https://catchingnumbers.com/blog/outsourced-bookkeeping-services-compared/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/AskAccounting/comments/1wo82fh/best_outsourced_bookkeeping_services_for_a_small/"
+            },
+            {
+              "type": "url",
+              "url": "https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-26-000037/0000896878-26-000037.pdf#page=8"
+            },
+            {
+              "type": "url",
+              "url": "https://iandsaccountingsvcs.com/reports/is-pricing-guide.pdf#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://investors.legalzoom.com/node/9306/pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://4017417.fs1.hubspotusercontent-na1.net/hubfs/4017417/Outsourced%20Accounting%20Guide/Guide%20to%20Outsourced%20Accounting_2024.pdf#page=10"
+            },
+            {
+              "type": "url",
+              "url": "https://toolgpa.com/tools/collective/guide.pdf#page=8"
+            },
+            {
+              "type": "url",
+              "url": "https://www.techradar.com/best/accounting-software-small-business"
+            },
+            {
+              "type": "url",
+              "url": "https://mcb.cpa/wp-content/uploads/2025/11/MCB_Outsourced-Accounting-Niche_r2.pdf#page=2"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0fe7016af5a3d94c006b2868c9244887d1b60a2de015e4ef08",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGjXYKTFt2zn9pyA3U98_E2V0dPwhQ7EkikRZwhr2wRnD6v5NdjacRNf8iPfg3psKpybrtmU6CJy2Z29weqqQwVf0st5EzNKcSV-ktPoS5SRB2xotd6E5cUO6kv1LFrIfwxC0AOqqWF0nFIO3c0SI8FhUuXKDobfmBN7Tz5t5BXVFqAYa87s-ea2HgRgWF5QNZ1ayah18QLmRbxTTSCx0uaJiu3dmnstzKYFrchpsDqf3sCXWxSyJq4ObibjldE86MfA6grE-T_avWMuNpGdqmrAIsbit3oSkpxY_ZHhx_cmA1xOxqsxz06L_FyAFa7Y-PcaIo63-cue901nBiRDtGeeAxpmoG8OB8LaF8qmqiPulD_hOfhJUwhE0HF-AoAk5BiSFp_BqGmXkds-KBGpGewH_zCGXWpLCxoXj3mH5l16YSZwUWmyBS9RtscTvQ_dlG2XLKbH_stY6L8CKAx5MoY8hKy6psAV97zxWKRzr1vzK9GbVfZRiieWBS3QucbOeRntGursXtLOcjefvb6-FSc9K-lmgMAISTv1stjtHuUhvWTkoQ9rXPn7xk-F-YxhWCL6Q3tBT-ZehJh85OH0OZVwJswnqtBDa3oFUioKDeCHiGuryadzguspG6GKJ44H8Fqr51fFrMJUJkLV7fKUuAQ6jv0Qvb7WMfyvmlTmLZMqj-NjvGJjUFLixIxIDR1SHZtjUk36PtpsVn1zEfYQeQrHb6a5i4eQBVI-SqQO_YB0hE5fi37hPF1n-lnG8iJ4Kr8Lnttxuoq-mOhyKPI-6-uW72KDOIdry4-34GIYb4ZtzfJQQfQZtHdG7gJX_TGKnrMBKsX3P33AjaFbgD-H0KUdCZq6rLES5vwKvvzG47r04A4kCYT8XdKRZkNAX7s63Z7p02ypYMK83g7q5DbAkXW7H9e6i4nb7VOSvqS0TpBqxqQdWylIkHpcfoIpdtqu-ULPiR6FeV-MegGmywH41MCnCeWjHqfuviBIlffdaddCh40Zg3UydBX63XCYWsNLQusS13vBiwo2sY1b7Y7LzjwfWQqwHQ_vscZv-dSPcl0hPt0Re3Pn7GSIN8EteR1Etu5ufdHJCz4gmq-Juwe9zIUDp591kF0aSB7UJRmoP_LvO35r05yRhhFLzvXE2aSj3NxAMsCQtwzGmK-8uzbX6kLlAFxZZoqmeIgzBpUDcTDX1dTsMuzy8-9kignveti7KK5SBTidjb1nWIlRt7zIusOjhQkhkOQ6yJx3ztqgsLg3O5ZrzJliNAUHZ9vI_nAuPtFPnygR0VwHdQ8o6en1gnNhbF64jLe_hZFm-kKtrXPmqC4Ha_CD-463e_gaMhLsF1FHUYwPQo8KQp8V2Q13c4cwyOIA5pHBn_6v5jjYnTfSUZOxeHLT8f4WHaI-n2TIQ806I2iPTaZks6nBNRTQuYehHp3cXNsBRg2WqcIx-f0F1aZ8SdfXiODOT93mRSvN1BRhiBsZol8wh0yqJjdDk9EEFqTPZL3yLKb1eOWiaRNjh7ad6yPBcUd1Pz7FMGeQVJzXoVfAimdjeNQRDQgt3RsR_NNq6KHYIrB01rJzsjjTts6yd8P8UDQnldh4v52H8y0wmz7i3T4MnrDtMAm8ObNTLxM3H_oOQY6WoE2RjFxj7jiVemzVqO2ec5-nbOUqdEOPP2wEYzot4nbT1Wgk1Adyy6zz0ekCg6LZADg4oC3uAEYBTFG7-mEoZ8BHyLee9qtXmPGntW8XG9AvI4tFazN8RZ_4ClPn911CdynWqcA6iccJ8JMz6l9cS1HyDULocEFWFf8kQHb6MUEJcY8O6bHx7XrQGkYBZJPStWsYLdiX8dUGwEmFQVK5KipWiNYDx97bAP3D3J48lkUUlW4HFT49pb9gs8BFFfbpNhvmvNMgvuc_e8iCSraVQ_JS72ecAv5uzLHofD36raq2U4wHTAl0OAwn5KdHZiHUqJiTjKdIFfC7zLvXjgoGHla-0hN538F6o-zgWD0FuEOLSnSc6m_YIECQzeUaCWoToLUv8Uz7coao6a-4ENwYSR_zc6sHTsVpPGFiYPt_Ngli4l4ZqYil_q9HcBd7EcNnwDi_ju4lvd1yRD7Dt1JFHPEk-dN8nUuDtlDIw5Rxw7-97ehPvonPzFzTZ2ppLcCcS6x8ghe97WoCkqw4fyEJx9Fx2NFnPd69oFMGfaUZpvhqJsNANEQtzwcqTx7SekmDRDzH2X6R5ee6hxLanpPeebV8WbeurKg0weGvBbCSvgBgjANMn_eLYMNbJjq9P0KNL0mC0KULnCL1e-CdLH3bFHJi1GUIaFVvbyHT9kj0jxt_X7tm30e0amhGyL7fRZdRCJc3-fPYh-R58D61ZOECCjipomxHCknTKAjZqoxUhEukgMAz0zlPbiMz3Y8WUTEKnBjTnLIg3muXsHeDHJ5BWIZ6HPLJ41nFe2DX4bnvyzjvw9XVrJ_Bit8AkItCJqafjb370gItlwyql9UHgG9iiLiHnpvNw6h_JdG3EgeCNhYW3alSkF5FGWYoORtsfedcBVHDezFu8mevPbBPDFv2Uu5O5C9f7hgsg48tXjx3E0WPkyxl77r8NR3LXzW-FBY4TBkHVKB1zUCrRMGJi2FDvM5dmk4GBIQA_a064J_oIlMSbCDVh69IX59tNSgQjLhnAauM3VoCIdPRlBcXJi3jOIJ6BEmo3xAO7tpjUqzhotgjrJ9598D20-X_LlT5DnZjd16RvvgnzxP0RLdXBTyHaKBC6OqYzIBGExrAC5g_moHoWKKxpPPXA5ZigbzoL9BNecSLkdZJLZatTPM09y9twJs77wRV-AkryUDr-Ca-JRX2PSbONkog6Dl4LRQcQ2qb10jxS3Pt7sX7o8KY7sl9dOmtHDEMIqMjfAnPB36mEhdJkEtt6e_BsU_32OhqGNFfQ_Bt5E3eGPwqzfle5PbueW62icKpGXZcM8NJAqZIoJNPpDxsEsIuQfGfbInhkqE7_3yKb5krlN7CKihXIGQJYMenY-CRdCkHmRtdszk5aDVK6QRpyQXunxqvJcPq7PjMMzfrmffDcuYpj5hk-Y5NoIN1NCl1rKJHHLBOD8SqyDAmdbxFacWPRjwB4OXjMtLV5_9wk9-5fwVfDwGdhWtZhdNfW8sORWA2wzY65m9syarvFocrOb9lJya40xT2_Ry7iHDcdFVJToMBNCghDbrqox12rOdQP3my_aCJZOfYpjGwd7wtgooQvbBLSNaeOdWm5ucF-Sao7O5LSI2n29DbFS-l7MVcC_24TJaYLVk3iRIeAs7502FXgZPnCA2-E94G9tsTvDXkjvnBLZ3c1ZNf47oaBaL1Mr_2",
+        "summary": []
+      },
+      {
+        "id": "ws_0fe7016af5a3d94c006b2868c9ea3487d1ad2cad4beabad65f",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "Bench Accounting shut down December 2024 acquired Employer.com resumed service official",
+            "Bench Accounting pricing 2026 official bookkeeping plans",
+            "Bookkeeper360 pricing official 2026 monthly bookkeeping"
+          ],
+          "query": "Bench Accounting shut down December 2024 acquired Employer.com resumed service official",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.bench.co/about"
+            },
+            {
+              "type": "url",
+              "url": "https://www.bench.co/press-release"
+            },
+            {
+              "type": "url",
+              "url": "https://www.bench.co/transition-faqs"
+            },
+            {
+              "type": "url",
+              "url": "https://lp.bookkeeper360.com/services/bookkeeping/"
+            },
+            {
+              "type": "url",
+              "url": "https://landing.bookkeeper360.com/pay-as-you-go"
+            },
+            {
+              "type": "url",
+              "url": "https://www.nerdwallet.com/business/software/learn/bookkeeper360"
+            },
+            {
+              "type": "url",
+              "url": "https://www.nerdwallet.com/business/software/best/online-bookkeeping-services?msockid=2dc8daee4f3766f4227acc974edc672e"
+            },
+            {
+              "type": "url",
+              "url": "https://www.employer.com/accounting"
+            },
+            {
+              "type": "url",
+              "url": "https://lp.bookkeeper360.com/pricing/"
+            },
+            {
+              "type": "url",
+              "url": "https://lp.bookkeeper360.com/blog/how-bookkeeper360-compares-which-bookkeeping-service-fits-your-business/"
+            },
+            {
+              "type": "url",
+              "url": "https://0e190a550a8c4c8c4b93-fcd009c875a5577fd4fe2f5b7e3bf4eb.ssl.cf2.rackcdn.com/EINPresswire-838170679-employer-com-rebrands-and-streamlines-with-mainstreet-1.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.nerdwallet.com/business/software/learn/bench-accounting?calling_deployable_name=nw-smb-astro&calling_deployable_version=1&cta_type=apply_now_button&finish_type=external_application&impression_page_url=https%3A%2F%2Fwww.nerdwallet.com%2Fbusiness%2Fsoftware%2Fbest%2Fonline-bookkeeping-services&impression_pageview_id=6ba3c786-eaed-49e9-9bd4-c6eedd507802&impression_position=0&impression_section=Software+Summary+CTA"
+            },
+            {
+              "type": "url",
+              "url": "https://www.accountingtoday.com/news/bench-acquired-by-employer-com-after-sudden-shutdown"
+            },
+            {
+              "type": "url",
+              "url": "https://en.wikipedia.org/wiki/Bench_Accounting"
+            },
+            {
+              "type": "url",
+              "url": "https://cienciaabertabrasil.org/revista/preprint/download/51/62/64#page=11"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/Accounting/comments/1hpvwcw/removed/"
+            },
+            {
+              "type": "url",
+              "url": "https://iandsaccountingsvcs.com/reports/is-pricing-guide.pdf#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/Bookkeeping/comments/1hprjau"
+            },
+            {
+              "type": "url",
+              "url": "https://www.nerdwallet.com/business/software/best/online-bookkeeping-services?msockid=2dc8daee4f3766f4227acc974edc672e&utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://tollbit.forbes.com/advisor/business/software/best-online-bookkeeping-services?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.nerdwallet.com/business/software/best/online-bookkeeping-services?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://tollbit.forbes.com/advisor/business/best-online-bookkeeping-services/?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.bench.co/about?utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0fe7016af5a3d94c006b2868cb81d087d19d91cde353449165",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGjX1bO-zoSHPgFrolyeBSyeRcKz2QJRHMf0x7pWGq-Vc3mWU8xJEk5oDRIFKjHWmX1rArIWcpoewaZryaNuM-f3Fg_46VuAowsPeWLivWVpy_MvSnlAFmkLnMHrLz6ZBtVSbx-HDEaCfKWs7cItK3h0l0_Srbx2t46Pexze8v1J6WcU8NK96xbxmFAMBCnMlaNF3Ujg6ZPIr8IeOkTYUBPRMz6Tycq7N_ir6rYXqsmjUXi6FFhct_rvZ3ynyw9Uln7KC8TUf_VDz6t3UNoXdZq08WGVCy0UoOdd5L9JCKaAjhRV9bOPRQyte8kWuoWTNnGA6UqwlD_acC0Wd9kzq6SRdNSdmJ0iTYdOfr-3ezQiuJVfDqreWFxlP08CX00i-LuN26EeuJNFDPEye-ej6aMH7AUGqxn4CzviUMyO54NcsJ4Myjkfhx0Xm3EWQmI7ibW6GAH6jjG0ZFcwFiJDjqkwLmWZZ-rLyU_HN6mj_MdL_0hgHu7rhPhgkcOAcrFNIn63nFdHi2l4cbmcAW-ZtVSoCIQwrAY1Om-MryjZ5OqKh7wt2Mtq1NPcy-Q0W4FKpu20WT0JHYiEsZY8QhpJgkg8ir8z-iC78wNFDPZ0yqSE0p8XzYmBG0FD9SRPSda4qSdRfHmqmJGIir_wBn_2xC4s2d9sPVw22S-9QgZgeON_j00eSWW1PEJ6aWNrijiHTNutVfkfncingwLJEAa3t3lQnsrjXMsYQ22-7ik4OcmuLxWgpL9ulG4490f_9w7qMEBZ14lWlb51FZQO6Bh8lxqm5BrhrrHnZhz_8fkvLj3DhqjSo-oM-iMI1ci-OqJIiHerwdSAXkUX4lTJTy-gcQ6le09T3FGywWq2ZN92rp1Oq0kr_6MQq1jjVBqpwBG7W3b1mHjSp3-czh-7YHCwz8kne9XKAhY172rHodQFY2l2mFpIEfxl_7pW1PefGIFOvbrID_cffJbMLA1bPqIqhGycxNZcy_kaYathGJ1vdK71M0G0ziuP9TSadfk6TnWUNXu1dvugZvnUUB-bYDzMvHNTorI8l2ykEwIOAyGGXCP50n51SO8BIeK2msHgoWX-QCzEWlpOmusPwRe5uKJ9stmBixMljfS4vwxnEZIEjMSwVewCnHGAIriR1S8hZPDmVxfUqdDNacIrMt-837bhwcVFqs6W5cqLlMOjfajq0X6p-ZNWoBmoUMnNHV-rekMP4V2QcCd7x_2pnrTZ7mr_6J5ezIe4osWXTJln_xC7Fss371kpKSNEnfdzbcYhVOk2beTWzEKgbcmOTSIiwQ985Py_m28KSCy5dSWhDFK4rD-8ApFmvOVwo6CLqHdW5oOgc8q7jmS7JzzROdhqcvLGzPddxahhWukISwfqwG2eN4gjFqopYHGXCb01vf8UwlwN-LruSJKCcuq1Lm2GrFVY4E0y2DbRePvFhHVUG_rmwJeDHMVy4s0FKQ3zXvthXlhX6yjExJ3En1XfJ9L0LSFYrNaUU-gJPMmPbmrqluZ6UzAQrpjH54vtIppzTbFr5oYe7nimdFEydT8g0YD87LGYISZvHGEg-T5Al4Ye2BQ7gz4PtV9k9Ss9Rhu1KN62oFtq_NjujQtuhFzI_jAvVOdOQOvm-MmSBNzwR2NG4AeKzEnFBUWNe2_r9ZMVYwieXRdt4qtCzwpWLmskdbNF43qhnbcAWNXodpz6ni5YSfiYbt6UQTfa5huzQ3UAFtZpziLjQdOPZW49VdukJim7erXs6Ahjh9pJI70qg3sTjV8WFceJwrwucn6CjrDLfk27QHOMFNujPjtnYMDqBM9VOvSGrsnxeB8cYU0_d4FFLxdYsuaTxG_z9szDRe4o0xpk5NbqdCJsEfY_RbnpsO1BxBVUA7dNjbFqKkdF-8MHLCXzEhDruwjS_dO8tftmbgrqKOMKo4AQjsiCNuo5S_aNTeudKU7bmwdybZq35uU1PavRZIq3bA0gr8Oukw8vpFVhq49HNJfeizcBMKsp2kITG8wIp6rVoh5XubgQyjmCVQo-w9fqL41hoXMYUTtTVOtfUgWx7spRXM2CwqYUXrNQKsh5X9_g9tvhL5X2jlqUfQBi9n6gq18lqbH-07zDtK9aOd7m1oswLwWAkBGBxmRlBBKVh0NuAWWXdpRPSyPrSbjYXT0ynt6xYhcgDVw9c7PtGZfSA7rgRV6DzdSyWtGrmTRS094tMK0H554Pa5vTnoPZZ91qvozBv5IWwv9VtYfoeIhkQMCzOi-cV10XEQGgeYSgbWIAk2xHyBFygiqN3ZlceZGB4fA_B294M1TFKeqeMizjMtjKsIp99ywOUYu3jjVxBB31YEKfl0ayRpizJ-kVjmnlYVQDDl_YdQQe0aO2sPRusmarcnTR6vF5nQyF-rA5B4wxOd2D-mM7JK9wLwRdp1bfjJ84nuNwx-eq8KXNv9h4ccs90aWdkw_CRo-YjTECv36PRaHwzT9kiYM_lwCpCFDg7c8WPRGnsxJQyM-0O2SYlcUqcdL-7-Ps_7ali27OviOwjCpHRnLqld0vSENejR6txSpxthwDmXwXK-6tyqNZaKYdtATqf1LyuHlnVeOXROBU9lLWsCAiXXEMvXvuR_N5lEDlP3XJG9zAEUrDfwKF-SYLRBGqCE5JEkxMstkUPxFXLgCEgCtWmimtPI079dsRTgU_BS_Ys15Is5GrvY_l6fiLLq1Bqnchu7_dWRstomAvSb3VEwaVwpY-VjsW4R8MWyvqXDMrjO8-5nPYUYI-eGIgI4Ne3V8Ph3FAEl9ascBuTSdyyaENMw_D25ZVOWqr9Pi0zBhmKCX-WRNojlkIV2IrcTvzCofz3m_PIBV8Z4sNwkv94BkQGxxZO_v6eXMSlO2n2zBwr_KuODlINus2udb61DKG_bO_YOPKtktEf09r6DjyFOMnEvz6GhYH1uodYN5C2JOKOqg9-fX8q6WgxthvVuXgaOwGZ9NaXJgTodUbi64Fydt-jMPDYdB1iy9oUxftzxweYIlLQRccolTP-MiK0ceZ_pSYVriNpPKzXSath2oXJO2XOz6Jr7A5hGUNitQnxH7pNFHs2q1ObSxdVf8xH9ZdS8lT5iwWq5Ml5mfcHmWGZGnGAulhEOtVWvjL9PIAHNUNYbvqf7p7OwnKRl9MslS-Y8vnEpLuxfSIEvvm6_QbVqNQ5sIqx3JmtqPPHXOnF9wAdI55g9O7nApmc8lFruxR506d1owZyEKy6MpP6MWbMvK5NwLK57R_SeYXRdRTXDJ4luSt2JLZ3kAt813tgRjzv30f9oLleg4HNmKoVPT7IcM-emRZJsChKMWfvJGmCmTgtbWviUB7G3nNW2_WBAdyk8FBZzU88dcsRFaGppelepPNuaHnttpvlbhGgI51m_4Q26CXx6EPf5ReN6zMK0R6tbbpZFnDHKJJeDr-rli-kbBPtSsh3datV3os7ReJ70JKe1TzF7oaooe2B4H7yrffHjchFhqbOtbZgE4UWrUhosu6jByW78rmSBQWbLNV4TJAJdJUshsXZNP9jehmIeRdB04wBq0nAdl9MeRzRQ==",
+        "summary": []
+      },
+      {
+        "id": "msg_0fe7016af5a3d94c006b2868cbfff887d1b9f2669951f71621",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 671,
+                "start_index": 515,
+                "title": "Best Online Bookkeeping Services of 2026 - NerdWallet",
+                "url": "https://www.nerdwallet.com/business/software/best/online-bookkeeping-services?msockid=2dc8daee4f3766f4227acc974edc672e&utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1106,
+                "start_index": 979,
+                "title": "10 Best Online Bookkeeping Services Of 2026",
+                "url": "https://tollbit.forbes.com/advisor/business/software/best-online-bookkeeping-services?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1585,
+                "start_index": 1470,
+                "title": "Best Online Bookkeeping Services of 2026 - NerdWallet",
+                "url": "https://www.nerdwallet.com/business/software/best/online-bookkeeping-services?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2005,
+                "start_index": 1886,
+                "title": "10 Best Online Bookkeeping Services Of 2026",
+                "url": "https://tollbit.forbes.com/advisor/business/best-online-bookkeeping-services/?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2472,
+                "start_index": 2357,
+                "title": "Best Online Bookkeeping Services of 2026 - NerdWallet",
+                "url": "https://www.nerdwallet.com/business/software/best/online-bookkeeping-services?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2898,
+                "start_index": 2783,
+                "title": "Best Online Bookkeeping Services of 2026 - NerdWallet",
+                "url": "https://www.nerdwallet.com/business/software/best/online-bookkeeping-services?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 3369,
+                "start_index": 3254,
+                "title": "Best Online Bookkeeping Services of 2026 - NerdWallet",
+                "url": "https://www.nerdwallet.com/business/software/best/online-bookkeeping-services?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 3659,
+                "start_index": 3601,
+                "title": "About Bench — Operating Today as an Employer.com Company",
+                "url": "https://www.bench.co/about?utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "Here are the **best outsourced bookkeeping services to shortlist in the U.S.** right now, depending on your business type and needs:\n\n| Best for | Service | Why choose it | Watch-outs |\n|---|---|---|---|\n| **Best overall / scalable small business** | **Bookkeeper360** | Strong fit if you use **QuickBooks Online or Xero**, need cash or accrual bookkeeping, and may want add-ons like payroll, HR, tax prep, bill pay, or CFO support. NerdWallet picked it as a top overall option for scalability and service breadth. ([nerdwallet.com](https://www.nerdwallet.com/business/software/best/online-bookkeeping-services?msockid=2dc8daee4f3766f4227acc974edc672e&utm_source=openai)) | Pricing can be less transparent than simpler flat-rate services; confirm scope in writing. |\n| **Best low-cost, simple bookkeeping** | **Merritt Bookkeeping** | Good for straightforward monthly bookkeeping at a flat price; Forbes highlighted it as a low-cost option with a narrow, bookkeeping-only focus. ([tollbit.forbes.com](https://tollbit.forbes.com/advisor/business/software/best-online-bookkeeping-services?utm_source=openai)) | No tax filing, payroll, advisory, or complex accrual reporting. |\n| **Best for startups / investor-ready books** | **Pilot** | Better for VC-backed or fast-growing startups that need accrual bookkeeping, startup-oriented reporting, and more sophisticated finance support. NerdWallet notes Pilot as a fit for fast-growing startups and accrual-basis bookkeeping. ([nerdwallet.com](https://www.nerdwallet.com/business/software/best/online-bookkeeping-services?utm_source=openai)) | Usually more expensive than basic bookkeeping-only options. |\n| **Best if you already use QuickBooks** | **QuickBooks Live** | Good if you want help inside the QuickBooks ecosystem, especially cleanup bookkeeping and ongoing support. Forbes lists QuickBooks Live as strong for cleanup bookkeeping. ([tollbit.forbes.com](https://tollbit.forbes.com/advisor/business/best-online-bookkeeping-services/?utm_source=openai)) | Less ideal if you want broader outsourced finance operations, tax strategy, or non-QuickBooks flexibility. |\n| **Best bookkeeping + tax support bundle** | **Xendoo** | Good if you want bookkeeping plus optional tax filing, CFO services, and catch-up bookkeeping; NerdWallet lists Xendoo as offering QuickBooks/Xero integrations and tax/CFO add-ons. ([nerdwallet.com](https://www.nerdwallet.com/business/software/best/online-bookkeeping-services?utm_source=openai)) | You may work with a team rather than one dedicated individual. |\n| **Best for tax-heavy small businesses** | **1-800Accountant** | Consider if tax advice and filing are as important as bookkeeping; NerdWallet notes its focus on year-round tax support and that full-service bookkeeping is in the higher plan. ([nerdwallet.com](https://www.nerdwallet.com/business/software/best/online-bookkeeping-services?utm_source=openai)) | Not necessarily the best if you only need clean monthly books. |\n| **Best hands-off bookkeeping platform** | **Bench** | Works well for newer/smaller businesses that want bookkeeping done in Bench’s own platform, with tax add-ons available. NerdWallet lists Bench as strong for new businesses, and Forbes highlights it for fully outsourced bookkeeping. ([nerdwallet.com](https://www.nerdwallet.com/business/software/best/online-bookkeeping-services?utm_source=openai)) | Important note: Bench paused operations in December 2024, was acquired by Employer.com, and says it resumed service in January 2025. I’d ask extra questions about continuity, exportability, and service guarantees before signing. ([bench.co](https://www.bench.co/about?utm_source=openai)) |\n\n## My quick recommendation\n\nIf you want the safest shortlist:\n\n1. **Bookkeeper360** — best overall if you want room to grow.  \n2. **Merritt Bookkeeping** — best if you just need affordable monthly bookkeeping.  \n3. **Pilot** — best if you’re a startup, SaaS company, or need accrual/investor-ready reporting.  \n4. **Xendoo** — best if you want bookkeeping plus tax options without going full CFO.  \n5. **QuickBooks Live** — best if you already live in QuickBooks and need cleanup or basic ongoing help.\n\n## How to choose\n\nBefore hiring any outsourced bookkeeper, ask:\n\n- Do you work in **QuickBooks, Xero, or your own platform**?\n- Is pricing based on **transactions, revenue, accounts, or complexity**?\n- Do you provide **monthly reconciliations, P&L, balance sheet, and cash-flow reports**?\n- Is it **cash basis or accrual basis**?\n- Are **tax prep, payroll, sales tax, 1099s, AP/AR, and cleanup** included or extra?\n- Will I have a **dedicated bookkeeper** or a team?\n- How fast after month-end are books closed?\n- Can I export all data if I leave?\n\n**Best default pick:** If you’re a typical small business and not sure where to start, I’d compare **Bookkeeper360, Xendoo, and Merritt** first. If you’re a startup with investors, add **Pilot**."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 2
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 14587,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 1315,
+      "output_tokens_details": {
+        "reasoning_tokens": 275
+      },
+      "total_tokens": 15902
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

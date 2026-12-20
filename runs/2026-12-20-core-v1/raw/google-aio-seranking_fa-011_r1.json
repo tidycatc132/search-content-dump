@@ -1,0 +1,2144 @@
+{
+  "request_metadata": {
+    "keyword": "What credentials should a personal tax accountant have, and how can I verify them?",
+    "device": "desktop",
+    "location_id": null,
+    "language_code": "en",
+    "tag": "core-finding-accountant-2026-12-20",
+    "crawled_at": "2026-12-20 23:36:02",
+    "serp_url": "https://www.google.com/search?q=What+credentials+should+a+personal+tax+accountant+have%2C+and+how+can+I+verify+them%3F&hl=en&gl=us&sourceid=chrome&ie=UTF-8&uule=w+CAIQICINVW5pdGVkIFN0YXRlcw==&pws=0"
+  },
+  "summary": {
+    "total_results": 127,
+    "organic_items_count": 99,
+    "status": "success",
+    "SERP_features": [
+      "ai_overview",
+      "people_also_ask",
+      "related_searches",
+      "video",
+      "reviews"
+    ]
+  },
+  "items": [
+    {
+      "type": "ai_overview",
+      "rank_absolute": 1,
+      "rank_group": 1,
+      "position": "top",
+      "overview": "For a personal tax accountant in the United States, you should look for a professional who holds a mandatory Preparer Tax Identification Number (PTIN) alongside a recognized credential such as a Certified Public Accountant (CPA) or an Enrolled Agent (EA).\nWhile anyone with an active PTIN can legally prepare federal tax returns for compensation, only CPAs, EAs, and tax attorneys hold unlimited representation rights—meaning they can represent you before the IRS on any tax matter, including audits, payment issues, and appeals.\nRecommended Tax Preparer Credentials\nCredential / QualificationLicensing AuthorityIRS Representation RightsBest For\nEnrolled Agent (EA)\nFederal (IRS)\nUnlimited (audits, appeals, collections)\nDedicated tax preparation, complex personal taxes, and IRS audit representation.\nCertified Public Accountant (CPA)\nState Boards of Accountancy\nUnlimited (audits, appeals, collections)\nTax strategy combined with broader financial planning, business accounting, or wealth management.\nTax Attorney\nState Bar Associations\nUnlimited (audits, appeals, Tax Court)\nComplex estate planning, legal tax disputes, and matters requiring attorney-client privilege.\nAnnual Filing Season Program (AFSP)\nFederal (IRS voluntary program)\nLimited (only for returns they prepared and signed, before revenue agents/customer service)\nStraightforward W-2 and standard deduction returns where lower fees are a priority.\nPTIN-Only Preparer\nFederal (IRS registration only)\nNone (cannot represent you before the IRS)\nVery basic returns; carries higher risk if IRS questions arise later.\nNote: Some states (such as California, Oregon, and New York) have additional state-level registration, education, or bonding requirements for non-credentialed preparers.\nHow to Verify Credentials\nCheck the IRS Public Directory Search the official \nIRS RPO Preparer Directory by last name, ZIP code, or credential type. This database confirms whether the preparer holds an active PTIN and a verified credential (CPA, EA, Attorney) or an AFSP Record of Completion. (Note: Preparers can opt out of this public directory, so absence does not automatically mean they are uncredentialed.)\nVerify Directly with the Licensing Body Always confirm that the preparer's license is active and check for past disciplinary actions:\nEnrolled Agents: Submit a verification request through the \nIRS Office of Enrollment form (typically answered within 72 hours).\nCPAs: Look up their license number on your state's Board of Accountancy website (or use \nCPAverify.org\n for participating states) to confirm active status and check enforcement history.\nAttorneys: Search your state's Bar Association member directory.\nState-Registered Preparers: If you live in a state with mandatory preparer registration, check the state registry (for example, the \nCalifornia CTEC Lookup verifies registration, surety bonds, and disciplinary records).\nWatch for Key Red Flags Before Hiring\nRefusal to sign or provide a PTIN: Paid preparers are legally required to sign your return and include their PTIN. Never hire a \"ghost preparer\" who asks you to sign a blank return or lists it as \"self-prepared\".\nRefund-based fees: Avoid preparers who base their fee on a percentage of your refund or claim they can get larger refunds than other preparers.\nDirect deposit redirection: Ensure your tax refund is set to deposit directly into your personal bank account, never the preparer's account.\nIf you'd like tailored guidance on who to hire, let me know:\nYour state of residence (to check state-specific preparer rules)\nAny complex tax situations you have (e.g., self-employment, rental properties, equity compensation, or multi-state filings)\nI can recommend the best credential type for your specific filing needs.\nAI responses may include mistakes. For financial advice, consult a professional. Learn more\nCopied to clipboardFailed to copy to clipboard. Try again later.\nCopiedFailed to copyCopy\nShare\nGood response\nBad response\nMore\n+9\n",
+      "sources": [
+        {
+          "title": "California Tax Preparer Lookup | Verify CTEC Registration",
+          "url": "https://ctec.org/taxpayers/find-verify-preparer/",
+          "domain": "ctec.org",
+          "source_name": "ctec.org",
+          "snippet": "Dec 1, 2026 — # Search for a tax preparer 714-871-7557 Expired as of 11/01/2021 No Disciplinary Actions Taken Bond Information: American Contrac..."
+        },
+        {
+          "title": "Understanding tax return preparer credentials and qualifications | Internal Revenue Service",
+          "url": "https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications",
+          "domain": "www.irs.gov",
+          "source_name": "IRS (.gov)",
+          "snippet": "Jan 29, 2026 — Tax return preparer credentials: PTIN required to legally prepare federal tax returns for compensation. Unlimited representation r..."
+        },
+        {
+          "title": "RPO Preparer Directory",
+          "url": "https://irs.treasury.gov/rpo/rpo.jsf",
+          "domain": "irs.treasury.gov",
+          "source_name": "IRS (.gov)",
+          "snippet": "# RPO Preparer Directory # RPO Preparer Directory | Search for Tax Return Preparers Use this tool to research tax return preparers..."
+        }
+      ]
+    },
+    {
+      "type": "people_also_ask",
+      "rank_absolute": 2,
+      "rank_group": 1,
+      "serp_features": [
+        "people_also_ask"
+      ],
+      "position": "center",
+      "title": "People also ask",
+      "links": [],
+      "searches": [
+        "What credentials should a tax preparer have?",
+        "How to tell if a CPA is good?",
+        "What's the difference between a CPA and a tax accountant?",
+        "What are the red flags of a bad tax preparer?"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 3,
+      "rank_group": 1,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.irs.gov",
+      "url": "https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications",
+      "title": "Understanding tax return preparer credentials and ...",
+      "description": "Jan 29, 2026 — Any tax professional with an IRS preparer tax identification number (PTIN) is authorized to prepare federal tax returns.",
+      "breadcrumb": "https://www.irs.gov › tax-professionals › understanding-t...",
+      "highlighted_terms": [
+        "IRS preparer tax identification number"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 4,
+      "rank_group": 2,
+      "position": "center",
+      "serp_features": [],
+      "domain": "irs.treasury.gov",
+      "url": "https://irs.treasury.gov/rpo/rpo.jsf",
+      "title": "RPO Preparer Directory",
+      "description": "Use this tool to research tax return preparers near you or to determine the type of credentials or qualifications held by a specific tax professional. All ...Read more",
+      "breadcrumb": "https://irs.treasury.gov › rpo › rpo",
+      "highlighted_terms": [
+        "Use this tool to research tax return preparers near you"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 5,
+      "rank_group": 3,
+      "position": "center",
+      "serp_features": [],
+      "domain": "ctec.org",
+      "url": "https://ctec.org/taxpayers/find-verify-preparer/",
+      "title": "California Tax Preparer Lookup | Verify CTEC Registration",
+      "description": "In California, taxpayers should verify that a tax preparer is an attorney, CPA, IRS Enrolled Agent, or CTEC-registered tax preparer. To verify a tax preparer's ...",
+      "breadcrumb": "https://ctec.org › taxpayers › find-verify-preparer",
+      "highlighted_terms": [
+        "an attorney, CPA, IRS Enrolled Agent, or CTEC-registered tax preparer"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 6,
+      "rank_group": 4,
+      "position": "center",
+      "serp_features": [],
+      "domain": "acatcredentials.org",
+      "url": "https://acatcredentials.org/candidate/atp/",
+      "title": "Accredited Tax Preparer (ATP) - ACAT",
+      "description": "ATP credential holders qualify for the IRS's Annual Filing Season Program Record of Completion. Accredited Tax Preparer credential must earn 24 hours of CPE ...",
+      "breadcrumb": "https://acatcredentials.org › candidate › atp",
+      "highlighted_terms": [
+        "credential"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 7,
+      "rank_group": 5,
+      "position": "center",
+      "serp_features": [],
+      "domain": "connect.nsacct.org",
+      "url": "https://connect.nsacct.org/blogs/nsa-blogger/2017/02/23/credentials-and-experience-count-when-hiring-a-tax-preparer?hlmlt=BL",
+      "title": "Credentials and Experience Count When Hiring a Tax Preparer",
+      "description": "Feb 23, 2017 — Certified Public Accountant (CPA): This is a widely recognized credential for tax preparers and accountants. Each state has its own Board of ...Read more",
+      "breadcrumb": "https://connect.nsacct.org › nsa-blogger › 2017/02/23",
+      "highlighted_terms": [
+        "Accountant"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 8,
+      "rank_group": 6,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.theamericancollege.edu",
+      "url": "https://www.theamericancollege.edu/knowledge-hub/insights/comparing-tax-credentials",
+      "title": "Comparing Tax Credentials: Which One is Best for You?",
+      "description": "Oct 16, 2025 — Designations that set a financial professional apart as a tax expert include the Enrolled Agent (EA), the Certified Public Accountant (CPA), ...",
+      "breadcrumb": "https://www.theamericancollege.edu › insights › compari...",
+      "highlighted_terms": [
+        "tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 9,
+      "rank_group": 7,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.wolterskluwer.com",
+      "url": "https://www.wolterskluwer.com/en/expert-insights/how-to-become-a-tax-preparer-complete-guide",
+      "title": "How to become a tax preparer: The complete guide",
+      "description": "Jul 18, 2024 — Learn how to become a tax preparer, including requirements, credentials, and steps to start your career or business.",
+      "breadcrumb": "https://www.wolterskluwer.com › Home › Expert Insights",
+      "highlighted_terms": [
+        "Learn how to become a tax preparer"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 10,
+      "rank_group": 8,
+      "position": "center",
+      "serp_features": [],
+      "domain": "azdor.gov",
+      "url": "https://azdor.gov/file-and-pay/e-file-services/selecting-tax-preparer",
+      "title": "Selecting a Tax Preparer | Arizona Department of Revenue",
+      "description": "These include accredited tax preparer, accredited tax advisor, certified public accountant (CPA), enrolled agent, or registered accounting practitioner. Check ...Read more",
+      "breadcrumb": "https://azdor.gov › file-and-pay › e-file-services › selecti...",
+      "highlighted_terms": [
+        "These"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 11,
+      "rank_group": 9,
+      "position": "center",
+      "serp_features": [],
+      "domain": "tax.thomsonreuters.com",
+      "url": "https://tax.thomsonreuters.com/en/insights/articles/how-to-become-a-tax-preparer",
+      "title": "How to become a tax preparer: Your complete guide",
+      "description": "Nov 19, 2026 — Get your credentials. While CPAs and Enrolled Agents (EAs) are the most recognized credentials for tax preparers, they aren't the only options.Read more",
+      "breadcrumb": "https://tax.thomsonreuters.com › insights › articles › ho...",
+      "highlighted_terms": [
+        "credentials"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 12,
+      "rank_group": 1,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "Tax preparer certification"
+        },
+        {
+          "url": "",
+          "title": "Tax Preparer salary"
+        },
+        {
+          "url": "",
+          "title": "Registered tax preparer lookup"
+        },
+        {
+          "url": "",
+          "title": "PTIN lookup"
+        },
+        {
+          "url": "",
+          "title": "IRS tax preparer lookup by name"
+        },
+        {
+          "url": "",
+          "title": "IRS tax preparer lookup by name free"
+        },
+        {
+          "url": "",
+          "title": "Tax preparer lookup IRS"
+        },
+        {
+          "url": "",
+          "title": "How to become a tax preparer in NY"
+        }
+      ],
+      "searches": [
+        "Tax preparer certification",
+        "Tax Preparer salary",
+        "Registered tax preparer lookup",
+        "PTIN lookup",
+        "IRS tax preparer lookup by name",
+        "IRS tax preparer lookup by name free",
+        "Tax preparer lookup IRS",
+        "How to become a tax preparer in NY"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 13,
+      "rank_group": 10,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.accounting.com",
+      "url": "https://www.accounting.com/certifications/certified-tax-preparer/",
+      "title": "How to Get Your Tax Preparer Certification",
+      "description": "Jul 24, 2026 — All tax preparers in the United States must have a preparer tax identification number (PTIN) from the IRS, which costs $18.75. However, PTINs ...Read more",
+      "breadcrumb": "https://www.accounting.com › certified-tax-preparer",
+      "highlighted_terms": [
+        "must have a preparer tax identification number (PTIN"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 14,
+      "rank_group": 11,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.irs.gov",
+      "url": "https://www.irs.gov/tax-professionals/choosing-a-tax-professional",
+      "title": "Choosing a tax professional | Internal Revenue Service",
+      "description": "Aug 21, 2026 — Learn how to choose a qualified tax return preparer and access the IRS Directory of Federal Tax Return Preparers with Credentials and Select ...",
+      "breadcrumb": "https://www.irs.gov › tax-professionals › choosing-a-tax-...",
+      "highlighted_terms": [
+        "Learn how to choose a qualified tax return preparer"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 15,
+      "rank_group": 12,
+      "position": "center",
+      "serp_features": [],
+      "domain": "extension.usu.edu",
+      "url": "https://extension.usu.edu/ruraltax/tax-topics/how-to-choose-a-tax-professional",
+      "title": "How to Choose a Tax Professional",
+      "description": "A degree in accounting and possibly in taxation; maybe a law degree; Certification by a state licensing body or the Internal Revenue Service (IRS). This may ...Read more",
+      "breadcrumb": "https://extension.usu.edu › ruraltax › how-to-choose-a-ta...",
+      "highlighted_terms": [
+        "A degree in accounting and possibly in taxation"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 16,
+      "rank_group": 13,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=qP5c-ZOMct4",
+      "title": "Choose a Tax Preparer Wisely",
+      "description": "Protect yourself by choosing a paid tax preparer who meets IRS requirements. For more information, go to https://www.irs.gov/chooseataxpro.",
+      "breadcrumb": "121.4K+ views  ·  10 years ago",
+      "highlighted_terms": [
+        "tax preparer"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 17,
+      "rank_group": 14,
+      "position": "center",
+      "serp_features": [],
+      "domain": "ctec.org",
+      "url": "https://ctec.org/taxpayers/",
+      "title": "Taxpayer Resources | Verify Your Tax Preparer - CTEC",
+      "description": "What information do I need to verify a tax preparer? To verify a tax preparer's credentials, taxpayers should try to obtain the preparer's full name ...Read more",
+      "breadcrumb": "https://ctec.org › taxpayers",
+      "highlighted_terms": [
+        "do"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 18,
+      "rank_group": 15,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.cpatrainingcenter.com",
+      "url": "https://www.cpatrainingcenter.com/blog/tax-preparer-certification-requirements-biid1002415",
+      "title": "Tax Preparer Certification: What's Required and ...",
+      "description": "Nov 24, 2026 — How long does it take to become a certified tax preparer? A PTIN can be obtained quickly online, and an EFIN application can take up to 45 days.Read more",
+      "breadcrumb": "https://www.cpatrainingcenter.com › Blog",
+      "highlighted_terms": [
+        "does it"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 19,
+      "rank_group": 16,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.vjmglobal.com",
+      "url": "https://www.vjmglobal.com/feeds/blog/certified-tax-accountant",
+      "title": "Understanding Certified Tax Accountant Credentials in the ...",
+      "description": "Nov 26, 2026 — Discover what a certified tax accountant is in the US. Compare CPA, EA, and PTIN credentials and learn how to verify a tax professional ...",
+      "breadcrumb": "https://www.vjmglobal.com › feeds › blog › certified-ta...",
+      "highlighted_terms": [
+        "CPA, EA, and PTIN credentials"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 20,
+      "rank_group": 17,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.becker.com",
+      "url": "https://www.becker.com/blog/ea/top-8-credentials-for-tax-professionals",
+      "title": "The Best Tax Preparer Certifications",
+      "description": "Apr 17, 2025 — To earn your ATA tax certification, you must show three years of tax services experience and pass a 100 multiple choice question exam that ...Read more",
+      "breadcrumb": "https://www.becker.com › blog › top-8-credentials-for-t...",
+      "highlighted_terms": [
+        "To"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 21,
+      "rank_group": 18,
+      "position": "center",
+      "serp_features": [],
+      "domain": "theledgerway.com",
+      "url": "https://theledgerway.com/tax-professional/",
+      "title": "How to Choose a Tax Professional",
+      "description": "Oct 16, 2026 — Ask which credentials the individual holds, verify them through the relevant state or federal authority, and confirm that the person has ...Read more",
+      "breadcrumb": "https://theledgerway.com › Blog",
+      "highlighted_terms": [
+        "Ask which credentials the individual holds"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 22,
+      "rank_group": 19,
+      "position": "center",
+      "serp_features": [],
+      "domain": "professionalaccountant.org",
+      "url": "https://professionalaccountant.org/know-who-youre-hiring-why-verifying-credentials-protects-your-business-and-your-taxes/",
+      "title": "Know Who You're Hiring: Why Verifying Credentials ...",
+      "description": "First, confirm the practitioner's education and whether they hold a recognized professional designation like CPA or RPA. Second, verify that their membership is ...Read more",
+      "breadcrumb": "https://professionalaccountant.org › know-who-youre-h...",
+      "highlighted_terms": [
+        "confirm"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 23,
+      "rank_group": 2,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "Tax preparer certification"
+        },
+        {
+          "url": "",
+          "title": "Tax Preparer salary"
+        },
+        {
+          "url": "",
+          "title": "Registered tax preparer lookup"
+        },
+        {
+          "url": "",
+          "title": "PTIN lookup"
+        },
+        {
+          "url": "",
+          "title": "IRS tax preparer lookup by name"
+        },
+        {
+          "url": "",
+          "title": "IRS tax preparer lookup by name free"
+        },
+        {
+          "url": "",
+          "title": "Tax preparer lookup IRS"
+        },
+        {
+          "url": "",
+          "title": "How to become a tax preparer in NY"
+        }
+      ],
+      "searches": [
+        "Tax preparer certification",
+        "Tax Preparer salary",
+        "Registered tax preparer lookup",
+        "PTIN lookup",
+        "IRS tax preparer lookup by name",
+        "IRS tax preparer lookup by name free",
+        "Tax preparer lookup IRS",
+        "How to become a tax preparer in NY"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 24,
+      "rank_group": 20,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.fairfaxcounty.gov",
+      "url": "https://www.fairfaxcounty.gov/cableconsumer/csd/10-tips-choosing-tax-preparer",
+      "title": "10 Tips for Choosing a Tax Preparer",
+      "description": "1. Check the preparer's qualifications. New regulations require all paid tax return preparers to have a Preparer Tax Identification Number.Read more",
+      "breadcrumb": "https://www.fairfaxcounty.gov › cableconsumer › csd",
+      "highlighted_terms": [
+        "Check"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 25,
+      "rank_group": 21,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.facebook.com",
+      "url": "https://www.facebook.com/clayborntaxservices/posts/credentials-what-to-look-forbefore-selecting-a-tax-professional-ask-to-see-proof/2522587907967631/",
+      "title": "How to verify a tax professional's credentials",
+      "description": "Jan 6, 2019 — Credentials: What to look for Before selecting a tax professional, ask to see proof that he or she is legally qualified to prepare tax returns ...Read more",
+      "breadcrumb": "https://www.facebook.com › clayborntaxservices › posts",
+      "highlighted_terms": [
+        "Credentials"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 26,
+      "rank_group": 22,
+      "position": "center",
+      "serp_features": [],
+      "domain": "turbotax.intuit.com",
+      "url": "https://turbotax.intuit.com/tax-tips/tax-pro/what-documents-do-i-need-to-bring-to-my-tax-preparer/L9MsmLTSq",
+      "title": "What Documents Do I Need to Bring to My Tax Preparer?",
+      "description": "Nov 1, 2026 — Bring a form of identification and your Social Security card to prove the Social Security information is yours.Read more",
+      "breadcrumb": "https://turbotax.intuit.com › ... › Tax Pro",
+      "highlighted_terms": [
+        "Bring a form of identification and your Social Security card"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 27,
+      "rank_group": 23,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.natptax.com",
+      "url": "https://www.natptax.com/events-education/tax-industry-designations/",
+      "title": "Tax Industry Designations",
+      "description": "Learn about key tax professional designations, including EA, CPA and AFSP. Explore qualifications, benefits and how NATP supports your journey.",
+      "breadcrumb": "https://www.natptax.com › events-education › tax-indus...",
+      "highlighted_terms": [
+        "Learn about key tax professional designations"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 28,
+      "rank_group": 24,
+      "position": "center",
+      "serp_features": [],
+      "domain": "acatcredentials.org",
+      "url": "https://acatcredentials.org/",
+      "title": "Accreditation Council for Accountancy and Taxation",
+      "description": "The ATP credential indicates that the holder specializes in preparing individual tax returns and possesses a deep understanding of tax laws, forms, and filing ...Read more",
+      "breadcrumb": "https://acatcredentials.org",
+      "highlighted_terms": [
+        "credential"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 29,
+      "rank_group": 25,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.bourbonnaistax.com",
+      "url": "https://www.bourbonnaistax.com/blog/what-is-your-tax-pro-really/",
+      "title": "What Is Your Tax Pro, Really? Three Things ...",
+      "description": "Oct 8, 2026 — Enrolled Agent, Certified Public Accountant, and Attorney are the only credentials the IRS recognizes for unlimited representation rights. This ...Read more",
+      "breadcrumb": "https://www.bourbonnaistax.com › blog › what-is-your...",
+      "highlighted_terms": [
+        "Enrolled Agent, Certified Public Accountant, and Attorney"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 30,
+      "rank_group": 26,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.getcanopy.com",
+      "url": "https://www.getcanopy.com/blog/certifications-you-need-to-start-your-own-tax-business/",
+      "title": "Certifications You Need to Start Your Own Tax Business",
+      "description": "May 22, 2019 — Option #2 is to become a certified public accountant. Certified public accountants, also known as CPAs, must pass the uniform certification test ...Read more",
+      "breadcrumb": "https://www.getcanopy.com › Blog",
+      "highlighted_terms": [
+        "must pass the uniform certification test"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 31,
+      "rank_group": 27,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.franklin.edu",
+      "url": "http://www.franklin.edu/blog/accounting-mvp/certifications-for-accountants",
+      "title": "Top 8 Certifications for Accountants To Consider",
+      "description": "“A CPA is the gold standard for accountants, and many jobs will require CPA certification,” says Dr. Tracie Miller, chair of Franklin University's accounting ...Read more",
+      "breadcrumb": "http://www.franklin.edu › Blog",
+      "highlighted_terms": [
+        "CPA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 32,
+      "rank_group": 28,
+      "position": "center",
+      "serp_features": [],
+      "domain": "texastaxadvocates.com",
+      "url": "https://texastaxadvocates.com/how-can-you-verify-a-tax-resolution-professional-s-credentials/",
+      "title": "tax resolution near me verify credentials: Check | 2026",
+      "description": "Dec 8, 2026 — Verify a tax resolution professional by checking the named individual's active credential with the issuing authority, then confirming who ...Read more",
+      "breadcrumb": "https://texastaxadvocates.com › how-can-you-verify-a-t...",
+      "highlighted_terms": [
+        "Verify"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 33,
+      "rank_group": 29,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=r_-3Q0AzXt8",
+      "title": "How to become a tax preparer (step-by-step)",
+      "description": "Tax Preparer 1. Take a course 2. Apply to the state-board to take the test 3. Pass the 3 hour exam 4. Apply and pay for your PTIN (tax ...",
+      "breadcrumb": "129.1K+ views  ·  4 years ago",
+      "highlighted_terms": [
+        "Tax Preparer"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 34,
+      "rank_group": 3,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "Tax preparer certification"
+        },
+        {
+          "url": "",
+          "title": "Tax Preparer salary"
+        },
+        {
+          "url": "",
+          "title": "Registered tax preparer lookup"
+        },
+        {
+          "url": "",
+          "title": "PTIN lookup"
+        },
+        {
+          "url": "",
+          "title": "IRS tax preparer lookup by name"
+        },
+        {
+          "url": "",
+          "title": "IRS tax preparer lookup by name free"
+        },
+        {
+          "url": "",
+          "title": "Tax preparer lookup IRS"
+        },
+        {
+          "url": "",
+          "title": "How to become a tax preparer in NY"
+        }
+      ],
+      "searches": [
+        "Tax preparer certification",
+        "Tax Preparer salary",
+        "Registered tax preparer lookup",
+        "PTIN lookup",
+        "IRS tax preparer lookup by name",
+        "IRS tax preparer lookup by name free",
+        "Tax preparer lookup IRS",
+        "How to become a tax preparer in NY"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 35,
+      "rank_group": 30,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.ftb.ca.gov",
+      "url": "https://www.ftb.ca.gov/tax-pros/california-tax-education-council.html",
+      "title": "Registered tax preparers | FTB.ca.gov",
+      "description": "Take a minimum of 20 hours continuing education from a CTEC approved provider, which must include: · Renew your PTIN number with the IRS each year · Maintain a ...Read more",
+      "breadcrumb": "https://www.ftb.ca.gov › california-tax-education-council",
+      "highlighted_terms": [
+        "must"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 36,
+      "rank_group": 31,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.cpapracticeadvisor.com",
+      "url": "https://www.cpapracticeadvisor.com/2015/02/10/before-hiring-a-tax-preparer-check-their-credentials/17975/",
+      "title": "Before Hiring a Tax Preparer, Check Their Credentials",
+      "description": "Feb 10, 2015 — Whomever a taxpayer hires to do their taxes must have a Preparer Tax Identification Number (PTIN). It's the law: Anyone who prepares or ...Read more",
+      "breadcrumb": "https://www.cpapracticeadvisor.com › 2015/02/10 › bef...",
+      "highlighted_terms": [
+        "to do"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 37,
+      "rank_group": 32,
+      "position": "center",
+      "serp_features": [],
+      "domain": "vpf.mit.edu",
+      "url": "https://vpf.mit.edu/tips-for-choosing-a-tax-preparer",
+      "title": "Tips for Choosing a Tax Preparer",
+      "description": "Use this guide to help determine if you are comfortable hiring a preparer and understand issues related to experience and cost. Tips for Choosing a Tax Preparer.Read more",
+      "breadcrumb": "https://vpf.mit.edu › tips-for-choosing-a-tax-prep...",
+      "highlighted_terms": [
+        "to"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 38,
+      "rank_group": 33,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=F11wwZJZ6_I",
+      "title": "How to Use the Tax Return Preparer Directory",
+      "description": "Protect yourself by choosing a paid tax preparer with a professional credential or other qualification. To get started, go to ...",
+      "breadcrumb": "72.5K+ views  ·  9 years ago",
+      "highlighted_terms": [
+        "professional credential"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 39,
+      "rank_group": 34,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.tealhq.com",
+      "url": "https://www.tealhq.com/career-paths/tax-associate-certifications",
+      "title": "Tax Associate Certifications: Best Credentials to Advance ...",
+      "description": "Discover the top certifications for Tax Associates. Compare costs, requirements, and career impact.",
+      "breadcrumb": "https://www.tealhq.com › Career Paths › Tax Associate",
+      "highlighted_terms": [
+        "top certifications for Tax Associates"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 40,
+      "rank_group": 35,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.federaldirecttax.com",
+      "url": "https://www.federaldirecttax.com/blog/tax-certifications-for-professional-tax-preparers/",
+      "title": "Tax Certifications for Professional Preparers: Key Options",
+      "description": "Certified Public Accountant (CPA): CPAs are state-licensed accountants who have met rigorous education and experience requirements. CPAs can provide a wide ...Read more",
+      "breadcrumb": "https://www.federaldirecttax.com › blog › tax-certificati...",
+      "highlighted_terms": [
+        "Accountant"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 41,
+      "rank_group": 36,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.virtualcpaforyou.com",
+      "url": "https://www.virtualcpaforyou.com/howtofindtaxaccountant",
+      "title": "How to search for tax accountant | Virtual CPA San Francisco",
+      "description": "Each state is different, but generally, a practitioner needs to have a minimum of a four-year degree and the equivalent of graduate school hours. An applicant ...Read more",
+      "breadcrumb": "https://www.virtualcpaforyou.com › howtofindtaxaccou...",
+      "highlighted_terms": [
+        "to have"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 42,
+      "rank_group": 37,
+      "position": "center",
+      "serp_features": [
+        "reviews"
+      ],
+      "domain": "universalaccountingschool.com",
+      "url": "https://universalaccountingschool.com/how-to-become-a-tax-accountant/",
+      "title": "How to Become a Tax Accountant: Steps and Paths",
+      "description": "Nov 5, 2026 — Learn how to become a tax accountant with a clear step by step path: skills, training, PTIN, enrolled agent and CPA options, and state rules ...",
+      "breadcrumb": "https://universalaccountingschool.com › how-to-becom...",
+      "highlighted_terms": [
+        "to"
+      ],
+      "review": {
+        "rating_value": 4.8,
+        "review_count": 125
+      }
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 43,
+      "rank_group": 38,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.taxproexchange.com",
+      "url": "https://www.taxproexchange.com/trust",
+      "title": "Find Verified CPAs, EAs & Tax Pros",
+      "description": "Verified directory of CPAs, EAs, and tax professionals. Find trusted experts by credential, specialty, and state.",
+      "breadcrumb": "https://www.taxproexchange.com › trust",
+      "highlighted_terms": [
+        "Verified"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 44,
+      "rank_group": 39,
+      "position": "center",
+      "serp_features": [
+        "reviews"
+      ],
+      "domain": "jakcpa.com",
+      "url": "https://jakcpa.com/is-your-accounting-firm-qualified/",
+      "title": "Is Your Accounting Firm Qualified?",
+      "description": "Jun 4, 2026 — Choosing the right accounting firm starts with verifying qualifications. Learn the signs of a reputable CPA firm and why they matter for ...",
+      "breadcrumb": "https://jakcpa.com › is-your-accounting-firm-qualified",
+      "highlighted_terms": [
+        "verifying qualifications"
+      ],
+      "review": {
+        "rating_value": 5,
+        "review_count": 41
+      }
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 45,
+      "rank_group": 4,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "Tax preparer certification"
+        },
+        {
+          "url": "",
+          "title": "Tax Preparer salary"
+        },
+        {
+          "url": "",
+          "title": "Registered tax preparer lookup"
+        },
+        {
+          "url": "",
+          "title": "PTIN lookup"
+        },
+        {
+          "url": "",
+          "title": "IRS tax preparer lookup by name"
+        },
+        {
+          "url": "",
+          "title": "IRS tax preparer lookup by name free"
+        },
+        {
+          "url": "",
+          "title": "Tax preparer lookup IRS"
+        },
+        {
+          "url": "",
+          "title": "How to become a tax preparer in NY"
+        }
+      ],
+      "searches": [
+        "Tax preparer certification",
+        "Tax Preparer salary",
+        "Registered tax preparer lookup",
+        "PTIN lookup",
+        "IRS tax preparer lookup by name",
+        "IRS tax preparer lookup by name free",
+        "Tax preparer lookup IRS",
+        "How to become a tax preparer in NY"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 46,
+      "rank_group": 40,
+      "position": "center",
+      "serp_features": [],
+      "domain": "connect.nsacct.org",
+      "url": "https://connect.nsacct.org/findataxpro/consumer/aboutcredentials",
+      "title": "Guide to Tax and Accounting Credentials - Find a Tax Pro",
+      "description": "Tax professionals must have an IRS issued Preparer Tax Identification Number (PTIN) in order to legally prepare your tax return for compensation.Read more",
+      "breadcrumb": "https://connect.nsacct.org › findataxpro › consumer › ab...",
+      "highlighted_terms": [
+        "must have an IRS issued Preparer Tax Identification Number (PTIN"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 47,
+      "rank_group": 41,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.aicpa-cima.com",
+      "url": "https://www.aicpa-cima.com/resources/article/how-to-choose-a-cpa",
+      "title": "How to Choose a CPA | Resources",
+      "description": "Sep 14, 2023 — Not all tax preparers are CPAs and not every CPA is a tax preparer, but when it comes to working with a CPA to prepare your taxes, having your ...Read more",
+      "breadcrumb": "https://www.aicpa-cima.com › resources › article › how-t...",
+      "highlighted_terms": [
+        "tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 48,
+      "rank_group": 42,
+      "position": "center",
+      "serp_features": [],
+      "domain": "timcpa.com",
+      "url": "https://timcpa.com/resources/how-to-choose-an-accountant",
+      "title": "How to Choose an Accountant for Your Small Business",
+      "description": "May 26, 2026 — Enrolled Agents (EA) are federally licensed by the IRS and can also represent you in audits but cannot audit financial statements. \"Tax preparer ...Read more",
+      "breadcrumb": "https://timcpa.com › Resources",
+      "highlighted_terms": [
+        "can"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 49,
+      "rank_group": 43,
+      "position": "center",
+      "serp_features": [],
+      "domain": "findtrustedaccountant.com",
+      "url": "https://findtrustedaccountant.com/blog/how-to-choose-a-cpa",
+      "title": "How to Choose a CPA: 5 Things to Verify Before You Hire",
+      "description": "Before hiring a tax accountant, verify five things: state board licence status, disciplinary history, PTIN, IRS representation rights and fee structure.",
+      "breadcrumb": "https://findtrustedaccountant.com › blog › how-to-choos...",
+      "highlighted_terms": [
+        "tax accountant"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 50,
+      "rank_group": 44,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=TR20qosmej8",
+      "title": "Tips for Choosing a Tax Pro",
+      "description": "... check out these helpful tips on what to look for or avoid when making a decision. For more information go to www.taxpayeradvocate.irs.gov.",
+      "breadcrumb": "360+ views  ·  11 months ago",
+      "highlighted_terms": [
+        "check"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 51,
+      "rank_group": 45,
+      "position": "center",
+      "serp_features": [],
+      "domain": "azaleacitytax.com",
+      "url": "https://azaleacitytax.com/what-type-of-tax-professional-do-i-need/",
+      "title": "What Type of Tax Professional Do I Need?",
+      "description": "\"Tax preparer\" is a broad term. Some tax preparers are highly experienced professionals, while others may hold only a PTIN and have no professional tax ...Read more",
+      "breadcrumb": "https://azaleacitytax.com › what-type-of-tax-professiona...",
+      "highlighted_terms": [
+        "Tax preparer"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 52,
+      "rank_group": 46,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.aetaxadvisors.com",
+      "url": "https://www.aetaxadvisors.com/compare/verify-tax-advisor-credentials/",
+      "title": "How to Verify a Tax Advisor's Credentials and Assigned ...",
+      "description": "Verify the credentials of the people assigned to your work, not just the person appearing in marketing. The IRS explains that paid preparers have different ...",
+      "breadcrumb": "https://www.aetaxadvisors.com › Compare",
+      "highlighted_terms": [
+        "Verify"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 53,
+      "rank_group": 47,
+      "position": "center",
+      "serp_features": [],
+      "domain": "mmaccountingaz.com",
+      "url": "https://mmaccountingaz.com/7-ways-to-verify-you-have-a-reliable-tax-preparer/",
+      "title": "Ways to Ensure Your Tax Preparer is Reliable",
+      "description": "Jul 25, 2022 — If individuals or businesses are looking to hire an enrolled agent, verify their enrollment status on the IRS.gov website. For Certified Public ...Read more",
+      "breadcrumb": "https://mmaccountingaz.com › 7-ways-to-verify-you-ha...",
+      "highlighted_terms": [
+        "to"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 54,
+      "rank_group": 48,
+      "position": "center",
+      "serp_features": [],
+      "domain": "vault.com",
+      "url": "https://vault.com/professions/tax-accountants/requirements",
+      "title": "Tax accountants:Requirements - Vault",
+      "description": "Tax accountants who file tax reports with the Securities and Exchange Committee must have the Certified Public Accountant designation, and a bachelors degree is ...Read more",
+      "breadcrumb": "https://vault.com › professions › requirements",
+      "highlighted_terms": [
+        "Tax accountants"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 55,
+      "rank_group": 49,
+      "position": "center",
+      "serp_features": [],
+      "domain": "jeffersonfranklintax.com",
+      "url": "https://jeffersonfranklintax.com/id-tax-preparer-legit/",
+      "title": "We Need To See Some ID! How To Tell If Your Tax Preparer Is ...",
+      "description": "It's hard to believe that before 1/1/11 ANYONE could prepare and file an income tax return and it was not just limited to the usual professionals such as a ...Read more",
+      "breadcrumb": "https://jeffersonfranklintax.com › Tax News",
+      "highlighted_terms": [
+        "It's"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 56,
+      "rank_group": 5,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "Tax preparer certification"
+        },
+        {
+          "url": "",
+          "title": "Tax Preparer salary"
+        },
+        {
+          "url": "",
+          "title": "Registered tax preparer lookup"
+        },
+        {
+          "url": "",
+          "title": "PTIN lookup"
+        },
+        {
+          "url": "",
+          "title": "IRS tax preparer lookup by name"
+        },
+        {
+          "url": "",
+          "title": "IRS tax preparer lookup by name free"
+        },
+        {
+          "url": "",
+          "title": "Tax preparer lookup IRS"
+        },
+        {
+          "url": "",
+          "title": "How to become a tax preparer in NY"
+        }
+      ],
+      "searches": [
+        "Tax preparer certification",
+        "Tax Preparer salary",
+        "Registered tax preparer lookup",
+        "PTIN lookup",
+        "IRS tax preparer lookup by name",
+        "IRS tax preparer lookup by name free",
+        "Tax preparer lookup IRS",
+        "How to become a tax preparer in NY"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 57,
+      "rank_group": 50,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.batemanandassociates.com",
+      "url": "https://www.batemanandassociates.com/verify.html",
+      "title": "Verify Our Credentials | PTIN, IRS Registration & Security",
+      "description": "IRS Preparer Tax Identification Number for Daniel A. Lorenzo. Required for all paid tax preparers. Renewed annually with the IRS. Verify with IRS →. 🏛️ ...Read more",
+      "breadcrumb": "https://www.batemanandassociates.com › verify",
+      "highlighted_terms": [
+        "Preparer Tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 58,
+      "rank_group": 51,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.indeed.com",
+      "url": "https://www.indeed.com/career-advice/career-development/tax-preparer-certifications",
+      "title": "Tax Preparer Certifications To Consider (With FAQs)",
+      "description": "To receive this certification, you must either pass a comprehensive examination covering individual and business tax returns or have relevant experience as an ...Read more",
+      "breadcrumb": "https://www.indeed.com › ... › Career development",
+      "highlighted_terms": [
+        "To"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 59,
+      "rank_group": 52,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=FutbPqXurH0",
+      "title": "How to Become a Tax Accountant",
+      "description": "If you have a knack for numbers and enjoy helping clients solve even the most complicated tax situations, a career as a tax accountant could ...",
+      "breadcrumb": "910+ views  ·  1 year ago",
+      "highlighted_terms": [
+        "have"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 60,
+      "rank_group": 53,
+      "position": "center",
+      "serp_features": [],
+      "domain": "prestigetaxoffice.com",
+      "url": "https://prestigetaxoffice.com/what-licenses-and-certifications-are-needed-as-a-professional-tax-consultant/",
+      "title": "What Licenses and Certifications Are Needed as a ...",
+      "description": "Dec 21, 2024 — Another highly respected certification for tax professionals is the Certified Public Accountant (CPA) designation. Unlike EAs, CPAs are licensed ...Read more",
+      "breadcrumb": "https://prestigetaxoffice.com › what-licenses-and-certifi...",
+      "highlighted_terms": [
+        "certification"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 61,
+      "rank_group": 54,
+      "position": "center",
+      "serp_features": [],
+      "domain": "thefinopartners.com",
+      "url": "https://thefinopartners.com/blogs/how-to-verify-an-accounting-firms-credentials-and-licensing-before-you-hire",
+      "title": "How to Verify an Accounting Firm's Credentials and ...",
+      "description": "Aug 17, 2026 — That means, it's important to verify the requirements of the regulatory authority in the jurisdiction you're interested in. One of the easiest ...Read more",
+      "breadcrumb": "https://thefinopartners.com › blogs › how-to-verify-an-...",
+      "highlighted_terms": [
+        "it's"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 62,
+      "rank_group": 55,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.certifiedmaverick.com",
+      "url": "https://www.certifiedmaverick.com/blog/tax-strategists-credentials-before-hiring",
+      "title": "Verify Tax Strategist Credentials: A Six-Step Checklist",
+      "description": "Dec 11, 2026 — Three credentials carry unlimited representation rights before the IRS: certified public accountant (CPA), attorney and enrolled agent (EA).Read more",
+      "breadcrumb": "https://www.certifiedmaverick.com › blog › tax-strategi...",
+      "highlighted_terms": [
+        "credentials"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 63,
+      "rank_group": 56,
+      "position": "center",
+      "serp_features": [],
+      "domain": "find-cpa.com",
+      "url": "https://find-cpa.com/articles/what-type-of-tax-professional",
+      "title": "What Type of Tax Professional Do I Actually Need? - FindCPA",
+      "description": "Feb 10, 2026 — Most people need a CPA or an Enrolled Agent (EA), but which one depends on what you're dealing with. If your taxes are straightforward (W-2 ...Read more",
+      "breadcrumb": "https://find-cpa.com › articles › what-type-of-tax-profes...",
+      "highlighted_terms": [
+        "need"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 64,
+      "rank_group": 57,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.justanswer.com",
+      "url": "https://www.justanswer.com/tax/qe16w-real-cpa.html",
+      "title": "How to Confirm a Real CPA License",
+      "description": "Oct 21, 2024 — Are you a certified public accountant?",
+      "breadcrumb": "https://www.justanswer.com › Tax Questions"
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 65,
+      "rank_group": 58,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.facebook.com",
+      "url": "https://www.facebook.com/fb-answers/how-to-verify-tax-advisor-credentials/",
+      "title": "How to Verify Tax Advisor Credentials",
+      "description": "The IRS Tax Preparer Directory is the main tool to check if a tax advisor is credentialed, and you should also ask for their PTIN, CPA, EA, or attorney...",
+      "breadcrumb": "https://www.facebook.com › fb-answers › how-to-verif...",
+      "highlighted_terms": [
+        "Tax Preparer"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 66,
+      "rank_group": 59,
+      "position": "center",
+      "serp_features": [],
+      "domain": "acatcredentials.org",
+      "url": "https://acatcredentials.org/find-a-tax-pro/",
+      "title": "Find a Tax Pro - ACAT",
+      "description": "When you are considering looking for a new tax preparer or advisor, look for experienced professionals who abide by a code of ethics and can help ensure that ...Read more",
+      "breadcrumb": "https://acatcredentials.org › find-a-tax-pro",
+      "highlighted_terms": [
+        "tax preparer"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 67,
+      "rank_group": 6,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "Tax preparer certification"
+        },
+        {
+          "url": "",
+          "title": "Tax Preparer salary"
+        },
+        {
+          "url": "",
+          "title": "Registered tax preparer lookup"
+        },
+        {
+          "url": "",
+          "title": "PTIN lookup"
+        },
+        {
+          "url": "",
+          "title": "IRS tax preparer lookup by name"
+        },
+        {
+          "url": "",
+          "title": "IRS tax preparer lookup by name free"
+        },
+        {
+          "url": "",
+          "title": "Tax preparer lookup IRS"
+        },
+        {
+          "url": "",
+          "title": "How to become a tax preparer in NY"
+        }
+      ],
+      "searches": [
+        "Tax preparer certification",
+        "Tax Preparer salary",
+        "Registered tax preparer lookup",
+        "PTIN lookup",
+        "IRS tax preparer lookup by name",
+        "IRS tax preparer lookup by name free",
+        "Tax preparer lookup IRS",
+        "How to become a tax preparer in NY"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 68,
+      "rank_group": 60,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=81jdfScbiiQ",
+      "title": "How to Find the Right CPA for You | What to Look for in a CPA",
+      "description": "When hiring a CPA to prepare your tax returns, it is important to determine if he or she is an accountant that is equipped to service your ...",
+      "breadcrumb": "280+ views  ·  5 years ago",
+      "highlighted_terms": [
+        "CPA to"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 69,
+      "rank_group": 61,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.businesssuccesssolution.com",
+      "url": "https://www.businesssuccesssolution.com/tax-preparer-certifications/",
+      "title": "Tax Preparer Certifications: How to Advance Your Career",
+      "description": "A tax preparer must have a high school diploma or GED at a minimum while obtaining a college degree in the field of business. Many tax preparation companies ...Read more",
+      "breadcrumb": "https://www.businesssuccesssolution.com › tax-preparer...",
+      "highlighted_terms": [
+        "tax preparer must have"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 70,
+      "rank_group": 62,
+      "position": "center",
+      "serp_features": [],
+      "domain": "talents.vaia.com",
+      "url": "https://talents.vaia.com/s/accountant/certification/",
+      "title": "Accountant certification: licenses, cards and which to get first",
+      "description": "For corporate, tax and internal audit roles they also look for the CMA, the Enrolled Agent credential or the CIA, backed by solid US GAAP knowledge and hands-on ...Read more",
+      "breadcrumb": "https://talents.vaia.com › Accountant",
+      "highlighted_terms": [
+        "tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 71,
+      "rank_group": 63,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.reliablecertified.com",
+      "url": "https://www.reliablecertified.com/tax-accountant-certification-requirements-cost-and-where-to-get-it/",
+      "title": "Tax Accountant Certification: Requirements, Cost, and Where ...",
+      "description": "Understanding the impact of tax accountant certification will help you land more clients. Individuals typically look for enrolled agents (EA), while business ...Read more",
+      "breadcrumb": "https://www.reliablecertified.com › tax-accountant-certifi...",
+      "highlighted_terms": [
+        "tax accountant certification will"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 72,
+      "rank_group": 64,
+      "position": "center",
+      "serp_features": [],
+      "domain": "aetaxadvisorsreviews.com",
+      "url": "https://aetaxadvisorsreviews.com/choosing-a-firm/verifying-tax-professional-credentials/",
+      "title": "Verifying a Tax Professional's Credentials | AE Tax Advisors",
+      "description": "Anyone who is paid to prepare federal tax returns must have a preparer tax identification number and must include it on the returns they prepare. Ask the ...Read more",
+      "breadcrumb": "https://aetaxadvisorsreviews.com › choosing-a-firm › ver...",
+      "highlighted_terms": [
+        "to"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 73,
+      "rank_group": 65,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.theaccountingguys.com",
+      "url": "https://www.theaccountingguys.com/blogs/post/6-ways-to-verify-a-reliable-tax-preparer",
+      "title": "6 Ways To Verify A Reliable Tax Preparer",
+      "description": "1. Ask for Their PTIN Anyone who is paid to prepare federal tax returns is required to have a Preparer Tax Identification Number, or PTIN. Be sur.",
+      "breadcrumb": "https://www.theaccountingguys.com › blogs › post › 6-...",
+      "highlighted_terms": [
+        "to"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 74,
+      "rank_group": 66,
+      "position": "center",
+      "serp_features": [],
+      "domain": "accountants.intuit.com",
+      "url": "https://accountants.intuit.com/articles/what-certifications-does-a-tax-return-preparer-need/",
+      "title": "Tax Preparer Certification | Become a ...",
+      "description": "An enrolled agent is a registered tax return preparer required to pass a suitability check, take an extensive test covering individual and business taxes as ...Read more",
+      "breadcrumb": "https://accountants.intuit.com › articles › what-certificati...",
+      "highlighted_terms": [
+        "An"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 75,
+      "rank_group": 67,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.nextinsurance.com",
+      "url": "https://www.nextinsurance.com/blog/accountant-license-requirements-by-state/",
+      "title": "Accountant certification requirements by state",
+      "description": "Dec 30, 2024 — To become certified, applicants must have completed a bachelor's degree from an accredited college or university with 150 semester hours. These ...Read more",
+      "breadcrumb": "https://www.nextinsurance.com › Blog › Accounting",
+      "highlighted_terms": [
+        "To"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 76,
+      "rank_group": 68,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.breckenbusinesssolutions.com",
+      "url": "https://www.breckenbusinesssolutions.com/blog/what-to-look-for-in-a-good-tax-accountant",
+      "title": "What to Look for in a Good Tax Accountant",
+      "description": "Nov 10, 2025 — A good tax accountant should have the proper credentials to back up their expertise. Some certifications to consider: ... Always verify their ...Read more",
+      "breadcrumb": "https://www.breckenbusinesssolutions.com › blog › what...",
+      "highlighted_terms": [
+        "tax accountant should have"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 77,
+      "rank_group": 69,
+      "position": "center",
+      "serp_features": [],
+      "domain": "tgg-accounting.com",
+      "url": "https://tgg-accounting.com/checklist-for-evaluating-your-cpa-relationship-infographic/",
+      "title": "How to Find a Good CPA: Checklist for Evaluating Your CPA",
+      "description": "Think about whether you need an Enrolled Agent (EA), a CPA or a tax lawyer. Determine what combination of support best serves you if your tax situation is ...Read more",
+      "breadcrumb": "https://tgg-accounting.com › checklist-for-evaluating-yo...",
+      "highlighted_terms": [
+        "need an"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 78,
+      "rank_group": 7,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "Tax preparer certification"
+        },
+        {
+          "url": "",
+          "title": "Tax Preparer salary"
+        },
+        {
+          "url": "",
+          "title": "Registered tax preparer lookup"
+        },
+        {
+          "url": "",
+          "title": "PTIN lookup"
+        },
+        {
+          "url": "",
+          "title": "IRS tax preparer lookup by name"
+        },
+        {
+          "url": "",
+          "title": "IRS tax preparer lookup by name free"
+        },
+        {
+          "url": "",
+          "title": "Tax preparer lookup IRS"
+        },
+        {
+          "url": "",
+          "title": "How to become a tax preparer in NY"
+        }
+      ],
+      "searches": [
+        "Tax preparer certification",
+        "Tax Preparer salary",
+        "Registered tax preparer lookup",
+        "PTIN lookup",
+        "IRS tax preparer lookup by name",
+        "IRS tax preparer lookup by name free",
+        "Tax preparer lookup IRS",
+        "How to become a tax preparer in NY"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 79,
+      "rank_group": 70,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.thestreet.com",
+      "url": "https://www.thestreet.com/taxes/tax-tip-check-your-tax-preparers-credentials-12787544",
+      "title": "Tax Tip: Check Your Tax Preparer's Credentials - TheStreet",
+      "description": "NEW YORK (MainStreet) — Did you know that only individuals who have registered with the Internal Revenue Service and received a valid Preparer Tax ...Read more",
+      "breadcrumb": "https://www.thestreet.com › Taxes",
+      "highlighted_terms": [
+        "have"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 80,
+      "rank_group": 71,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.irs.gov",
+      "url": "https://www.irs.gov/newsroom/ten-things-for-taxpayers-to-think-about-when-choosing-a-tax-preparer",
+      "title": "Ten things for taxpayers to think about when choosing a tax ...",
+      "description": "Check the Preparer's Qualifications. People can use the IRS Directory of Federal Tax Return Preparers with Credentials and Select Qualifications. This tool ...Read more",
+      "breadcrumb": "https://www.irs.gov › newsroom › ten-things-for-taxpaye...",
+      "highlighted_terms": [
+        "Check"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 81,
+      "rank_group": 72,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.taxproregistry.com",
+      "url": "http://www.taxproregistry.com/frequently-asked-questions/authorized-credentials/",
+      "title": "Frequently Asked Questions - Tax Pro Registry",
+      "description": "He or she has passed a tax compliance check conducted by the IRS. To maintain the designation, a Registered Tax Return Preparer must complete 15 hours of ...Read more",
+      "breadcrumb": "http://www.taxproregistry.com › authorized-credentials",
+      "highlighted_terms": [
+        "has"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 82,
+      "rank_group": 73,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=z-SvJUAI34M",
+      "title": "How to verify a CPA license in New Jersey",
+      "description": "... should not be considered as legal, financial, or professional advice. We recommend consulting with a professional or the appropriate ...",
+      "breadcrumb": "20+ views  ·  4 months ago",
+      "highlighted_terms": [
+        "should"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 83,
+      "rank_group": 74,
+      "position": "center",
+      "serp_features": [],
+      "domain": "taxpreparerguides.com",
+      "url": "https://taxpreparerguides.com/choose-a-credential-path/",
+      "title": "Tax preparer credentials and IRS representation rights",
+      "description": "Decide whether you will speak for clients at the IRS · Compare PTIN only, AFSP and a full credential · If you choose AFSP, finish 18 hours of education · Take the ...Read more",
+      "breadcrumb": "https://taxpreparerguides.com › choose-a-credential-path",
+      "highlighted_terms": [
+        "will"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 84,
+      "rank_group": 75,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.allstatetaxresolution.com",
+      "url": "https://www.allstatetaxresolution.com/post/tax-preparer-credentials-who-can-represent-you-irs",
+      "title": "Tax Preparer Credentials: Who Can Represent You? (2026)",
+      "description": "Jul 18, 2026 — PTIN holder (registered preparer): Anyone paid to prepare returns must have a Preparer Tax Identification Number. · CTEC registered preparer ( ...Read more",
+      "breadcrumb": "https://www.allstatetaxresolution.com › post › tax-prepa...",
+      "highlighted_terms": [
+        "preparer"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 85,
+      "rank_group": 76,
+      "position": "center",
+      "serp_features": [],
+      "domain": "howtopickataxpro.com",
+      "url": "https://howtopickataxpro.com/tax-professional-credentials/",
+      "title": "Tax Professional Credentials Explained: EA, CPA, PTIN & More",
+      "description": "A valid PTIN generally means the individual has met the IRS identification requirement applicable to paid federal return preparers. It does not mean the IRS has ...Read more",
+      "breadcrumb": "https://howtopickataxpro.com › tax-professional-credenti...",
+      "highlighted_terms": [
+        "individual has"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 86,
+      "rank_group": 77,
+      "position": "center",
+      "serp_features": [],
+      "domain": "attorneytaxhelp.com",
+      "url": "https://attorneytaxhelp.com/articles/how-to-verify-tax-professional-credentials",
+      "title": "How to Verify a Tax Professional's Credentials in Ten Minutes",
+      "description": "Oct 9, 2026 — Ask for the state of licensure if they say CPA. Ask for the enrollment number if they say enrolled agent. Form 2848 itself asks representatives ...Read more",
+      "breadcrumb": "https://attorneytaxhelp.com › Credentials",
+      "highlighted_terms": [
+        "CPA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 87,
+      "rank_group": 78,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.trustauthority.net",
+      "url": "https://www.trustauthority.net/How-do-you-check-if-someone-is-a-qualified-accountant.php",
+      "title": "How do you check if someone is a qualified accountant?",
+      "description": "Qualified accountants are known as certified public accountants (CPA), a title given only to those who pass rigorous board exams. The CPA is required to meet ...Read more",
+      "breadcrumb": "https://www.trustauthority.net › How-do-you-check-if-s...",
+      "highlighted_terms": [
+        "accountants"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 88,
+      "rank_group": 79,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.tealhq.com",
+      "url": "https://www.tealhq.com/career-paths/tax-accountant-certifications",
+      "title": "Tax Accountant Certifications: Best Credentials to Advance ...",
+      "description": "It's the most prestigious tax accountant certification and often required for certain roles, particularly in public accounting firms and senior positions. CPAs ...Read more",
+      "breadcrumb": "https://www.tealhq.com › Career Paths › Tax Accountant",
+      "highlighted_terms": [
+        "It's"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 89,
+      "rank_group": 8,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "Tax preparer certification"
+        },
+        {
+          "url": "",
+          "title": "Tax Preparer salary"
+        },
+        {
+          "url": "",
+          "title": "Registered tax preparer lookup"
+        },
+        {
+          "url": "",
+          "title": "PTIN lookup"
+        },
+        {
+          "url": "",
+          "title": "IRS tax preparer lookup by name"
+        },
+        {
+          "url": "",
+          "title": "IRS tax preparer lookup by name free"
+        },
+        {
+          "url": "",
+          "title": "Tax preparer lookup IRS"
+        },
+        {
+          "url": "",
+          "title": "How to become a tax preparer in NY"
+        }
+      ],
+      "searches": [
+        "Tax preparer certification",
+        "Tax Preparer salary",
+        "Registered tax preparer lookup",
+        "PTIN lookup",
+        "IRS tax preparer lookup by name",
+        "IRS tax preparer lookup by name free",
+        "Tax preparer lookup IRS",
+        "How to become a tax preparer in NY"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 90,
+      "rank_group": 80,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=ywhz5OeBGzQ",
+      "title": "How to become Tax Preparer with No Experience",
+      "description": "I did taxes last year with H& R Block. I feel I am ready to work for myself but am TERRIFIED of going it alone. I am afraid of getting into ...",
+      "breadcrumb": "62.4K+ views  ·  2 years ago",
+      "highlighted_terms": [
+        "taxes"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 91,
+      "rank_group": 81,
+      "position": "center",
+      "serp_features": [],
+      "domain": "taxesandmultiservices.com",
+      "url": "https://taxesandmultiservices.com/guides/credential-types/",
+      "title": "Understand tax credentials and representation questions",
+      "description": "Tax help can involve preparation, accounting, representation or a combination. Ask who will perform each task and verify the relevant qualifications. A preparer ...Read more",
+      "breadcrumb": "https://taxesandmultiservices.com › Tax guides",
+      "highlighted_terms": [
+        "Tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 92,
+      "rank_group": 82,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.afitonline.com",
+      "url": "https://www.afitonline.com/blog/understanding-tax-return-preparer-credentials-and-qualifications",
+      "title": "Understanding Tax Return Preparer Credentials and ...",
+      "description": "Jan 20, 2020 — Enrolled Agents – Licensed by the IRS. Enrolled agents are subject to a suitability check and must pass a three-part Special Enrollment ...Read more",
+      "breadcrumb": "https://www.afitonline.com › blog › understanding-tax-r...",
+      "highlighted_terms": [
+        "to"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 93,
+      "rank_group": 83,
+      "position": "center",
+      "serp_features": [],
+      "domain": "talents.vaia.com",
+      "url": "https://talents.vaia.com/s/tax-preparer/certification/",
+      "title": "Tax preparer certification: licenses, cards and which to get first",
+      "description": "Tax preparer credentials start with a professional certificate in tax preparation and a preparer tax identification number. Experienced preparers add enrolled ...Read more",
+      "breadcrumb": "https://talents.vaia.com › Tax Preparer",
+      "highlighted_terms": [
+        "Tax preparer credentials"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 94,
+      "rank_group": 84,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=LUzKw5VrGLc",
+      "title": "How to look up a CPA license online for free",
+      "description": "Whether you're an individual looking to hire a CPA ... Transfer These 4 Things Before January 2027 Or Your Kids Inherit a $66,000 Tax Bill.",
+      "breadcrumb": "60+ views  ·  5 months ago",
+      "highlighted_terms": [
+        "an individual"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 95,
+      "rank_group": 85,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.facebook.com",
+      "url": "https://www.facebook.com/fb-answers/how-to-verify-tax-consultant-credentials/",
+      "title": "How to Verify Tax Consultant Credentials",
+      "description": "The IRS Directory of Federal Tax Return Preparers lists credentialed professionals, and every paid preparer must have a Preparer Tax Identification Number (PTIN) ...Read more",
+      "breadcrumb": "https://www.facebook.com › fb-answers › how-to-verif...",
+      "highlighted_terms": [
+        "Tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 96,
+      "rank_group": 86,
+      "position": "center",
+      "serp_features": [],
+      "domain": "acatcredentials.org",
+      "url": "https://acatcredentials.org/candidate/ata/",
+      "title": "Accredited Tax Advisor (ATA) - ACAT",
+      "description": "To hold the ATA, candidates must be at least 18 years of age and must have three years of experience in tax preparation, compliance, tax planning and consulting ...Read more",
+      "breadcrumb": "https://acatcredentials.org › candidate › ata",
+      "highlighted_terms": [
+        "To"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 97,
+      "rank_group": 87,
+      "position": "center",
+      "serp_features": [],
+      "domain": "connect.nsacct.org",
+      "url": "https://connect.nsacct.org/nsacctwww/professionalcredentials",
+      "title": "Professional Credentials - National Society of Accountants",
+      "description": "These industry designations signal to peers and clients that a practitioner is committed to service, experienced, up to date on taxation issues, and adheres to ...Read more",
+      "breadcrumb": "https://connect.nsacct.org › nsacctwww › professionalcre...",
+      "highlighted_terms": [
+        "These"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 98,
+      "rank_group": 88,
+      "position": "center",
+      "serp_features": [],
+      "domain": "walker-advisory.com",
+      "url": "https://walker-advisory.com/how-to-check-if-someone-has-a-cpa-certification/",
+      "title": "How to Check if Someone Has a CPA Certification",
+      "description": "May 12, 2025 — To confirm the authenticity of a person who is a CPA, ask him/her to present his/her CPA certification credentials. This could include: CPA ...Read more",
+      "breadcrumb": "https://walker-advisory.com › how-to-check-if-someon...",
+      "highlighted_terms": [
+        "To confirm"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 99,
+      "rank_group": 89,
+      "position": "center",
+      "serp_features": [
+        "reviews"
+      ],
+      "domain": "universalaccountingschool.com",
+      "url": "https://universalaccountingschool.com/certified-tax-preparer/",
+      "title": "Become a Certified Tax Preparer Online in Easy Steps",
+      "description": "Feb 7, 2025 — Get a Preparer Tax Identification Number (PTIN). The IRS requires all tax preparers to obtain a Preparer Tax Identification Number (PTIN) to ...Read more",
+      "breadcrumb": "https://universalaccountingschool.com › certified-tax-pr...",
+      "highlighted_terms": [
+        "Get"
+      ],
+      "review": {
+        "rating_value": 4.8,
+        "review_count": 125
+      }
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 100,
+      "rank_group": 9,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "Tax preparer certification"
+        },
+        {
+          "url": "",
+          "title": "Tax Preparer salary"
+        },
+        {
+          "url": "",
+          "title": "Registered tax preparer lookup"
+        },
+        {
+          "url": "",
+          "title": "PTIN lookup"
+        },
+        {
+          "url": "",
+          "title": "IRS tax preparer lookup by name"
+        },
+        {
+          "url": "",
+          "title": "IRS tax preparer lookup by name free"
+        },
+        {
+          "url": "",
+          "title": "Tax preparer lookup IRS"
+        },
+        {
+          "url": "",
+          "title": "How to become a tax preparer in NY"
+        }
+      ],
+      "searches": [
+        "Tax preparer certification",
+        "Tax Preparer salary",
+        "Registered tax preparer lookup",
+        "PTIN lookup",
+        "IRS tax preparer lookup by name",
+        "IRS tax preparer lookup by name free",
+        "Tax preparer lookup IRS",
+        "How to become a tax preparer in NY"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 101,
+      "rank_group": 90,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.irs.gov",
+      "url": "https://www.irs.gov/tax-professionals/faqs-directory-of-federal-tax-return-preparers-with-credentials-and-select-qualifications",
+      "title": "FAQs Directory of Federal Tax Return Preparers with ...",
+      "description": "May 6, 2026 — The directory contains only certain federal tax return preparers. It contains those with an active preparer tax identification number (PTIN) who ...Read more",
+      "breadcrumb": "https://www.irs.gov › tax-professionals › faqs-directory-...",
+      "highlighted_terms": [
+        "tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 102,
+      "rank_group": 91,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.nycaccountingconsulting.com",
+      "url": "https://www.nycaccountingconsulting.com/how-to-verify-a-tax-professionals-qualifications/",
+      "title": "How to Verify a Tax Professional's Qualifications",
+      "description": "Jan 2, 2025 — Credential Verification: The IRS Directory lets you search for professionals by name, city, or zip code. You can check whether they hold a ...Read more",
+      "breadcrumb": "https://www.nycaccountingconsulting.com › how-to-ve...",
+      "highlighted_terms": [
+        "Credential Verification"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 103,
+      "rank_group": 92,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=-oDe0kha3y8",
+      "title": "How to Find a Good CPA to do Your Taxes!",
+      "description": "Comments ; How to Choose the Right Tax Accountant (Ask These Questions). LYFE Accounting · 28K views ; Social Security at 62 vs 70. The Math Will ...",
+      "breadcrumb": "14.8K+ views  ·  5 years ago",
+      "highlighted_terms": [
+        "to"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 104,
+      "rank_group": 93,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.freshbooks.com",
+      "url": "https://www.freshbooks.com/hub/taxes/top-5-traits-of-a-great-tax-accountant",
+      "title": "Top Traits for Your Tax Professional and How to Find a ...",
+      "description": "Jan 15, 2025 — While no one expects an audit, it's always a good idea to hire an accountant who can represent you in case the IRS comes knocking. Certified ...Read more",
+      "breadcrumb": "https://www.freshbooks.com › hub › taxes › top-5-traits-...",
+      "highlighted_terms": [
+        "an"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 105,
+      "rank_group": 94,
+      "position": "center",
+      "serp_features": [
+        "reviews"
+      ],
+      "domain": "www.financestrategists.com",
+      "url": "https://www.financestrategists.com/tax/tax-planning/accredited-tax-preparer/",
+      "title": "Accredited Tax Preparer | Definition, Services, How to Find ...",
+      "description": "Dec 8, 2025 — Before becoming an ATP, candidates must have at least three years of relevant work experience in tax preparation. This experience should include ...Read more",
+      "breadcrumb": "https://www.financestrategists.com › ... › Tax Planning",
+      "highlighted_terms": [
+        "an"
+      ],
+      "review": {
+        "rating_value": 4.4,
+        "review_count": 11
+      }
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 106,
+      "rank_group": 95,
+      "position": "center",
+      "serp_features": [],
+      "domain": "thefinopartners.com",
+      "url": "https://thefinopartners.com/blogs/top-certifications-to-look-for-when-hiring-an-accountant-in-the-us",
+      "title": "Top Certifications to Look for When Hiring an Accountant in ...",
+      "description": "Jun 2, 2025 — What certification should I look for if I need help with tax planning and preparation? For tax planning and preparation, the Certified ...Read more",
+      "breadcrumb": "https://thefinopartners.com › blogs › top-certifications-t...",
+      "highlighted_terms": [
+        "certification should"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 107,
+      "rank_group": 96,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=AdBP-2RzqfA",
+      "title": "How to verify a CPA license in Massachusetts",
+      "description": "business owner in search of financial advisors or an individual needing assistance with tax preparations, verifying the credentials of any CPA ...",
+      "breadcrumb": "10+ views  ·  4 months ago",
+      "highlighted_terms": [
+        "an individual"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 108,
+      "rank_group": 97,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.tealhq.com",
+      "url": "https://www.tealhq.com/career-paths/tax-preparer-certifications",
+      "title": "Tax Preparer Certifications: Best Credentials to Advance ...",
+      "description": "Best For: Tax preparers seeking the highest level of federal tax credential and unlimited representation rights before the IRS. Ideal for those wanting to ...Read more",
+      "breadcrumb": "https://www.tealhq.com › Career Paths › Tax Preparer",
+      "highlighted_terms": [
+        "Tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 109,
+      "rank_group": 98,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=5dOXWXRIS8A",
+      "title": "How to Become Tax Preparer with No Experience",
+      "description": "Free PDF: 7 Steps to Become a Tax Preparer → https://go.notsoboringcpa.com/qb414t Tax prep courses ...",
+      "breadcrumb": "2.8K+ views  ·  7 months ago",
+      "highlighted_terms": [
+        "to"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 110,
+      "rank_group": 99,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "bosstaxlaw.com",
+      "url": "https://bosstaxlaw.com/how-to-verify-a-tax-attorney-before-hiring-3-essential-checks/",
+      "title": "How to Verify a Tax Attorney Before Hiring: 3 Essential Checks",
+      "description": "Learn 3 critical steps to verify a tax attorney's credentials before hiring. Check bar licenses, Tax Court admission, and actual experience.",
+      "breadcrumb": "https://bosstaxlaw.com › how-to-verify-a-tax-attorney-b...",
+      "highlighted_terms": [
+        "to verify"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 111,
+      "rank_group": 10,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "Tax preparer certification"
+        },
+        {
+          "url": "",
+          "title": "Tax Preparer salary"
+        },
+        {
+          "url": "",
+          "title": "Registered tax preparer lookup"
+        },
+        {
+          "url": "",
+          "title": "PTIN lookup"
+        },
+        {
+          "url": "",
+          "title": "IRS tax preparer lookup by name"
+        },
+        {
+          "url": "",
+          "title": "IRS tax preparer lookup by name free"
+        },
+        {
+          "url": "",
+          "title": "Tax preparer lookup IRS"
+        },
+        {
+          "url": "",
+          "title": "How to become a tax preparer in NY"
+        }
+      ],
+      "searches": [
+        "Tax preparer certification",
+        "Tax Preparer salary",
+        "Registered tax preparer lookup",
+        "PTIN lookup",
+        "IRS tax preparer lookup by name",
+        "IRS tax preparer lookup by name free",
+        "Tax preparer lookup IRS",
+        "How to become a tax preparer in NY"
+      ]
+    }
+  ]
+}

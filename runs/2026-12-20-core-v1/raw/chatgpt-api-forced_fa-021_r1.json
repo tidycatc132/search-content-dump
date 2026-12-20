@@ -1,0 +1,333 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "How do I find a trustworthy accountant for my small business, and what red flags should I watch for?",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_042fc4fba7c566f7006b28689fdab487d19c449dcc73ef3d3d",
+    "object": "response",
+    "created_at": 1797810335,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1797810360,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "ws_042fc4fba7c566f7006b2868a0b13887d18116c9e980c074a4",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "IRS choose a tax professional PTIN directory credentials accountant small business red flags",
+            "AICPA find a CPA small business accountant hiring red flags",
+            "National Association of State Boards of Accountancy verify CPA license"
+          ],
+          "query": "IRS choose a tax professional PTIN directory credentials accountant small business red flags",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/newsroom/selecting-a-tax-professional-as-a-small-business-taxpayer"
+            },
+            {
+              "type": "url",
+              "url": "https://ald.nasba.org/search/cpa"
+            },
+            {
+              "type": "url",
+              "url": "https://nasba.org/blog/2023/11/13/what-is-cpaverify/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/taxtopics/tc254"
+            },
+            {
+              "type": "url",
+              "url": "https://www.taxpayeradvocate.irs.gov/get-help/filing-returns/choosing-a-tax-return-preparer"
+            },
+            {
+              "type": "url",
+              "url": "https://nasba.org/blog/2025/10/17/redesigned-cpaverify-and-ald-sites-now-live/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/choosing-a-tax-professional?mf_ct_campaign=tribune-synd-feed&utm_content=syndication"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p5924.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.shopify.com/blog/how-to-find-an-accountant"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/newsroom/tips-for-choosing-a-tax-professional"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/faqs-directory-of-federal-tax-return-preparers-with-credentials-and-select-qualifications"
+            },
+            {
+              "type": "url",
+              "url": "https://www.aicpa-cima.com/resources/article/how-to-choose-a-cpa"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p5227.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://icm.aexp-static.com/content/dam/contenthub/us/en/images/us/small-business/openforum/wp-content/uploads/2017/03/open_forum_tax_guide.pdf#page=4"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/opr-taxpros/issue-number-2026-16-safeguard-your-credential-understanding.pdf#page=3"
+            },
+            {
+              "type": "url",
+              "url": "https://nasba.org/wp-content/uploads/2026/10/2026-NASBA-Annual-Report_FINAL-v02.pdf#page=32"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-news/at-04-26.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=QvcPfIHxPPg"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-filing/how-to-find-a-tax-preparer-what-to-look-for-in-a-tax-professional"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/tax/comments/1u7op4f/recommended_way_to_find_a_tax_professional_for_a/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/newsroom/selecting-a-tax-professional-as-a-small-business-taxpayer?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://ald.nasba.org/search/cpa?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.aicpa-cima.com/resources/article/how-to-choose-a-cpa?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p5924.pdf?utm_source=openai#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/taxtopics/tc254?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/newsroom/tips-for-choosing-a-tax-professional?utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_042fc4fba7c566f7006b2868a310cc87d1bedf0bba72542601",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGi4F69nQ6pBfU2fXqRNu9h2pM3sIRnqgyMeff7pS56DqkoWi7AH7FmsURi0-oT_g4P8_jjqJXT6ljwU0ZgJbHjBctG15xyTMr8BzLjaD00fbGIFw-aGSmJiwtjmyfcwl8cd-mK_rIHCDejoE7TfcWtzRw1ASoSwsWDYOAqG5-PTC8X-CFQCjYg9HLyqrEp6aMvSSQxQSV2L-wHHKz3zFPiyUxH9zW92oXEU0lSYGqQ-qkTuLi6hrvlybL0obcD5i5DCj_5ie4Op4YTFpKOIDtdZSoqochevYZxFo8sDGF49aWpyXwiEGlVJUk1JHyWIOaziDBJrzbv7MF4hkBentZV7x3Z4RTK9tP4HiBOindwS6UM2x8nvGUE-umWSoTRvwhzDmxzC-pOlfb4dJfq3LKIVyTlzG9EvrmIxhf0bTkz5ndz7AvX19wd2EC-6HJyVQkCH-Y6vbPQlfzgdOumSYP99RZdg00JxIH5ExcBwvjNQOJTBawi63Z7eS6FAltzEgdOjl01-LIOeipOzxoUiduqiJcA8zpBipMG-JfZ1amEEFAK1xjN21dwcSR_0iRqegHjabpOd_HMWxnncolKa50aFGPA7aw362iiuMPGTC3gSm_B_yxEEOwyx18mPnFer5YBHboB_6CUHbbCHVUsy2qqBIa2kDRRAJAZOnDLhmSb7yywT3s6zgkdL3KhIO5h4kq0nz6ANgnVTuOTFdPWjGu8iTuIbakbL_mArnZpkAGsVf0kBA0F4ggiM5ZXZ7DpaySA3Um8BhvEpdcQDPc8P2-7wGaIFO7O7Fe3LH5aCbIJxhiDOKZS3lmRNkohV9rcnAVHlKUegg8TLhSoDDfP1IOlpWSvCPvCEcgQ4pvI1xQzeieTtEcIb8rYcVpbhTP9B8n17BBYdRfCczOmEzYhBmLAFYM2j_61-T55RR6J4s1KYxp1-4LaFygDBKU-I6Cq7UF8EjBTnMxVI8nsZZ229IhWknrDJzXEyjv0gG1cQMpy2Q1e4MF28_tQp2r03-UATgwXVMJUTT5yTsnBfpXd7Qx-f0pyU3kjs2Frpnd_EYynSWU68-8jR8--6CHaeeHxyJJbg2TN9F8Bz9xsdtrcv35GrPMsDQDgPsk1os3jqWsB8bCXzgf11LDrgQB6V9XLDYX3LTvjtyMpgHSpvI9n19NPjAKrrF8d_R8Gmo96Q4UySxVB2KSYivA5CDCNq_ktBfSB-ygV_fn1C2enIDI3PXo4OSumTrWSjeXUjgzP4LjtjjASnANNR42spDL7pLWKBz9Llh4_dsTTmk2NSv3hx2uOD8QAW65L3PkSl6Fw8Z0DaqI-7cQkZjNCdofAqsjIjbV5IXMklU4i52ge0xuDKT2ZQJ1-de0-sguGLE9epmANt8f8wWUAxz5EBYuLRprGtyLBqf348SoSjGNE3UidUce053AYt35XQG5gVtG25Xu1eo-KRahLOPo8TlDHWWXgLCvLh-kk5VzWAmPnTwm_t3g3NDXebPvh_AJ7ombJMi6CSYLsw8KZ9-fPqQDMZtPE95SUpDE5XgcJw4Qc_Qc6KR3hPaacCNiMBhPoTUGuvPuKKAJ9ekSCRUvVkRP2xDa2cFNLqDx-pBAccEY7673iOf8eYJIeeP7Lx0-_XwrjOIvVzpAwCJ5fBJkMIEOSDr8hmugLbrELMmbZ1vi1eNLFX_gTPuuy9aTDrZLmOH4Njm3MUVgrwXV1yaeYv6L_CzqT2mbPOFG6pvw0QfWbJ4M0H6-BWgeq6i1NmnG9cazseIShNV8BzTxy0mJcvsAo00gSoOp-LhQYiBYoeZQ5yGaFsFbKh4AGnIqZB2MrzysJchBbKYSzdPPlCAVKD8YAOx8jL_uJvdbNN6m07G5MOeKT7XTnU7YIGO8-XcuMhrscshOUPcbbs4ICJ3K5pXJkXjy3D1vxuvEwLH4nFFuUvae4BAnbWMCDRCDFu-a6Aq0gz8k2fzynXagaDvwCN0xDSLQylQ4_SOejsLq5EH_YJujE1kve9OcAf9iCtN0vpgJh6wZe6_SMCqh40PjKma0_VEYD6W8OALZNTezaTyAJMx-V36bHknhyzjc1_HQbZhRvzSu2he42OOJ0A5IE9A-0HiJ10YI5AdHAYVCIWD_43MYYt7cHAKf39Qp1LidPwFt99KSaBlh8jKSFIrhJzugXfOgjE-SytjfAqnCIrZMMVZ19HN6UUViL6nRQuVfE4ghJDTa-eBYQxResP4X6F_XnFDjtVInYIaOVlOMMEvDF-4gu5H1bnPVWjMlBYF8ZXqUNZc6y4O21zcYEilFSpsXLFAFSFDQ_Mx6rjqp2U_YRvWZCIPGaQKVvpf6uoV8Y7HMKmUs12dERVAfymAn5ouYkZHnK8s8Jv8nfehVaSAG51-XZc964qZpOf96WWr5aj5uFcFgTshtt5McDIU201HuXRIXAzOv00wxTEEXtG6dSZvsj-N-ubCTo_xhxr6R_hiCJi2-9i9tRB4sv5o7_UjO0UbJBwNc8n0-YTfIRFh55omGGFID2Kv_EeBvCi4dR4IKgKTCPv8gNKYk4yPnBMf3Fq9O-I9iuLF1bczoYfr6RlybOXZ2cNczkPbRSMJBNyIm5aHUPKbk-AU4-fKlECYtKRB6CxAnzFLAt3PgCGBOHIWBOFrzEbHKBY3TVxZkzfqjAMy2cc3CZyw5o5j_Zvg3PAMniZtK7f48ZuXO7Qy7H_4sFPY4XbrLcvvVc7n-CiZ15zeoq_lzk=",
+        "summary": []
+      },
+      {
+        "id": "msg_042fc4fba7c566f7006b2868a31c8487d19f76c06b92bf0c69",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 908,
+                "start_index": 791,
+                "title": "Selecting a tax professional as a small business taxpayer | Internal Revenue Service",
+                "url": "https://www.irs.gov/newsroom/selecting-a-tax-professional-as-a-small-business-taxpayer?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1496,
+                "start_index": 1379,
+                "title": "Selecting a tax professional as a small business taxpayer | Internal Revenue Service",
+                "url": "https://www.irs.gov/newsroom/selecting-a-tax-professional-as-a-small-business-taxpayer?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1752,
+                "start_index": 1683,
+                "title": "Search | NASBA",
+                "url": "https://ald.nasba.org/search/cpa?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1988,
+                "start_index": 1886,
+                "title": "How to Choose a CPA",
+                "url": "https://www.aicpa-cima.com/resources/article/how-to-choose-a-cpa?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2812,
+                "start_index": 2733,
+                "title": "Publication 5924 (Rev. 10-2026)",
+                "url": "https://www.irs.gov/pub/irs-pdf/p5924.pdf?utm_source=openai#page=1"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 4118,
+                "start_index": 3985,
+                "title": "Understanding tax return preparer credentials and qualifications | Internal Revenue Service",
+                "url": "https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 5026,
+                "start_index": 4960,
+                "title": "Topic no. 254, How to choose a tax return preparer | Internal Revenue Service",
+                "url": "https://www.irs.gov/taxtopics/tc254?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 6222,
+                "start_index": 6126,
+                "title": "Tips for choosing a tax professional | Internal Revenue Service",
+                "url": "https://www.irs.gov/newsroom/tips-for-choosing-a-tax-professional?utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "Finding a trustworthy accountant is part **credential check**, part **fit interview**, and part **common-sense fraud screening**. Here’s a practical way to do it.\n\n## 1. Decide what kind of help you need\n\nFor a small business, “accountant” can mean several things:\n\n- **Bookkeeper**: records transactions, reconciles accounts, handles invoices/bills/payroll support.\n- **CPA**: licensed accountant; often useful for tax planning, financial statements, entity structure, loans, audits/reviews, complex issues.\n- **Enrolled Agent — EA**: federally authorized tax specialist; strong fit for tax preparation, IRS notices, tax planning, and representation.\n- **Tax preparer**: prepares returns; may or may not have a credential. Anyone paid to prepare federal returns must have a valid IRS PTIN. ([irs.gov](https://www.irs.gov/newsroom/selecting-a-tax-professional-as-a-small-business-taxpayer?utm_source=openai))\n\nFor many small businesses, the best setup is **bookkeeper + CPA/EA**: the bookkeeper keeps clean records monthly, and the CPA/EA reviews, plans, and prepares taxes.\n\n## 2. Start with trusted sources\n\nGood places to look:\n\n- **Referrals from other business owners** in your industry.\n- **Your attorney, banker, payroll provider, or bookkeeper**.\n- **IRS Directory of Federal Tax Return Preparers** for credentialed preparers or those with IRS-recognized qualifications. ([irs.gov](https://www.irs.gov/newsroom/selecting-a-tax-professional-as-a-small-business-taxpayer?utm_source=openai))\n- **CPAverify / state board of accountancy** to verify a CPA license and look for disciplinary history. NASBA describes CPAverify as an official free national database of licensed CPAs. ([ald.nasba.org](https://ald.nasba.org/search/cpa?utm_source=openai))\n- **AICPA resources** for guidance on choosing a CPA; AICPA also recommends not waiting until peak tax season to start interviewing. ([aicpa-cima.com](https://www.aicpa-cima.com/resources/article/how-to-choose-a-cpa?utm_source=openai))\n\n## 3. Verify credentials before hiring\n\nBefore you share financial records, check:\n\n- **CPA license**: verify through CPAverify or your state board.\n- **EA status**: check through IRS resources or the IRS preparer directory.\n- **PTIN**: if they prepare your tax return, they must have one.\n- **Firm registration**, if applicable in your state.\n- **Disciplinary history** with the state board, IRS, or professional association.\n- **Professional liability insurance** — not always required, but a positive sign.\n- **Data-security practices** — secure portal, MFA, encrypted document exchange, written privacy practices.\n\nThe IRS emphasizes that you remain legally responsible for your return even if a preparer completes it, so vetting matters. ([irs.gov](https://www.irs.gov/pub/irs-pdf/p5924.pdf?utm_source=openai#page=1))\n\n## 4. Interview at least 2–3 candidates\n\nAsk questions like:\n\n1. **Do you work with businesses like mine?**  \n   Industry experience matters — restaurants, e-commerce, construction, professional services, real estate, and nonprofits all have different issues.\n\n2. **What services do you provide year-round?**  \n   You may want tax planning, estimated tax calculations, bookkeeping review, payroll tax guidance, sales tax help, financial statements, budgeting, or entity advice.\n\n3. **Who will actually do the work?**  \n   Partner? Staff accountant? Outsourced team? Ask who reviews it.\n\n4. **How do you communicate?**  \n   Email, portal, phone, quarterly meetings? Response time?\n\n5. **What software do you use?**  \n   QuickBooks, Xero, Gusto, ADP, Bill.com, Expensify, etc.\n\n6. **How do you price?**  \n   Hourly, flat monthly, per return, advisory package? Ask what is included and what costs extra.\n\n7. **What deadlines do you require from me?**  \n   Good accountants set clear document cutoffs and processes.\n\n8. **How do you handle tax notices or audits?**  \n   CPAs, EAs, and attorneys generally have broader IRS representation rights than uncredentialed preparers. ([irs.gov](https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications?utm_source=openai))\n\n9. **Can you provide references from similar businesses?**\n\n10. **What would you change about my current setup?**  \n   Their answer will reveal whether they think strategically or just “do forms.”\n\n## 5. Look for signs of a good accountant\n\nA trustworthy accountant will usually:\n\n- Ask detailed questions before quoting.\n- Explain things clearly without making you feel foolish.\n- Talk about **recordkeeping, controls, tax planning, and deadlines**, not just tax filing.\n- Put the scope and fees in writing.\n- Use secure document-sharing tools.\n- Encourage clean books and proper documentation.\n- Sign the tax return as paid preparer and include their PTIN, if preparing returns.\n- Give you a complete copy of your return before filing. The IRS specifically says paid preparers should sign returns, include their PTIN, and provide a copy. ([irs.gov](https://www.irs.gov/taxtopics/tc254?utm_source=openai))\n\n## 6. Red flags to watch for\n\nAvoid or investigate further if the accountant/preparer:\n\n- **Promises a huge refund before reviewing your records.**\n- **Bases their fee on the size of your refund.**\n- **Refuses to sign the tax return** or says to file it as “self-prepared.”\n- **Doesn’t have a PTIN** but prepares federal returns for pay.\n- **Asks you to sign a blank return.**\n- **Won’t provide a copy of the return.**\n- **Suggests fake deductions, inflated expenses, false credits, or hiding income.**\n- **Wants your refund deposited into their account.**\n- **Communicates only by text with no business address, portal, engagement letter, or professional email.**\n- **Is unavailable after tax season.**\n- **Can’t explain their fee structure.**\n- **Pressures you to act quickly or discourages second opinions.**\n- **Guarantees they can “make taxes disappear.”**\n- **Has complaints, license issues, or disciplinary actions.**\n\nThe IRS specifically warns that failing to sign a return is a red flag and that taxpayers should be wary of preparers promising unusually large refunds or improper claims. ([irs.gov](https://www.irs.gov/newsroom/tips-for-choosing-a-tax-professional?utm_source=openai))\n\n## 7. Get the engagement in writing\n\nBefore hiring, ask for an **engagement letter** that covers:\n\n- Services included.\n- Services excluded.\n- Fees and billing method.\n- Deadlines and client responsibilities.\n- Who owns workpapers and files.\n- Confidentiality and data security.\n- Termination terms.\n- Audit or notice support.\n- Whether bookkeeping, payroll, sales tax, and tax planning are included or separate.\n\n## 8. Do a small trial if possible\n\nIf you’re unsure, start with a limited project:\n\n- Review last year’s return.\n- Review current books.\n- Prepare estimated tax projections.\n- Clean up one quarter of bookkeeping.\n- Do a tax planning session.\n\nThis lets you evaluate responsiveness, clarity, and attention to detail before handing over everything.\n\n## Quick checklist\n\nBefore hiring, confirm:\n\n- [ ] Credential verified — CPA, EA, attorney, or other relevant qualification.\n- [ ] PTIN verified if preparing tax returns.\n- [ ] Experience with your type of business.\n- [ ] Clear written scope and fees.\n- [ ] Secure portal/document process.\n- [ ] Good references or reviews.\n- [ ] No disciplinary red flags.\n- [ ] Will sign returns and provide copies.\n- [ ] Available year-round, not just at filing time.\n- [ ] Explains strategy, not just compliance.\n\nA good accountant should make your business cleaner, calmer, and more compliant — not just file forms once a year."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 8454,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 1748,
+      "output_tokens_details": {
+        "reasoning_tokens": 82
+      },
+      "total_tokens": 10202
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

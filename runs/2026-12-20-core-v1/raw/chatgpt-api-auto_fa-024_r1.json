@@ -1,0 +1,281 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "What questions should I ask when interviewing a CPA for my business taxes?",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_08bddaf7fda5085d006b2868c4bcdc87d1bcd6110530366d93",
+    "object": "response",
+    "created_at": 1797810372,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1797810396,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "rs_08bddaf7fda5085d006b2868c5535087d1b464f56073e2f7e6",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGjcH7Kfis_nvTU_Qrl7kTSo2xtRmLXhWrKMGw8YOPX3XWo7jsALtt_X9pucjtBCGIaWwszXLcSxieiM626GcIH0JDOZwvDZzCw0rN13Vn0gFljD-7p3T5Y9Ba74xYJDHZ0RkpxCKVcNpWF1urI82Oj1BXq9FaSU-0IbFcE2-4wwxjV2B5rLBSUd2-WDD004FziEY899SsYBPlRvyNrCZngSq8pPR4Vvkrm7v0xjDz0QQJfq8CeDFoStFfN6b7d3izuRkoQXYD1VOC2T22YHVq22iGjRm_oFmnd8Hj331aqLH-Ok_jGM3M9ROfCMubD4eVGoEfhKo-r8wtR_S51BBakFbdJIm3Hcweg4r609TlPRK8Rf2tEFbdVZhoGQOXajyxJKAyl7w_GqW2cqC0M7GsmFp_qJmHX40Wj3q46pqKHXkb_zJo3DB1vTBlAqfOgRdDYkXS4PvYT0DHIxXmVeSP3hINtqJf0_MPeRBqEiVpF7DF093XKgk8XYW-3ahZNVCk6zzvLcnVmfuE4nmVXz9kyxnx263H2CLAgt7AP-3xu3ppReka1N6Y4X57v-w4IIJXgYXvapFhr_Uc2_u2vNGk2RrPIbPTXpjQPWPEa4PfJ65IB9AqY3U_8Umh-9WhX5FdzHttcpiDRqeZxsxrE0NvS9JJP3JzZd-CSLRVkDkhFZCnbDfIEPvEeMio0Szn-F-JJ8o1D79wEMwUdwRIt2h7zEEX_X7qXQdHFe8duCAT_AUo85BA6wyFuwI3hs3DCiKq5fbuUgZnn8WdZurIaAsdVO08WZc8zm_b84HhMH7WIMjQvvKYK5vQfv48m4taweTCJA9Q_8IPOLK_gIHSFWXOrM9sLR5Cso35ipEdUJ5zeVzR2oBBArcP5QQqzpplALSysOqCq5AQgZYzHaNq_HEWtN69o6C06DauuNv-oGZbsKFkgbxLp6ghUpK2XRVIHwiBALbZIVFoeuw1eI-cjnOZ07LU-psxLOnuIrAMjmvWexw0e9_M3k-DHiuT6VYDvNoZxzX_LrT5OpYXKJf6A8u0qfeD6aRYNn7AYju6CxZLowD1G7uPCtpzv_Z7px8vPTLE_K6Uf3EczCyC7IzXVMPj0f7fIfXCyryw3PSU7cS78PdOjEzx2l1af25Iw9xRtbMHkkqUIYmLWWkNoaDOMGRPd85uRhQlix5DPMZLHr3i4zUso--ARcV5bp6EvyD8zgQnxOTJxV_wKZeBExstF_TB_WdPmk6j8SaEpBhQu-UU_0-bXU4va9-n_dGtuwEF25Rf05yTWLbw1ZVTuJwTLrALEUkN-cN4PFugj3iC87aD-0KfgKwPNcNruWapd5bm1F0uOocxnjzN12jj-68i3b_bg3cB78j8YAu1aNZrv_PBMSzGAa_KvDNXGC6uWORygvAIBxZErPcKgNpcWCyLHGmL20yaH3aioh0X1IU1UYUuucdDywYqqOarJ3FfxuW4vnfV_xsFrm1JbzK2ttjmzpWQCAdm9OF9J9dXARmYjJ4M7L6PtQ03kNTEupXBB2rtfHT19QvFjoTn1Xy935HKlM3lC5iVlrg1Et1da62s8Wch7FBoQBilQu7kyMg5AH4AFH1H6BIe_krV8VjET-s_2V8fNfWuVKpIMyyVIxV5y_cC4CxX4qWZVlSMyanI4-2WHsQkN-wFFGbngCUUldvcv9hSQD0vQiw28BnQ9hZYmsat6Jq-Rlail7sWcEqns4n57DwM7wtMShONckmZuSe4MgqN6QzOOcHCyh1HEf2h98f9cgzLbbKfUZc6UQUbQ6mcPWiPPrYCMlk1XctfeF2JhmEFz9IqZLj6FnHgIm0yaTT4x3XjyJWJH6_4Q1j60f8OBwE_FdVnO45bRZ6oQp2rx5H5KrV3W-Fm34lFAKufRYqEv8zwWYRo-V4bnsxJFkNT5AVJuqh_7OhfrZNIs2eIhOxpWoSmZ8bB7UVoe3JEJIulZ-eVybBYmEm5qae6x58J36c08B_UI9fDRXY5Cs51VSOaliQMBfAJ6UYqBYGmNKn0ppHAruprzN9tJCv2ifrMz2n-cDJAzpVDLbBYsTOp0JBUbNXbFHWj0bfhPPHA9nyDlmh1y-4kL37P4bBa267wE4Iz0L6B3Apb7LCF5m82YASdC5CT7la4kIzc4eZuUKKrC976c4AiWlFhyzkb1NrO6KIFbUnULBGzCYdcefTvNpwTycr79TVAFuj2HDeT-NVbJlULZ2M0nwq_K7DJqe7_66Oo00zwz9-sgtBV2S8MrzPOoQvAkKxfJxZ4a4n_XikZEL0aKIKrnYZtyolfU3Dhhl-fKNeET1_qE6UzouEtWBdH27U_zTQhpAgAkdCe3r7jK0l3Kv2tlgQWZh0KXQVvEfH1ciUd21xhfqIHcb7r6Ivt1bQ17FwUOLOOg7Of8LiONAg1BgwfzvRWKBxIQP8PvqXzPBY65xgWcUj9Z_HHqZuFpiU4e3LaHrtIxmV5PP0KAIjc7nmtN_bPH1c7wBoHABwlUxD24LRA5fNsnbMs3Us357YIoJaFst19_mlFfVDjxeECc89KJJ97gC7qOV53ueOYT8fR1qRwn-g0Rtv75JhA2w9P18Zl6-4idTln4VjW0WOWrJ3sYAuqFfoE5JdIYLSPZIhagkpAcwrG_FGXI1CMRSXb1XoVJrStTvpWwGdGnKDV3nasdL6pS8INBgjqfYqFX0Map39p5R_0l3YR0jihV9f_tBwTuRkn-EO2yydhMcysVXZiz7WfaKP_ei-tExM3BBUinkeSpqwv8MAG8qzl1z-R2EuWdXP86ZtKqxpVFShZ2cMNQJeYV3PNzgXhDqrHXBJPoDejsM4fZxXAOi_d86GWi3QUKqb8piF5pKGSB3awa8U3SHokBTA3cwPQcOvWbxLNbkoLsnBAvD3PdHDBM-eJhUyhQDUlwiZwaz387gQxEU1gcHSj-G8oE_yElpnCYtdqrmXa_IFFipGvcKOiVrbMkejGuQjwOYPmum6QyX3pb2Dx6WCoUo1GYJitam9fsrnJsGh6Im6EM9nt1_1KjK4KVGsZhGSdx5UAk7yLa6KIexkaQ9MdTBFxc5sCSPdJYAh25KFE4NWHp6ekQOE3XvtU1r18RP91NKPNA2lZ0JmGtWAmSzCSvp1yMcqkeI83MqgQSBq4Gyn3lZ_DXhASp9TdEQHDUjMzUUlRfxTifGndLZvYtfgQKiLvrPN0joBkayxGdvxfuoiE2mUqXm_qhVsBZylFw-5NB2iOIpW0DK2vwpKZMExIr55ir-gfSQJL5dWUCAQtbBzn3UIOA3RwL0By5N403kTNagdRsDHeIZgeybFZFXxDpWkMzptHLhVBGIzxydx4nTR3YaJC74pocS_7c83ngcE8Vbu43UpeCphF-01q8YPTXgBM6FYey5_OM-Uuoz6hkHcIE6yZ5eq1WrZ8_eLT5Om3JGnTHTMoDLCHwdoq2yakpH5ILms6wsHeEhGlNNBogae7ui0or_oktpNSnxl4GzU2LQxZ5afDhOgJyuYYIBCo8MYNpF4HCfNnE7UVmrzy9_LBWgwzhVZYpsKNo_tpfyTpDpyjotQ6Xa3mQ=",
+        "summary": []
+      },
+      {
+        "id": "ws_08bddaf7fda5085d006b2868c6668087d1982628867ac9b6de",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "IRS choosing a tax return preparer questions credentials PTIN",
+            "AICPA find CPA business tax services hiring CPA questions"
+          ],
+          "query": "IRS choosing a tax return preparer questions credentials PTIN",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.aicpa.com/resources/article/how-to-choose-a-cpa"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/taxtopics/tc254"
+            },
+            {
+              "type": "url",
+              "url": "https://www.arcpa.org/writable/files/Students/guide_to_pa_firms_in_ar_2024.pdf#page=79"
+            },
+            {
+              "type": "url",
+              "url": "https://www.fisheraccountants.com/questions-to-ask-when-hiring-a-cpa/"
+            },
+            {
+              "type": "url",
+              "url": "https://connect.nsacct.org/findataxpro/consumer/questions"
+            },
+            {
+              "type": "url",
+              "url": "https://www.taxpayeradvocate.irs.gov/get-help/filing-returns/choosing-a-tax-return-preparer/"
+            },
+            {
+              "type": "url",
+              "url": "https://meet.bench.co/rs/729-JTY-427/images/Client_LegalAccounting101_Bench_March21Update.pdf#page=6"
+            },
+            {
+              "type": "url",
+              "url": "https://found.com/resources/how-to-hire-a-cpa"
+            },
+            {
+              "type": "url",
+              "url": "https://sugocapital.com/wp-content/uploads/2024/08/11-Questions-to-Ask-When-Interviewing-A-CPA-1.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://insightglobal.com/blog/hiring-a-cpa/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.indeed.com/hire/how-to-hire/cpa-certified-public-accountant?co=US"
+            },
+            {
+              "type": "url",
+              "url": "https://gurianco.com/blog/how-to-find-a-cpa-for-your-business"
+            },
+            {
+              "type": "url",
+              "url": "https://proadvisorcpa.com/blog/top-16-questions-to-ask-when-hiring-a-cpa-for-your-business/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.cpai.com/Moments-That-Matter/My-Firm/Starting-your-own-CPA-firm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.your-virtualcpa.com/find-a-cpa"
+            },
+            {
+              "type": "url",
+              "url": "https://icm.aexp-static.com/content/dam/contenthub/us/en/images/us/small-business/openforum/wp-content/uploads/2017/03/open_forum_tax_guide.pdf#page=4"
+            },
+            {
+              "type": "url",
+              "url": "https://vpf.mit.edu/sites/default/files/forms/Tips%20on%20choosing%20a%20tax%20preparer.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=QvcPfIHxPPg"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-utl/OC-TipsforchoosingtaxpreparerFINAL.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/smallbusiness/comments/1cr0b2z/what_to_ask_an_accountant_during_initial_interview/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=81jdfScbiiQ"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/smallbusiness/comments/1y0pbgy/finding_a_cpa/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/taxtopics/tc254?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.aicpa.com/resources/article/how-to-choose-a-cpa?utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "msg_08bddaf7fda5085d006b2868c7f56087d18347a25d856c3f99",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 421,
+                "start_index": 355,
+                "title": "Topic no. 254, How to choose a tax return preparer | Internal Revenue Service",
+                "url": "https://www.irs.gov/taxtopics/tc254?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 3182,
+                "start_index": 3116,
+                "title": "Topic no. 254, How to choose a tax return preparer | Internal Revenue Service",
+                "url": "https://www.irs.gov/taxtopics/tc254?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 3802,
+                "start_index": 3710,
+                "title": "How to Choose a CPA",
+                "url": "https://www.aicpa.com/resources/article/how-to-choose-a-cpa?utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "Here are strong questions to ask when interviewing a CPA for **business tax work**, organized by what you’re trying to learn.\n\n## 1. Credentials and fit\n\n1. **Are you a licensed CPA in my state?**\n2. **Do you have a current PTIN and will you sign my returns as the paid preparer?**  \n   The IRS requires paid preparers to have a PTIN and sign the return. ([irs.gov](https://www.irs.gov/taxtopics/tc254?utm_source=openai))\n3. **How many clients do you work with that are similar to my business?**\n   - Same industry?\n   - Similar revenue size?\n   - Similar entity type — LLC, S-corp, partnership, C-corp, sole proprietor?\n4. **Do you specialize in business taxes, or are most of your clients individuals?**\n5. **Who will actually prepare my return—you, a staff accountant, or someone offshore?**\n6. **Will a CPA review the return before filing?**\n\n## 2. Business tax strategy\n\n7. **What tax planning opportunities do you typically look for with businesses like mine?**\n8. **Should my current entity structure still make sense for tax purposes?**\n   - Sole proprietorship vs LLC\n   - S-corp election\n   - Partnership\n   - C-corp\n9. **How do you evaluate whether an S-corp election is worth it?**\n10. **How do you help with reasonable compensation for S-corp owners?**\n11. **Do you provide proactive tax planning during the year, or only prepare returns after year-end?**\n12. **Will you help me estimate quarterly tax payments?**\n\n## 3. Compliance coverage\n\n13. **Which returns and filings would you handle for me?**\n   Examples:\n   - Federal business return\n   - State business return\n   - Personal return tied to business income\n   - Payroll tax returns\n   - Sales tax\n   - 1099s\n   - Franchise or gross receipts taxes\n14. **Do you handle multistate tax issues if I sell or operate in multiple states?**\n15. **Do you advise on sales tax, use tax, or economic nexus?**\n16. **Do you help with 1099-NEC and W-9 compliance for contractors?**\n17. **Do you help with payroll tax compliance, or do you coordinate with payroll providers?**\n\n## 4. Bookkeeping and records\n\n18. **What bookkeeping system do you prefer I use?**\n   - QuickBooks Online\n   - Xero\n   - Wave\n   - Other\n19. **Do you provide bookkeeping, review my books, or only use the books I give you?**\n20. **How often should my books be reviewed—monthly, quarterly, or annually?**\n21. **What do you need from me to prepare an accurate return?**\n22. **How do you handle messy books, uncategorized expenses, or owner draws?**\n23. **Will you review my chart of accounts and suggest improvements?**\n\n## 5. Communication and availability\n\n24. **How quickly do you usually respond to client questions?**\n25. **Can I contact you during the year, or only during tax season?**\n26. **Do you offer quarterly tax planning meetings?**\n27. **What is your process if I receive an IRS or state tax notice?**\n28. **Will you represent me before the IRS or state tax agency if needed?**\n29. **Are advisory questions included in your fee, or billed separately?**\n\nThe IRS recommends choosing a preparer who will be available after filing in case questions or examinations come up. ([irs.gov](https://www.irs.gov/taxtopics/tc254?utm_source=openai))\n\n## 6. Fees and scope\n\n30. **How do you bill—flat fee, hourly, monthly package, or project-based?**\n31. **What is included in the fee?**\n32. **What is not included and would cost extra?**\n33. **Do you charge separately for tax planning, bookkeeping cleanup, IRS notices, amended returns, or meetings?**\n34. **Can you give me a written engagement letter before we start?**\n35. **What happens if my return is more complex than expected?**\n\nAICPA recommends being clear on services and billing up front so there are no surprises. ([aicpa.com](https://www.aicpa.com/resources/article/how-to-choose-a-cpa?utm_source=openai))\n\n## 7. Process and deadlines\n\n36. **What is your onboarding process for a new business client?**\n37. **What documents do you need from me, and by when?**\n38. **Do you use a secure portal for document uploads?**\n39. **Do you e-file returns?**\n40. **How do you track deadlines and extensions?**\n41. **If an extension is needed, will you still calculate and help me pay estimated tax by the original due date?**\n\n## 8. Risk tolerance and audit approach\n\n42. **How do you approach deductions that are legitimate but higher-risk?**\n43. **Will you tell me when something is aggressive versus conservative?**\n44. **What documentation should I keep for meals, travel, home office, auto, contractors, and equipment?**\n45. **If my return is audited, what support do you provide?**\n46. **Have you handled audits or tax notices for clients like me?**\n\n## 9. Industry-specific questions\n\nAsk questions tied to your business model:\n\n### If you sell products\n47. **How do you handle inventory, cost of goods sold, and sales tax?**\n\n### If you are a consultant, freelancer, or agency\n48. **How should I track reimbursed expenses, subcontractors, software, and home office deductions?**\n\n### If you have employees\n49. **Do you review payroll setup, officer compensation, benefits, and retirement plan options?**\n\n### If you use contractors\n50. **How do you help determine contractor vs employee risk?**\n\n### If you do ecommerce\n51. **Do you handle marketplace sales, sales tax nexus, payment processor reporting, and inventory issues?**\n\n### If you own real estate\n52. **Do you have experience with depreciation, cost segregation, passive activity rules, and 1031 exchanges?**\n\n## 10. Red-flag screening questions\n\n53. **Will you review my books and ask questions before preparing the return?**  \n   Be cautious if they just take your numbers without asking anything.\n54. **Will my refund or tax payment ever go through your account?**  \n   It should not.\n55. **Can you explain your position on a deduction if the IRS questions it?**\n56. **Can you provide references from business clients?**\n57. **Have you ever been disciplined by a state board of accountancy, the IRS, or another regulator?**\n\n## Good signs\n\nLook for a CPA who:\n\n- Works with businesses like yours.\n- Communicates clearly.\n- Talks about planning, not just filing.\n- Uses secure systems.\n- Gives you a written scope and fee structure.\n- Asks detailed questions about your business.\n- Is available after tax season.\n- Explains risk instead of promising unrealistic savings.\n\n## Red flags\n\nBe cautious if they:\n\n- Promise huge deductions before seeing your records.\n- Refuse to sign the return.\n- Do not have a PTIN.\n- Are unavailable outside tax season.\n- Give vague answers about fees.\n- Do not ask about your books, payroll, sales tax, or entity structure.\n- Push aggressive tax positions without explaining risk.\n\n## My suggested “must ask” shortlist\n\nIf you only ask 10 questions, ask these:\n\n1. Are you licensed, and do you have a current PTIN?\n2. How many clients like my business do you work with?\n3. Who will prepare and review my return?\n4. Do you provide year-round tax planning or only tax prep?\n5. How do you evaluate whether my entity structure is still right?\n6. What filings do I need besides the main business tax return?\n7. How do you handle quarterly estimated taxes?\n8. What is included in your fee, and what costs extra?\n9. How quickly do you respond to questions?\n10. What happens if I get an IRS or state tax notice?"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 8650,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3712
+      },
+      "output_tokens": 1837,
+      "output_tokens_details": {
+        "reasoning_tokens": 134
+      },
+      "total_tokens": 10487
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

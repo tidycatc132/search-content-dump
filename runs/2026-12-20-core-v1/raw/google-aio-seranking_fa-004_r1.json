@@ -1,0 +1,113 @@
+{
+  "_note": "Reduced copy: the tool returned this result inline, so only metadata, the AI Overview and the organic top 10 were kept.",
+  "request_metadata": {
+    "keyword": "best online tax accountant",
+    "device": "desktop",
+    "location_id": null,
+    "language_code": "en",
+    "tag": "core-finding-accountant-2026-12-20",
+    "crawled_at": "2026-12-20 23:35:15",
+    "serp_url": "https://www.google.com/search?q=best+online+tax+accountant&hl=en&gl=us&pws=0"
+  },
+  "summary": {
+    "SERP_features": [
+      "ai_overview",
+      "reviews",
+      "people_also_ask",
+      "related_searches",
+      "video",
+      "images"
+    ]
+  },
+  "items": [
+    {
+      "type": "ai_overview",
+      "position": "top",
+      "overview": "For most filers in the United States, the best online tax accountant service depends on whether you want a dedicated Certified Public Accountant (CPA) for complex filings or full-service online tax software. Taxhub is the top pick for complex returns requiring a dedicated CPA year-round, while TurboTax Live Full Service and H&R Block are the best choices for convenience and hybrid support.\nTop Online Tax Accountant Services\nBest Dedicated Virtual CPA (Complex Filings): Taxhub ...\nBest Full-Service Software Experience: TurboTax Live Full Service ...\nBest Hybrid Online & In-Person Support: H&R Block Online ...\nBest Budget Option for DIY + Pro Review: FreeTaxUSA ...\nHow to Vet an Independent Online Accountant: commenters on r/tax recommend verifying credentials through official directories (IRS Directory of Federal Tax Return Preparers; National Association of Enrolled Agents).\nComparison table: Taxhub, TurboTax Live, H&R Block, TaxAct, FreeTaxUSA.\n[Text shortened in this reduced copy.]",
+      "sources": [
+        {
+          "title": "Online Tax Filing: File Taxes Online | H&R Block®",
+          "url": "https://www.hrblock.com/online-tax-filing/"
+        },
+        {
+          "title": "Best Tax Software of 2026 | CNBC Select",
+          "url": "https://www.cnbc.com/select/best-tax-software/"
+        },
+        {
+          "title": "File Taxes Online with TaxAct",
+          "url": "https://www.taxact.com/"
+        }
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_group": 1,
+      "url": "https://www.taxact.com/",
+      "domain": "www.taxact.com",
+      "title": "File Taxes Online with TaxAct"
+    },
+    {
+      "type": "organic",
+      "rank_group": 2,
+      "url": "https://www.hrblock.com/online-tax-filing/",
+      "domain": "www.hrblock.com",
+      "title": "Online Tax Filing"
+    },
+    {
+      "type": "organic",
+      "rank_group": 3,
+      "url": "https://www.freetaxusa.com/software/",
+      "domain": "www.freetaxusa.com",
+      "title": "Free Federal Tax Filing (TurboTax Alternative)"
+    },
+    {
+      "type": "organic",
+      "rank_group": 4,
+      "url": "https://www.cnbc.com/select/best-tax-software/",
+      "domain": "www.cnbc.com",
+      "title": "Best Tax Software of 2026 | CNBC Select"
+    },
+    {
+      "type": "organic",
+      "rank_group": 5,
+      "url": "https://gettaxhub.com/",
+      "domain": "gettaxhub.com",
+      "title": "Taxhub: Virtual Tax Services | Online CPA Tax Services"
+    },
+    {
+      "type": "organic",
+      "rank_group": 6,
+      "url": "https://www.reddit.com/r/tax/comments/qj3ylk/how_to_find_a_great_virtual_tax_accountant_for/",
+      "domain": "www.reddit.com",
+      "title": "How to find a great, virtual tax accountant for filing and ..."
+    },
+    {
+      "type": "organic",
+      "rank_group": 7,
+      "url": "https://www.investopedia.com/articles/personal-finance/022415/hr-block-vs-turbotax-vs-jackson-hewitt.asp",
+      "domain": "www.investopedia.com",
+      "title": "H&R Block vs. TurboTax vs. Jackson Hewitt. What's the ..."
+    },
+    {
+      "type": "organic",
+      "rank_group": 8,
+      "url": "https://www.wired.com/gallery/best-tax-services/",
+      "domain": "www.wired.com",
+      "title": "Tax Services of 2026: TurboTax and H&R Block Tested"
+    },
+    {
+      "type": "organic",
+      "rank_group": 9,
+      "url": "https://www.hrblock.com/online-tax-filing/self-employed-online-tax-filing/",
+      "domain": "www.hrblock.com",
+      "title": "Best Tax Software for Self-Employed, Freelancer & 1099"
+    },
+    {
+      "type": "organic",
+      "rank_group": 10,
+      "url": "https://www.thumbtack.com/az/phoenix/tax-preparation",
+      "domain": "www.thumbtack.com",
+      "title": "The 10 Best Tax Preparation Services in Phoenix, AZ 2026"
+    }
+  ]
+}

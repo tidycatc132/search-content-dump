@@ -1,0 +1,246 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "I'm a freelancer behind on my taxes. Who should I hire to help me catch up?",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_06fd4b55a8acd5db006b286855235c87d1be351327236828a5",
+    "object": "response",
+    "created_at": 1797810261,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1797810271,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "ws_06fd4b55a8acd5db006b286856260087d19f77d022dce2d36f",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "IRS enrolled agent representation taxpayers back taxes official"
+          ],
+          "query": "IRS enrolled agent representation taxpayers back taxes official",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/the-irs-is-taking-a-closer-look-at-trusts"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/h-and-r-block-usd5-million-settlement"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/newsroom/taxpayers-have-the-right-to-retain-representation"
+            },
+            {
+              "type": "url",
+              "url": "https://tempelbergltd.com/irs-representation/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications"
+            },
+            {
+              "type": "url",
+              "url": "https://www.taxpayeradvocate.irs.gov/get-help/filing-returns/choosing-a-tax-return-preparer/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/irm/part5/irm_05-001-010"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/irm/part5/irm_05-001-023"
+            },
+            {
+              "type": "url",
+              "url": "https://taxsolutionsatx.com/tax-resolution-faqs/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.naea.org/what-is-an-enrolled-agent/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/irm/part5/irm_05-001-010?utm_source=chatgpt.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p4693a.pdf#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/newsroom/choose-a-tax-preparer-wisely-asl-youtube-video-text-script"
+            },
+            {
+              "type": "url",
+              "url": "https://www.taxpayeradvocate.irs.gov/notices/paid-return-preparer"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/annual-filing-season-program?utm_campaign=79b4450487-15_Hour_Exemption10_1_2017&utm_medium=email&utm_source=15-hour+exempt+list&utm_term=0_d5aa2b5011-79b4450487-"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p15a.pdf?site=mSP#page=27"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p5227.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/newsroom/taxpayers-have-the-right-to-retain-representation?utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "msg_06fd4b55a8acd5db006b2868578cc087d1b19aa577ed6c9902",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 587,
+                "start_index": 454,
+                "title": "Understanding tax return preparer credentials and qualifications | Internal Revenue Service",
+                "url": "https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1877,
+                "start_index": 1768,
+                "title": "Taxpayers have the right to retain representation | Internal Revenue Service",
+                "url": "https://www.irs.gov/newsroom/taxpayers-have-the-right-to-retain-representation?utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "For a freelancer behind on taxes, **start with an Enrolled Agent (EA) or a CPA who specializes in self-employed back taxes and IRS/state tax resolution**.\n\n**Best default choice: Enrolled Agent.**  \nAn **EA** is licensed by the IRS, focuses on tax, and can represent you before the IRS for audits, collections, payment plans, and back-tax issues. The IRS says **attorneys, CPAs, and enrolled agents have unlimited representation rights** before the IRS. ([irs.gov](https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications?utm_source=openai))\n\n### Who to hire, depending on your situation\n\n1. **Enrolled Agent — best for most freelancers**\n   - Good for: unfiled returns, 1099 income, Schedule C expenses, estimated-tax problems, IRS letters, payment plans.\n   - Often more affordable than a tax attorney.\n   - Look for someone who specifically says they handle **tax resolution**, **back taxes**, **self-employed taxpayers**, or **unfiled returns**.\n\n2. **CPA — good if your books are messy**\n   - Good for: reconstructing income/expenses, bookkeeping cleanup, multiple years of returns, business-entity questions.\n   - Hire a CPA with **tax resolution experience**, not just general bookkeeping or annual tax prep.\n\n3. **Tax attorney — use if things are serious**\n   - Good for: potential fraud, criminal exposure, large balances, payroll tax issues, liens/levies, or if you’ve been intentionally not reporting income.\n   - Also useful if you need legal privilege.\n\n4. **Low Income Taxpayer Clinic — if you can’t afford help**\n   - If money is tight, look for a **Low Income Taxpayer Clinic**. The IRS notes these clinics can help eligible taxpayers with audits, appeals, and collection disputes for free or a small fee. ([irs.gov](https://www.irs.gov/newsroom/taxpayers-have-the-right-to-retain-representation?utm_source=openai))\n\n### What to avoid\n\nAvoid “tax relief” companies that promise to settle your debt for “pennies on the dollar” before reviewing your facts. Some are legitimate, but many overpromise. You want a specific licensed person — **EA, CPA, or attorney** — who will sign an engagement letter and explain your options.\n\n### What to ask before hiring\n\nAsk:\n\n- “Are you an **EA, CPA, or tax attorney**?”\n- “Do you handle **unfiled returns and IRS collections**?”\n- “How many freelancer/self-employed cases have you handled?”\n- “Will you prepare the missing returns, communicate with the IRS, and help set up a payment plan if needed?”\n- “What are your fees, and what is included?”\n- “Will you sign Form 2848 so you can represent me before the IRS?”\n\n### My practical recommendation\n\nHire a **local or remote Enrolled Agent with tax-resolution experience** first. If your records are a mess, pair them with a bookkeeper or choose a CPA/EA firm that also does bookkeeping cleanup. If there’s any risk of fraud, a huge balance, or aggressive IRS collection, consult a **tax attorney** before making disclosures."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 8516,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 675,
+      "output_tokens_details": {
+        "reasoning_tokens": 31
+      },
+      "total_tokens": 9191
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "CPA vs tax preparer for individual tax return",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_04e7ef35cfa0ec24006b286861eff087d1a34fbfbdfd9641cc",
+    "object": "response",
+    "created_at": 1797810273,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1797810288,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "ws_04e7ef35cfa0ec24006b286862f5e487d1ab717b9ada384586",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "IRS choosing a tax return preparer CPA enrolled agent attorney PTIN individual tax return"
+          ],
+          "query": "IRS choosing a tax return preparer CPA enrolled agent attorney PTIN individual tax return",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/h-and-r-block-usd5-million-settlement"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/taxtopics/tc254"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications"
+            },
+            {
+              "type": "url",
+              "url": "https://www.taxpayeradvocate.irs.gov/notices/paid-return-preparer/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/frequently-asked-questions-do-i-need-a-ptin"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/newsroom/quick-tips-for-picking-a-tax-pro"
+            },
+            {
+              "type": "url",
+              "url": "https://www.ptin.org/frequently-asked-questions.cfm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.taxpayeradvocate.irs.gov/get-help/filing-returns/choosing-a-tax-return-preparer/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/choosing-a-tax-professional?mf_ct_campaign=tribune-synd-feed&utm_content=syndication"
+            },
+            {
+              "type": "url",
+              "url": "https://irs.treasury.gov/rpo/rpo.jsf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/newsroom/choosing-a-reputable-tax-preparer-is-vital-to-tax-security"
+            },
+            {
+              "type": "url",
+              "url": "https://www.nerdwallet.com/taxes/learn/cpa-near-me?msockid=2213bcdde30468a60104abd8e2d4694d"
+            },
+            {
+              "type": "url",
+              "url": "https://www.taxpayeradvocate.irs.gov/news/nta-blog/important-considerations-as-you-select-your-return-preparer-this-filing-season/2024/03/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-news/at-04-26.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-access/p4693a_accessible.pdf#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://www.stayexempt.irs.gov/pub/irs-pdf/p334.pdf#page=48"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-news/FS-15-06.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-news/IR-16-023.pdf#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p5227.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-filing/ask-the-editor-march-27-questions-on-the-tax-filing-season"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-filing/how-to-find-a-tax-preparer-what-to-look-for-in-a-tax-professional"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/should-you-do-your-own-taxes-or-hire-a-pro"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/taxtopics/tc254?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.taxpayeradvocate.irs.gov/notices/paid-return-preparer/?utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_04e7ef35cfa0ec24006b286864bb6c87d1a9be0acc658af0c5",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGhwzKwVbyY8E1rWcV-I1dH1z-2bZzWrgNt9h6Qu_iYWW7yCMtlNjcyxe15RXIVwgwTUXVN1m1yRJ8puybrVRzbLX7q48Sik7YlWNxsWfnbxZLjp97_q4ipOKyhrkpLMU8J0ZC2x3Pob91T50CIw-yefsD34h2360ZiqfUVn6oIw8lIJZFe-usvM6-YBzwHofZ9rYaVyW9UzcF1Wlr4miTn-iLmSEKi67-VBDsS4Rjj2dmGJikMOrOXIH5z_Q169RMWNxVUv179ilGY-xHpfbFXG6puw-byx1QY-1M_q19WE5JT4Foor7A2qHNxbgfoaayEmvdKItnMAtpBW_S485E4EuWGTTACmoprivJ-lceUaE12yG1tsj1ZW5JTr75Jak4KBU8S3cwqrTbvbalWkFReNdDdF71KT1vsomnZ9lgvubYlWAD1H3IOWxjeGjJGH4Mev9c0P8MgieidzbQwY3gAnfMjW7Pn4JXH3XancjdE2RAccbQ1y7pqYX-v_MNAL6HKVCwdDyqIfxGMgF4eJG19kcrmX5V6WPHJklfAgbQTTge_JixtZgRC9nng7JNW1K5H5juZcX3t-AhJ6SY50SWVwDgN3jgvTv0_ZVeqrLIqwt7EY_u9gMyse4iZDgXIi8-mIllfB18bq8msYZEHtR_5fEkmkfHm6qswdgrEkcaAqgympLlZOpVPg_reOxcUhCZcNeXAkboj7YvMdEyQGiSwZGy5VAatEUx_xSxgxN2pKgLIAUPgJIb2LUF_Qr4MLovTa1PwiMr7vMuKfPfCNHoNrg90Di_e8Ohph3vVBPu6ZeukjEfnj_d0770qJ2GWGk_FYhDY6YJCvhiv35C0KFPtNUVN5u-qs-q1CUjA4t1upBlhBbgdKQ3qq7DBq9d2WkbIgmFhJK2qILLNueVFDjQ556TYiBOQG6gj94X-qTNvH_T7wYTY_0OgeHaxOW3kEwS0RCjS3VLnN80j-od2QJLNcwq92PS3k_6R2LQDLF0-LrmMv3fqugU0eY-lnPq7CvCfLeXGrQczNjte0R9VeB1HTLrJB6B-S-LqIOysgQ_3aUDsDfBj9QuBPyi1zwm_waY4KdVjIwLRU8b8iDT5ldItQ0B_5BNMu9BX8ae8iGN6zPeg8AJuwGkTvtuue9GUPOyKouYgeRcDfFQa9nD2kt8j38xE3RLYO-6Yh6tIe4z5m1Y13NuE8kayKGpZnNy-DrMOYMMVd9crzfV-rSKlvsGiUTvQgxwpTzm8YURHJpCAn8506RcRSiVfzg7lPMa2H4H-QxJyU4cyLb1hncW9R-fr6LnPyRPtsgB7i8efDPp75oJQCwUg5blzSr24bWXpvA5_SSFcgaLn4DUk_eAfqRhvuSDdKEjYQAFOC52IEcholXhtErseLdH0WRd6epCIpQAHNPgWDxFz3qgN1g3HPGMa2T60c_J-F-vIt5aIynG29nWveYFuMqEXtrRYBvXgePgr5gzx7O-ZmvVk4ye2Q_pMYYGUTMIYC47ykAh23DVjn6ApIMpkzUF7uh2l53rNASjLZTRmoEHHikv9kLwXiSN7utymb3CyU-wEZXq54FRuPQe6k2MUXaI1oQX2lyd2S60K8RFXs3m3XHcTTyBBzwr9mb6gS-lUgu6slpwlziuUvTF_hjVfKsBdcDST_ec0-YoP0Fuh_-xu2upi72SY-pL3rNx4-KNBZjns1kYsWJVlAaljD-Q8IL7bRLdCY5RJz5ARY88k5prUBUFJx6pyUe97B_k-Nk-d3NcVcNqlDMcH1gRj_ZazE89jgb9mnCcHZJNZpjfanMqJ9uNWA0D5-lZGaA5EkVqGFMlgTq3cOT47sd-hQoT2n5PG3suprqps9Pa_OD2TIlgkwc-MumlbuceYkrnLCSv-iWx0m5RgZAjOsGSBo2BC9TQPnq3--hYO42fLm-CnqfRiR6-hRJAW3MVIMKTMPAC63hd04YKLlyOhZADpCSFUtGtZNJe8CtXDpyu0qqLL-m5iPXYnEJQp4RGsCHlXdq8GldiUqZGACoyjPn4P_yxFKbyf0BzpjGrD8gVfAbwcVVtrIoaAB8Va-1RgqED1JEP5fVLWZBgnUqNI7xA6YFQ4jQYtD2IdoCmKhCspozMEHMy-glIoJlTaLwFTegPmM4Zxh1QExETQBMr1VE4bPTPSA0iM3oyUiydC_AvP3C0fRILcZ8BA9bp6dpVamkU5-l_Flz7apoZ8du3z27hQPazvQ8evOFE8VH-GjbX4WcaK5Q-niVQCQv39NXQiEtWBix4L0NJz0P4Lcq7DsONcSo932Z7ap4PQXl8aatYe9GI2m3k-gEZPzQOG7XkbekvB97OzGk_tU8HPZmjP1pE-i-haKb5bfNNXjUAjLEldaY6-uQuZnU6qttNd-jLKudGyD-Lb-4v-BRCMNHGX7_mFXOEypzQX-xtaUp1Vhg4m-OTWzVsiBEIX6jVlWNlSD5gz5acytnPJ16d4UXjwnda95vy1d72pKh2hCbVrvFBNCPAZQoYv7Z8TvFdS0Am92kAHAn_5d-4xGRPwzleLJOg3Gnb0_AplCnela9sEEJs-71Cwd46biLH3pHCtpMCifc5gVesoNsVASTmp9LznaQm-gZuFN3hW5Zr89BZk598_otmk-w9RyB7vHmbFQ2EaYca0cpzyY4dt_DyfnwAnWzg4o5WpIQqWAaumJBjhNvkAfC4GOzw8ROVk2VVCcfeWXs53ybKL9HP9mQLKH7tLL3dt2-XPMzrswytJLiieJXa0D1GbOIZ537ipzOwEbWfMMGv-_dd7KNBNa_rRVYTUscjyTzjy-QpEuHEFeGVwH--1DHae6LFCsrjGx15Msi-6IXs_bFnlajOMB-hbbgGdmj1VEMvpJFFt2WnDEIvw9rWlM3max-DdRCti22GZ_Y4mlsd6H3oJJUMfl5EOUJ33X5bJ7fD742Lx-idJwE4DQ-uOe3A2oz4dptVHC8ig7EdtYYT-X6G7w6yZVHbTbxmJ7WOJQ5nCudhri8qAzok8ppI_sEjsPp97CG5GFXfyMPT1qJS_b-AGV_adiJN9WKAz6Fqc1KcDpAP1evD4JNf_YND8veHKiXgteB354wlxRSG4mjcM5FBlekPdBzcwUFgXVNUEallR5IgbzWnLPjnXmbVa4OQQnhkRLLr19PanNpXcHsk_JkpXbGQJ87EMsWbOM3fnk4tyNVKjJpE56i7LpBw51",
+        "summary": []
+      },
+      {
+        "id": "msg_04e7ef35cfa0ec24006b286865560487d1a7ed36d362db038c",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 1831,
+                "start_index": 1765,
+                "title": "Topic no. 254, How to choose a tax return preparer | Internal Revenue Service",
+                "url": "https://www.irs.gov/taxtopics/tc254?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2857,
+                "start_index": 2791,
+                "title": "Topic no. 254, How to choose a tax return preparer | Internal Revenue Service",
+                "url": "https://www.irs.gov/taxtopics/tc254?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 3909,
+                "start_index": 3795,
+                "title": "Paid Return Preparer - TAS",
+                "url": "https://www.taxpayeradvocate.irs.gov/notices/paid-return-preparer/?utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "For an **individual tax return**, the choice is less “CPA vs tax preparer” and more **how complex your situation is and whether you want year-round advice or IRS representation.**\n\n## Short answer\n\n- **Use a regular tax preparer** if your return is straightforward: W-2 income, standard deduction, basic 1099s, simple credits, no major complications.\n- **Use a CPA** if you have complexity: self-employment, rental property, large investment activity, stock options/RSUs, multi-state income, back taxes, IRS notices, divorce, inheritance, high income, or you want tax planning—not just filing.\n- Also consider an **Enrolled Agent — EA**: for individual tax returns, a good EA can be just as appropriate as a CPA, especially if the focus is federal tax preparation and IRS issues.\n\n## Key differences\n\n| Factor | CPA | Tax preparer |\n|---|---|---|\n| Credential | State-licensed accounting professional | Broad category; may be credentialed or not |\n| Tax expertise | Often strong, but not every CPA specializes in individual tax | Varies widely |\n| IRS representation | CPAs have unlimited IRS representation rights | Only attorneys, CPAs, and EAs have unlimited representation rights; some preparers have limited rights |\n| Best for | Complex returns, planning, business/rental/investment issues, IRS notices | Simple to moderate returns |\n| Cost | Usually higher | Often lower |\n| Accountability | Licensed by state board, continuing education/ethics requirements | Varies; paid preparers must at least have a PTIN |\n\nThe IRS says paid preparers must sign the return and include a **Preparer Tax Identification Number — PTIN**; it also notes that **CPAs, enrolled agents, and attorneys** can represent taxpayers before the IRS in audits, collections, and appeals. ([irs.gov](https://www.irs.gov/taxtopics/tc254?utm_source=openai))\n\n## When a CPA is worth it\n\nA CPA is usually worth the extra cost if you have:\n\n- Self-employment or side-business income\n- Rental property\n- K-1s from partnerships/S-corps\n- Significant capital gains, crypto, or options\n- Multi-state income\n- Major life changes: marriage, divorce, home sale, inheritance\n- IRS letters, prior-year issues, amended returns\n- Need for tax planning, not just tax filing\n\n## When a non-CPA tax preparer may be fine\n\nA competent tax preparer may be perfectly fine if you have:\n\n- One or two W-2s\n- Standard deduction\n- Basic interest/dividend income\n- Simple child tax credit or education credit\n- No business, rental, or complicated investments\n\nBut avoid anyone who won’t sign the return, won’t provide their PTIN, promises unusually large refunds, or bases their fee on the size of your refund. The IRS specifically warns taxpayers to choose carefully and ensure the preparer will be available after filing if questions arise. ([irs.gov](https://www.irs.gov/taxtopics/tc254?utm_source=openai))\n\n## My recommendation\n\nFor a **simple individual return**, don’t pay CPA prices unless you want extra assurance or advice. A reputable tax preparer, EA, or quality tax software may be enough.\n\nFor a **moderately complex or complex return**, I’d look for a **CPA or EA who specializes in individual tax**. The “specializes in tax” part matters more than the title alone—some CPAs focus on audit, bookkeeping, business accounting, or financial reporting rather than individual tax returns.\n\n## Questions to ask before hiring\n\nAsk:\n\n1. “Do you have a current PTIN?”\n2. “Will you sign the return as paid preparer?”\n3. “Are you a CPA, EA, attorney, or AFSP participant?”\n4. “Do you handle returns like mine?”\n5. “What happens if I get an IRS notice?”\n6. “Is tax planning included or just preparation?”\n7. “How are your fees calculated?”\n\nYou can also use the IRS directory to search for preparers with credentials or selected qualifications. ([taxpayeradvocate.irs.gov](https://www.taxpayeradvocate.irs.gov/notices/paid-return-preparer/?utm_source=openai))\n\n**Bottom line:** If your tax life is simple, a good tax preparer is likely enough. If there’s complexity, risk, or planning involved, use a CPA or EA."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 8631,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 1015,
+      "output_tokens_details": {
+        "reasoning_tokens": 93
+      },
+      "total_tokens": 9646
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

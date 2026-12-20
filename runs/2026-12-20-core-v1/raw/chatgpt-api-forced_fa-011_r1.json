@@ -1,0 +1,342 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "What credentials should a personal tax accountant have, and how can I verify them?",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_0edffa983a5d9c0d006b2868779ec487d184832da582f5e221",
+    "object": "response",
+    "created_at": 1797810295,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1797810314,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "ws_0edffa983a5d9c0d006b2868786b0487d19d823c8345016356",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "IRS verify enrolled agent credential PTIN CPA tax preparer directory",
+            "AICPA how to choose tax preparer CPA credentials verify license",
+            "IRS tax preparer credentials PTIN enrolled agent CPA attorney verify"
+          ],
+          "query": "IRS verify enrolled agent credential PTIN CPA tax preparer directory",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications"
+            },
+            {
+              "type": "url",
+              "url": "https://irs.treasury.gov/rpo/rpo.jsf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/faqs-directory-of-federal-tax-return-preparers-with-credentials-and-select-qualifications"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/choosing-a-tax-professional?utm_medium=email&utm_source=govdelivery"
+            },
+            {
+              "type": "url",
+              "url": "https://www.aicpa.com/resources/article/how-to-choose-a-cpa"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/frequently-asked-questions-ptin-application-renewal-assistance"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/frequently-asked-questions-annual-filing-season-program"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/frequently-asked-questions-do-i-need-a-ptin"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/irm/part25/irm_25-020-003r"
+            },
+            {
+              "type": "url",
+              "url": "https://www.taxpayeradvocate.irs.gov/notices/paid-return-preparer/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p5227.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.creditkarma.com/tax/library/tax-filing-basics/can-you-look-up-a-tax-preparers-ptin"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/opr-taxpros/issue-number-2026-16-safeguard-your-credential-understanding.pdf#page=3"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p5924.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.nerdwallet.com/taxes/learn/cpa-near-me"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-access/p4693a_accessible.pdf#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://www.cba.ca.gov/cba/communications-and-outreach/revised_25_cba_newsletter_fall_2025_106_final_digital_ab.pdf#page=15"
+            },
+            {
+              "type": "url",
+              "url": "https://vpf.mit.edu/sites/default/files/forms/Tips%20on%20choosing%20a%20tax%20preparer.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=b-R3tx90fTI"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-filing/how-to-find-a-tax-preparer-what-to-look-for-in-a-tax-professional"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/irm/part25/irm_25-020-003r?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://irs.treasury.gov/rpo/rpo.jsf?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/frequently-asked-questions-annual-filing-season-program?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/choosing-a-tax-professional?utm_medium=email&utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0edffa983a5d9c0d006b28687a59d887d1a70d81c08815b4bd",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGiK6aWhOyQxyih-ug7uP7GfInLJtFXV3YKJyUJfe8mxQ_J_ZXyqYlVaEpyBgPhiym95-kAqykemxZdzkD8M5TwFCqZokwYsbMFgDvYA6HuZc2_IYxzXOXgxNsBn8MipxslFyzz80wWRYN6WaNmbDkSHg5KeptyXS-cr46rXm06oRDqToY2Y_1ANMWu3x92Nda4ANAcQuiQEZ2BmVGPsIhX0IPcGdqthZCTFeXfucqtRQKkl7wafdox1Pr7bPfhGC90sNorU4YMZ3ddPWgSm21FAGhx0iUj-NziSoGEA6RD8Jm32mgtAkkzyYPAF91SajBtJ_BVfQDBxK_1-_Vc4iL_3yuGL8zcKrwiDfN0os3ji2EETfD-621sccEmMVLrAa9Yn0FkqKeVjjqNsKAxjfsb3skbQz092hObu8_e4MOL_jV1mmiJpJKEfA8PN4ttLbgmayaIM-d0IoJm-5oHxyVETzpwv26DrZehOj821zB8RdFENLoRHRsRB0M4PK21IIiGfOvYvXyxaEVT-evUOrtTdFZy8AL_KsiyRjxCm0czvVfSfhwLORMGjU_b8lDJXAtL5DZovuRlCh9r22wBxBbwOm9RJj3389CQqP47IqyV_lcYMH7ILECaSzZpY8Z_azyB_Cer0a7jaTr6_bSF1GTK_ofqKaqCOGW7Cdm9rHNMpc4JWPc5mtmSrLKlF382ZyVtG_oZ4xLtB3PrmJ4eHIiAVy1SNtJBUU6AP8A0ngY_D450JJtKivV2uW7Ca3RAJNCiHdG-AhMrikjnWK5o0RIVlSUH9-xLEby8QL4LZagSC0GdwSteqpyl4qX82bBLLUHhWNOvEJqSLXiHHZp0V-p3DsjPwWz1RXWCaDVLNiOVJk5Md7lHGMT7ZpM-TrSkDUCKRVz0o7ek15iteJrCBofYXj2yovF92mx0nm0uonV4RGe0dv8hr5K_IGG5vfzPfC5D5C6cD3_B_8nWqzTBkHc5JUwBSyQ0W15aFOtrjihUOhvi8udddsKlA9KxaxIfJ8P_XReU30AKMsHwT5Xpr85QC068R1JeTLMagCvYOptTaPSGT04REdvIq706HwwGqbNutzsoBK_r2CWfDOcLpyXxcolEuIuk8a4UevTMsVGOWMp-aIZppKJBZhX8_0cuJBhajU8sPSjr8OmYdiCo0ggE20m8NwIhA7sAMSPmOKnunBLKBgclRptj8mVcofJzRadFWFPClVhwBvSGbb0R4kd71S3U9k2CAptwuOhqj7ScFZJraoxWwvVAws1y3rh-flzkxnNCFZUnLfRLptbwZYwZbRoeOzLo-rRzB8pzyKW2atWzxOcMc3MtjX131iEO4Lcdk3Zr7VmVWQ84zrMk4WsXoL8O3WiOPFN2UNbuDEq9qn3zw35Ez8K94DCzZPw6-gQh9VO3U_LAel-85KhdCby6kJHNxLO_Y0g4g9UcdbfbC28lN7MyUFTfGWO6CUBh0b0DybyxyfzMffsguthpkY4B9EDXZlt_nbAV7YvTK1rmWhMwEh1WusalLuYt713sMHtwqzUvQMkiZfkSZoRwK2TsF0EJ-Y0yjFrnrJJFjeg1_x62F0o-O1C0Go7ELW00HIFdoARLC9xbznWDwM2tnNYfJ5aj_uZyX8nrmBLDHnKNp_uy2izVRUBUbuILAo1E_I3uB4OwadmnqiL6OlQPif0PbnV25H6FzZ0blTFOAQHgHEcj_z_Qmrf4R78iH8mfSQrfHDdQcZvd_rCeAOE7nuLWHErBYQH-v3AveimlZhqc_WbCnWaPp3WWbpK89zzJ0msg0IE4hZTNSJxMAztwQ3YZlae2FG9uQE09hPseHn1s-E_-X73uWsN-44P-cdEA4J81_iTb0d9jBkHv0gcr3drH3ZnSwswDawtAm1omNimRl0RfEV5aeTsUyosokhs1lejGIpaYNH7QqqZlHt0R_EsbSbYiIq0quRjaMIbcvLA3svnK5E4PD28G4crnF4UjbC9qmxXIz78rP0FBHIv1BWKE2vTxYz4cgOIF9_hMXAc8uN3CmN4cXTyUHHmjPqEBpJjPbPkYiGDHlNGwAHChUMgPVq4yrU9OJ71fDlAbpReUj5IP2Kru-Twvwk2yetvv9zB4ZM6hnrGEKdFYtPHlVYqlgHlAIOCmx29j6n8MOs64p6cOCv1AGPN1wOwRs-Yu1a-itDhh9v0qHGYv6qXrNqEaja8gFDGXZaOLMKkwRbMCxjCk7-ILEpG-CUyF8O87IHMgEPP4oBN_qqEfz_3OqZWg7IIJ35N_V-Ojvi_8zIsZAVnJe_lnfsSIoJF5BDKV4Y6y5x_JpIts5_yrJ_1njcM3Ia4WZW34U3hfhUoZsMlKCxIEfiAY_GlpSsOfheeKTC883CBNUztxqsIZs3NEs2MAaho67xK05HaGAG9Xh5U0N_8J2L4LLCMzIKfMyiXEVffjkWcyu6X8cNXGUDL7jZ7LRapnBmptGoXPCzCt1osvWVr9_q2F1xmkSMf8Y0QOe0VR6Wckqjt57K6sRKfSBVN69RaN4t_b4DHCP3bT3vd1483A-5iSXrFVg5Dm-8TntIigzoLaqQHb2oHlzCWVp8rZyHa3Ft0nsecxrN7zCYSQRwWPrHwnj5wN9RYSzbTL80XrGUn-MrS16BMZRuzUtzCxpiUvQJ4I5y5i-8D2GxKgYnsOyPy_8hYIEXOmFilvzwfdbQTSISoFc8v-dTAXov8-jUiQiYdPfqcWJVX5vWuMMfHYf-gxrdJEsZjJpNf6arZRKgIGgYh4RmTSy1AK4QDTBNxks65spuu06vPcUgqXAR7AHsxSVA8QkNd7tOJ9zFaK7qzWBdM5P5G6341vBd9ak9LbY8ej1f7JYiducbB-0enFaQ_2AdTW-f-F8xrB1Eaxyc1zH7R1Ra8FsCrHXUHD_BVTU-LApgU6E3Wk0gVOhObHaWyZwdK5nkm5mwJujfzHapJklJhLB_zWBMDLmPjmGlGI07Mf7KUf2K68nk_TVHnyE6cx0PoWAC-sdcI0LkuEwTRx41nf8hX_5m3FWcDPpUpofV0omiGujQxAvp1LtuWBT1afZGTb5JBm2uFr_9Ib7JHwPsNs_ZZN1Ntt_6gyIca89YwEuKYTXvez89qIAY3XEE08ofH-LVSYDH5V3MlYWYY0t8WA9aqeMhU_tiGUWKUrnOqH3PP5H3MYEjm5UA6ESqRZWn7o65UwagmpirZ6hridztC0Htpt_oCaV-Pt7Ugx8BFwHV64sBvX0X00ueD90DjjlBL3Rc-ann9VKlLUxnE6RbUbWJX0tBjbVEX1JivBpGvJ8q4OMOrbYBwts_seK0eHObIZaUrd_PtQoeMgLmdYkdIpvtfbCUziQ2ljNTgTrRC-yre7sJD5hrp_K0-qAH88inH7ZqkZxpyxDH13A0L9ErOlbPRZVsgJCWiqlzCjpLAHAhZZlbNEP05-iWOPIJVy27-h6RAKcJw_IkvlD0tp8OaqGL2A5Ewb3-keHfMvFY9BK78RI4AJ-7ohhyDyVJmhJIuyX_w-DmdPXvFGr1c9cz7yikFIh_kt5XRQfg3P14msNsoIt48J2RLwTJ-wLrm1r4N08nzdsKz7YQBfBefatIE2N2wnW_Q4B4QPu8_US0klrMDKMaPJyP7N8__gQErCHG22COVuUPSsttHgPU7vsy_E9R_968pauV1gNaxunNoZQBdMfGfaMI7LexOAfLf_oaKcFA-osGsHXudGJ01xxDP5jujgHG3gG09qUP7wwl97DMgLScuqv-HLdfW1sMMsx8c7B2jskOYB-87iBt5yOA_ZR4vlXsjRkv1uMbdLrIaj0hv99aA1Rqwr_uiZSE7lbWNkPqgFhf9HLvJj3se70XfBacMFwiVVdWZkYKP13WoYvDblO9JRVP4srPSmgHImf-EnUB_MmWYVaeOt3dXh-hZqaZsgMDuQoMvbPGrCICiHxiwzrDPrKn01LI4258vcmedAaOJY4Incx4Jf1l4htgfaxSdTHOVdKDNunfWx-2Kh5gJPdAYrm01In2nM=",
+        "summary": []
+      },
+      {
+        "id": "msg_0edffa983a5d9c0d006b28687b8b3087d1b3aad25a1275d0b8",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 474,
+                "start_index": 341,
+                "title": "Understanding tax return preparer credentials and qualifications | Internal Revenue Service",
+                "url": "https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1073,
+                "start_index": 940,
+                "title": "Understanding tax return preparer credentials and qualifications | Internal Revenue Service",
+                "url": "https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1387,
+                "start_index": 1310,
+                "title": "25.20.3 Return Preparer Suitability | Internal Revenue Service",
+                "url": "https://www.irs.gov/irm/part25/irm_25-020-003r?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1881,
+                "start_index": 1748,
+                "title": "Understanding tax return preparer credentials and qualifications | Internal Revenue Service",
+                "url": "https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2151,
+                "start_index": 2075,
+                "title": "RPO Preparer Directory",
+                "url": "https://irs.treasury.gov/rpo/rpo.jsf?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2588,
+                "start_index": 2455,
+                "title": "Understanding tax return preparer credentials and qualifications | Internal Revenue Service",
+                "url": "https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 3245,
+                "start_index": 3121,
+                "title": "Frequently asked questions: Annual filing season program | Internal Revenue Service",
+                "url": "https://www.irs.gov/tax-professionals/frequently-asked-questions-annual-filing-season-program?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 3697,
+                "start_index": 3564,
+                "title": "Understanding tax return preparer credentials and qualifications | Internal Revenue Service",
+                "url": "https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 4043,
+                "start_index": 3910,
+                "title": "Understanding tax return preparer credentials and qualifications | Internal Revenue Service",
+                "url": "https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 4383,
+                "start_index": 4307,
+                "title": "RPO Preparer Directory",
+                "url": "https://irs.treasury.gov/rpo/rpo.jsf?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 5605,
+                "start_index": 5492,
+                "title": "Choosing a tax professional | Internal Revenue Service",
+                "url": "https://www.irs.gov/tax-professionals/choosing-a-tax-professional?utm_medium=email&utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "In the U.S., a **paid personal tax accountant/preparer should at minimum have an active IRS Preparer Tax Identification Number (PTIN)** if they prepare your federal return for compensation. Beyond that, the strongest/common credentials are **CPA, Enrolled Agent, or tax attorney**. The right choice depends on how complex your situation is. ([irs.gov](https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications?utm_source=openai))\n\n## Main credentials to look for\n\n### 1. **CPA — Certified Public Accountant**\nGood for: tax preparation, tax planning, small-business/side-income issues, accounting questions, financial statements.\n\n- Licensed by a **state board of accountancy**\n- Must pass the CPA exam and meet education/experience requirements\n- Typically subject to ethics and continuing education rules\n- Not every CPA specializes in tax, so ask about individual tax experience specifically. ([irs.gov](https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications?utm_source=openai))\n\n**How to verify:**  \nCheck the CPA’s license status through your state board of accountancy or a CPA license lookup such as **CPA Verify**. The IRS also notes that state boards/CPA Verify are the official places to confirm CPA status. ([irs.gov](https://www.irs.gov/irm/part25/irm_25-020-003r?utm_source=openai))\n\n---\n\n### 2. **EA — Enrolled Agent**\nGood for: individual tax returns, IRS notices, audits, back taxes, collections, representation before the IRS.\n\n- Licensed by the **IRS**\n- Must pass a federal tax exam or qualify through IRS experience\n- Must complete continuing education\n- Has **unlimited representation rights** before the IRS, like CPAs and attorneys. ([irs.gov](https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications?utm_source=openai))\n\n**How to verify:**  \nUse the IRS tax preparer directory and/or the IRS enrolled agent status verification resources. The IRS specifically recommends verifying EA status through IRS resources. ([irs.treasury.gov](https://irs.treasury.gov/rpo/rpo.jsf?utm_source=openai))\n\n---\n\n### 3. **Tax attorney**\nGood for: tax disputes, audits with legal risk, criminal tax concerns, complex estate/gift tax matters, privilege-sensitive issues.\n\n- Licensed by a **state bar**\n- Has legal training and may specialize in tax\n- Has unlimited IRS representation rights if in good standing. ([irs.gov](https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications?utm_source=openai))\n\n**How to verify:**  \nCheck the attorney’s status with the relevant **state bar association**. Confirm they are active and look for any disciplinary history.\n\n---\n\n### 4. **Annual Filing Season Program participant**\nGood for: relatively straightforward returns if you want someone who has completed voluntary IRS-recognized annual tax education.\n\n- Not the same as CPA/EA/attorney\n- Has more limited IRS representation rights than CPA/EA/attorney\n- Appears in the IRS preparer directory if they hold a current Record of Completion. ([irs.gov](https://www.irs.gov/tax-professionals/frequently-asked-questions-annual-filing-season-program?utm_source=openai))\n\n---\n\n### 5. **Uncredentialed PTIN holder**\nGood for: simple returns only, if you’ve vetted them carefully.\n\n- Can prepare returns if they have an active PTIN\n- May not have professional licensing, exams, or continuing education\n- Generally has limited or no ability to represent you before the IRS for newer returns. ([irs.gov](https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications?utm_source=openai))\n\n## How to verify a tax accountant/preparer\n\nUse this checklist:\n\n1. **Ask for their PTIN.**  \n   Anyone paid to prepare your federal return must have an IRS PTIN, and they should sign the return and include it. ([irs.gov](https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications?utm_source=openai))\n\n2. **Search the IRS Directory of Federal Tax Return Preparers.**  \n   This directory lists preparers with IRS-recognized credentials or Annual Filing Season Program status. It is not a complete list of every valid PTIN holder, but it is a useful screening tool. ([irs.treasury.gov](https://irs.treasury.gov/rpo/rpo.jsf?utm_source=openai))\n\n3. **Verify the actual license with the issuing authority.**\n   - CPA → state board of accountancy / CPA Verify  \n   - EA → IRS enrolled agent verification  \n   - Attorney → state bar  \n   Don’t rely only on a business card, website, or LinkedIn profile.\n\n4. **Check for discipline or complaints.**\n   Look at the state accountancy board, state bar, IRS resources, and possibly the Better Business Bureau or online reviews. A clean license status matters more than testimonials.\n\n5. **Confirm tax specialization.**\n   Ask:\n   - How many individual returns do you prepare each year?\n   - Do you handle my specific issues — rental property, RSUs, crypto, K-1s, self-employment, multi-state income, foreign accounts, etc.?\n   - Will you be available after filing season if I get an IRS or state notice?\n   - Who actually prepares and reviews the return?\n\n6. **Review their fee structure upfront.**\n   Avoid anyone who bases fees on the size of your refund or promises unusually large refunds before seeing your documents. The IRS warns taxpayers to choose preparers carefully and watch for improper practices. ([irs.gov](https://www.irs.gov/tax-professionals/choosing-a-tax-professional?utm_medium=email&utm_source=openai))\n\n## Practical recommendation\n\nFor most people, choose either a **CPA who focuses on tax** or an **Enrolled Agent**. If you have legal exposure, a serious IRS dispute, or potential fraud/criminal issues, consider a **tax attorney**. For a simple W-2 return, a reputable PTIN holder or AFSP participant may be sufficient, but you should still verify them and make sure they sign the return."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 10644,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 1413,
+      "output_tokens_details": {
+        "reasoning_tokens": 182
+      },
+      "total_tokens": 12057
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

@@ -1,0 +1,289 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "how to hire a bookkeeper for a small business",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_07a6aa8c05277d2b006b28689e218487d1b8e0c61ae4bb6047",
+    "object": "response",
+    "created_at": 1797810334,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1797810352,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "ws_07a6aa8c05277d2b006b28689ee61887d1a9ab449e18bef356",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "IRS business recordkeeping small business bookkeeping guidelines",
+            "SBA hire accountant bookkeeper small business recordkeeping"
+          ],
+          "query": "IRS business recordkeeping small business bookkeeping guidelines",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.sba.gov/counseling/manage-your-business/"
+            },
+            {
+              "type": "url",
+              "url": "https://blog.wrightaa.com/post/when-to-hire-your-first-bookkeeper-for-tax-and-record-keeping"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/what-kind-of-records-should-i-keep?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://quickbooks.intuit.com/r/bookkeeping/i-need-a-bookkeeper-2/"
+            },
+            {
+              "type": "url",
+              "url": "https://quickbooks.intuit.com/r/bookkeeping/what-is-virtual-bookkeeping//"
+            },
+            {
+              "type": "url",
+              "url": "https://cdn.www.sba.gov/app/uploads/2026/06/23232334/SBA%20Small%20Business%20Resource%20Guide%202026-2027.pdf?download=1#page=18"
+            },
+            {
+              "type": "url",
+              "url": "https://smark.org/wp-content/uploads/2023/09/Building-A-Successful-Business-Guide.pdf#page=7"
+            },
+            {
+              "type": "url",
+              "url": "https://www.score.org/articles/should-you-hire-accountant/"
+            },
+            {
+              "type": "url",
+              "url": "https://invoicefly.com/academy/hire-a-bookkeeper/"
+            },
+            {
+              "type": "url",
+              "url": "https://ramp.com/blog/when-to-hire-an-accountant/"
+            },
+            {
+              "type": "url",
+              "url": "https://missionaccountinghelp.com/technology/bookkeeping/hire-a-bookkeeper"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p583"
+            },
+            {
+              "type": "url",
+              "url": "https://extension.umaine.edu/publications/3010e/"
+            },
+            {
+              "type": "url",
+              "url": "https://s3.amazonaws.com/bb-cms/AppData/Websites/1076/Documents/SBA-Small-Business-Resource-Guide-2026-2027.pdf#page=18"
+            },
+            {
+              "type": "url",
+              "url": "https://www.claritytaxgroup.com/blog/bookkeeper-vs-cpa"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p4491.pdf#page=102"
+            },
+            {
+              "type": "url",
+              "url": "https://www.nxlevelorder.com/mledoux/Start-up%205th%20Edition/S_Guide5.pdf#page=482"
+            },
+            {
+              "type": "url",
+              "url": "https://www.growsd.org/media/userfiles/subsite_30/files/res-lib/Recordkeeping-in-Small-Business.pdf#page=15"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/Bookkeeping/comments/1fzvd89"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/smallbusiness/comments/165225d/advice_from_someone_who_wants_to_buy_a_business/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/smallbusiness/comments/17fv7yq"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/Bookkeeping/comments/1micztm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/smallbusiness/comments/1eg6uge"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/smallbusiness/comments/1frh6dr"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sba.gov/counseling/manage-your-business/?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.score.org/articles/should-you-hire-accountant/?utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_07a6aa8c05277d2b006b2868a08ac087d188a78f2f3757cd5c",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGixtKDqPm4perzKUkr3uiGoJLforYFHK7QyuJXbRisT4MiqCt-XpMbQkbE4bqFBypU739PXm42DEbXMndQoDwGGWiXk6we7vdoHc9Z-WsfWezAh1UKzTF6EoVMFHmg-arnqurWE3hTKaCLbLYpoW4xbLNa4etYbi7rVAAmcttw16KCGg23ToslYtidrjahVGWU9MXf6fdsf51Htb0YuJMLe6aEseWjvABkViwxE36eIihKw0FGXw2TSBPqeyMX1vCgLOW1WjmpszeG7uiQxEHtokLJPAHTMVHtpfXU3GQiQcf8y4X_mZf_3BAt_Yn1ODOUZsJXhGfSd5t10pY8iMtS5_9GaZuAu-H-OhepZlQKbJlXUmRdiOcWerNTrdipH1GeNZ_BJz3IMveY7wD8f_wqFrka9mc3KtX8BYC5_UnsU8H815LghNf-EI3fUxel3kROnchSL01qwdTxje1iLIOp4inp0d2RvQ79ERTXLTs_XazNQ62R2xTgetVFojgSLeBLtTIAwGUCuU-5vlxRWg8x_zcHxbOt4l7xPd2QAywT9Bkiuqimi9jxTfDZFsNDSgn6sIpEEpQWSdXCKP88579VMkjyinRK_lB_4t_BkwCb0AAfVwNBMuPDa2SEtcseg_WGsEj4g6kwWuF8a7O7EAGGD9-HUoS2vl1P-KaHe5vTbpQyEYRP3O9uSkhXzLJpBkvzraJ4pFE_G-wI1nBokkm_clYD_OtVGc_ylWUDFB7SCZrgnC7yhNQDW7UOyE1-qaKCUfEQ8xASObMsvU7gqs9eL_Pf5UHsSwEYFz0MNqXXKzCWZXctz_DQtR-FZBVsWctogLK06S-_p5Qb0w5lFCb1bweq8R-nZBaSeMPglKBkmya46_v35Ss2gkxJImcC7wU4j_Adpp-6ZM-W4ZNJLi6FXvu51LEnTrOHqA8h15jPihMSKDlFWsvdZ0rloJxyy8wnFkCYDgyrsSOj1DTLSNDQgRcw682l4HQhKBv_HJm5J1_M1kXT19rn05YxmhwusrC_dXVZNLCJuGPS56fDnYARxPAD1zItT95MyScjJxQngsHmS-2XRsdHOu2Yru54hcnnniEvnCruq5U0SwJAf7WPbRp95Ryn4kwpyHQqbOEdP_4SWEq6RYwVZKB-vj3PiBQv3MEJmm_4n41Swv4hqtN80f1hnsG7YOKh35EqKn3UxXN8YZ95CFA0ib6XeHov-_JcNTxqkjUhC2DmXiMMDWVgLIclUpx26WdnZUXKIPbVd0FrMijVTfyn6Cb3aeZ8QfO_JMJFr1EZxVwnd3-isLXk1eXpucJSW84wGXAcY7khTC-Ef7-vV2b7J3n9JApAyItE_axA81E10rX3lYzsrNu4v-59EreCVLtsrzid2lGxVqiX0gB5Yeqa0ZxotRr038fzB6ZM7rxgX3zravjzvy45NNnsS5hZH8mNHAFJAwHfrhx_lH5YzoMc_zF3stt3CDerlqocc3rNwpZ3-hosfXT6C-Xw5igB1T6o7GudvCaptVCqgm717aEfpqnnkvqzg73mocOL6J-lsI4yREdzFgpoRS3vHov1v0ObO_KY79kQD_NlLFZ8C0gV805f2Ib8FWyxJPeNa16xvJ5N8aIWKqlKNiyYiCxRj7zyE7PYKGh7cjzhfFPml-JEIyFlFKzsTK7aIQVmFWJ7gwmx_ks0Kihl5jrPJdDh9weXzLDy9TMWS-ZosQWROx3Fd2QCJ0EgA6pwFi7Ve2DY7ml8e6d7wU-jEgTEXQ1VJj4HmyN7lQ1F6fVQrInATl2hGzrWlz6JJE_-10_LRIBPt6DDPO13w3yww3Sgi8L4GBoHz1PL_OWnHXYzlooyz_jKLQKNvWwzcsEgtDyZlg5GrXx9WKtl4PP_wd6xMqwoZRsdUbA3H4msBKMRo5Xi9xp1_-ullDHBt1xjrhBIKyoBJPn2Vulvj2muw5jWwJjHuokZMoTjRx7i0Lh8ipVUailpYbiU9gisJ86h6aO1lbpjVWGYjgsMTwy1O-Q5OhPePJ5Q48zgiRccyTcNRQQRbIfhlgPCpNlmNRxv-zMwsYkYqGc6sb65l8q2L_C81rbRrSaHgjvSo2RwxFUub6xp0TerhAsKjBnDrhnvAmgGE9PIGFCO1AY-nidR8NqjUubNzcGJIPw-6E0UnyWeJlDeQ4QUrWf40Wg3s0TWlGl7cZ780wKZ8-cCCU02KE0nnHDYoNbRIkbIKwuIFYak6Z8vOnSHwTFmLwyZIMaXUTwQ0m-b_cWu5e3uj0tIzC4rUMnaP1azHtM1o8OsyjalOgp_lQjir5OoROjYEfFJgIpySJ_eEq9poJT-YzbGfln6fur-JoCAgVgf4w_6AdgBsXMaUHJNyd8cdQeMdnKmxOnwylV4A-cAe1e7HWfFn-_ugzXPK9hCqQhoXQIkR6tfuEPTQsAaOF_BLlz7N1W00Hl3VTBTZR56fOWweEsrAC5hy_o-YKnZIQOB0ByLG7OD_E2A0_pQyh6Znh08Cnftvehu8VKS4WyAy7kNk240jmjnLki2Pc_IN206Q_VwWEC2R15IHxlxHUFdn1Tgqxn8K2skA07vbkjNUqBhQytocmtGipbuYKmT4gDCOgWItIxSfYnlu2xH8afBbBT0D0w8sxPiix5JSRcj4niQVO3CGhEUf2ZGuBI7eJmt01d-PBZfAP6clAirk2rQ9rcSu9lhMe73IbXnnf97APEDWYBhfCs-DJ72eHl4S6jcjwpydBkzITet09YMSFaiWWU5Lbg5eGhnJgS76fZkSqQFblk8O-Th9WsYGYQGGBZegvFmh_XbwJrX_UdnCujmKnuuDQ4QQ65zAdBi8kFOH4kEgljzgrtfjVGlsJdeQ7usqTDt4um_mqlcDxOTLg0eYRZDhFPJy1-ie0MO4v97ssn7mbHlqxpUZcONfIFRN2CoU3Q_5pK3eb3mgXc5nLtK4Hi8BNkFsena55Lh_Mm6XZNywyDASwg==",
+        "summary": []
+      },
+      {
+        "id": "msg_07a6aa8c05277d2b006b2868a0ecd087d1a4d8ab6ecc8cf6eb",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 778,
+                "start_index": 651,
+                "title": "What kind of records should I keep | Internal Revenue Service",
+                "url": "https://www.irs.gov/businesses/small-businesses-self-employed/what-kind-of-records-should-i-keep?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1197,
+                "start_index": 1114,
+                "title": "Manage your business - Small Business Administration",
+                "url": "https://www.sba.gov/counseling/manage-your-business/?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1593,
+                "start_index": 1502,
+                "title": "Should You Hire an Accountant? - SCORE",
+                "url": "https://www.score.org/articles/should-you-hire-accountant/?utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "Here’s a practical way to hire a bookkeeper for a small business.\n\n## 1. Decide what you need them to do\n\nStart by listing the tasks you want off your plate. Common bookkeeper duties include:\n\n- Categorizing income and expenses\n- Reconciling bank and credit card accounts\n- Managing accounts payable and receivable\n- Creating monthly financial reports\n- Tracking sales tax or payroll entries\n- Cleaning up old books\n- Coordinating with your CPA at tax time\n\nThe IRS says your recordkeeping system should clearly show business income and expenses, and for many small businesses the business checking account is the main source for bookkeeping entries. ([irs.gov](https://www.irs.gov/businesses/small-businesses-self-employed/what-kind-of-records-should-i-keep?utm_source=openai))\n\n## 2. Know whether you need a bookkeeper, CPA, or both\n\nA **bookkeeper** handles day-to-day records. A **CPA/accountant** usually handles tax planning, tax filings, higher-level financial advice, and complex accounting issues. The SBA notes that small businesses may use a CPA, bookkeeper, or online service depending on their needs. ([sba.gov](https://www.sba.gov/counseling/manage-your-business/?utm_source=openai))\n\nFor many small businesses, the best setup is:\n\n- **Bookkeeper:** monthly books and reconciliations\n- **CPA:** tax returns, tax strategy, entity questions, and year-end review\n\nSCORE also notes that many small businesses use a part-time bookkeeper until they grow enough to justify a full-time position. ([score.org](https://www.score.org/articles/should-you-hire-accountant/?utm_source=openai))\n\n## 3. Choose the right hiring model\n\nYou have three main options:\n\n### Option A: Freelance or contract bookkeeper  \nBest for most small businesses. Usually monthly or hourly.\n\n### Option B: Bookkeeping firm  \nGood if you want backup coverage, standardized processes, and less dependency on one person.\n\n### Option C: In-house employee  \nBest if you have high transaction volume, daily bookkeeping needs, inventory complexity, or multiple locations.\n\nFor many small businesses, a **part-time outsourced bookkeeper** is the best first hire.\n\n## 4. Look for the right qualifications\n\nA good small-business bookkeeper should have:\n\n- Experience with businesses like yours\n- Proficiency in your accounting software, such as QuickBooks, Xero, or FreshBooks\n- Bank reconciliation experience\n- Understanding of chart of accounts\n- Ability to produce monthly reports\n- Strong communication skills\n- References from other business owners\n- Comfort working with your CPA\n\nHelpful credentials can include:\n\n- QuickBooks ProAdvisor\n- Certified Bookkeeper\n- Certified Public Bookkeeper\n- Accounting degree or prior accounting experience\n\nCredentials are useful, but practical small-business experience matters more.\n\n## 5. Ask strong interview questions\n\nAsk questions like:\n\n1. **What types of small businesses do you work with?**\n2. **Which accounting software do you specialize in?**\n3. **How often will you reconcile accounts?**\n4. **What reports will I receive each month?**\n5. **How do you handle messy or backlogged books?**\n6. **Will you communicate directly with my CPA?**\n7. **How do you protect client data and passwords?**\n8. **Do you work hourly, monthly, or fixed-fee?**\n9. **What do you need from me each month?**\n10. **Can you provide references?**\n\nAlso ask a practical scenario question:  \n**“If my bank balance doesn’t match QuickBooks, how would you find the issue?”**\n\nTheir answer should be clear, methodical, and understandable.\n\n## 6. Check references and do a small test project\n\nBefore giving full access, ask for 2–3 references. Then consider starting with a limited project, such as:\n\n- Reconcile one month of transactions\n- Clean up one account\n- Review your chart of accounts\n- Produce a sample profit and loss report\n\nThis lets you evaluate accuracy, responsiveness, and communication before committing.\n\n## 7. Protect your business\n\nDo **not** give unchecked financial control to a new bookkeeper.\n\nUse safeguards:\n\n- Give read-only bank access when possible\n- Never share your personal banking login\n- Use password managers with controlled access\n- Separate duties: the bookkeeper records bills, but you approve payments\n- Review bank statements monthly\n- Have your CPA review the books quarterly or annually\n- Require written engagement terms\n\nA bookkeeper should help organize your finances, not have unrestricted control over your money.\n\n## 8. Put the agreement in writing\n\nYour agreement should cover:\n\n- Scope of work\n- Monthly deadlines\n- Software used\n- Fee structure\n- Confidentiality\n- Data access\n- Who owns the accounting file\n- Termination terms\n- Deliverables, such as monthly P&L, balance sheet, and cash-flow report\n\nExample scope:\n\n> “Bookkeeper will reconcile two bank accounts and one credit card account monthly, categorize transactions, maintain accounts payable and receivable records, and provide monthly profit and loss and balance sheet reports by the 15th of each month.”\n\n## 9. Know what you should expect to pay\n\nPricing varies by location, complexity, transaction volume, and whether you hire an individual or firm. Typical arrangements include:\n\n- **Hourly:** often best for cleanup or irregular work\n- **Monthly flat fee:** best for ongoing bookkeeping\n- **Project fee:** best for catch-up or software setup\n\nExpect to pay more if you have payroll, inventory, job costing, sales tax, multiple entities, or messy historical books.\n\n## 10. Where to find a bookkeeper\n\nGood places to look:\n\n- Referrals from your CPA\n- Other small business owners\n- Local Chamber of Commerce\n- QuickBooks ProAdvisor directory\n- Xero advisor directory\n- LinkedIn\n- Upwork or similar platforms\n- Local bookkeeping firms\n- SBA or SCORE business advisor referrals\n\nReferrals from your CPA or another business owner are often the safest starting point.\n\n## Simple hiring checklist\n\nBefore hiring, confirm:\n\n- [ ] They have experience with your type of business  \n- [ ] They know your accounting software  \n- [ ] They can provide references  \n- [ ] They explain things clearly  \n- [ ] They offer monthly reports  \n- [ ] They will work with your CPA  \n- [ ] They have data-security practices  \n- [ ] You have a written agreement  \n- [ ] You keep approval authority over payments  \n\n## Best first step\n\nIf your books are simple, start with a **monthly contract bookkeeper**. Have them reconcile accounts, categorize transactions, and send you monthly financial reports. Then have your CPA review the books before tax time. This gives you clean records without the cost of a full-time hire."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 8601,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 1461,
+      "output_tokens_details": {
+        "reasoning_tokens": 80
+      },
+      "total_tokens": 10062
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

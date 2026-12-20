@@ -1,0 +1,2113 @@
+{
+  "request_metadata": {
+    "keyword": "I have a W-2 job, a rental property and some stock sales. Do I need a CPA or can I use tax software?",
+    "device": "desktop",
+    "location_id": null,
+    "language_code": "en",
+    "tag": "core-finding-accountant-2026-12-20",
+    "crawled_at": "2026-12-20 23:35:17",
+    "serp_url": "https://www.google.com/search?q=I+have+a+W-2+job%2C+a+rental+property+and+some+stock+sales.+Do+I+need+a+CPA+or+can+I+use+tax+software%3F&hl=en&gl=us&sourceid=chrome&ie=UTF-8&uule=w+CAIQICINVW5pdGVkIFN0YXRlcw==&pws=0"
+  },
+  "summary": {
+    "total_results": 2190000,
+    "organic_items_count": 98,
+    "status": "success",
+    "SERP_features": [
+      "ai_overview",
+      "people_also_ask",
+      "discussions_and_forums",
+      "video",
+      "related_searches"
+    ]
+  },
+  "items": [
+    {
+      "type": "ai_overview",
+      "rank_absolute": 1,
+      "rank_group": 1,
+      "position": "top",
+      "overview": "You can use tax software if this is a steady-state year with straightforward investments, though I would choose a CPA for your first year owning the rental property.\nYour combination of a W-2, a single rental property, and stock sales is a very common tax profile in the United States. Every major consumer tax platform supports the forms you need: Form 1040 (W-2), Schedule E and Form 4562 (rental income and depreciation), and Schedule D / Form 8949 (stock sales via Form 1099-B). Whether you should DIY or hire a pro comes down to setup complexity and cost.\nTax Software vs. CPA Comparison\nFeatureUpgraded Tax Software (DIY)CPA or Enrolled Agent (EA)\nEstimated Cost$50 – $150+ (requires \"Premier\" or \"Self-Employed\" tiers plus state filing fees)\n$400 – $1,000+ (varies by location and record organization)\nW-2 & Stock SalesAutomatically imports W-2s and most standard 1099-Bs\nHandled for you; verifies missing cost basis or wash sales\nRental PropertyWalks you through Schedule E expenses and calculates depreciation via interview questions\nSets up your initial depreciable basis, separates land vs. building value, and optimizes deductions\nTax StrategyReactive (only reports what happened last year)\nProactive (advises on passive activity loss limits, repairs vs. improvements, and future sales)\nAudit SupportExtra fee for guidance; you still represent yourself unless you pay for higher tiers\nFull representation before the IRS\nWhen Tax Software Is Enough\nYour rental property is already established. If you claimed depreciation on prior tax returns and simply need to carry those numbers forward with standard income and expenses (mortgage interest, property taxes, insurance, routine repairs), software handles this smoothly.\nYour stock sales are standard brokerage transactions. If you sold standard stocks or ETFs and your broker reported the cost basis on Form 1099-B, software imports the data cleanly. (Note: Free tiers like TurboTax Free Edition do not cover stock sales or rentals; you will need a paid investment/rental tier, or lower-cost alternatives like FreeTaxUSA).\nYou keep clean records. You already separate personal expenses from rental expenses and have clear totals for the year.\nWhen You Should Hire a CPA\nThis is your first year renting the property. Setting up your initial cost basis (separating the non-depreciable land value from the building value and factoring in closing costs) is the most critical step. Mistakes here compound every year and create headaches when you eventually sell due to depreciation recapture.\nYou made major renovations or improvements. A CPA ensures you properly capitalize and depreciate capital improvements rather than improperly deducting them as immediate repairs, or helps you apply safe-harbor rules.\nYou have complex equity compensation or missing cost basis. If your stock sales involve Restricted Stock Units (RSUs), Employee Stock Purchase Plans (ESPPs), Incentive Stock Options (ISOs), or shares where the broker didn't report the cost basis, software often double-taxes the income if you don't manually adjust Form 8949.\nYour W-2 income is high. Rental losses are generally considered passive and may be phased out depending on your Adjusted Gross Income (AGI). A CPA can help you navigate passive loss carryforwards.\nA Practical Middle Ground\nIf you want to keep costs down without risking setup errors, hire a CPA for one year to establish your rental property's depreciation schedule and review your investment reporting. Once the foundation is set accurately on your return, you can use those exact figures to file with tax software yourself in subsequent years.\nTo help narrow this down:\nIs this your first year reporting the rental property, or have you already depreciated it on past returns?\nAre your stock sales from a standard brokerage account, or do they involve employer stock (like RSUs or ESPPs)?\n",
+      "sources": [
+        {
+          "title": "Rental Real Estate and Taxes",
+          "url": "https://turbotax.intuit.com/tax-tips/rental-property/real-estate-tax-and-rental-property/L3e09vT71",
+          "domain": "turbotax.intuit.com",
+          "source_name": "TurboTax",
+          "snippet": "Nov 1, 2026 — ###### Bonus Depreciation: Taxpayers can make an election to opt out of the bonus depreciation rules and use 50% bonus first year ..."
+        },
+        {
+          "title": "TurboTax vs. CPA: What's Right for Your Taxes? - SmartAsset",
+          "url": "https://smartasset.com/taxes/turbotax-vs-cpa",
+          "domain": "smartasset.com",
+          "source_name": "SmartAsset",
+          "snippet": "Sep 29, 2026 — TurboTax may be enough for taxpayers with relatively straightforward income and investments, while a CPA can offer more personaliz..."
+        },
+        {
+          "title": "Tax Software vs. a CPA: When to Do Your Own Taxes | VarStan",
+          "url": "https://varstan.com/news/tax-software-vs-cpa/",
+          "domain": "varstan.com",
+          "source_name": "VarStan",
+          "snippet": "Oct 27, 2026 — Tax software has become very good at the returns it was built for, and a professional preparer costs real money. So the question i..."
+        }
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 2,
+      "rank_group": 1,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.reddit.com",
+      "url": "https://www.reddit.com/r/tax/comments/1c9hlcl/at_what_income_level_should_you_use_an_accountant/",
+      "title": "At what income level should you use an accountant to file ...",
+      "description": "I’m 31 and make ~200k a year. My taxes are very simple as it’s only one income from one employer. No other streams of income. I do have a retirement ...",
+      "breadcrumb": "150+ comments  ·  2 years ago",
+      "highlighted_terms": [
+        "does"
+      ]
+    },
+    {
+      "type": "people_also_ask",
+      "rank_absolute": 3,
+      "rank_group": 1,
+      "serp_features": [
+        "people_also_ask"
+      ],
+      "position": "center",
+      "title": "People also ask",
+      "links": [],
+      "searches": [
+        "How to offset W-2 income with rental property?",
+        "Can I file taxes without CPA?",
+        "What is the best tax preparation software for rental property?",
+        "What is the best tax software for landlords?"
+      ]
+    },
+    {
+      "type": "discussions_and_forums",
+      "rank_absolute": 4,
+      "rank_group": 1,
+      "serp_features": [
+        "discussions_and_forums"
+      ],
+      "position": "center",
+      "title": "Discussions and forums",
+      "links": [
+        {
+          "url": "https://www.reddit.com/r/tax/comments/1qbujdh/do_i_need_an_accountant_rental_income_and_sold_a/",
+          "title": "Do I need an accountant? Rental income and sold a property."
+        },
+        {
+          "url": "https://www.facebook.com/groups/lovelandersgroup/posts/1517750196272080/",
+          "title": "CPA vs tax preparer- I am single, W2 employed and own a few rental ..."
+        },
+        {
+          "url": "https://www.bogleheads.org/forum/viewtopic.php?t=465589",
+          "title": "Do I need a CPA?"
+        }
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 5,
+      "rank_group": 2,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "turbotax.intuit.com",
+      "url": "https://turbotax.intuit.com/tax-tips/videos/video-tax-tips-for-rental-property-income/c4d8hi9vQ",
+      "title": "Video: Tax Tips for Rental Property Income",
+      "description": "Yes, so you would report your income on your Schedule E, and that would go with your personal taxes. But don't forget, you also get to deduct ...",
+      "breadcrumb": "https://turbotax.intuit.com › tax-tips › videos › video-tax...",
+      "highlighted_terms": [
+        "income"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 6,
+      "rank_group": 3,
+      "position": "center",
+      "serp_features": [],
+      "domain": "turbotax.intuit.com",
+      "url": "https://turbotax.intuit.com/tax-tips/rental-property/real-estate-tax-and-rental-property/L3e09vT71",
+      "title": "Rental Real Estate and Taxes - TurboTax Tax Tips & Videos",
+      "description": "Nov 1, 2026 — Rental income is typically taxable, and you likely need to report your rental income and any qualifying deductions on Schedule E, ...Read more",
+      "breadcrumb": "https://turbotax.intuit.com › ... › Rental Property",
+      "highlighted_terms": [
+        "Rental income"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 7,
+      "rank_group": 4,
+      "position": "center",
+      "serp_features": [],
+      "domain": "utaxes.com",
+      "url": "https://utaxes.com/compare/tax-software-vs-cpa",
+      "title": "Tax Software vs a CPA: When to Do Your Own Taxes",
+      "description": "Dec 5, 2026 — If your return is W-2 wages and the standard deduction, software is usually enough. Hire a pro when you are self-employed, own rental property, ...Read more",
+      "breadcrumb": "https://utaxes.com › Compare",
+      "highlighted_terms": [
+        "software is usually enough"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 8,
+      "rank_group": 5,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=3Mj-IJPTsfQ",
+      "title": "How To REDUCE W-2 Taxes By Owning Rental Property",
+      "description": "Can I reduce my W2 taxes by owning rental property? CPA will answer ALL your questions. Phone: 800.706.4741. W-2 Taxes By Owning Rental ...",
+      "breadcrumb": "8.1K+ views  ·  4 years ago",
+      "highlighted_terms": [
+        "CPA will answer ALL your questions"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 9,
+      "rank_group": 6,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.avail.com",
+      "url": "https://www.avail.com/education/articles/should-you-create-an-llc-for-your-rental-property",
+      "title": "Should You Put Your Rental in an LLC? Pros, Cons & Costs",
+      "description": "Nov 16, 2026 — Consult a Certified Public Accountant (CPA) or tax advisor before applying these options: Use a 1031 exchange: Defer capital gains taxes",
+      "breadcrumb": "https://www.avail.com › education › articles › should-y...",
+      "highlighted_terms": [
+        "CPA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 10,
+      "rank_group": 7,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.irs.gov",
+      "url": "https://www.irs.gov/tax-professionals/choosing-a-tax-professional",
+      "title": "Choosing a tax professional | Internal Revenue Service",
+      "description": "Aug 21, 2026 — Anyone can be a paid tax return preparer as long as they have an IRS Preparer Tax Identification Number (PTIN). However, tax differing levels ...",
+      "breadcrumb": "https://www.irs.gov › tax-professionals › choosing-a-tax-...",
+      "highlighted_terms": [
+        "can"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 11,
+      "rank_group": 8,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.freetaxusa.com",
+      "url": "https://www.freetaxusa.com/rental-income/",
+      "title": "$0 Federal Filing with Rental Income",
+      "description": "100% free federal tax filing. E-File your Schedule E directly to the IRS. 2026 tax preparation software.",
+      "breadcrumb": "https://www.freetaxusa.com › rental-income",
+      "highlighted_terms": [
+        "tax"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 12,
+      "rank_group": 1,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "Do I need a CPA for my personal taxes"
+        },
+        {
+          "url": "",
+          "title": "Hiring a CPA for personal taxes"
+        },
+        {
+          "url": "",
+          "title": "Can a cpa get you more money than turbotax"
+        },
+        {
+          "url": "",
+          "title": "Tax preparer vs CPA"
+        },
+        {
+          "url": "",
+          "title": "How much does a CPA cost"
+        },
+        {
+          "url": "",
+          "title": "Tax CPA near me"
+        },
+        {
+          "url": "",
+          "title": "Is Jackson Hewitt a cpa"
+        },
+        {
+          "url": "",
+          "title": "Tax accountant near me"
+        }
+      ],
+      "searches": [
+        "Do I need a CPA for my personal taxes",
+        "Hiring a CPA for personal taxes",
+        "Can a cpa get you more money than turbotax",
+        "Tax preparer vs CPA",
+        "How much does a CPA cost",
+        "Tax CPA near me",
+        "Is Jackson Hewitt a cpa",
+        "Tax accountant near me"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 13,
+      "rank_group": 9,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.facebook.com",
+      "url": "https://www.facebook.com/groups/lovelandersgroup/posts/1517750196272080/",
+      "title": "CPA vs tax preparer- I am single, W2 employed and own a ...",
+      "description": "CPA vs tax preparer- I am single, W2 employed and own a few rental homes.  I have been using a CPA for when I had an LLC, now dissolved and am now wondering ...",
+      "breadcrumb": "20+ comments  ·  1 year ago"
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 14,
+      "rank_group": 10,
+      "position": "center",
+      "serp_features": [],
+      "domain": "taxstra.com",
+      "url": "https://taxstra.com/real-estate-accounting-software/",
+      "title": "Real Estate Accounting Software: A CPA's 2026 Field Guide",
+      "description": "Jul 10, 2026 — A CPA firm that keeps investor books daily ranks real estate accounting software by portfolio size, entity structure, and tax readiness.",
+      "breadcrumb": "https://taxstra.com › Real Estate Investors",
+      "highlighted_terms": [
+        "CPA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 15,
+      "rank_group": 11,
+      "position": "center",
+      "serp_features": [],
+      "domain": "smartasset.com",
+      "url": "https://smartasset.com/taxes/turbotax-vs-cpa",
+      "title": "TurboTax vs. CPA: What's Right for Your Taxes?",
+      "description": "Sep 29, 2026 — TurboTax helps you do your own taxes while a CPA can handle all of your taxes for you. Find out the differences and when to use both.",
+      "breadcrumb": "https://smartasset.com › SmartReads › Taxes › Tax Filing",
+      "highlighted_terms": [
+        "TurboTax helps you do your own taxes"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 16,
+      "rank_group": 12,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.biggerpockets.com",
+      "url": "https://www.biggerpockets.com/forums/51/topics/1028296-should-i-do-my-own-taxes-or-hire-a-cpa",
+      "title": "Should I do my own taxes or hire a CPA?",
+      "description": "Absolutely hire a CPA. Unless you're an accountant ourself. I can't imagine doing my own taxes every year with a W2 + rental properties. Putting together the ...Read more",
+      "breadcrumb": "https://www.biggerpockets.com › forums › topics › 1028...",
+      "highlighted_terms": [
+        "Absolutely hire a CPA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 17,
+      "rank_group": 13,
+      "position": "center",
+      "serp_features": [],
+      "domain": "donahuecpa.biz",
+      "url": "https://donahuecpa.biz/cpa-vs-taxes/",
+      "title": "CPA vs Doing Taxes Yourself",
+      "description": "A CPA will assess rental losses and rental deductions, and may even work with you to track this information throughout each year. Tax Software. There are a ...Read more",
+      "breadcrumb": "https://donahuecpa.biz › cpa-vs-taxes",
+      "highlighted_terms": [
+        "CPA will"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 18,
+      "rank_group": 14,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.thetaxadviser.com",
+      "url": "https://www.thetaxadviser.com/issues/2020/oct/maze-real-estate-rentals/",
+      "title": "The maze of real estate rentals",
+      "description": "Oct 1, 2020 — Rental income will not be subject to the net investment income tax if it is derived from a trade or business that is not a passive activity.Read more",
+      "breadcrumb": "https://www.thetaxadviser.com › Magazines",
+      "highlighted_terms": [
+        "Rental income will"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 19,
+      "rank_group": 15,
+      "position": "center",
+      "serp_features": [],
+      "domain": "comptroller.texas.gov",
+      "url": "https://comptroller.texas.gov/taxes/publications/96-259.php",
+      "title": "Taxable Services - Texas Comptroller",
+      "description": "The term \"taxable services\" is defined in Tax Code Section 151.0101, Taxable Services to include 16 broad categories of services.Read more",
+      "breadcrumb": "https://comptroller.texas.gov › taxes › publications",
+      "highlighted_terms": [
+        "Tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 20,
+      "rank_group": 16,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.hymanfinancial.com",
+      "url": "https://www.hymanfinancial.com/post/do-i-need-a-cpa-for-my-taxes",
+      "title": "Do I Need a CPA for My Taxes? 7 Situations to Consider",
+      "description": "Jan 6, 2026 — Not every tax return requires a CPA. Learn seven situations where professional tax guidance can help, from business ownership to rental losses ...Read more",
+      "breadcrumb": "https://www.hymanfinancial.com › Blog",
+      "highlighted_terms": [
+        "Learn seven situations where professional tax guidance can help"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 21,
+      "rank_group": 17,
+      "position": "center",
+      "serp_features": [],
+      "domain": "wcginc.com",
+      "url": "https://wcginc.com/kb-rental-property/real-estate-professional-status-frequently-asked-questions/",
+      "title": "Real Estate Professional Status Frequently Asked Questions",
+      "description": "May 27, 2025 — Yes, if they meet both the 750-hour and more-than-50% tests through real property activities. Common strategy! What happens if I qualify for ...Read more",
+      "breadcrumb": "https://wcginc.com › kb-rental-property › real-estate-pr...",
+      "highlighted_terms": [
+        "property"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 22,
+      "rank_group": 18,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.facebook.com",
+      "url": "https://www.facebook.com/TheCPADude/videos/can-a-w-2-worker-really-wipe-out-their-federal-taxes-with-real-estate-dont-think/1850002712995761/",
+      "title": "Can a W-2 worker really wipe out their federal taxes with real ...",
+      "description": "Don't think all hope is lost if you work a W-2 job, the short-term rental loophole is built for this. By listing a property on Airbnb, the IRS ...",
+      "breadcrumb": "20+ reactions  ·  1 month ago",
+      "highlighted_terms": [
+        "work"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 23,
+      "rank_group": 2,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "Do I need a CPA for my personal taxes"
+        },
+        {
+          "url": "",
+          "title": "Hiring a CPA for personal taxes"
+        },
+        {
+          "url": "",
+          "title": "Can a cpa get you more money than turbotax"
+        },
+        {
+          "url": "",
+          "title": "Tax preparer vs CPA"
+        },
+        {
+          "url": "",
+          "title": "How much does a CPA cost"
+        },
+        {
+          "url": "",
+          "title": "Tax CPA near me"
+        },
+        {
+          "url": "",
+          "title": "Is Jackson Hewitt a cpa"
+        },
+        {
+          "url": "",
+          "title": "Tax accountant near me"
+        }
+      ],
+      "searches": [
+        "Do I need a CPA for my personal taxes",
+        "Hiring a CPA for personal taxes",
+        "Can a cpa get you more money than turbotax",
+        "Tax preparer vs CPA",
+        "How much does a CPA cost",
+        "Tax CPA near me",
+        "Is Jackson Hewitt a cpa",
+        "Tax accountant near me"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 24,
+      "rank_group": 19,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.quora.com",
+      "url": "https://www.quora.com/I-have-a-full-time-job-own-two-long-term-rental-units-and-two-short-term-rental-units-should-I-hire-a-cpa-or-just-visit-the-tax-man-once-a-year",
+      "title": "I have a full time job, own two long term rental units, and ...",
+      "description": "Use a tax software program or the website of a service like TurboTax or H&R Block. 3. Get professional help from a Certified Public Accountant ...Read more",
+      "breadcrumb": "30+ answers  ·  8 years ago",
+      "highlighted_terms": [
+        "Use a tax software program"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 25,
+      "rank_group": 20,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.cnbc.com",
+      "url": "https://www.cnbc.com/select/best-tax-software/",
+      "title": "Best Tax Software of 2026 | CNBC Select",
+      "description": "TurboTax offers free Do It Yourself filing for simple federal and state returns. The paid DIY Deluxe tier is aimed at W-2 filers looking to itemize, while DIY ...Read more",
+      "breadcrumb": "https://www.cnbc.com › CNBC Select › Taxes",
+      "highlighted_terms": [
+        "TurboTax offers free Do It Yourself filing"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 26,
+      "rank_group": 21,
+      "position": "center",
+      "serp_features": [],
+      "domain": "finance.yahoo.com",
+      "url": "https://finance.yahoo.com/markets/articles/answer-5-questions-determine-self-170042404.html",
+      "title": "Answer These 5 Questions To Determine If You Should ...",
+      "description": "Dec 2, 2026 — Most tax software can handle a simple side gig or a few stock sales. If you're tracking business expenses, depreciation on a rental or dozens of ...Read more",
+      "breadcrumb": "https://finance.yahoo.com › markets › articles › answer-...",
+      "highlighted_terms": [
+        "Most tax software can handle a simple side gig or a few stock sales"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 27,
+      "rank_group": 22,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.hrblock.com",
+      "url": "https://www.hrblock.com/tax-center/income/real-estate/rental-income-taxes/",
+      "title": "Navigating taxes on rental income",
+      "description": "Sep 29, 2021 — Specifically, the IRS requires that you report all rental income on your tax return, as well as the associated expenses. Whether you're renting ...Read more",
+      "breadcrumb": "https://www.hrblock.com › income › real-estate › rental-i...",
+      "highlighted_terms": [
+        "requires"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 28,
+      "rank_group": 23,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.abovethecanopy.us",
+      "url": "https://www.abovethecanopy.us/turbotax-vs-accountant/",
+      "title": "Turbotax vs. Accountant: When Should You Hire a CPA?",
+      "description": "Turbotax is a convenient tax filing resource, but it also has significant limitations. Here's when you should shell out the dough to hire a real life CPA.",
+      "breadcrumb": "https://www.abovethecanopy.us › Blog",
+      "highlighted_terms": [
+        "Turbotax is a convenient tax filing resource"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 29,
+      "rank_group": 24,
+      "position": "center",
+      "serp_features": [],
+      "domain": "pburgoscpa.com",
+      "url": "https://pburgoscpa.com/diy-tax-software-or-a-cpa-a-brooklyn-guide-to-choosing/",
+      "title": "DIY Tax Software or a CPA? A Brooklyn Guide to Choosing",
+      "description": "This guide explains how to decide between DIY tax preparation and working with a CPA. Who Can Usually File on Their Own. A single W-2 job with little change ...Read more",
+      "breadcrumb": "https://pburgoscpa.com › Taxes",
+      "highlighted_terms": [
+        "tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 30,
+      "rank_group": 25,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.bogleheads.org",
+      "url": "https://www.bogleheads.org/forum/viewtopic.php?t=465589",
+      "title": "Do I need a CPA?",
+      "description": "Dec 28, 2025 — Depending on your time and your tolerance for risk, why not hire a CPA (so you know the newly-complicated taxes will be done) and also do them ...Read more",
+      "breadcrumb": "https://www.bogleheads.org › forum › viewtopic",
+      "highlighted_terms": [
+        "why not hire a CPA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 31,
+      "rank_group": 26,
+      "position": "center",
+      "serp_features": [],
+      "domain": "1800accountant.com",
+      "url": "https://1800accountant.com/blog/when-should-a-landlord-hire-an-accountant",
+      "title": "When Should a Landlord Hire an Accountant?",
+      "description": "Oct 9, 2026 — Yes, the fees you pay to a professional accountant are fully tax-deductible for landlords. These costs are considered ordinary and necessary ...Read more",
+      "breadcrumb": "https://1800accountant.com › blog › when-should-a-land...",
+      "highlighted_terms": [
+        "tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 32,
+      "rank_group": 27,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.sba.gov",
+      "url": "https://www.sba.gov/counseling/manage-your-business/",
+      "title": "Manage your business - Small Business Administration",
+      "description": "You might want to get help with your accounting. Consider hiring a certified public accountant (CPA), bookkeeper, or using an online service. A CPA will ...Read more",
+      "breadcrumb": "https://www.sba.gov › Counseling",
+      "highlighted_terms": [
+        "might want"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 33,
+      "rank_group": 28,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.rexrentals.com",
+      "url": "https://www.rexrentals.com/blog/do-you-really-need-a-cpa",
+      "title": "Do You Really Need A CPA",
+      "description": "Jul 31, 2023 — CPAs who specialize in real estate investing understand the nuances of tax laws that apply to rental properties. They can help you identify ...Read more",
+      "breadcrumb": "https://www.rexrentals.com › blog › do-you-really-need-...",
+      "highlighted_terms": [
+        "CPAs who specialize in real estate investing"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 34,
+      "rank_group": 3,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "Do I need a CPA for my personal taxes"
+        },
+        {
+          "url": "",
+          "title": "Hiring a CPA for personal taxes"
+        },
+        {
+          "url": "",
+          "title": "Can a cpa get you more money than turbotax"
+        },
+        {
+          "url": "",
+          "title": "Tax preparer vs CPA"
+        },
+        {
+          "url": "",
+          "title": "How much does a CPA cost"
+        },
+        {
+          "url": "",
+          "title": "Tax CPA near me"
+        },
+        {
+          "url": "",
+          "title": "Is Jackson Hewitt a cpa"
+        },
+        {
+          "url": "",
+          "title": "Tax accountant near me"
+        }
+      ],
+      "searches": [
+        "Do I need a CPA for my personal taxes",
+        "Hiring a CPA for personal taxes",
+        "Can a cpa get you more money than turbotax",
+        "Tax preparer vs CPA",
+        "How much does a CPA cost",
+        "Tax CPA near me",
+        "Is Jackson Hewitt a cpa",
+        "Tax accountant near me"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 35,
+      "rank_group": 29,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.meruaccounting.com",
+      "url": "https://www.meruaccounting.com/cpa-for-personal-taxes/",
+      "title": "CPA for Personal Taxes: When to Hire a Tax Professional",
+      "description": "Dec 9, 2026 — You feel at ease using tax software and can review your return with care. When hiring a CPA makes sense: You have rental income, business income ...Read more",
+      "breadcrumb": "https://www.meruaccounting.com › Industries",
+      "highlighted_terms": [
+        "You feel at ease using tax software"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 36,
+      "rank_group": 30,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.justanswer.com",
+      "url": "https://www.justanswer.com/capital-gains-tax/wngus-tax-on-rental-income-and-stock-sales.html",
+      "title": "Tax Strategies for Rentals & Stocks: Expert CPA Q&A Help",
+      "description": "Oct 29, 2026 — I would like to speak with a cpa regarding the sale of rental property and using the NIT Investment tax if possible. Five star expert rating ...Read more",
+      "breadcrumb": "https://www.justanswer.com › capital-gains-tax › wngus...",
+      "highlighted_terms": [
+        "would"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 37,
+      "rank_group": 31,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.cbh.com",
+      "url": "https://www.cbh.com/insights/articles/real-estate-professional-status-reps-tax-benefits/",
+      "title": "Real Estate Professional Status: Requirements & Tax ...",
+      "description": "Oct 23, 2025 — Learn how to obtain the IRS real estate professional tax status. Read about requirements, tax benefits and strategies to improve your ...",
+      "breadcrumb": "https://www.cbh.com › Insights",
+      "highlighted_terms": [
+        "Learn how to obtain the IRS real estate professional tax status"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 38,
+      "rank_group": 32,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=VbGvQGWdFw4",
+      "title": "Ask a CPA #1 - Selling Rentals & Small Business Tax Tips",
+      "description": "Join hosts Brett Philips, CPA, and Russell Wallace, CPA, as they kick off the Ask a CPA podcast, where they tackle real tax and accounting ...",
+      "breadcrumb": "240+ views  ·  1 year ago",
+      "highlighted_terms": [
+        "CPA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 39,
+      "rank_group": 33,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.facebook.com",
+      "url": "https://www.facebook.com/groups/multifamilypropertiesforsale/posts/9695494770470822/",
+      "title": "Question. Do any of you have any feedback on this? I am ...",
+      "description": "Question.  Do any of you have any feedback on this?  I am trying to decide between using a CPA and Turbotax for my taxes this year.  We own a rental property. ...",
+      "breadcrumb": "5 comments  ·  1 year ago"
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 40,
+      "rank_group": 34,
+      "position": "center",
+      "serp_features": [],
+      "domain": "ttlc.intuit.com",
+      "url": "https://ttlc.intuit.com/community/get-your-taxes-done-using-turbotax-6/i-am-a-full-time-w2-employee-and-work-part-time-in-real-estate-i-have-1099-income-and-some-expenses-should-i-use-the-self-employed-tax-forms-301210",
+      "title": "I am a Full Time W2 employee and work part time in real ...",
+      "description": "Jun 1, 2019 — No text available",
+      "breadcrumb": "https://ttlc.intuit.com › community › i-am-a-full-time-w2..."
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 41,
+      "rank_group": 35,
+      "position": "center",
+      "serp_features": [],
+      "domain": "boomtax.com",
+      "url": "https://boomtax.com/personas/cpa/",
+      "title": "Client-by-Client 1099 & W-2 E-Filing for CPAs",
+      "description": "As a CPA or tax professional, you file 1099s and W-2s for dozens or hundreds of clients. BoomTax provides the multi-client tools you need: client-by-client ...Read more",
+      "breadcrumb": "https://boomtax.com › personas",
+      "highlighted_terms": [
+        "CPA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 42,
+      "rank_group": 36,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.irs.gov",
+      "url": "https://www.irs.gov/publications/p925",
+      "title": "Publication 925 (2025), Passive Activity and At-Risk Rules",
+      "description": "Apr 30, 2026 — The rental property was used mainly in that trade or business activity during the current year, or during at least 2 of the 5 preceding tax ...Read more",
+      "breadcrumb": "https://www.irs.gov › publications",
+      "highlighted_terms": [
+        "rental property was used"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 43,
+      "rank_group": 37,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.merceradvisors.com",
+      "url": "https://www.merceradvisors.com/taxes/15-legitimate-tax-write-offs-for-real-estate-agents-to-track/",
+      "title": "15 Legitimate Tax Write-Offs for Real Estate Agents To Track",
+      "description": "Sep 29, 2025 — Because most real estate agents are self‑employed, tracking legitimate business expenses can significantly reduce taxable income.Read more",
+      "breadcrumb": "https://www.merceradvisors.com › Tax Planning",
+      "highlighted_terms": [
+        "real estate"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 44,
+      "rank_group": 38,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.linkedin.com",
+      "url": "https://www.linkedin.com/posts/goldstone-tax-accounting_goldstonetc-taxplanning-passiveactiveincome-activity-7491503075774447616-KWe8",
+      "title": "Tax Treatment of Rental Income vs W-2 and 1099 Income",
+      "description": "Aug 7, 2026 — Real estate rental income, business income, 1099 income, and W-2 wages are not all treated the same for tax purposes — and understanding the ...",
+      "breadcrumb": "https://www.linkedin.com › posts › goldstone-tax-accoun...",
+      "highlighted_terms": [
+        "Real estate rental income"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 45,
+      "rank_group": 4,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "Do I need a CPA for my personal taxes"
+        },
+        {
+          "url": "",
+          "title": "Hiring a CPA for personal taxes"
+        },
+        {
+          "url": "",
+          "title": "Can a cpa get you more money than turbotax"
+        },
+        {
+          "url": "",
+          "title": "Tax preparer vs CPA"
+        },
+        {
+          "url": "",
+          "title": "How much does a CPA cost"
+        },
+        {
+          "url": "",
+          "title": "Tax CPA near me"
+        },
+        {
+          "url": "",
+          "title": "Is Jackson Hewitt a cpa"
+        },
+        {
+          "url": "",
+          "title": "Tax accountant near me"
+        }
+      ],
+      "searches": [
+        "Do I need a CPA for my personal taxes",
+        "Hiring a CPA for personal taxes",
+        "Can a cpa get you more money than turbotax",
+        "Tax preparer vs CPA",
+        "How much does a CPA cost",
+        "Tax CPA near me",
+        "Is Jackson Hewitt a cpa",
+        "Tax accountant near me"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 46,
+      "rank_group": 39,
+      "position": "center",
+      "serp_features": [],
+      "domain": "reedcorp.tax",
+      "url": "https://reedcorp.tax/helpful-guides/realtors/realtor-1099-vs-w2-broker/",
+      "title": "Realtor 1099 From Broker Explained 2026 - Reed Corporation",
+      "description": "Realtor 1099 From Broker Explained 2026. Practical guidance from a licensed NYC CPA at The Reed Corporation.",
+      "breadcrumb": "https://reedcorp.tax › ... › Realtor Tax Guides",
+      "highlighted_terms": [
+        "CPA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 47,
+      "rank_group": 40,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.aetaxadvisors.com",
+      "url": "https://www.aetaxadvisors.com/blog/owner-faq-can-a-full-time-w-2-employee-qualify-as-a-real-estate-professional/",
+      "title": "Can a full-time W-2 employee qualify as a real estate ...",
+      "description": "The direct answer. It is possible only if the actual facts satisfy the qualification requirements, including the more-than-half personal-services test.Read more",
+      "breadcrumb": "https://www.aetaxadvisors.com › Blog"
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 48,
+      "rank_group": 41,
+      "position": "center",
+      "serp_features": [],
+      "domain": "wiserinvestor.com",
+      "url": "https://wiserinvestor.com/tax-returns-do-it-yourself-or-hire-a-cpa/",
+      "title": "Tax Returns: Do-it-Yourself or Hire a CPA?",
+      "description": "Several online “do-it-yourself” tax-preparation software packages can ... income from W-2 employment and taking the Standard Deduction. These services ...Read more",
+      "breadcrumb": "https://wiserinvestor.com › tax-returns-do-it-yourself-or...",
+      "highlighted_terms": [
+        "do"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 49,
+      "rank_group": 42,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.roiassociatespllc.com",
+      "url": "https://www.roiassociatespllc.com/faq.php",
+      "title": "Frequently Asked Questions Page | ROI Associates PLLC",
+      "description": "For typical W-2 tax returns the fees can range between $100-$250. If ... CPA tax services are amongst some of the best tax preparation services you can ...Read more",
+      "breadcrumb": "https://www.roiassociatespllc.com › faq",
+      "highlighted_terms": [
+        "W"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 50,
+      "rank_group": 43,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.therealestatecpa.com",
+      "url": "https://www.therealestatecpa.com/guide-to-qualifying-as-a-real-estate-professional/",
+      "title": "Real Estate Professional Status: How to Qualify",
+      "description": "3 days ago — ... use eligible rental losses to offset W‑2 wages or business income. I ... work, what would have changed for the rental? Think back to ...Read more",
+      "breadcrumb": "https://www.therealestatecpa.com › guide-to-qualifying-...",
+      "highlighted_terms": [
+        "use"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 51,
+      "rank_group": 44,
+      "position": "center",
+      "serp_features": [],
+      "domain": "jaziento.com",
+      "url": "https://jaziento.com/blog/rental-software-alternative-tax-season.html",
+      "title": "Rental Property Software Alternative for Tax Season - Jaziento",
+      "description": "Nov 12, 2026 — Both include an IRS Schedule E tab (15 lines) with category totals you can share with your accountant, and the Command Suite adds portfolio ...Read more",
+      "breadcrumb": "https://jaziento.com › blog › rental-software-alternative-t...",
+      "highlighted_terms": [
+        "with"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 52,
+      "rank_group": 45,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.biggerpockets.com",
+      "url": "https://www.biggerpockets.com/forums/51/topics/969366-cpa-charging-me-3-000-to-prepare-simple-tax-return",
+      "title": "CPA charging me $3000 to prepare simple tax return?!!!",
+      "description": "Two W-2 income, 3 single family rental properties, and some stock sales. ... What tax software do you use to manage your rental property expenses and depreciation ...Read more",
+      "breadcrumb": "https://www.biggerpockets.com › forums › topics › 9693...",
+      "highlighted_terms": [
+        "W"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 53,
+      "rank_group": 46,
+      "position": "center",
+      "serp_features": [],
+      "domain": "repsagent.net",
+      "url": "https://repsagent.net/blog/real-estate-professional-w2-job",
+      "title": "Can You Qualify as a Real Estate Professional With a W-2 ...",
+      "description": "If You Do Qualify, Your Records Have to Be Airtight ... W-2 earners claiming REP status face extra scrutiny because it is rare. The IRS knows the math is hard, ...Read more",
+      "breadcrumb": "https://repsagent.net › Blog",
+      "highlighted_terms": [
+        "Do"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 54,
+      "rank_group": 47,
+      "position": "center",
+      "serp_features": [],
+      "domain": "iota-finance.com",
+      "url": "https://iota-finance.com/iota-finance-blog/real-estate-tax-strategies",
+      "title": "How to Offset W-2 Income With Real Estate (STR, REPS)",
+      "description": "Nov 13, 2025 — Short-term rental properties provide a practical path for full-time W-2 employees to generate material participation losses that can offset ...Read more",
+      "breadcrumb": "https://iota-finance.com › real-estate-tax-strategies",
+      "highlighted_terms": [
+        "rental"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 55,
+      "rank_group": 48,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.investopedia.com",
+      "url": "https://www.investopedia.com/cpa-or-file-your-own-taxes-8779089",
+      "title": "CPA or DIY? The Definitive Guide to Choosing the Best ...",
+      "description": "Jan 31, 2025 — Filing your own tax return is less expensive but a CPA can defend you if the IRS has a problem with your return. Your choice can depend on ...",
+      "breadcrumb": "https://www.investopedia.com › ... › Taxes › Income Tax",
+      "highlighted_terms": [
+        "tax"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 56,
+      "rank_group": 5,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "Do I need a CPA for my personal taxes"
+        },
+        {
+          "url": "",
+          "title": "Hiring a CPA for personal taxes"
+        },
+        {
+          "url": "",
+          "title": "Can a cpa get you more money than turbotax"
+        },
+        {
+          "url": "",
+          "title": "Tax preparer vs CPA"
+        },
+        {
+          "url": "",
+          "title": "How much does a CPA cost"
+        },
+        {
+          "url": "",
+          "title": "Tax CPA near me"
+        },
+        {
+          "url": "",
+          "title": "Is Jackson Hewitt a cpa"
+        },
+        {
+          "url": "",
+          "title": "Tax accountant near me"
+        }
+      ],
+      "searches": [
+        "Do I need a CPA for my personal taxes",
+        "Hiring a CPA for personal taxes",
+        "Can a cpa get you more money than turbotax",
+        "Tax preparer vs CPA",
+        "How much does a CPA cost",
+        "Tax CPA near me",
+        "Is Jackson Hewitt a cpa",
+        "Tax accountant near me"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 57,
+      "rank_group": 49,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=aba_AEWmJJw",
+      "title": "ELIMINATE Your W2 Taxes Using Real Estate",
+      "description": "Would you like to learn more about eliminating W2 taxes with real estate? Schedule a free consultation here: https://aba.link/d00e3f Are you ...",
+      "breadcrumb": "61.1K+ views  ·  1 year ago",
+      "highlighted_terms": [
+        "Would"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 58,
+      "rank_group": 50,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.kfnfinancial.com",
+      "url": "https://www.kfnfinancial.com/tax-guides/rental-property-cpa",
+      "title": "Do I need a CPA for multiple rental properties?",
+      "description": "Nov 12, 2026 — There is no single number of rentals that determines whether you should hire a CPA. Consider how the properties are owned, the quality of ...Read more",
+      "breadcrumb": "https://www.kfnfinancial.com › Tax Tips",
+      "highlighted_terms": [
+        "rentals"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 59,
+      "rank_group": 51,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.airdna.co",
+      "url": "https://www.airdna.co/blog/how-to-offset-w2-income-with-airbnb-real-estate",
+      "title": "How to Offset W-2 Income with Airbnb Real Estate",
+      "description": "Nov 11, 2025 — Active losses can offset active income, including your W-2 wages. This special reclassification is what's often called the short-term rental tax ...Read more",
+      "breadcrumb": "https://www.airdna.co › Blog",
+      "highlighted_terms": [
+        "can"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 60,
+      "rank_group": 52,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.cbsmithcpa.com",
+      "url": "https://www.cbsmithcpa.com/blog.php?id=78",
+      "title": "Untitled",
+      "description": "JavaScript is disabled. In order to continue, we need to verify that you're not a robot. This requires JavaScript. Enable JavaScript and then reload the page.",
+      "breadcrumb": "https://www.cbsmithcpa.com › blog",
+      "highlighted_terms": [
+        "need"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 61,
+      "rank_group": 53,
+      "position": "center",
+      "serp_features": [],
+      "domain": "kbfinancialadvisors.com",
+      "url": "https://kbfinancialadvisors.com/cpa-for-stock-option-taxes/",
+      "title": "Do You Need a CPA for Stock Option Taxes?",
+      "description": "The IRS might double-tax you. Many tech employees get taxed twice because of reporting errors. If your income appears on both your W-2 and a 1099-B but isn ...Read more",
+      "breadcrumb": "https://kbfinancialadvisors.com › Financial Planning",
+      "highlighted_terms": [
+        "might"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 62,
+      "rank_group": 54,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.recostseg.com",
+      "url": "https://www.recostseg.com/post/str-loophole-bonus-depreciation",
+      "title": "STR Loophole: The Short-Term Rental Tax ...",
+      "description": "Oct 17, 2025 — That treatment is what enables accelerated depreciation deductions to offset W-2 income, business profits, and investment gains. STR Loophole ...Read more",
+      "breadcrumb": "https://www.recostseg.com › post › str-loophole-bonus-...",
+      "highlighted_terms": [
+        "W"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 63,
+      "rank_group": 55,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "turbotax.intuit.com",
+      "url": "https://turbotax.intuit.com/tax-tips/videos/taxes-remote-working-deductions-for-employees-working-from-home/L43Hz6q7P",
+      "title": "Taxes & Remote Working: Deductions for Employees ...",
+      "description": "And one thing to remember is now as a result of tax reform, you can only claim home expenses if you're self-employed. So if you have an employer ...",
+      "breadcrumb": "https://turbotax.intuit.com › tax-tips › videos › taxes-rem...",
+      "highlighted_terms": [
+        "tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 64,
+      "rank_group": 56,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.taxestoday.net",
+      "url": "https://www.taxestoday.net/real-estate-cpa.html",
+      "title": "Real Estate CPA: What It Is and When Investors Need One",
+      "description": "Executing a 1031 exchange correctly requires strict timing and documentation, and a CPA who knows real estate will walk you through the process so you don't ...Read more",
+      "breadcrumb": "https://www.taxestoday.net › real-estate-cpa",
+      "highlighted_terms": [
+        "requires"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 65,
+      "rank_group": 57,
+      "position": "center",
+      "serp_features": [],
+      "domain": "varstan.com",
+      "url": "https://varstan.com/news/tax-software-vs-cpa/",
+      "title": "Tax Software vs. a CPA: When to Do Your Own Taxes",
+      "description": "Oct 27, 2026 — W-2 wages, with no side business; The standard deduction · You are the preparer. The program asks questions, but it can only work with your ...Read more",
+      "breadcrumb": "https://varstan.com › News",
+      "highlighted_terms": [
+        "W"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 66,
+      "rank_group": 58,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.quora.com",
+      "url": "https://www.quora.com/Can-you-use-TurboTax-to-calculate-and-pay-estimated-tax-for-the-sales-of-a-rental-property-or-should-I-hire-a-CPA",
+      "title": "Can you use TurboTax to calculate and pay estimated tax ...",
+      "description": "I've used Turbo Tax for a couple of decades. I have bought, sold & completed 1031 exchanges. I have NEVER paid any estimated taxes after ...",
+      "breadcrumb": "30+ answers  ·  4 years ago",
+      "highlighted_terms": [
+        "used"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 67,
+      "rank_group": 6,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "Do I need a CPA for my personal taxes"
+        },
+        {
+          "url": "",
+          "title": "Hiring a CPA for personal taxes"
+        },
+        {
+          "url": "",
+          "title": "Can a cpa get you more money than turbotax"
+        },
+        {
+          "url": "",
+          "title": "Tax preparer vs CPA"
+        },
+        {
+          "url": "",
+          "title": "How much does a CPA cost"
+        },
+        {
+          "url": "",
+          "title": "Tax CPA near me"
+        },
+        {
+          "url": "",
+          "title": "Is Jackson Hewitt a cpa"
+        },
+        {
+          "url": "",
+          "title": "Tax accountant near me"
+        }
+      ],
+      "searches": [
+        "Do I need a CPA for my personal taxes",
+        "Hiring a CPA for personal taxes",
+        "Can a cpa get you more money than turbotax",
+        "Tax preparer vs CPA",
+        "How much does a CPA cost",
+        "Tax CPA near me",
+        "Is Jackson Hewitt a cpa",
+        "Tax accountant near me"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 68,
+      "rank_group": 59,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.mgocpa.com",
+      "url": "https://www.mgocpa.com/perspective/how-to-qualify-real-estate-professional-tax-purposes/",
+      "title": "How to Qualify as a Real Estate Professional for Tax ...",
+      "description": "Mar 18, 2025 — But with REPS, you can take losses beyond your rental income. That means, in this case, you could use the additional $20,000 of depreciation to ...Read more",
+      "breadcrumb": "https://www.mgocpa.com › Perspectives",
+      "highlighted_terms": [
+        "with"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 69,
+      "rank_group": 60,
+      "position": "center",
+      "serp_features": [],
+      "domain": "insognacpa.com",
+      "url": "https://insognacpa.com/tax-software-or-do-i-need-a-cpa",
+      "title": "Tax Software or Do I Need a CPA?",
+      "description": "Tax software like TurboTax® works for simple returns, but struggles with complex items like 1099s, rentals, stock options, or FBARs. It's built for compliance, ...Read more",
+      "breadcrumb": "https://insognacpa.com › tax-software-or-do-i-need-a-cpa",
+      "highlighted_terms": [
+        "Tax software"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 70,
+      "rank_group": 61,
+      "position": "center",
+      "serp_features": [],
+      "domain": "wcginc.com",
+      "url": "https://wcginc.com/blog/short-term-rental-tax-loophole/",
+      "title": "Short-Term Rental Tax Loophole",
+      "description": "You don't need real estate professional status. Common misconception. The short-term rental loophole operates independently from REPS. You can qualify based ...Read more",
+      "breadcrumb": "https://wcginc.com › blog › short-term-rental-tax-looph...",
+      "highlighted_terms": [
+        "need real estate"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 71,
+      "rank_group": 62,
+      "position": "center",
+      "serp_features": [],
+      "domain": "adamtraywick.com",
+      "url": "https://adamtraywick.com/cpa-vs-tax-software/",
+      "title": "CPA Vs Tax Software: Where Each Actually Makes Sense",
+      "description": "Feb 25, 2026 — For W-2 employees with one job and no side income, filing can feel routine. But for someone who picked up consulting work, earns commission ...Read more",
+      "breadcrumb": "https://adamtraywick.com › QuickBooks",
+      "highlighted_terms": [
+        "W"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 72,
+      "rank_group": 63,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.ssacpa.com",
+      "url": "https://www.ssacpa.com/rental-property-owner/",
+      "title": "Are You a Rental Property Owner?",
+      "description": "Jun 20, 2025 — Income from rental real estate is not self-employment income; No Net Investment Income Tax of 3.8%. Having listed the advantages available to ...Read more",
+      "breadcrumb": "https://www.ssacpa.com › rental-property-owner",
+      "highlighted_terms": [
+        "Income"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 73,
+      "rank_group": 64,
+      "position": "center",
+      "serp_features": [],
+      "domain": "smartasset.com",
+      "url": "https://smartasset.com/taxes/tax-benefits-of-llc-for-rental-properties",
+      "title": "5 Tax Benefits of Using an LLC for Your Rental Property",
+      "description": "Feb 18, 2026 — An LLC does not change how rental income is taxed at the federal level. Its primary role is legal, not tax-related. In most cases, owning rental ...Read more",
+      "breadcrumb": "https://smartasset.com › ... › Taxes › Tax Planning",
+      "highlighted_terms": [
+        "does"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 74,
+      "rank_group": 65,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.freetaxusa.com",
+      "url": "https://www.freetaxusa.com/tax-preparer/",
+      "title": "File as a Paid Preparer Today | FreeTaxUSA® Official Site",
+      "description": "You'll need to make a new account for each tax return. 2. Select paid preparer status. After filling out your client's information, click Misc in the menu and ...Read more",
+      "breadcrumb": "https://www.freetaxusa.com › tax-preparer",
+      "highlighted_terms": [
+        "need"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 75,
+      "rank_group": 66,
+      "position": "center",
+      "serp_features": [],
+      "domain": "huddlestontaxcpas.com",
+      "url": "https://huddlestontaxcpas.com/blog/should-you-hire-a-cpa-if-all-your-income-is-w%E2%80%912/",
+      "title": "Should You Hire a CPA If All Your Income Is W‑2?",
+      "description": "Jul 27, 2025 — While not every W-2 employee needs a CPA, certain Washington State taxpayers will benefit from the expertise and strategic planning a CPA can ...Read more",
+      "breadcrumb": "https://huddlestontaxcpas.com › Blog",
+      "highlighted_terms": [
+        "W"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 76,
+      "rank_group": 67,
+      "position": "center",
+      "serp_features": [],
+      "domain": "jagcpa.com",
+      "url": "https://jagcpa.com/real-estate-cpa-houston-tax-planning-cost-segregation/",
+      "title": "Real Estate CPA Houston: Tax Planning & Cost Segregation",
+      "description": "Aug 15, 2025 — That's exactly what we do. Who We Help (and how we talk about results). Rental property owners & landlords — want clean books, accurate ...Read more",
+      "breadcrumb": "https://jagcpa.com › real-estate-cpa-houston-tax-planning...",
+      "highlighted_terms": [
+        "do"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 77,
+      "rank_group": 68,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.thetaxadviser.com",
+      "url": "https://www.thetaxadviser.com/issues/2024/jan/the-self-rental-rules-risks-and-opportunities/",
+      "title": "The self-rental rules: Risks and opportunities",
+      "description": "Jan 1, 2024 — Taxpayers often choose to structure real estate in a separate entity for non-tax-liability reasons. Assuming the taxpayer materially ...Read more",
+      "breadcrumb": "https://www.thetaxadviser.com › Magazines",
+      "highlighted_terms": [
+        "real estate"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 78,
+      "rank_group": 7,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "Do I need a CPA for my personal taxes"
+        },
+        {
+          "url": "",
+          "title": "Hiring a CPA for personal taxes"
+        },
+        {
+          "url": "",
+          "title": "Can a cpa get you more money than turbotax"
+        },
+        {
+          "url": "",
+          "title": "Tax preparer vs CPA"
+        },
+        {
+          "url": "",
+          "title": "How much does a CPA cost"
+        },
+        {
+          "url": "",
+          "title": "Tax CPA near me"
+        },
+        {
+          "url": "",
+          "title": "Is Jackson Hewitt a cpa"
+        },
+        {
+          "url": "",
+          "title": "Tax accountant near me"
+        }
+      ],
+      "searches": [
+        "Do I need a CPA for my personal taxes",
+        "Hiring a CPA for personal taxes",
+        "Can a cpa get you more money than turbotax",
+        "Tax preparer vs CPA",
+        "How much does a CPA cost",
+        "Tax CPA near me",
+        "Is Jackson Hewitt a cpa",
+        "Tax accountant near me"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 79,
+      "rank_group": 69,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.turbotenant.com",
+      "url": "https://www.turbotenant.com/accounting/real-estate-tax-accountant/",
+      "title": "Benefits Of Hiring a Real Estate Tax Accountant",
+      "description": "However, if you're interested in financial guidance, investment advice, or suggestions on structuring your business, you may want to hire a CPA instead. A CPA, ...Read more",
+      "breadcrumb": "https://www.turbotenant.com › Accounting",
+      "highlighted_terms": [
+        "investment"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 80,
+      "rank_group": 70,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "turbotax.intuit.com",
+      "url": "https://turbotax.intuit.com/tax-tips/self-employment-taxes/video-can-i-deduct-the-cost-of-a-new-computer-on-my-taxes/L555e77AN",
+      "title": "Video: Can I Deduct the Cost of a New Computer on My Taxes?",
+      "description": "Beginning January 1, 2018, due to the Tax Cut and Jobs Act, expenses for tax preparation are no longer deductible as a miscellaneous itemized ...",
+      "breadcrumb": "https://turbotax.intuit.com › self-employment-taxes › vid...",
+      "highlighted_terms": [
+        "Tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 81,
+      "rank_group": 71,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.proplancpa.com",
+      "url": "https://www.proplancpa.com/individual-tax",
+      "title": "Individual tax preparation - ProPlan CPA",
+      "description": "Stock from your employer. Restricted stock units (RSUs), stock options, and employee stock purchase plans are each taxed differently. · Rental property. We ...Read more",
+      "breadcrumb": "https://www.proplancpa.com › individual-tax",
+      "highlighted_terms": [
+        "Stock"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 82,
+      "rank_group": 72,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=-0mXBewYLQ0",
+      "title": "Short-Term Rental Tax Strategy for W-2 Earners",
+      "description": "Can a W-2 earner use short-term rental losses to offset active income without qualifying as a Real Estate Professional?",
+      "breadcrumb": "400+ views  ·  9 months ago",
+      "highlighted_terms": [
+        "Can"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 83,
+      "rank_group": 73,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.manaycpa.com",
+      "url": "https://www.manaycpa.com/comparing-diy-tax-software-vs-professional-tax-preparers/",
+      "title": "Tax Software vs. CPA: Which Should You Use?",
+      "description": "Jun 4, 2025 — In all, DIY tax software is a good choice for individuals with W-2 income or who have minimal deductions. For more complex calculations, it's a ...Read more",
+      "breadcrumb": "https://www.manaycpa.com › Blog",
+      "highlighted_terms": [
+        "tax software"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 84,
+      "rank_group": 74,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.justanswer.com",
+      "url": "https://www.justanswer.com/tax/r0bg7-need-consult-cpa-high-w2-income-self.html",
+      "title": "CPA Advice for High W2 Income & LLC Management Q&A",
+      "description": "Jan 10, 2025 — Need to consult a CPA. I have high W2 income from self and wife, 3 rental properties/ LLCs, looking to 1) Get asset.",
+      "breadcrumb": "https://www.justanswer.com › Tax Questions",
+      "highlighted_terms": [
+        "Need"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 85,
+      "rank_group": 75,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.irs.gov",
+      "url": "https://www.irs.gov/instructions/i1040sc",
+      "title": "Instructions for Schedule C (Form 1040) (2026)",
+      "description": "Do you need help with a tax issue or preparing your return, or do you need a ... But the installment method can be used to report income from sales of ...Read more",
+      "breadcrumb": "https://www.irs.gov › instructions",
+      "highlighted_terms": [
+        "Do"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 86,
+      "rank_group": 76,
+      "position": "center",
+      "serp_features": [],
+      "domain": "masseyandcompanycpa.com",
+      "url": "https://masseyandcompanycpa.com/how-to-offset-w2-income-with-real-estate-top-strategies/",
+      "title": "How to Offset W2 Income with Real Estate: Top Strategies",
+      "description": "By qualifying for Real Estate Professional Status (REPS), investors can treat rental losses as non-passive, which lets them write off W-2 income and really ...Read more",
+      "breadcrumb": "https://masseyandcompanycpa.com › how-to-offset-w2-...",
+      "highlighted_terms": [
+        "Real Estate"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 87,
+      "rank_group": 77,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "turbotax.intuit.com",
+      "url": "https://turbotax.intuit.com/tax-tips/jobs-and-career/video-tax-deductions-for-employment-related-expenses/L7gPaQUEp",
+      "title": "Video: Tax Deductions for Employment Related Expenses",
+      "description": "... with everything you need to do your job. But sometimes—you just can't avoid having to pay for some work-related expenses yourself. To find ...",
+      "breadcrumb": "https://turbotax.intuit.com › tax-tips › jobs-and-career",
+      "highlighted_terms": [
+        "with"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 88,
+      "rank_group": 78,
+      "position": "center",
+      "serp_features": [],
+      "domain": "ttlc.intuit.com",
+      "url": "https://ttlc.intuit.com/community/business-farm-10/real-estate-agent-with-w2-income-843501",
+      "title": "Real Estate Agent with W2 income - TurboTax Support - Intuit",
+      "description": "Nov 26, 2019 — Hi,I got my Real Estate License during 2019. I have now been licensed for about 6 months. I also work full time at a W2 job. I have incurred a decent amount ...",
+      "breadcrumb": "https://ttlc.intuit.com › ... › Taxes › Business & farm"
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 89,
+      "rank_group": 8,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "Do I need a CPA for my personal taxes"
+        },
+        {
+          "url": "",
+          "title": "Hiring a CPA for personal taxes"
+        },
+        {
+          "url": "",
+          "title": "Can a cpa get you more money than turbotax"
+        },
+        {
+          "url": "",
+          "title": "Tax preparer vs CPA"
+        },
+        {
+          "url": "",
+          "title": "How much does a CPA cost"
+        },
+        {
+          "url": "",
+          "title": "Tax CPA near me"
+        },
+        {
+          "url": "",
+          "title": "Is Jackson Hewitt a cpa"
+        },
+        {
+          "url": "",
+          "title": "Tax accountant near me"
+        }
+      ],
+      "searches": [
+        "Do I need a CPA for my personal taxes",
+        "Hiring a CPA for personal taxes",
+        "Can a cpa get you more money than turbotax",
+        "Tax preparer vs CPA",
+        "How much does a CPA cost",
+        "Tax CPA near me",
+        "Is Jackson Hewitt a cpa",
+        "Tax accountant near me"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 90,
+      "rank_group": 79,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=25PT5GllDm8",
+      "title": "REPS 02: How You Can Offset W-2 & Active Business Income ...",
+      "description": "Qualifying as a real estate professional allows landlords to use rental losses to offset their other, regular, income.",
+      "breadcrumb": "16.7K+ views  ·  5 years ago",
+      "highlighted_terms": [
+        "real estate"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 91,
+      "rank_group": 80,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.hellobonsai.com",
+      "url": "https://www.hellobonsai.com/blog/tax-software-vs-accountant",
+      "title": "Tax Software VS Accountant: Which One Is Better To File ...",
+      "description": "You may file for a Certified Public Accountant (CPA) online, or you may get one to work for you in person. Hiring an accountant will take numerous problems off ...Read more",
+      "breadcrumb": "https://www.hellobonsai.com › blog › tax-software-vs-a...",
+      "highlighted_terms": [
+        "CPA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 92,
+      "rank_group": 81,
+      "position": "center",
+      "serp_features": [],
+      "domain": "andersonadvisors.com",
+      "url": "https://andersonadvisors.com/blog/how-to-avoid-w-2-taxes-using-real-estate/",
+      "title": "How to Avoid W-2 Taxes Using Real Estate",
+      "description": "Oct 28, 2025 — Why Rental Losses Don't Automatically Offset W-2 Income? ... The IRS tax laws classify most rental income as passive income. Losses from passive ...Read more",
+      "breadcrumb": "https://andersonadvisors.com › blog › Asset Protection",
+      "highlighted_terms": [
+        "Rental"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 93,
+      "rank_group": 82,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.aggarwalcpa.com",
+      "url": "https://www.aggarwalcpa.com/blog/how-a-cpa-can-revolutionize-your-real-estate-tax-strategy",
+      "title": "How a CPA Can Revolutionize Your Real Estate Tax Strategy",
+      "description": "Aug 29, 2025 — Rental Income: Reporting all rental income, including advance rent and security deposits, is essential to avoid IRS penalties. Deductions: ...Read more",
+      "breadcrumb": "https://www.aggarwalcpa.com › blog › how-a-cpa-can-re...",
+      "highlighted_terms": [
+        "Rental Income"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 94,
+      "rank_group": 83,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.taxslayerpro.com",
+      "url": "https://www.taxslayerpro.com/blog/post/passive-activity-income-and-taxes",
+      "title": "What Tax Clients Should Know About Passive Income & ...",
+      "description": "Apr 20, 2026 — 2. Rental activities, even if you do materially participate in them, unless you're a real estate professional. This distinction is important ...Read more",
+      "breadcrumb": "https://www.taxslayerpro.com › blog › post › passive-a...",
+      "highlighted_terms": [
+        "2"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 95,
+      "rank_group": 84,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "turbotax.intuit.com",
+      "url": "https://turbotax.intuit.com/tax-tips/self-employment-taxes/video-tax-tips-for-the-self-employed/L3TvT6kGh",
+      "title": "Video: Tax Tips for the Self-Employed",
+      "description": "At tax time, you'll need to file Schedule C to declare your income from your self-employment wages. The good news is you can also use Schedule C ...",
+      "breadcrumb": "https://turbotax.intuit.com › self-employment-taxes › vid...",
+      "highlighted_terms": [
+        "tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 96,
+      "rank_group": 85,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.biggerpockets.com",
+      "url": "https://www.biggerpockets.com/forums/51/topics/1235073-real-estate-professional-while-working-a-w2",
+      "title": "Real estate professional while working a W2?",
+      "description": "CPA friends, I'm an accountant/controller by trade and have a W2 salary position in that field. I'm also a seasoned real estate investor: flip 10+ houses ...Read more",
+      "breadcrumb": "https://www.biggerpockets.com › forums › topics › 1235...",
+      "highlighted_terms": [
+        "CPA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 97,
+      "rank_group": 86,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=PlQykDN-h-4",
+      "title": "The Short-Term Rental 'Loophole' & Bonus Depreciation— ...",
+      "description": "Learn how short-term rentals can unlock huge, legal tax deductions and help offset your W-2 income—while avoiding the costly mistakes that ...",
+      "breadcrumb": "46.4K+ views  ·  1 year ago",
+      "highlighted_terms": [
+        "rentals can"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 98,
+      "rank_group": 87,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.whbcpa.com",
+      "url": "https://www.whbcpa.com/tax-tips1",
+      "title": "https://www.whbcpa.com/tax-tips1",
+      "description": null,
+      "breadcrumb": "https://www.whbcpa.com › tax-tips1"
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 99,
+      "rank_group": 88,
+      "position": "center",
+      "serp_features": [],
+      "domain": "insognacpa.com",
+      "url": "https://insognacpa.com/blog/real-estate-tax-planning-what-every-investor-needs-to-know-before-filing",
+      "title": "Real Estate Tax Planning: What Every Investor Needs to ...",
+      "description": "Yes, rental income is taxable, but the rules are very different from how your W-2 or business income is taxed. What counts as rental income? Rent payments from ...Read more",
+      "breadcrumb": "https://insognacpa.com › blog › real-estate-tax-planning...",
+      "highlighted_terms": [
+        "rental income"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 100,
+      "rank_group": 9,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "Do I need a CPA for my personal taxes"
+        },
+        {
+          "url": "",
+          "title": "Hiring a CPA for personal taxes"
+        },
+        {
+          "url": "",
+          "title": "Can a cpa get you more money than turbotax"
+        },
+        {
+          "url": "",
+          "title": "Tax preparer vs CPA"
+        },
+        {
+          "url": "",
+          "title": "How much does a CPA cost"
+        },
+        {
+          "url": "",
+          "title": "Tax CPA near me"
+        },
+        {
+          "url": "",
+          "title": "Is Jackson Hewitt a cpa"
+        },
+        {
+          "url": "",
+          "title": "Tax accountant near me"
+        }
+      ],
+      "searches": [
+        "Do I need a CPA for my personal taxes",
+        "Hiring a CPA for personal taxes",
+        "Can a cpa get you more money than turbotax",
+        "Tax preparer vs CPA",
+        "How much does a CPA cost",
+        "Tax CPA near me",
+        "Is Jackson Hewitt a cpa",
+        "Tax accountant near me"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 101,
+      "rank_group": 89,
+      "position": "center",
+      "serp_features": [],
+      "domain": "wcginc.com",
+      "url": "https://wcginc.com/blog/tax-strategies-for-high-income-w-2-earners-smart-ways-to-reduce-taxable-income/",
+      "title": "Tax Strategies for High-Income W-2 Earners",
+      "description": "Nov 23, 2025 — Your Spouse Might Be the Tax Hero. A REPS household strategy can turn real estate and real estate syndicate losses into powerful W-2 offsets, ...Read more",
+      "breadcrumb": "https://wcginc.com › blog › tax-strategies-for-high-inco...",
+      "highlighted_terms": [
+        "Might"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 102,
+      "rank_group": 90,
+      "position": "center",
+      "serp_features": [],
+      "domain": "smartasset.com",
+      "url": "https://smartasset.com/taxes/how-to-avoid-capital-gains-tax-on-rental-property",
+      "title": "Reducing Capital Gains Taxes on a Rental Property",
+      "description": "Oct 9, 2026 — In other words, rental income is taxed as ordinary income at whatever your regular tax bracket may be for the year. The good news is that you ...Read more",
+      "breadcrumb": "https://smartasset.com › SmartReads › Taxes",
+      "highlighted_terms": [
+        "rental income"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 103,
+      "rank_group": 91,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "turbotax.intuit.com",
+      "url": "https://turbotax.intuit.com/tax-tips/videos/video-how-to-file-taxes-online-in-simple-steps/L2pjuqWBA",
+      "title": "Video: How to File Taxes Online in 3 Simple Steps",
+      "description": "This video shows how to do taxes yourself in 3 simple steps. Alternatively, you can get unlimited help and advice from tax experts while you do ...",
+      "breadcrumb": "https://turbotax.intuit.com › tax-tips › videos › video-ho...",
+      "highlighted_terms": [
+        "do"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 104,
+      "rank_group": 92,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.landlordstudio.com",
+      "url": "https://www.landlordstudio.com/blog/landlord-tax-filing-self-file-or-hire-cpa",
+      "title": "Should You Self-File or Hire a CPA for Your Rental ...",
+      "description": "Mar 2, 2026 — Filing your own rental property taxes is not the same as filing a basic W-2 return. Rental income gets reported on Schedule E (Form 1040), ...Read more",
+      "breadcrumb": "https://www.landlordstudio.com › Blog",
+      "highlighted_terms": [
+        "rental property"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 105,
+      "rank_group": 93,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.quora.com",
+      "url": "https://www.quora.com/Should-I-hire-a-tax-preparer-if-I-just-bought-two-rental-properties-this-year-and-now-have-three-mortgages-to-manage-Or-is-it-not-difficult-to-manage-this-through-an-online-tax-software-system-Ive-always-used-before",
+      "title": "Should I hire a tax preparer if I just bought two rental ...",
+      "description": "Should I hire a tax preparer if I just bought two rental properties this year, and now have three mortgages to manage? Or is it not difficult to manage ...",
+      "breadcrumb": "30+ answers  ·  7 years ago"
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 106,
+      "rank_group": 94,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.reihub.net",
+      "url": "https://www.reihub.net/resources/short-term-rental-tax-loophole/",
+      "title": "The Short-Term Rental Tax Loophole (Explained for ...",
+      "description": "Jun 30, 2025 — ... income. So let's say you have a W-2 job and a rental property. If your rental has a loss for the year, you can't offset your W-2 income with ...Read more",
+      "breadcrumb": "https://www.reihub.net › resources › short-term-rental-ta...",
+      "highlighted_terms": [
+        "income"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 107,
+      "rank_group": 95,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=VkpwHx28LZo",
+      "title": "CPA Answers, \"Can My S Corp Pay Me Rent?\"",
+      "description": "CPA explains whether or not shareholder-employees of their own S corporation can still take the home office deduction and whether their S ...",
+      "breadcrumb": "880+ views  ·  8 years ago",
+      "highlighted_terms": [
+        "CPA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 108,
+      "rank_group": 96,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.schultz-cpa.com",
+      "url": "https://www.schultz-cpa.com/real-estate-cpa/",
+      "title": "Real Estate CPA",
+      "description": "A Real Estate CPA specializes in tax strategies for real estate investors. Here's how a CPA can help you navigate the tax implications of your rental property.Read more",
+      "breadcrumb": "https://www.schultz-cpa.com › real-estate-cpa",
+      "highlighted_terms": [
+        "Real Estate CPA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 109,
+      "rank_group": 97,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.freetaxusa.com",
+      "url": "https://www.freetaxusa.com/small-business/",
+      "title": "Free IRS Tax Preparation for Small Business Owners",
+      "description": "Free support for sole proprietors and self-employed. Hundreds of deductions, write-offs, and credits built into the online software. IRS e-file is included.",
+      "breadcrumb": "https://www.freetaxusa.com › small-business",
+      "highlighted_terms": [
+        "software"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 110,
+      "rank_group": 98,
+      "position": "center",
+      "serp_features": [],
+      "domain": "ledgre.ai",
+      "url": "https://ledgre.ai/getting-started-how-hiring-a-real-estate-cpa-can-benefit-your-rental-business",
+      "title": "How Hiring a Real Estate CPA Can Benefit Your Rental ...",
+      "description": "Jun 30, 2025 — One of the primary reasons to hire a CPA is to optimize your tax strategy. While many landlords know how to file a basic tax return, a CPA's in- ...Read more",
+      "breadcrumb": "https://ledgre.ai › getting-started-how-hiring-a-real-estat...",
+      "highlighted_terms": [
+        "CPA"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 111,
+      "rank_group": 10,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "Do I need a CPA for my personal taxes"
+        },
+        {
+          "url": "",
+          "title": "Hiring a CPA for personal taxes"
+        },
+        {
+          "url": "",
+          "title": "Can a cpa get you more money than turbotax"
+        },
+        {
+          "url": "",
+          "title": "Tax preparer vs CPA"
+        },
+        {
+          "url": "",
+          "title": "How much does a CPA cost"
+        },
+        {
+          "url": "",
+          "title": "Tax CPA near me"
+        },
+        {
+          "url": "",
+          "title": "Is Jackson Hewitt a cpa"
+        },
+        {
+          "url": "",
+          "title": "Tax accountant near me"
+        }
+      ],
+      "searches": [
+        "Do I need a CPA for my personal taxes",
+        "Hiring a CPA for personal taxes",
+        "Can a cpa get you more money than turbotax",
+        "Tax preparer vs CPA",
+        "How much does a CPA cost",
+        "Tax CPA near me",
+        "Is Jackson Hewitt a cpa",
+        "Tax accountant near me"
+      ]
+    }
+  ]
+}

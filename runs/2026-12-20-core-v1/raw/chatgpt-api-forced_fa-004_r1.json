@@ -1,0 +1,427 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "best online tax accountant",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_008d322e85b9da0c006b2868789ffc87d1bfb689e17d8a83af",
+    "object": "response",
+    "created_at": 1797810296,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1797810312,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "rs_008d322e85b9da0c006b2868794ae487d1a115488ac3521a02",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGiIEHOSwXEoWsiajROyqi25ZcC_gbOiZIqBNBQWhC_ZI-DOM9vRHnVYZcgH7e3n2qxolvhqhApNCUKlP1QCvSsnCdT8hZ67P1ZKV4Q9PGkCifY-sQFrm81baqNkKMijBg2NAPzSkeen6-wj79CdNj3eiYqEIJ2ZoTEDZhIgl75Z9ZZrKpNlDeQPmlTT8XCmpyea8I8GG-qOwevYJyC6nyJIqFClHr75nwft81Y4HLkyz_-GLk6wA_Rl7NzApKCAUH378-3gGLveNbdx1WdJ8N8n8xkLs3f9YKDYQ5rPJGEDCH2WdESWP7I2XhMjyQomFRFjfZRKWuB3y8jtqGrksxtgRW822bQCYR3g_SJMftsbXdxnNq9FHJpfghuTJQbqMl7XQfitljjAIcQwLnMtiLvygZz9Irw5iJioHsbCOXYG_8rtd-t41WtS-BKtdBoXTDwSrjFOyhse17nqazbK4QD2EzHig5HRru4ixIoILCwxUITZ1xhp128bQXraoszUZu_bOG6ygiWRp377TqRkI7rK_YDhdQrwmT858HmwbDBFxV4rVB7pP3MC_oe9ru8058cyC_jKLw_ldejWiWgx4tggk3rXZHhaQQUVonWIw63u6CufPEUCiCJ71j68YPe9Grx1HBD_5dAql66XMkjZchX5-V0nJrIQ3li2dhmneM2TSAGRuvoinJS-uZWicdDVbiJb5QfjVh_QFCn96Z_sKS23FeJMS6WKH4lax3a2Zc31byuIHezwQ8eyUfwsjEs0udKEE2Z34KIau243k62uNwzFQxwjbA1GtQaegViASERo8IATd60CHqJIlJBCi-1h0ywFL1YIwB4LkvZm6LUd-1Lb__a7retPH6Yd_udZqzriHlpymG6D4hCMyeAMZ6hkZVwPhBTpn8JeI6K0tsdJnA9jLvKwrXnJ45ERQy-5uE7fdqi8ovnD1s2R5n_rCVAj3Cf2olzsn5J_6r96a4wro5rzsk4VGtAeXULHqD9FHGk0d_jueT5UzPv-gdgewKOC8jwK50SNdPGe5bdw3pWyHHMo8evdyna-D1q1K3tAL0afZtGhu6fRsU9nZT2e60tOiVme0g_fIh83eY4K9aQW9qw9S2HS7CG7-bfWrIpy6SKIcsa3yd6OxVmW8djQzw-mK8cl3D-QjrcgZVT2VpGDvPpZTqTRTZTcrkAkJBpg9zYIdECNDa3R9j9ic1ear-A0A7LezZ4CHbM3m6dPGg4bikCEkDD2KjAfS8pMsm6C6bjiVykruJrQw6JKQVcS0yNf6-e9Xhl-krc66-_F1uICCCqs5rOB6dvUboFL2gKnlibTOdt5Qm7C2cfQHwtUJjz1j50RmalXiw2UbDfKC7AJvNKxvNEd8K2d-zNUy1rujgwM0uacUkjglQV28E-eyZYss99dTfRrzKCfJCQxccYqbRVNKN7egpcJIpF6D_woA1RxWPgEVykuNE83Hgo-5ygmiastYNJTIcoJa2Tc5Y1dqci3K2SQQQfDH61uns-m-lq-6-9piOG9brdASX6HVuOXWsOd6ZqoQ7DoLiLfbf0LVpcYPNmRMQ9wsAYji-KmrOQGaCd8FJ3sr1MNgYml_BWV4vSMrbVbhV2mJJ260qYJ7E2FfxHeMJzT-UfAW1PuMb2oLopG_4q1fWZ0ALmPEydk5c25Y-8DwAkICI483zaRZaNG6OnE_gK_gVgcI8uF6BD_1EN-hm1co-_IDaXYn8eqXZX4WKNiXnH8nx0giyRSJhEdlZbLTzfFgA0N2YGClu2QW7oAAR847UZo7fv0PD6vcx3zydc-dntcm8zJs2WgSFXLrJP33J2ygAZd5nVRsTMq8Kc04AfR-VxV5TgL_jU_OhbjCGCHOFewidee4grOVDC8ucObBoZrUZwXxG19DQeCbTFYyMNRmcoBxQ59L3wCfo0j955CuYC0IdpTIRwalxzwqYE4OyPyMAUTXB0tG_eTTuuJe5PJFUQo0gpi5Q49apfvadyrVjchdQdKU0DFWa4oOFV6pWDuPUniMkFUw04lU1f95AvJQuaEO4p15jb1uDZWi9xU_Cy4JwsA8c2SYfRRJk7y7C9YpptIJ8gzFu5cI1A5v9Nkoz5Gr0Zm6p97KBj37scZO1LMH7zCTaa1twf6o46P5MqedtSWHxNxa_RReA2K2x7rUlDIdKXuwRqdbX-viGMEQOMfPRm3CImr1rwV9UnN0NqxZNizOyvi3SJ9sApXhSki9O_JA3sL_vnFFgKutpcwaHlhbxlxt8FDplPN8tD5y5SCIo98keuXA0vn-wwSkh3-atjPKtGjYk0iyaNNhQi1XfvU_B5h7WFl6d8uyncTyMkHByKTR9uHfHORbFyD8_B0lA7XLX-EFGtgZRoxUOSuZ7hGY_v50SnmjMgmETxBly2_7tjsnP0pyRLlp8x4ED0jnNMX8VjVZGZ0P5Ffgb6mFKQEwl82Q9i5x_MOE_eKFxL_vZfdWw7_95RGEI-pwsQgNGblSJY1Sx7OiAyV9YH2q7wLfh14sFTsDjzg50YN0ktbr1vH99gQP6Khcs8X8Rw7Hynx9xe_G0hkmktSSsWrNT-m-8okZSdTksPRDUQTkW8Z2R-Dqgl2m1q2mEaoNKy7ZleuZbrz-LOx7uBfJ8VTmY5BpY2h7oNlAhvIoQTtKHB8yzGL-FOnp-J8A57ivR-d4m-7l27eIbc3TIP0huIFgPzCKAzRRC0YPUqMJz-wsMcdL-YDw8chyyrx0QwopdCVzDIFrChybYqATaxfxXLmdrGp6usfEvhIJ_M1rqMbFh5sGDIaZqjzc3bV6cix0B7Xx5ervbYChIafM1FXBajgRNSp596b8UqYbs3p8w==",
+        "summary": []
+      },
+      {
+        "id": "ws_008d322e85b9da0c006b286879a53087d1a9afc36a94ecb3aa",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "best online tax filing accountant CPA service 2026 United States reviews",
+            "IRS directory of federal tax return preparers credentials select qualifications",
+            "AICPA how to choose a tax preparer CPA"
+          ],
+          "query": "best online tax filing accountant CPA service 2026 United States reviews",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/h-and-r-block-usd5-million-settlement"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/trust-and-estate-tax-changes-to-watch-in-2027"
+            },
+            {
+              "type": "url",
+              "url": "https://irs.treasury.gov/rpo/rpo.jsf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.wired.com/gallery/best-tax-services/"
+            },
+            {
+              "type": "url",
+              "url": "https://fitsmallbusiness.com/form-1099-reporting/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.aicpa-cima.com/resources/article/how-to-choose-a-cpa"
+            },
+            {
+              "type": "url",
+              "url": "https://www.taxpayeradvocate.irs.gov/notices/paid-return-preparer/"
+            },
+            {
+              "type": "url",
+              "url": "https://unmasked.goodfriends.workers.dev/megan-https-www.pcmag.com/picks/the-best-tax-software"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/faqs-directory-of-federal-tax-return-preparers-with-credentials-and-select-qualifications"
+            },
+            {
+              "type": "url",
+              "url": "https://www.trustpilot.com/categories/tax_preparation_service"
+            },
+            {
+              "type": "url",
+              "url": "https://www.taxpayeradvocate.irs.gov/news/tax-tips/choosing-the-right-tax-return-preparer-for-you/2026/01/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/taxtopics/tc254"
+            },
+            {
+              "type": "url",
+              "url": "https://thecollegeinvestor.com/21156/THE-BEST-TAX-SOFTWARE/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p5227.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p5924.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://vpf.mit.edu/sites/default/files/forms/Tips%20on%20choosing%20a%20tax%20preparer.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/Minneapolis/comments/1xazjru/how_much_do_you_pay_for_tax_preparation/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/personalfinance/comments/1qfcm9n/tax_filing_software_megathread_a_comprehensive/"
+            },
+            {
+              "type": "url",
+              "url": "https://irs.treasury.gov/rpo/Preparer_Directory_User_Guide.pdf#page=3"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-access/p4693a_accessible.pdf#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/personalfinance/comments/1sec0iq/doing_own_taxes_vs_hiring_a_professional/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/tax/comments/1sicxob/cpa_tripled_the_fees_for_tax_preparation_this_year/"
+            },
+            {
+              "type": "url",
+              "url": "https://extension.usu.edu/ruraltax/tax-topics/how-to-choose-a-tax-professional.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-software/kiplinger-readers-choice-awards-2026-tax-software"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_008d322e85b9da0c006b28687bdc6c87d1a0f824f3695a3c91",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGiI99hckFWbL7bbG9c2O6VsXfMJiRgQ5BNp1lt_gWQwHURax3yQIuJr7R7_33tS9xn3aCcJCDi13QDNgUJcODP6PkF2e04feRUxZGvJFj8FRhQEKHimrERlKrRFr9fmZs8wT86hdgThQndZki5_Sq3gUhXL2g9tWBW4PKdcbS5RtfO0e5e2SxzZJWnQlZlpAKVkFlYYIIzotm74jITt_3UTEVUvmWnnP7CHHXnURCZM7-fz4bz5XolBdlgRuWBtBujqnx7VpjgkUaFFrHGBCo2J0Sc7-kw0KhRn4eX9mNuMPgdzjMaDhd2gUpY5-8WNJrQ3HbbgBOZjEx9orbpqmQfjIQf3WHZHQzx9BViH4de1knRgiUZ8NXi6jAVHN04d2qDQb0MJQzRCZyH7mWPRNVYHM54xpIzytzm0wAOC_x2GzVeDq2CwcMsQp8ZiHIKpQkFHlRoEYIbttz6fhCQ5xg1-HC-s2XBmhdzPBYqATOvolJicxdKqm91O3_Bhyo_u5UoorsRgvTFJVjhlBTNEsrFlKGd2T9yBKj5cL4T9k5XhPuBFgcsmskyN09giaiDFWinjq3PvZGhqOlpn4zUPL93cqujO0WXSgDb30PSEvNtScv_ZfrGqwPct1cXXo-2MbqufkvIp2QRetLawH-vQsTrQfRfUjkn7mF8MVrw-mF33sH94Ol1sBa8srzlGTNsrusT88aVvCMuWhRlcaVUqgT8-w0FQfnK1VP9_23rpUzsjZ9nQCcjB6Y-j6XbKpsVD6lVJW_uVI31ZZmaY4rEXKBqZrlxLpGUOzAQ1MmiIgHC3MnOSpu5rdR0kicD_ZZnv1OlzwBYr2egj4PMVdYezUwpq9TYCc5VGK6nn-HacV19gb_YgW1IuWfkwHkC16wkOTKUPv8UqKcTcq7WZtHH4VWI0IUXtGAixszrygvM8WuR9fSqlDdwQh6U9bvRDpYRH3gh66Q_-oFAO3AfbiF6iUySQr5vQs9s5LDj3lpmNycVR2MmGCYL94cbnSTo4pGGIHDbFUP1znvIFimzCpHLhFdrnzYDvra5-AhnlA8WMpVX1XDl3S9qTaMg895nHWWJetQQQrlWReCJ0Dge9AYCHYhkR2HILgTwnL4hixknsFLX9S_L_T_CXErOAwK4uNJTKyZ5CAHpsCwh-a1fjPWBZS9ZfKkbJzb2hNguZdihORharTmWJmncFiBd9fSUHWLh6-j1gWWoJdOZx_m4RoX-E3NXaCfPjrQJttv6WWYbBWAYhP6g4zelXq6BqWgqGuR_6zwzT5DA4Dh434F-QSAl2iGwi7nc5N625_-RuQuI8o6mgGjPLSLNhdf_IxtmPdd9cbyfhGshv2VMUHb2-hyidPEF6RRuEBP3VVK1kpkC-KKsv8tK7fggRLwdUHdJMxXkD62mjaK97594qYTOUlpredaBEsCjn9bHLsi4GUXrNLQ09TMVCjaPjvVEnNFrO30kHzwIf8sLyOr_btn_LasYkuu5X1hulwWvwqbbx0XU8VsVfot4aWyuA6Vfg54Y1RVH001FUSdEbrGqkFT3yDyG0qtQFbkFeXOXCRzqTieB8upeRq_EqK0INa12UFlLyyrVoZT7x5mmxuoD6grl3YfhAVsRnPW0Pr75dCDqgIphLoE6t4xY9NhUqm0uuRSO6qRbLGqwOiOX7rnwmFczNDA2GIXJ9rkMdeGfs8yeMI_QT9Ud6NcmKbAlWtsj9lO0cAmKB1ZaISemiDi58fRNQ3NqS9jffbIZdnH5SEFu6fyEBzUxZs7mPXUFb7HETmx5TtKZgImbWpvBP_Io1Pq5R83PrmaSZzvb3HcaSMrhiL0EeGEgnZLv5QKHtxPh4b0pQmwFjElj_A3C3wz8uPxakejO6jmgLgWdahupBTO3RzFBHBSeoQxyCNNs2F_fk6EXxpcn2M115B1aDOn6czFGiNPeHi8Bevi_At4F5WPEwHyifl4w7RWdkbp_XtgH3cJJjnnMPFO7f_HF5_cuSFrSWaxvI_5C_vvYMoMwUOfa4Un0xmqy1l96l7cmXgJ7MyAE8KoQndGjUOfepfHyZiJpOuZ64UjVcR-G-EJon5ec8_nGzgqMib4r_xn_xpSS2zfm6ImT1d9h-mCqwLzIPqFA6QmYi__h23Wlhb2Za7G9BDdzLp_lEiLzcncHOCRhD787xqD45tarFoEwXtxpMS0uBcnyHm_BGYOklQTop0KRqjAVJO_GWbqlw75LvYPP1lQ7TPY2wYFxNC6oFTGLN0EIa0HOlfWhJDj43mxxEfsy0c1BHhbgQMDOYQYKKME1g8nLa9of-mzLzsw1w6s0WCCpXP6VqJ39uGEJ3HAyFzszfLvn-ePitLPRABkFXmbecht_m3HVW5-21V4NaT9uMxZ7iqfTLsdry-uLvZYuDmGfx1cDWJ_p-ml3sGeMiG_0UP4AFEeHm8UrM02Hlcom_ZzcN61HeF1-sVkf7RsJgqCAol7S0BtjgNpw-5ty9gXa1kDA75N7LeaTLAkWDA_4PHUQUPBguiwlfCeq-mKtfCdhhb9xrRQehf5ASk8Wt9mbmv1vGO_uQpFFaoxBotnzHGTKidoaz8l3jfO2Qhm5-IYx7HnhLNZpHdh-EpBlg_Oe_RmeH44dIP_1m7QCFx8-Tb7cboKpGAsb_EA6IrS9iNazCBxg2MBGC66DElC_TAN9YAWGaspS7mOQ_MZ4NCfqbAoIODkpe18RY6aQ1UNI0E-QYv2BZzEcYfnvuZafVZm8fFJ261_igfxTTA7B0TU8BSqBD2o6DVxgPgk92dpdSIoRDdyoLBObEVYA40QRIkbGMnDRHXo4p8hgjd4KQy-gJ8tQoGwTBRNAeCk1eQUB2jkcZKOu-KDawddnpog9TNK5By0SzL7-6q9JtNr2QOOEVKSvKJONiOdrNzhb43vht8pMOPWCzgJiaXKyQym8l9U4hYq1AHIoaJwiHa0xrjBhIixUCxcV1WWsIOyTQkVLIyYo1b-5jCt768qt83xl1sDgua7kN3pvp2NdQrqSNAO93oaJiTkCcM7QevrOqQtSsfQQjQAct2EvNt_O0xvLz1KuFhhE8paCkwGklUFaIBt9hlVs15NsK3ESEu8NrqfMCnzmH2mqUywYieYVesBH9Y3aZ2UzgPkdmsr2PNU_VFWka4vxbQJyAVajFlCHbcNV3p5btm-koIjrU7SqoE0B4QSI69dsswoMnc4s7",
+        "summary": []
+      },
+      {
+        "id": "ws_008d322e85b9da0c006b28687c5d4087d196c6df30ee0342db",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "TurboTax Live Full Service CPA EA tax expert official",
+            "H&R Block online full service tax pro official CPA enrolled agent",
+            "Taxfyle CPA tax filing service official",
+            "Xendoo small business tax preparation official"
+          ],
+          "query": "TurboTax Live Full Service CPA EA tax expert official",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/h-and-r-block-usd5-million-settlement"
+            },
+            {
+              "type": "url",
+              "url": "https://helpcenter.taxfyle.com/get-support/what-is-taxfyle-taxfyle-help-center"
+            },
+            {
+              "type": "url",
+              "url": "https://turbotax.intuit.com/tax/software/full-service/"
+            },
+            {
+              "type": "url",
+              "url": "https://turbotax.intuit.com/personal-taxes/online/live/full-service/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.taxfyle.com/"
+            },
+            {
+              "type": "url",
+              "url": "https://ttlc.intuit.com/turbotax-support/en-us/help-article/customer-full-service-product/much-full-service-cost/L4Oc0BDAm_US_en_US"
+            },
+            {
+              "type": "url",
+              "url": "https://turbotax.intuit.com/personal-taxes/online/live/full-service/flat-pricing/"
+            },
+            {
+              "type": "url",
+              "url": "https://ttlc.intuit.com/turbotax-support/en-us/help-article/intuit-product-orders/get-turbotax-live/L2kcnq0BN_US_en_US?uid=ll4d4z0v"
+            },
+            {
+              "type": "url",
+              "url": "https://turbotax.intuit.com/personal-taxes/online/live/how-it-works.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://blog.turbotax.intuit.com/turbotax-news/new-turbotax-expert-product-names-126961/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.taxfyle.com/about"
+            },
+            {
+              "type": "url",
+              "url": "https://www.hrblock.com/find-a-cpa-or-enrolled-agent/"
+            },
+            {
+              "type": "url",
+              "url": "https://helpcenter.taxfyle.com/get-support/what-is-my-relationship-with-my-pro-taxfyle-help-center"
+            },
+            {
+              "type": "url",
+              "url": "https://www.eitc.irs.gov/pub/irs-pdf/p5924.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-utl/OC-TipsforfindingapaidtaxpreparerorfreetaxhelpFINAL.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p515.pdf#page=80"
+            },
+            {
+              "type": "url",
+              "url": "https://www.hrblock.com/pdf/hrb-factsheet.pdf#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://www.hrblock.com/tax-center/wp-content/uploads/2026/02/HRB-Reviewers-Guide.pdf#page=14"
+            },
+            {
+              "type": "url",
+              "url": "https://www.myfreetaxes.org/wp-content/uploads/2023/02/MyFreeTaxes-Self-Employed-Tax-Guide-For-Small-Business-Owners-EN.pdf#page=23"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-software/kiplinger-readers-choice-awards-2026-tax-software"
+            },
+            {
+              "type": "url",
+              "url": "https://ttlc.intuit.com/turbotax-support/en-us/help-article/customer-full-service-product/much-full-service-cost/L4Oc0BDAm_US_en_US?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.taxfyle.com/?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.hrblock.com/find-a-cpa-or-enrolled-agent/?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://irs.treasury.gov/rpo/rpo.jsf?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.taxpayeradvocate.irs.gov/notices/paid-return-preparer/?utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_008d322e85b9da0c006b28687f24d887d18127533f633a8e39",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGiIEARik-97coMNZ6QAYZRhQod5fWOznRKC6GRP0H23jcM9F9KIUr7dkIdrUCCRm6ZmOkaicI63E8zFMVpli0vdHT11gJkKuJD3eG0658gbyvQzj6Fwx5b5M0Tj5SCHStxblKJFzCW-dW3adYMuP7UltfJnAKunlaHXOeg6DRYud-UtQ2Etda-Oe9bND3NTplDlBPfif5FCgAANTfPoG2FEmyuqxEF5cCyEzfz3gOTdHxKONWDOnYqVWOU7_r4eHbo5jkBlj5nmjVXXtHmin3Oo8SQ1UEfww9b3_mPbxygnEEVcTl4dPE6mDy_Avmch0j3kNqu3FXSqLLgfnZNuLSQ5CPdYLlHz-1rjGhkIarlpY8S345IB9DC03VY_5DuFJwSBkk0O-uIsJUgTk7QfLUWsWFr3x8QQkNxPMwkINnq8WCXO6sPdSeDkttS_c3dgg_DV1mOi_pBZqijX71Pw9dORGqrbHNSmxnE90lvtyZrFcIjlUTEZbaxUjUk02N7faNpOtKoaU1pe9hk5_lAT8ik1pGd8tOKVr5qRYEWJ7ynRbcLM7AOYYhK5FmdVH2rgBVJ_Q8ZWeev6pHa561Cepta4enJuyvo_WTgLXy_V85CGPwq4l0t4n-CeaFUHH6olAgUmfltV6ZXupMqyp-0vOqbfhEejwsnsSXUAfnrionRFQoX4IPV3yxFATfyZoIGfniZA1iyuoqD_dOkwShV03QpVGZ-YZkBGWyt3kNYmhBAb5lTTOlHpXCcpCizfSbmsw_rq1k5ibdIDu81JW3Q6d1DCo3RaaYiWh5Tz65iC9eJpHFnP9WqYPDsJQ8qzJ5xKh_qwURV6vSE_cykGCiQxWfhk49v5noYo8uJBtfdEqCPY3wwghd3l8n33DXQNZvFjTlVFyiD-4yyhPw857Gl9ctKE3iCHO16HPt8kTTWbnmKUxgZRUOalSlRKwQ14_1Y4OgntpWI1Qr9_bRMbs8aChd_wvBdVL7jdw7riI8-MkwBKvJmWbfPnVU7OfM82HKSFhgR1H3wGh0rqQULasRg0WfuGSJJwuDr_fLlHDvlhmQMYE88x5Ep2pFQ0_wQpB7gvTttAU_iUbMwyOcu7qNFd2zd0y1HSRY6JoLuQKxt8I5H4zuA5Eeg0lTHkxBSWRbcgdz4AHTVTZsOTVbcXzx5vKUs0AVndJYDeim7fkiT19NaDHuLf-FSI3qz3PVnnriDoF2T7bg12DxpcBDEXzqr-OiYwsHzcmql2wOkCCzL69HwTRBFbcinPA712FG6MmXnN-6XAtF2bnlRbT4zkRPK3P2-7-Ypwx5LiuKlK0eBil0Omm4_82gcuCHT3j5qXJ6axK9ZRZIF515Cqxr1iDCxNG-EPzfKK7BmbUpWCdJpk70aufdRpgpnEw7EcSqJ-Nv4UD5MKFymaYTAlhsRZ4toI6pxG5i05NmxO_F0ycWSv9JJLidTW8WdhAW0r9I4088y5rHBxYH7FDjrhlemvlzxg80xMgVNIs8UGUXBWcOkSQIWMq-AI70nw9AvphUsNi7V7FTNsV3A9yGgoczUCzh-e1LIei8KWjrD04_rwBGJcynj7evPDaFO3LEBXOzxhPgV0vmDQSds5cZqO1lgxh1HGUNMZgU9rnHCBQ2_w0DujpenBwu94uaDIkY4YSsvmyUv9d8pRb3Ujevm3UL-FNr7Cj_ATDihOh29vTKsOtRM0-2tTHAA8-c3zbtU-EqjsB8yWFK0fnGNUxpAyeXH5098683JxgryEM9c8b-p3n6Iac9dxgeM-bItxR61d2neYNHG8b2Cjo5T94CQ2xQ-KHcrzEpm8J7mDIMsr0NwRsfs2rb1y5vdApMOZFbPJRcVYkUEoR2O41urDtUpnya_vpzQIxpJeONmohMT1sLHaebsGDCXrmUfKMNzxzA7pGRCsLIyMcjodkpqk5Qn-df0q85d0H4cNbYKkzNBIeX9ZzkJxIT_4FdL5UfqyeIlSm7fQSjQM1wdNsq6n5bRKne1-y_ITpt2qSS8DGXfP4BwBMCjrgJSAZt3Jl0XTbwKM8vLzxiYquz8w1mcc7McbU36Qbta1AFX24kaUBJvXO7VdER50g1NuY-iK6HM_Gt-fvaGlQnaOx9rFQmz_Hi8uyojJY2YgO1BfPGt35RpTk5kAfhlyU9PIom1HX0JSRhokOHfN9w2ag1MWUYyTxga9yEj_7XrvwuKmdB3RDuomL7_7ZQs0s2G0HutDoEIISVtKQcc_v5ZwFLFDR4fnKx0jtYQAlWdhLi0tj4pgEZUVP4yufr0eaJmDRKsjT9lp4pdmV9OaXXU_lwfrjiSA0HrJmMP66DjdmTLK2lGtg5hITyk_Z2N6HF8LlKY6rE7pyRm7oaxNHdxMXtBZoevl2xAKm236-cwiVm-Ifck7yi7Uj6DZ1tgBt4OpIq7Eqz7zCAL8U1mepCEFeaBuG_AmDO65WZ0KmcdylLbIS6LUswyEgAWvA8Q_x1zQyrud5DgbVMLiDyye86DKqgi9zcpsJJjcCeMiGZKKM8JtKdW-AdRI-LaRXWLIdJS_q76KHkjKI6iD411gL4QUeaBRzkdsos7-ijcN5tolz6vqaLfIY0lwaKkrCHSCaggDXt7AoHFeBZqdKgq6lyffjjTQOyecr18Zh7OZALPxJLUeqNeH05Fjx3V_xRlANJ3OG4_J13MA4BUaeen5cDnG3xyccuVWQlgCMGJqZfpEVwypRxqHhjmxCAStotVqtoz5J1Neq5Vw72-k2uG8BYeQXvQwxrdR4PLn-GpYO_NLB1Unm0iTTxhYq6wmuZTcqgXsqtu2IR75OWOyWvfGzHj8aHwWBUusTkKA-e0NcNOTUB4O_M2Gi6o5tFn9urUqVj9UIvofFkc-OidqShoGURxCaP6BoeGdYFwORuKKTwQYyTPogRk0vcVtFSPk8RCnjRpj9W4ESGvSVgYsR2rXB87W6xBgqwoqx05UJhihNRsN_iouywkJrfZ8_LcS8loEybUS8mPSKlQHbK3_ml13TQMaftkAP3o21qeExv3QZGK9bLgE2nos_dc8CCBhDbYhojCXVdOAe6m_MulO_Pxr027OeHvvG4phSr1Igv9xptzvFD8WPr7ujZHuPGw9wx-RiN09ntY=",
+        "summary": []
+      },
+      {
+        "id": "msg_008d322e85b9da0c006b28687fc12487d1a6b69d6952f518a9",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 676,
+                "start_index": 506,
+                "title": "How much does Expert Full Service cost?",
+                "url": "https://ttlc.intuit.com/turbotax-support/en-us/help-article/customer-full-service-product/much-full-service-cost/L4Oc0BDAm_US_en_US?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1050,
+                "start_index": 991,
+                "title": "Taxfyle | File with a Pro: Credentialed CPAs and EAs",
+                "url": "https://www.taxfyle.com/?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1407,
+                "start_index": 1319,
+                "title": "Find a CPA or Enrolled Agent Near You | H&R Block®",
+                "url": "https://www.hrblock.com/find-a-cpa-or-enrolled-agent/?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2106,
+                "start_index": 2030,
+                "title": "RPO Preparer Directory",
+                "url": "https://irs.treasury.gov/rpo/rpo.jsf?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 3163,
+                "start_index": 3049,
+                "title": "Paid Return Preparer - TAS",
+                "url": "https://www.taxpayeradvocate.irs.gov/notices/paid-return-preparer/?utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "If you’re in the U.S. and want an **online tax accountant** rather than DIY software, my short list is:\n\n## Best picks by situation\n\n1. **Best overall for most individuals: TurboTax Expert Full Service**  \n   Good if you want a well-known online platform, upfront pricing, and someone to prepare/file for you. For the 2027 filing season, TurboTax lists all-in federal + state pricing starting at **$150** for straightforward returns by March 31, 2027, and **$399** for investors/self-employed by March 31. ([ttlc.intuit.com](https://ttlc.intuit.com/turbotax-support/en-us/help-article/customer-full-service-product/much-full-service-cost/L4Oc0BDAm_US_en_US?utm_source=openai))\n\n2. **Best if you specifically want a CPA or Enrolled Agent match: Taxfyle**  \n   Taxfyle matches you with an independent credentialed CPA or EA, lets you upload documents securely, message the pro, see a quote before work starts, and review before filing. It also handles business returns and prior-year returns. ([taxfyle.com](https://www.taxfyle.com/?utm_source=openai))\n\n3. **Best hybrid online + local option: H&R Block**  \n   Good if you want virtual help but may also want the option of an office, drop-off, or a local preparer. H&R Block says its tax pros can work virtually or in person and it has CPAs/EAs available in its network. ([hrblock.com](https://www.hrblock.com/find-a-cpa-or-enrolled-agent/?utm_source=openai))\n\n4. **Best for business bookkeeping + taxes: Xendoo / similar small-business tax services**  \n   Better if you need ongoing bookkeeping, sales-tax/payroll coordination, or business tax prep—not just a once-a-year 1040.\n\n5. **Best way to find a verified independent online CPA/EA: IRS preparer directory**  \n   If your return is complex—rental real estate, S-corp, partnership K-1s, RSUs/options, crypto, multi-state, back taxes—use the IRS Directory of Federal Tax Return Preparers to verify credentials. The IRS notes it lists preparers with credentials or selected qualifications, but does **not** endorse any preparer. ([irs.treasury.gov](https://irs.treasury.gov/rpo/rpo.jsf?utm_source=openai))\n\n## My recommendation\n\nFor a normal W-2/1099/investment return: **TurboTax Expert Full Service** is probably the easiest.  \nFor complex taxes or if you want an actual **CPA/EA**, I’d choose **Taxfyle** or search the **IRS preparer directory** and interview 2–3 preparers.\n\n## Quick checklist before hiring\n\nAsk:\n\n- Are you a **CPA, EA, or tax attorney**?\n- Will you **sign the return** as paid preparer and include your PTIN?\n- Do you handle my exact situation: rental, crypto, K-1, S-corp, multi-state, etc.?\n- What is the **total fee** before work starts?\n- Can you represent me if the IRS or state asks questions?\n- How do you protect uploaded documents?\n\nAvoid anyone who bases fees on refund size, won’t sign the return, or promises a huge refund before reviewing your documents. The IRS and Taxpayer Advocate Service both recommend choosing carefully because you’re trusting the preparer with sensitive information and return accuracy. ([taxpayeradvocate.irs.gov](https://www.taxpayeradvocate.irs.gov/notices/paid-return-preparer/?utm_source=openai))"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 2
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 15065,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 963,
+      "output_tokens_details": {
+        "reasoning_tokens": 248
+      },
+      "total_tokens": 16028
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

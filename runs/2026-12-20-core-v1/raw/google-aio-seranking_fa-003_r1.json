@@ -1,0 +1,2101 @@
+{
+  "request_metadata": {
+    "keyword": "how much does a CPA charge to do taxes",
+    "device": "desktop",
+    "location_id": null,
+    "language_code": "en",
+    "tag": "core-finding-accountant-2026-12-20",
+    "crawled_at": "2026-12-20 23:35:07",
+    "serp_url": "https://www.google.com/search?q=how+much+does+a+CPA+charge+to+do+taxes&hl=en&gl=us&sourceid=chrome&ie=UTF-8&uule=w+CAIQICINVW5pdGVkIFN0YXRlcw==&pws=0"
+  },
+  "summary": {
+    "total_results": 120,
+    "organic_items_count": 98,
+    "status": "success",
+    "SERP_features": [
+      "ai_overview",
+      "people_also_ask",
+      "related_searches",
+      "reviews",
+      "video"
+    ]
+  },
+  "items": [
+    {
+      "type": "ai_overview",
+      "rank_absolute": 1,
+      "rank_group": 1,
+      "position": "top",
+      "overview": "In the U.S., a CPA typically charges an average of $280 for a basic individual federal return (Form 1040), with most real-world tax preparation bills landing anywhere from $220 to $1,200+ for individuals and $634 to $5,000+ for businesses depending on complexity and location.\nTypical CPA Fee Ranges\nBasic individual return (W-2, standard deduction): Around $220–$400 (NATP survey average is $280 before add-ons/state filing).\nItemized or investment-heavy returns: Often $400–$1,200+ when adding itemized deductions, stock/crypto sales, equity compensation, or multiple states.\nSelf-employment / freelancers (Schedule C): Commonly $500–$1,500 overall (or a base fee plus roughly $123–$135+ for the schedule).\nRental properties (Schedule E): Frequently pushes returns to $500–$1,500+ depending on property count and depreciation.\nBusiness entities (S-Corp, partnership, C-Corp): Surveys show minimums/averages starting around $634–$913, while specialist firms often quote $1,000–$5,000+.\nHourly rates: Survey averages sit near $182/hour (middle half ~$129–$250), while specialist firms often charge $200–$500/hour.\nCommon Add-Ons & Cost Drivers\nExtra forms & states: Many preparers charge separately for state returns, extra schedules (A, C, D, E), or foreign reporting (such as FBAR).\nGeography & firm size: Smaller towns trend lower than metro areas or high-cost coastal markets, and boutique/specialist firms charge more than solo generalists.\nMessy books & timing: Disorganized records (requiring cleanup/bookkeeping) and peak filing-season demand raise fees.\nRefund-fee traps: Avoid preparers who tie fees to a percentage of your refund; refund-transfer/anticipation add-ons can tack on extra costs.\nIf you want to model a specific scenario, \nTaxstra's CPA Cost Estimator breaks down estimates across return types, hourly rates, and bookkeeping.\nTo narrow down a closer ballpark, share your:\nFiling type (W-2, freelancer, landlord, LLC/S-Corp)\nNumber of states and major schedules (investments, K-1s, crypto)\nMetro vs. small-town location\n",
+      "sources": [
+        {
+          "title": "Cost for CPA to do personal tax return? : r/personalfinance",
+          "url": "https://www.reddit.com/r/personalfinance/comments/14ljm6l/cost_for_cpa_to_do_personal_tax_return/",
+          "domain": "www.reddit.com",
+          "source_name": "Reddit",
+          "snippet": "Jun 28, 2023 — CPAs Unnecessary for Simple Returns: Commenters agree that hiring a CPA for a straightforward tax situation consisting only of sta..."
+        },
+        {
+          "title": "How Much Does a CPA Cost? 2026 Fees by Return Type",
+          "url": "https://taxstra.com/resources/how-much-does-a-cpa-cost/",
+          "domain": "taxstra.com",
+          "source_name": "Taxstra",
+          "snippet": "Dec 3, 2026 — ## CPA fees in 2026: national ranges by service | Service | National survey figures | Specialist CPA firms | Source | | --- | --- ..."
+        },
+        {
+          "title": "What Is the Average Cost of Tax Preparation by a CPA? 2026",
+          "url": "https://usataxgurus.com/average-cost-of-tax-preparation-cpa/",
+          "domain": "usataxgurus.com",
+          "source_name": "USA Tax Gurus",
+          "snippet": "Dec 3, 2026 — ## How Much Does It Cost to File Taxes With a CPA? * A basic individual tax return with W-2 income and a standard deduction typica..."
+        }
+      ]
+    },
+    {
+      "type": "people_also_ask",
+      "rank_absolute": 2,
+      "rank_group": 1,
+      "serp_features": [
+        "people_also_ask"
+      ],
+      "position": "center",
+      "title": "People also ask",
+      "links": [],
+      "searches": [
+        "Is a CPA more expensive than a tax preparer?",
+        "How much should a CPA cost to file taxes?",
+        "Is it worth getting a CPA to do your taxes?",
+        "What do most CPAs charge per hour?"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 3,
+      "rank_group": 1,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.reddit.com",
+      "url": "https://www.reddit.com/r/personalfinance/comments/14ljm6l/cost_for_cpa_to_do_personal_tax_return/",
+      "title": "Cost for CPA to do personal tax return? : r/personalfinance",
+      "description": "I just received a bill from my CPA for $700 to file mine and my husbands taxes—does that seem pricey? For context, I’ve been going to her for about ...",
+      "breadcrumb": "20+ comments  ·  3 years ago",
+      "highlighted_terms": [
+        "How much do"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 4,
+      "rank_group": 2,
+      "position": "center",
+      "serp_features": [],
+      "domain": "taxstra.com",
+      "url": "https://taxstra.com/resources/how-much-does-a-cpa-cost/",
+      "title": "How Much Does a CPA Cost? 2026 Fees by Return Type",
+      "description": "A CPA charges about $280 on average for a basic Form 1040, half of all preparers charge roughly $150 to $350 for that return.",
+      "breadcrumb": "https://taxstra.com › Resources",
+      "highlighted_terms": [
+        "about $280 on average for a basic Form 1040"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 5,
+      "rank_group": 3,
+      "position": "center",
+      "serp_features": [],
+      "domain": "usataxgurus.com",
+      "url": "https://usataxgurus.com/average-cost-of-tax-preparation-cpa/",
+      "title": "What Is the Average Cost of Tax Preparation by a CPA? 2026",
+      "description": "The average cost of tax preparation by a CPA typically ranges from about $220 to $800 for individual tax returns, with simple W-2 filings costing around $220-$ ...Read more",
+      "breadcrumb": "https://usataxgurus.com › average-cost-of-tax-preparatio...",
+      "highlighted_terms": [
+        "220 to $800 for individual tax returns"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 6,
+      "rank_group": 4,
+      "position": "center",
+      "serp_features": [],
+      "domain": "smartasset.com",
+      "url": "https://smartasset.com/financial-advisor/how-much-does-a-cpa-cost-for-a-small-business",
+      "title": "How Much Does a CPA Cost for a Small Business?",
+      "description": "Jul 10, 2026 — Some CPAs charge hourly rates that range from $150 to $400. Others offer monthly retainers or fixed-fee packages for specific services like tax ...Read more",
+      "breadcrumb": "https://smartasset.com › ... › Advisor Fees & Costs",
+      "highlighted_terms": [
+        "hourly rates that range from $150 to $400"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 7,
+      "rank_group": 5,
+      "position": "center",
+      "serp_features": [],
+      "domain": "1800accountant.com",
+      "url": "https://1800accountant.com/blog/how-much-does-a-cpa-cost",
+      "title": "How Much Does a CPA Cost in 2026? Fees by Service",
+      "description": "Dec 3, 2026 — Monthly retainers often range from $250 to $900, Monthly plans frequently run from roughly $100 to $400 and often include tax prep, bookkeeping ...",
+      "breadcrumb": "https://1800accountant.com › blog › how-much-does-a-c...",
+      "highlighted_terms": [
+        "often"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 8,
+      "rank_group": 6,
+      "position": "center",
+      "serp_features": [],
+      "domain": "atlcpagroup.com",
+      "url": "https://atlcpagroup.com/service-pricing/",
+      "title": "Our Service Pricing",
+      "description": "Individual Tax Preparation Rates ; Federal return · Form 1040: $300 ; State return: $80–$100 ; Itemized deductions · Schedule A: $40–$75 ; Business income · ...Read more",
+      "breadcrumb": "https://atlcpagroup.com › service-pricing",
+      "highlighted_terms": [
+        "Individual Tax Preparation Rates"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 9,
+      "rank_group": 7,
+      "position": "center",
+      "serp_features": [],
+      "domain": "bluecloudcpa.com",
+      "url": "https://bluecloudcpa.com/guides/average-cost-of-tax-preparation-by-cpa",
+      "title": "Average Cost of Tax Preparation by a CPA, by Form",
+      "description": "Sep 20, 2026 — A CPA charges $280 on average to prepare a basic Form 1040, Enrolled agents average $228 and preparers with no designation $186. is $182, and ...",
+      "breadcrumb": "https://bluecloudcpa.com › guides › average-cost-of-tax...",
+      "highlighted_terms": [
+        "280 on average to prepare a basic Form 1040"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 10,
+      "rank_group": 8,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.investopedia.com",
+      "url": "https://www.investopedia.com/articles/taxes/021717/what-will-i-pay-tax-preparation-fees.asp",
+      "title": "What Will I Pay for Tax Preparation Fees?",
+      "description": "Jan 7, 2026 — the average cost of hiring a CPA to prepare and submit a Form 1040 and state return with no itemized deductions was $220, while the average fee ...",
+      "breadcrumb": "https://www.investopedia.com › ... › Taxes › Income Tax",
+      "highlighted_terms": [
+        "220"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 11,
+      "rank_group": 1,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "How much does a cpa charge to do taxes per"
+        },
+        {
+          "url": "",
+          "title": "How much does a cpa charge to do taxes 2022"
+        },
+        {
+          "url": "",
+          "title": "How much does a CPA cost per month"
+        },
+        {
+          "url": "",
+          "title": "How much does a CPA cost for individuals"
+        },
+        {
+          "url": "",
+          "title": "How much does CPA cost for small business"
+        },
+        {
+          "url": "",
+          "title": "Average cost of tax preparation for individual"
+        },
+        {
+          "url": "",
+          "title": "How much does H&R Block charge to do taxes"
+        },
+        {
+          "url": "",
+          "title": "How much does a CPA cost per year"
+        }
+      ],
+      "searches": [
+        "How much does a cpa charge to do taxes per",
+        "How much does a cpa charge to do taxes 2022",
+        "How much does a CPA cost per month",
+        "How much does a CPA cost for individuals",
+        "How much does CPA cost for small business",
+        "Average cost of tax preparation for individual",
+        "How much does H&R Block charge to do taxes",
+        "How much does a CPA cost per year"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 12,
+      "rank_group": 9,
+      "position": "center",
+      "serp_features": [],
+      "domain": "fraimcpa.com",
+      "url": "https://fraimcpa.com/how-much-does-a-cpa-cost/",
+      "title": "How Much Does a CPA Cost? Fees by Service & Business ...",
+      "description": "Dec 3, 2026 — CPA fees range from $500 a year to $5000+ a month. See real-world pricing by service and entity type, costs to watch for, and ways to save.",
+      "breadcrumb": "https://fraimcpa.com › Blog › Business Finance",
+      "highlighted_terms": [
+        "500 a year to $5000+ a month"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 13,
+      "rank_group": 10,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.usenino.com",
+      "url": "https://www.usenino.com/blog/how-much-does-a-cpa-cost",
+      "title": "How Much Does a CPA Cost for Taxes in 2026?",
+      "description": "Oct 8, 2026 — Quick answer: A CPA charges about $280 on average for a basic federal tax return, and $300 to $600 for an itemized one. A business, rental, ...Read more",
+      "breadcrumb": "https://www.usenino.com › Blog",
+      "highlighted_terms": [
+        "about $280 on average for a basic federal tax return"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 14,
+      "rank_group": 11,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.sdocpa.com",
+      "url": "https://www.sdocpa.com/how-much-does-a-cpa-cost/",
+      "title": "How Much Does a CPA Cost? The Complete Guide to ...",
+      "description": "Apr 27, 2026 — Average Cost of Tax Preparation by a CPA · Simple Individual Tax Return: $400–$550 · Suitable for those with straightforward income (W-2 forms, ...Read more",
+      "breadcrumb": "https://www.sdocpa.com › how-much-does-a-cpa-cost",
+      "highlighted_terms": [
+        "Simple Individual Tax Return: $400–$550"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 15,
+      "rank_group": 12,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.skfinancial.com",
+      "url": "https://www.skfinancial.com/blog/average-cost-of-tax-preparation-by-cpa",
+      "title": "CPA Tax Preparation Cost 2026: Average Fees by Return ...",
+      "description": "A CPA often charges around $220 to $800 for many individual returns, with higher fees for business and specialty filings. What factors influence the cost of tax ...Read more",
+      "breadcrumb": "https://www.skfinancial.com › Blog",
+      "highlighted_terms": [
+        "around $220 to $800 for many individual returns"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 16,
+      "rank_group": 13,
+      "position": "center",
+      "serp_features": [],
+      "domain": "gtaaccountinggroup.com",
+      "url": "https://gtaaccountinggroup.com/blog/what-is-the-average-cost-of-tax-preparation-by-a-cpa/",
+      "title": "What is the Average Cost of Tax Preparation by a CPA?",
+      "description": "Sep 10, 2025 — CPAs may charge either hourly rates or flat fees. Hourly rates typically range from $150 to $400 per hour and are often used for complex cases.Read more",
+      "breadcrumb": "https://gtaaccountinggroup.com › Blog",
+      "highlighted_terms": [
+        "Hourly rates typically range from $150 to $400 per hour"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 17,
+      "rank_group": 14,
+      "position": "center",
+      "serp_features": [],
+      "domain": "gatpsolutions.com",
+      "url": "https://gatpsolutions.com/average-cost-of-tax-preparation-by-cpa/",
+      "title": "Average Cost of Tax Preparation by CPA: What Do Firms ...",
+      "description": "Sep 24, 2026 — The average cost of tax preparation by CPA firms is about $3,300 to $4,200 per business return in 2026. That IRS estimate covers companies with ...Read more",
+      "breadcrumb": "https://gatpsolutions.com › average-cost-of-tax-preparati...",
+      "highlighted_terms": [
+        "about $3,300 to $4,200 per business return in 2026"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 18,
+      "rank_group": 15,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.sager.cpa",
+      "url": "https://www.sager.cpa/how-much-does-cpa-tax-prep-cost-for-small-businesses/",
+      "title": "How Much Does CPA Tax Prep Cost for Small Businesses?",
+      "description": "Small business tax return preparation costs can range from $500 to $2,500, with hourly rates averaging $150 to $500 or more. However, rates can vary widely ...Read more",
+      "breadcrumb": "https://www.sager.cpa › how-much-does-cpa-tax-prep-c...",
+      "highlighted_terms": [
+        "500 to $2,500"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 19,
+      "rank_group": 16,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.facebook.com",
+      "url": "https://www.facebook.com/fb-answers/how-much-does-a-cpa-charge-for-personal-taxes/",
+      "title": "How Much Does a CPA Charge for Personal Taxes?",
+      "description": "For a simple personal return, CPAs often charge $300-$600, while complex returns with business income can run $750-$2500+. Hourly rates typically fall...",
+      "breadcrumb": "https://www.facebook.com › fb-answers › how-much-d...",
+      "highlighted_terms": [
+        "300-$600"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 20,
+      "rank_group": 17,
+      "position": "center",
+      "serp_features": [],
+      "domain": "expertiseaccelerated.com",
+      "url": "https://expertiseaccelerated.com/blog/average-cost-of-tax-preparation-by-a-cpa/",
+      "title": "Average Cost of Tax Preparation by a CPA: Fees by Return",
+      "description": "Oct 9, 2026 — Most people pay a CPA $300 to $500 for a simple individual return, $400 to $1,000 or more with itemizing, self-employment or rentals, ...Read more",
+      "breadcrumb": "https://expertiseaccelerated.com › Blog",
+      "highlighted_terms": [
+        "300 to $500 for a simple individual return"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 21,
+      "rank_group": 18,
+      "position": "center",
+      "serp_features": [],
+      "domain": "4kaccounting.com",
+      "url": "https://4kaccounting.com/blog/cpa-cost-michigan",
+      "title": "How Much Does a CPA Cost in Michigan? [2026 Guide]",
+      "description": "May 14, 2026 — An individual tax return with a Michigan CPA typically runs $200–$500, and a business return $600–$2,000+ depending on entity type. Monthly ...Read more",
+      "breadcrumb": "https://4kaccounting.com › Blog",
+      "highlighted_terms": [
+        "200–$500"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 22,
+      "rank_group": 2,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "How much does a cpa charge to do taxes per"
+        },
+        {
+          "url": "",
+          "title": "How much does a cpa charge to do taxes 2022"
+        },
+        {
+          "url": "",
+          "title": "How much does a CPA cost per month"
+        },
+        {
+          "url": "",
+          "title": "How much does a CPA cost for individuals"
+        },
+        {
+          "url": "",
+          "title": "How much does CPA cost for small business"
+        },
+        {
+          "url": "",
+          "title": "Average cost of tax preparation for individual"
+        },
+        {
+          "url": "",
+          "title": "How much does H&R Block charge to do taxes"
+        },
+        {
+          "url": "",
+          "title": "How much does a CPA cost per year"
+        }
+      ],
+      "searches": [
+        "How much does a cpa charge to do taxes per",
+        "How much does a cpa charge to do taxes 2022",
+        "How much does a CPA cost per month",
+        "How much does a CPA cost for individuals",
+        "How much does CPA cost for small business",
+        "Average cost of tax preparation for individual",
+        "How much does H&R Block charge to do taxes",
+        "How much does a CPA cost per year"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 23,
+      "rank_group": 19,
+      "position": "center",
+      "serp_features": [],
+      "domain": "1800accountant.com",
+      "url": "https://1800accountant.com/blog/cost-of-tax-preparation-by-cpa-for-small-business",
+      "title": "Small Business Taxes: What Tax Preparation by a CPA Costs",
+      "description": "Feb 26, 2025 — Average flat fees range from $500 to $2,500 for small business tax return preparation. Hourly rate: The accounting firm charges per hour (or ...Read more",
+      "breadcrumb": "https://1800accountant.com › blog › cost-of-tax-preparat...",
+      "highlighted_terms": [
+        "500 to $2,500"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 24,
+      "rank_group": 20,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.inkle.ai",
+      "url": "https://www.inkle.ai/blog/what-is-the-average-cost-of-tax-preparation-by-cpa-for-your-startup",
+      "title": "CPA Tax Prep Expenses for Your Startup: What to Expect - Inkle",
+      "description": "Feb 16, 2024 — Per Investopedia, 'On average, hiring a CPA to file a standard Form 1040 with a state return costs $220. However, if you require itemized ...Read more",
+      "breadcrumb": "https://www.inkle.ai › blog › what-is-the-average-cost-o...",
+      "highlighted_terms": [
+        "average"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 25,
+      "rank_group": 21,
+      "position": "center",
+      "serp_features": [],
+      "domain": "connect.nsacct.org",
+      "url": "https://connect.nsacct.org/blogs/nsa-blogger/2017/01/27/national-society-of-accountants-reports-on-average-tax-return-preparation-fees",
+      "title": "National Society of Accountants Reports on Average Tax ...",
+      "description": "Jan 27, 2017 — The average fee for a professional to prepare and submit a Form 1040 and state return with no itemized deductions is $176, the average fee for ...Read more",
+      "breadcrumb": "https://connect.nsacct.org › nsa-blogger › 2017/01/27",
+      "highlighted_terms": [
+        "176"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 26,
+      "rank_group": 22,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.lendio.com",
+      "url": "https://www.lendio.com/blog/how-much-does-a-cpa-cost",
+      "title": "How Much Does a CPA Cost?",
+      "description": "Though CPA fees vary by location and expertise, their tax services cost $174 per hour on average in 2020 and 2021. The cost of hiring a CPA for your small ...Read more",
+      "breadcrumb": "https://www.lendio.com › Blog",
+      "highlighted_terms": [
+        "CPA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 27,
+      "rank_group": 23,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.indinero.com",
+      "url": "https://www.indinero.com/blog/how-much-does-a-cpa-cost-for-a-small-business/",
+      "title": "How Much Does a CPA Cost for a Small Business?",
+      "description": "Sep 11, 2026 — A small business tax return most commonly costs $1,000 to $1,499 a year, per Ignition's 2025 U.S. Accounting and Tax Pricing Benchmark. That's ...Read more",
+      "breadcrumb": "https://www.indinero.com › Accounting",
+      "highlighted_terms": [
+        "1,000 to $1,499 a year"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 28,
+      "rank_group": 24,
+      "position": "center",
+      "serp_features": [
+        "reviews"
+      ],
+      "domain": "mycpacoach.com",
+      "url": "https://mycpacoach.com/cost-tax-preparation-cpa/",
+      "title": "Average CPA Tax Preparation Cost & Fees",
+      "description": "The average cost of tax preparation by a CPA firm ranges from $750-$1,500 for individual tax returns and $1,000 to $2,500 for business tax returns, ...Read more",
+      "breadcrumb": "https://mycpacoach.com › cost-tax-preparation-cpa",
+      "highlighted_terms": [
+        "750-$1,500 for individual tax returns"
+      ],
+      "review": {
+        "rating_value": 5,
+        "review_count": 157
+      }
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 29,
+      "rank_group": 25,
+      "position": "center",
+      "serp_features": [],
+      "domain": "countsure.com",
+      "url": "https://countsure.com/blog/cpa-tax-preparation-cost-guide/",
+      "title": "Average Cost of Tax Preparation by CPA: Business & ...",
+      "description": "Jan 1, 2026 — The average cost of tax preparation by a CPA range from $220 to $323 for personal returns and $500 to $2,500+ for business returns, depending on ...Read more",
+      "breadcrumb": "https://countsure.com › blog › cpa-tax-preparation-cost...",
+      "highlighted_terms": [
+        "220 to $323 for personal returns"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 30,
+      "rank_group": 26,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=mms17NyRiew",
+      "title": "How Much Does an Accountant Cost? We Called 5 Firms to ...",
+      "description": "Ever tried to get a straight answer on how much accounting services actually cost? We did too. So we picked up the phone and called five ...",
+      "breadcrumb": "1.1K+ views  ·  1 year ago",
+      "highlighted_terms": [
+        "how much accounting services actually cost"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 31,
+      "rank_group": 27,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.investopedia.com",
+      "url": "https://www.investopedia.com/ask/answers/102814/how-much-will-it-cost-hire-accountant-do-my-taxes.asp",
+      "title": "How Much Will it Cost to Hire an Accountant to Do My Taxes?",
+      "description": "That same year, the average fee for a Form 1040 and a state return with no itemized deductions would cost $220, while the average fee for an itemized Form 1040 ...Read more",
+      "breadcrumb": "https://www.investopedia.com › ... › Taxes › Income Tax",
+      "highlighted_terms": [
+        "220"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 32,
+      "rank_group": 28,
+      "position": "center",
+      "serp_features": [],
+      "domain": "accountants.intuit.com",
+      "url": "https://accountants.intuit.com/taxprocenter/practice-management/how-do-your-tax-preparation-fees-stack-up/",
+      "title": "Tax preparation fees: How to price your services",
+      "description": "Nov 30, 2026 — The standard average hourly rates increased by 8.6% from $69 (2019) to $75 (2021). Survey data also indicated that more practitioners in 2021 ( ...Read more",
+      "breadcrumb": "https://accountants.intuit.com › ... › Blog Post Archive",
+      "highlighted_terms": [
+        "average"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 33,
+      "rank_group": 3,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "How much does a cpa charge to do taxes per"
+        },
+        {
+          "url": "",
+          "title": "How much does a cpa charge to do taxes 2022"
+        },
+        {
+          "url": "",
+          "title": "How much does a CPA cost per month"
+        },
+        {
+          "url": "",
+          "title": "How much does a CPA cost for individuals"
+        },
+        {
+          "url": "",
+          "title": "How much does CPA cost for small business"
+        },
+        {
+          "url": "",
+          "title": "Average cost of tax preparation for individual"
+        },
+        {
+          "url": "",
+          "title": "How much does H&R Block charge to do taxes"
+        },
+        {
+          "url": "",
+          "title": "How much does a CPA cost per year"
+        }
+      ],
+      "searches": [
+        "How much does a cpa charge to do taxes per",
+        "How much does a cpa charge to do taxes 2022",
+        "How much does a CPA cost per month",
+        "How much does a CPA cost for individuals",
+        "How much does CPA cost for small business",
+        "Average cost of tax preparation for individual",
+        "How much does H&R Block charge to do taxes",
+        "How much does a CPA cost per year"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 34,
+      "rank_group": 29,
+      "position": "center",
+      "serp_features": [],
+      "domain": "stewardingram.com",
+      "url": "https://stewardingram.com/understanding-tax-preparation-fees/",
+      "title": "Average Tax Preparation Fees by Form and Schedule",
+      "description": "Jan 19, 2026 — The average tax preparation fee for a simple individual return often falls between $250–$400. View the average tax prep fees by form and ...",
+      "breadcrumb": "https://stewardingram.com › understanding-tax-preparati...",
+      "highlighted_terms": [
+        "250–$400"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 35,
+      "rank_group": 30,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.taxshieldservice.com",
+      "url": "https://www.taxshieldservice.com/blog/average-cost-cpa-tax-preparation/",
+      "title": "What is the Average Cost of Tax Preparation by a CPA?",
+      "description": "A CPA usually charges $220 to $800 for an individual tax return and $800 to $2,000 or more for a business return. Hourly work runs $150 to $400.Read more",
+      "breadcrumb": "https://www.taxshieldservice.com › blog",
+      "highlighted_terms": [
+        "220 to $800 for an individual tax return"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 36,
+      "rank_group": 31,
+      "position": "center",
+      "serp_features": [],
+      "domain": "dimovtax.com",
+      "url": "https://dimovtax.com/average-cost-of-tax-preparation-by-cpa/",
+      "title": "Average Cost of Tax Preparation by CPA",
+      "description": "Average cost of tax preparation by CPA: $280 for a base Form 1040 (NATP 2025). Dimov Tax quotes a fixed fee first, with business returns from $795.",
+      "breadcrumb": "https://dimovtax.com › average-cost-of-tax-preparation...",
+      "highlighted_terms": [
+        "280 for a base Form 1040"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 37,
+      "rank_group": 32,
+      "position": "center",
+      "serp_features": [],
+      "domain": "kpacct.com",
+      "url": "https://kpacct.com/cpa-fees-for-tax-filing/",
+      "title": "How Much Does a CPA Charge for Tax Filing? - KP Accounting",
+      "description": "Jan 23, 2026 — CPA tax filing costs typically range from $200 to $2,500+, depending on complexity, income sources, business structure, and state requirements.Read more",
+      "breadcrumb": "https://kpacct.com › cpa-fees-for-tax-filing",
+      "highlighted_terms": [
+        "200 to $2,500"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 38,
+      "rank_group": 33,
+      "position": "center",
+      "serp_features": [],
+      "domain": "expertiseaccelerated.com",
+      "url": "https://expertiseaccelerated.com/blog/how-much-does-a-cpa-cost/",
+      "title": "How Much Does a CPA Cost? Hourly Rates and Fee Table",
+      "description": "Feb 23, 2026 — How much does a CPA charge to do personal taxes? A simple personal return prepared by a CPA usually costs $250 to $500. Returns with ...Read more",
+      "breadcrumb": "https://expertiseaccelerated.com › Blog",
+      "highlighted_terms": [
+        "How much does a CPA charge to do"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 39,
+      "rank_group": 34,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.ftw-cpa.com",
+      "url": "https://www.ftw-cpa.com/blog/cpa-cost-in-texas",
+      "title": "How Much Does a CPA Cost in Texas? Small Business ...",
+      "description": "May 20, 2025 — Most small business owners can expect to pay between $200-$500 for basic tax preparation, while more complex business returns might cost $800-$ ...",
+      "breadcrumb": "https://www.ftw-cpa.com › blog › cpa-cost-in-texas",
+      "highlighted_terms": [
+        "200-$500 for basic tax preparation"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 40,
+      "rank_group": 35,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.bark.com",
+      "url": "https://www.bark.com/en/us/tax-accountants/cost-of-tax-preparation/",
+      "title": "How Much Does Tax Preparation Cost in 2026?",
+      "description": "Feb 17, 2026 — Certified Public Accountants (CPAs): On average, CPAs charge $175-$500 for individual tax preparation. Their additional certification and ...Read more",
+      "breadcrumb": "https://www.bark.com › Services › Tax Preparation",
+      "highlighted_terms": [
+        "175-$500 for individual tax preparation"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 41,
+      "rank_group": 36,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=rEfj6gKMmEg",
+      "title": "How Much Does a CPA Cost? Our Actual Prices and the ROI",
+      "description": "What Does a CPA Actually Cost? | CPA Fees, Tax Planning & Monthly Accounting Pricing Most videos about CPA costs discuss the CPA exam, ...",
+      "breadcrumb": "50+ views  ·  2 months ago",
+      "highlighted_terms": [
+        "Does a CPA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 42,
+      "rank_group": 37,
+      "position": "center",
+      "serp_features": [],
+      "domain": "venturesmarter.com",
+      "url": "https://venturesmarter.com/how-much-does-a-cpa-cost/",
+      "title": "How Much Does a CPA Cost? (Business Taxes Charge ...",
+      "description": "Oct 3, 2026 — There is no single CPA price for a small business. The fee depends on the return type, bookkeeping condition, number of states, payroll, ...Read more",
+      "breadcrumb": "https://venturesmarter.com › LLC",
+      "highlighted_terms": [
+        "There is no single CPA price for a small business"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 43,
+      "rank_group": 38,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.ramseysolutions.com",
+      "url": "https://www.ramseysolutions.com/taxes/how-much-does-a-tax-pro-cost",
+      "title": "How Much Does It Cost to Get Your Taxes Done?",
+      "description": "Feb 20, 2024 — The average cost for a basic tax form preparation with a tax professional could be anywhere from $300 to $600. How much it costs to get your ...Read more",
+      "breadcrumb": "https://www.ramseysolutions.com › taxes › how-much-...",
+      "highlighted_terms": [
+        "average cost"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 44,
+      "rank_group": 4,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "How much does a cpa charge to do taxes per"
+        },
+        {
+          "url": "",
+          "title": "How much does a cpa charge to do taxes 2022"
+        },
+        {
+          "url": "",
+          "title": "How much does a CPA cost per month"
+        },
+        {
+          "url": "",
+          "title": "How much does a CPA cost for individuals"
+        },
+        {
+          "url": "",
+          "title": "How much does CPA cost for small business"
+        },
+        {
+          "url": "",
+          "title": "Average cost of tax preparation for individual"
+        },
+        {
+          "url": "",
+          "title": "How much does H&R Block charge to do taxes"
+        },
+        {
+          "url": "",
+          "title": "How much does a CPA cost per year"
+        }
+      ],
+      "searches": [
+        "How much does a cpa charge to do taxes per",
+        "How much does a cpa charge to do taxes 2022",
+        "How much does a CPA cost per month",
+        "How much does a CPA cost for individuals",
+        "How much does CPA cost for small business",
+        "Average cost of tax preparation for individual",
+        "How much does H&R Block charge to do taxes",
+        "How much does a CPA cost per year"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 45,
+      "rank_group": 39,
+      "position": "center",
+      "serp_features": [],
+      "domain": "thefinopartners.com",
+      "url": "https://thefinopartners.com/blogs/how-much-does-it-cost-to-hire-a-cpa-for-taxes-a-complete-guide",
+      "title": "How Much Does It Cost to Hire a CPA for Taxes ...",
+      "description": "Mar 14, 2026 — Some CPAs charge a flat rate depending on the expected amount of work, while others take time to measure their billing. Flat rate gives ...Read more",
+      "breadcrumb": "https://thefinopartners.com › blogs › how-much-does-it...",
+      "highlighted_terms": [
+        "Some CPAs charge a flat rate"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 46,
+      "rank_group": 40,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.bench.co",
+      "url": "https://www.bench.co/blog/tax-tips/average-cost-tax-prep-cpa",
+      "title": "What is the Average Cost of Tax Preparation by a CPA?",
+      "description": "Apr 4, 2025 — Most CPAs start at the $150 to $200 range per hour, though some may charge $300 to $500. Professional tax preparation services can quickly get ...Read more",
+      "breadcrumb": "https://www.bench.co › blog › tax-tips › average-cost-t...",
+      "highlighted_terms": [
+        "150 to $200 range per hour"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 47,
+      "rank_group": 41,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.vjmglobal.com",
+      "url": "https://www.vjmglobal.com/blog/cpa-tax-preparation-cost",
+      "title": "How Much Does a CPA Charge for Tax Preparation",
+      "description": "Jun 17, 2025 — For specific services, such as tax preparation, CPAs may offer a fixed fee, which typically ranges from $1,000 to $3,000 for a simple business ...Read more",
+      "breadcrumb": "https://www.vjmglobal.com › blog › cpa-tax-preparatio...",
+      "highlighted_terms": [
+        "tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 48,
+      "rank_group": 42,
+      "position": "center",
+      "serp_features": [],
+      "domain": "predawnaccounting.com",
+      "url": "https://predawnaccounting.com/average-cost-of-tax-preparation-by-a-cpa/",
+      "title": "Average Cost of Tax Preparation by CPA: 2026 Fees ...",
+      "description": "Oct 12, 2026 — In 2026, CPAs commonly charge $220 to $600 for a personal tax return, $500 to $1,500 for self-employment or rental income, and $1,000 to $6,000 ...Read more",
+      "breadcrumb": "https://predawnaccounting.com › Taxes",
+      "highlighted_terms": [
+        "CPAs"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 49,
+      "rank_group": 43,
+      "position": "center",
+      "serp_features": [],
+      "domain": "lili.co",
+      "url": "https://lili.co/blog/cost-of-tax-preparation-by-cpa",
+      "title": "How Much Will it Cost to Hire a CPA to Prepare Your Taxes - Lili",
+      "description": "Aug 24, 2025 — The average cost of tax preparation by CPAs by form ; Form 990 (Exempt Organization), $735, $171.48 ; Form 1120-S (S Corporation), $903, $179.81.Read more",
+      "breadcrumb": "https://lili.co › Blog › Taxes",
+      "highlighted_terms": [
+        "average cost"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 50,
+      "rank_group": 44,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.sdocpa.com",
+      "url": "https://www.sdocpa.com/tax-preparation-fees-explained-article/",
+      "title": "Tax Preparation Fees Explained: What CPAs Actually Charge",
+      "description": "Apr 11, 2026 — CPA fees for small business taxes vary by entity type. Single-member LLCs typically cost $300-$1,500. S-Corps range from $1,200-$3,500.Read more",
+      "breadcrumb": "https://www.sdocpa.com › tax-preparation-fees-explain...",
+      "highlighted_terms": [
+        "CPA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 51,
+      "rank_group": 45,
+      "position": "center",
+      "serp_features": [],
+      "domain": "wptieout.tax",
+      "url": "https://wptieout.tax/how-much-cpa-charge-for-tax-return/",
+      "title": "How Much Cpa Charge for Tax Return: 2026 Guide - WP TieOut",
+      "description": "Jul 6, 2026 — How Much Cpa Charge for Tax Return: 2026 Guide ... A simple Form 1040 usually costs about $220 to $400, a return with itemized deductions averages ...Read more",
+      "breadcrumb": "https://wptieout.tax › Blog",
+      "highlighted_terms": [
+        "How Much Cpa Charge"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 52,
+      "rank_group": 46,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.skfinancial.com",
+      "url": "https://www.skfinancial.com/blog/how-much-does-a-cpa-cost-for-a-small-business",
+      "title": "How Much Does a CPA Cost for a Small Business? 2026",
+      "description": "Average CPA fees for small businesses range from $500 to $5000+ per year. See monthly bookkeeping, tax prep, and payroll costs broken down by business type…",
+      "breadcrumb": "https://www.skfinancial.com › Blog",
+      "highlighted_terms": [
+        "Average CPA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 53,
+      "rank_group": 47,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.steady-co.com",
+      "url": "https://www.steady-co.com/blogs/understanding-the-average-cost-of-tax-preparation-by-a-cpa-a-2025-guide",
+      "title": "Average Cost of Tax Preparation by a CPA - Steady Co",
+      "description": "Nov 4, 2025 — Most individual tax returns fall between $200 and $1,000. The cost of tax ranges higher when the return includes business income, capital gains, ...Read more",
+      "breadcrumb": "https://www.steady-co.com › blogs › understanding-the...",
+      "highlighted_terms": [
+        "tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 54,
+      "rank_group": 48,
+      "position": "center",
+      "serp_features": [],
+      "domain": "denvertaxadvisor.com",
+      "url": "https://denvertaxadvisor.com/how-much-should-i-pay-for-tax-preparation/",
+      "title": "How much should I pay for tax preparation?",
+      "description": "The average cost of hiring a certified public accountant (CPA) to prepare a Form 1040, is around $220. If you also need to file a state tax return, prepare to ...Read more",
+      "breadcrumb": "https://denvertaxadvisor.com › how-much-should-i-pay-...",
+      "highlighted_terms": [
+        "average cost"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 55,
+      "rank_group": 5,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "How much does a cpa charge to do taxes per"
+        },
+        {
+          "url": "",
+          "title": "How much does a cpa charge to do taxes 2022"
+        },
+        {
+          "url": "",
+          "title": "How much does a CPA cost per month"
+        },
+        {
+          "url": "",
+          "title": "How much does a CPA cost for individuals"
+        },
+        {
+          "url": "",
+          "title": "How much does CPA cost for small business"
+        },
+        {
+          "url": "",
+          "title": "Average cost of tax preparation for individual"
+        },
+        {
+          "url": "",
+          "title": "How much does H&R Block charge to do taxes"
+        },
+        {
+          "url": "",
+          "title": "How much does a CPA cost per year"
+        }
+      ],
+      "searches": [
+        "How much does a cpa charge to do taxes per",
+        "How much does a cpa charge to do taxes 2022",
+        "How much does a CPA cost per month",
+        "How much does a CPA cost for individuals",
+        "How much does CPA cost for small business",
+        "Average cost of tax preparation for individual",
+        "How much does H&R Block charge to do taxes",
+        "How much does a CPA cost per year"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 56,
+      "rank_group": 49,
+      "position": "center",
+      "serp_features": [],
+      "domain": "upfronttax.com",
+      "url": "https://upfronttax.com/compare/cpa-tax-prep-cost",
+      "title": "How much does a CPA charge to do taxes? - Upfront Tax Prep",
+      "description": "Dec 1, 2026 — For a federal and state return with one W-2, 15 CPA firms that post prices charge $99 to $525 (median $190); enrolled agent firms $210; ...",
+      "breadcrumb": "https://upfronttax.com › Compare",
+      "highlighted_terms": [
+        "CPA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 57,
+      "rank_group": 50,
+      "position": "center",
+      "serp_features": [],
+      "domain": "toranaccounting.com",
+      "url": "https://toranaccounting.com/blog/how-much-does-tax-preparation-cost/",
+      "title": "CPA Tax Preparation Cost in 2026",
+      "description": "Mar 4, 2026 — How much does a CPA charge to do taxes? A CPA usually charges based on the complexity of the return. Simple individual returns may cost a ...Read more",
+      "breadcrumb": "https://toranaccounting.com › blog › how-much-does-t...",
+      "highlighted_terms": [
+        "How much does a CPA charge to do taxes"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 58,
+      "rank_group": 51,
+      "position": "center",
+      "serp_features": [],
+      "domain": "boylanandboylan.com",
+      "url": "https://boylanandboylan.com/how-much-does-a-cpa-cost-for-taxes-and-small-business-accounting/",
+      "title": "How Much Does a CPA Cost for Taxes and Small Business ...",
+      "description": "Jun 2, 2026 — As a general rule, CPA costs vary based on complexity. A basic individual tax return may cost a few hundred dollars, while a business tax return ...Read more",
+      "breadcrumb": "https://boylanandboylan.com › how-much-does-a-cpa-c...",
+      "highlighted_terms": [
+        "CPA costs"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 59,
+      "rank_group": 52,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=YXBO2V0Q6yY",
+      "title": "how much does a cpa cost for a small business",
+      "description": "Comments · How To Hire A CPA That Will Save You THOUSANDS in Taxes · How To Write Off Everyday Expenses, LEGALLY In 2026 · If Cops Ask \"Where ...",
+      "breadcrumb": "140+ views  ·  1 year ago",
+      "highlighted_terms": [
+        "CPA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 60,
+      "rank_group": 53,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.hymanfinancial.com",
+      "url": "https://www.hymanfinancial.com/post/how-much-does-a-cpa-charge-for-tax-preparation",
+      "title": "How Much Does a CPA Charge for Tax Preparation?",
+      "description": "Dec 16, 2025 — A CPA's fee is not simply a charge for entering information into a tax program. Depending on the engagement, it reflects the time and ...Read more",
+      "breadcrumb": "https://www.hymanfinancial.com › Blog",
+      "highlighted_terms": [
+        "CPA's fee"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 61,
+      "rank_group": 54,
+      "position": "center",
+      "serp_features": [],
+      "domain": "gettaxhub.com",
+      "url": "https://gettaxhub.com/how-much-does-it-cost-to-hire-a-cpa/",
+      "title": "How Much Does It Cost To Hire A CPA?",
+      "description": "Oct 8, 2020 — The National Society of Accountants reported an average CPA tax preparation fee of $481 for a Form 1040 with state return, Schedule A, and ...Read more",
+      "breadcrumb": "https://gettaxhub.com › Blog",
+      "highlighted_terms": [
+        "average CPA tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 62,
+      "rank_group": 55,
+      "position": "center",
+      "serp_features": [],
+      "domain": "getholdings.com",
+      "url": "https://getholdings.com/resources/blog/cpa-cost-tax-preparation",
+      "title": "Average Cost of Tax Preparation by a CPA (2026)",
+      "description": "Hiring a CPA to do your taxes can cost anywhere from a couple hundred dollars to several thousand — and most people have no idea where they'll land until ...Read more",
+      "breadcrumb": "https://getholdings.com › Resources › Blog",
+      "highlighted_terms": [
+        "CPA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 63,
+      "rank_group": 56,
+      "position": "center",
+      "serp_features": [],
+      "domain": "potruscpa.com",
+      "url": "https://potruscpa.com/blog/average-cost-of-tax-preparation-by-cpa-in-anaheim-california/",
+      "title": "Average Cost of Tax Preparation by CPA in Anaheim ...",
+      "description": "When it comes to business tax preparation costs, things naturally get a little pricier. Business returns involve more paperwork, more financial statements, and ...Read more",
+      "breadcrumb": "https://potruscpa.com › Blog",
+      "highlighted_terms": [
+        "tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 64,
+      "rank_group": 57,
+      "position": "center",
+      "serp_features": [],
+      "domain": "ptmoney.com",
+      "url": "https://ptmoney.com/in-defense-of-the-cpa/",
+      "title": "How Much Does a CPA Charge to Do Taxes? - PT Money",
+      "description": "Dec 30, 2023 — A Form 1040 with a Schedule A and a state tax return will run you an average of about $273. If this makes you gulp, remember that a CPA will ...Read more",
+      "breadcrumb": "https://ptmoney.com › in-defense-of-the-cpa",
+      "highlighted_terms": [
+        "tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 65,
+      "rank_group": 58,
+      "position": "center",
+      "serp_features": [],
+      "domain": "xendoo.com",
+      "url": "https://xendoo.com/blog/how-much-does-a-cpa-cost/",
+      "title": "How Much Does a CPA Cost?",
+      "description": "Aug 2, 2021 — The average cost for tax preparation and filing services is $1,500-$3,000. Ultimately, where your business falls in that range depends on your ...Read more",
+      "breadcrumb": "https://xendoo.com › blog › how-much-does-a-cpa-cost",
+      "highlighted_terms": [
+        "average cost"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 66,
+      "rank_group": 6,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "How much does a cpa charge to do taxes per"
+        },
+        {
+          "url": "",
+          "title": "How much does a cpa charge to do taxes 2022"
+        },
+        {
+          "url": "",
+          "title": "How much does a CPA cost per month"
+        },
+        {
+          "url": "",
+          "title": "How much does a CPA cost for individuals"
+        },
+        {
+          "url": "",
+          "title": "How much does CPA cost for small business"
+        },
+        {
+          "url": "",
+          "title": "Average cost of tax preparation for individual"
+        },
+        {
+          "url": "",
+          "title": "How much does H&R Block charge to do taxes"
+        },
+        {
+          "url": "",
+          "title": "How much does a CPA cost per year"
+        }
+      ],
+      "searches": [
+        "How much does a cpa charge to do taxes per",
+        "How much does a cpa charge to do taxes 2022",
+        "How much does a CPA cost per month",
+        "How much does a CPA cost for individuals",
+        "How much does CPA cost for small business",
+        "Average cost of tax preparation for individual",
+        "How much does H&R Block charge to do taxes",
+        "How much does a CPA cost per year"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 67,
+      "rank_group": 59,
+      "position": "center",
+      "serp_features": [],
+      "domain": "kdaccounts.com",
+      "url": "https://kdaccounts.com/cpa-tax-prep-fees-buffalo-ny/",
+      "title": "CPA Tax Prep Fees Buffalo NY | Complete Cost Breakdown",
+      "description": "Dec 29, 2025 — What is the typical fee for a CPA to prepare 1099 forms? It ranges from $50 to $200, depending on the number of forms and the CPA's background.Read more",
+      "breadcrumb": "https://kdaccounts.com › cpa-tax-prep-fees-buffalo-ny",
+      "highlighted_terms": [
+        "is the"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 68,
+      "rank_group": 60,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.acobloom.com",
+      "url": "https://www.acobloom.com/us/blog/tax-preparation-cost-for-businesses-a-complete-fee-breakdown/",
+      "title": "How Much Does Tax Preparation Cost? CPA Fees for ...",
+      "description": "Jan 19, 2026 — A CPA charges not only for filling out information on tax forms but also for their expertise in tax compliance, ensuring accuracy on tax return ...Read more",
+      "breadcrumb": "https://www.acobloom.com › blog › tax-preparation-cost...",
+      "highlighted_terms": [
+        "CPA charges"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 69,
+      "rank_group": 61,
+      "position": "center",
+      "serp_features": [],
+      "domain": "skylinefinancialcpa.com",
+      "url": "https://skylinefinancialcpa.com/how-much-does-a-cpa-cost/",
+      "title": "How Much Does a CPA Cost? Real Prices & Services (2025)",
+      "description": "Sep 24, 2025 — CPAs sometimes use a flat fee. These services could be tax preparation, tax returns, or financial statements. These usually range from $500 to ...Read more",
+      "breadcrumb": "https://skylinefinancialcpa.com › how-much-does-a-cpa...",
+      "highlighted_terms": [
+        "CPAs"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 70,
+      "rank_group": 62,
+      "position": "center",
+      "serp_features": [],
+      "domain": "klinglercpa.com",
+      "url": "https://klinglercpa.com/how-much-does-a-cpa-cost-in-utah/",
+      "title": "How Much Does A CPA Cost in Utah?",
+      "description": "Jun 6, 2019 — Your financial burden really is determined by your individual tax situation. Your CPA can cost several hundred dollars if your taxes are ...Read more",
+      "breadcrumb": "https://klinglercpa.com › how-much-does-a-cpa-cost-in-...",
+      "highlighted_terms": [
+        "tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 71,
+      "rank_group": 63,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.collective.com",
+      "url": "https://www.collective.com/blog/cost-of-cpa",
+      "title": "How Much Does a CPA Cost? A Guide to CPA Services",
+      "description": "Jul 26, 2023 — On average, CPA fees for preparing a small business tax return range from $500 to $2,500 or more, and only cover tax preparation without ...Read more",
+      "breadcrumb": "https://www.collective.com › Resources › Tax Tips",
+      "highlighted_terms": [
+        "average"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 72,
+      "rank_group": 64,
+      "position": "center",
+      "serp_features": [],
+      "domain": "futurevaluecalculators.com",
+      "url": "https://futurevaluecalculators.com/average-cost-of-tax-preparation-by-a-cpa/",
+      "title": "Average Cost of Tax Preparation by a CPA (2026): CPA Fees",
+      "description": "Dec 9, 2026 — The average cost of tax preparation by a CPA is about $279 for a basic Form 1040 (with a state return). Many individual returns end up between ...Read more",
+      "breadcrumb": "https://futurevaluecalculators.com › Guides",
+      "highlighted_terms": [
+        "average cost"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 73,
+      "rank_group": 65,
+      "position": "center",
+      "serp_features": [],
+      "domain": "synder.com",
+      "url": "https://synder.com/blog/average-cost-of-tax-preparation-by-cpa/",
+      "title": "Average Cost of Tax Preparation by CPA",
+      "description": "Jan 27, 2025 — Simple Schedule C filers (Sole proprietors, freelancers): If your business has straightforward income and expenses, you might pay anywhere from ...Read more",
+      "breadcrumb": "https://synder.com › blog › average-cost-of-tax-prepara..."
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 74,
+      "rank_group": 66,
+      "position": "center",
+      "serp_features": [],
+      "domain": "getfinancepost.com",
+      "url": "https://getfinancepost.com/average-cost-of-tax-preparation-by-cpa/",
+      "title": "Average Cost of Tax Preparation by CPA: Free Tool, 7 Traps",
+      "description": "Oct 25, 2026 — One 2025 national fee study put the average CPA charge for a basic Form 1040 at $280. A separate 2025 benchmark found the most common price for ...Read more",
+      "breadcrumb": "https://getfinancepost.com › average-cost-of-tax-preparat...",
+      "highlighted_terms": [
+        "fee"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 75,
+      "rank_group": 67,
+      "position": "center",
+      "serp_features": [],
+      "domain": "taxrobot.com",
+      "url": "https://taxrobot.com/how-much-does-it-cost-to-hire-a-cpa-guide/",
+      "title": "How Much Does It Cost to Hire a CPA?",
+      "description": "Oct 23, 2025 — Payroll might seem easy until tax season hits. A CPA usually charges around $100 per month for payroll processing — handling paychecks, tax ...Read more",
+      "breadcrumb": "https://taxrobot.com › how-much-does-it-cost-to-hire-a-...",
+      "highlighted_terms": [
+        "tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 76,
+      "rank_group": 68,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.sager.cpa",
+      "url": "https://www.sager.cpa/how-much-does-cpa-tax-preparation-cost/",
+      "title": "How Much Does CPA Tax Preparation Cost?",
+      "description": "The average fee for preparing Form 1040 with Schedule A to itemize personal deductions, and a state income tax return, was a flat fee of $323. Small business ...Read more",
+      "breadcrumb": "https://www.sager.cpa › how-much-does-cpa-tax-prepar...",
+      "highlighted_terms": [
+        "average fee"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 77,
+      "rank_group": 7,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "How much does a cpa charge to do taxes per"
+        },
+        {
+          "url": "",
+          "title": "How much does a cpa charge to do taxes 2022"
+        },
+        {
+          "url": "",
+          "title": "How much does a CPA cost per month"
+        },
+        {
+          "url": "",
+          "title": "How much does a CPA cost for individuals"
+        },
+        {
+          "url": "",
+          "title": "How much does CPA cost for small business"
+        },
+        {
+          "url": "",
+          "title": "Average cost of tax preparation for individual"
+        },
+        {
+          "url": "",
+          "title": "How much does H&R Block charge to do taxes"
+        },
+        {
+          "url": "",
+          "title": "How much does a CPA cost per year"
+        }
+      ],
+      "searches": [
+        "How much does a cpa charge to do taxes per",
+        "How much does a cpa charge to do taxes 2022",
+        "How much does a CPA cost per month",
+        "How much does a CPA cost for individuals",
+        "How much does CPA cost for small business",
+        "Average cost of tax preparation for individual",
+        "How much does H&R Block charge to do taxes",
+        "How much does a CPA cost per year"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 78,
+      "rank_group": 69,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.moneyrates.com",
+      "url": "https://www.moneyrates.com/savings/tax-preparation-cost.htm",
+      "title": "2026 Tax Preparation Fees: What You Need to Know",
+      "description": "Jan 8, 2026 — For instance, the average fee for a Form 1040 prepared by a seasonal employee was $113 in 2021, while the average CPA charged $162. The middle ...Read more",
+      "breadcrumb": "https://www.moneyrates.com › savings",
+      "highlighted_terms": [
+        "average fee"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 79,
+      "rank_group": 70,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.carsonthorncpa.com",
+      "url": "https://www.carsonthorncpa.com/news/average-cost-of-tax-preparation",
+      "title": "The Average Cost of Tax Preparation for Small Businesses",
+      "description": "A CPA generally charges $400 to $1000 to prepare a small business tax return. See average cost of tax preparation by form and how to lower your cost.",
+      "breadcrumb": "https://www.carsonthorncpa.com › news › average-cost...",
+      "highlighted_terms": [
+        "CPA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 80,
+      "rank_group": 71,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=rkatR8scVK8",
+      "title": "How To Hire A CPA That Will Save You THOUSANDS in Taxes",
+      "description": "Your CPA is Probably the Reason You Are Overpaying in Taxes. Watch This To Learn How To Hire The Best CPA For Your Business Your CPA will ...",
+      "breadcrumb": "14.5K+ views  ·  3 years ago",
+      "highlighted_terms": [
+        "CPA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 81,
+      "rank_group": 72,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.mitaxcpa.com",
+      "url": "https://www.mitaxcpa.com/how-much-do-cpas-charge/",
+      "title": "How Much Do CPAs Charge?",
+      "description": "Dec 24, 2022 — However, the average hourly rate for accountants is typically between $160 and $450. Many factors affect the cost of hiring a CPA, such as their ...Read more",
+      "breadcrumb": "https://www.mitaxcpa.com › how-much-do-cpas-charge",
+      "highlighted_terms": [
+        "average"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 82,
+      "rank_group": 73,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.cbsnews.com",
+      "url": "https://www.cbsnews.com/news/how-much-should-you-pay-for-tax-prep/",
+      "title": "How much should you pay for tax prep?",
+      "description": "Mar 26, 2012 — A 1040 and state return with no itemized deductions cost an average of $129. Among national tax service firms, the average cost of preparing ...Read more",
+      "breadcrumb": "https://www.cbsnews.com › MoneyWatch",
+      "highlighted_terms": [
+        "cost"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 83,
+      "rank_group": 74,
+      "position": "center",
+      "serp_features": [],
+      "domain": "jccastleaccounting.com",
+      "url": "https://jccastleaccounting.com/blog/the-average-cost-of-tax-preparation-by-cpa/",
+      "title": "The Average Cost of Tax Preparation by CPA (2025 Update)",
+      "description": "Apr 21, 2026 — The average cost of tax preparation by a CPA ranges between $200 and $2500 for business and individual tax returns.",
+      "breadcrumb": "https://jccastleaccounting.com › Blog",
+      "highlighted_terms": [
+        "average cost"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 84,
+      "rank_group": 75,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.bench.co",
+      "url": "https://www.bench.co/blog/accounting/how-much-does-a-cpa-cost",
+      "title": "How Much Does a CPA or Accountant Cost?",
+      "description": "Apr 4, 2025 — According to the National Society of Accountants, in 2020-2021, the average cost of tax preparation was anywhere from $220 for a Form 1040 ...Read more",
+      "breadcrumb": "https://www.bench.co › blog › accounting › how-much...",
+      "highlighted_terms": [
+        "average cost"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 85,
+      "rank_group": 76,
+      "position": "center",
+      "serp_features": [],
+      "domain": "simplicityfinancial.cpa",
+      "url": "https://simplicityfinancial.cpa/average-cost-of-tax-preparation-by-cpa/",
+      "title": "What's the Average Cost of Tax Preparation by CPA?",
+      "description": "CPA Tax Preparation Costs: What to Expect · $220 for a basic Form 1040 (no itemized deductions) · $323 for an itemized Form 1040 (Schedule A) · $903 for a Form ...Read more",
+      "breadcrumb": "https://simplicityfinancial.cpa › Blog",
+      "highlighted_terms": [
+        "CPA Tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 86,
+      "rank_group": 77,
+      "position": "center",
+      "serp_features": [],
+      "domain": "incomebunny.com",
+      "url": "https://incomebunny.com/average-cost-of-tax-preparation-by-cpa/",
+      "title": "Average Cost of Tax Preparation by a CPA: Fees Compared",
+      "description": "Dec 4, 2026 — They come from a 2020–2021 survey of accounting and tax practices, so they are historical benchmarks rather than current CPA-only prices. For a ...Read more",
+      "breadcrumb": "https://incomebunny.com › Personal Finance",
+      "highlighted_terms": [
+        "tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 87,
+      "rank_group": 78,
+      "position": "center",
+      "serp_features": [],
+      "domain": "profitbooks.net",
+      "url": "https://profitbooks.net/how-much-does-a-cpa-cost/",
+      "title": "How Much Does A CPA Cost (A Realistic Guide)",
+      "description": "Jan 6, 2026 — The Real Numbers: What CPAs Actually Charge · Payroll processing: $200–$1,000/month depending on employee count · Sales tax/GST compliance: $300– ...Read more",
+      "breadcrumb": "https://profitbooks.net › Accounting Basics",
+      "highlighted_terms": [
+        "CPAs"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 88,
+      "rank_group": 8,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "How much does a cpa charge to do taxes per"
+        },
+        {
+          "url": "",
+          "title": "How much does a cpa charge to do taxes 2022"
+        },
+        {
+          "url": "",
+          "title": "How much does a CPA cost per month"
+        },
+        {
+          "url": "",
+          "title": "How much does a CPA cost for individuals"
+        },
+        {
+          "url": "",
+          "title": "How much does CPA cost for small business"
+        },
+        {
+          "url": "",
+          "title": "Average cost of tax preparation for individual"
+        },
+        {
+          "url": "",
+          "title": "How much does H&R Block charge to do taxes"
+        },
+        {
+          "url": "",
+          "title": "How much does a CPA cost per year"
+        }
+      ],
+      "searches": [
+        "How much does a cpa charge to do taxes per",
+        "How much does a cpa charge to do taxes 2022",
+        "How much does a CPA cost per month",
+        "How much does a CPA cost for individuals",
+        "How much does CPA cost for small business",
+        "Average cost of tax preparation for individual",
+        "How much does H&R Block charge to do taxes",
+        "How much does a CPA cost per year"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 89,
+      "rank_group": 79,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.taxslayerpro.com",
+      "url": "https://www.taxslayerpro.com/blog/post/how-much-are-tax-preparers-charging",
+      "title": "How Much Do Tax Preparers Charge?",
+      "description": "Dec 16, 2025 — How much should I charge my clients for a tax return? ; 1040, not itemized & state return, $306, $153.74 ; 1120 (C Corporation), $913, $181.57.Read more",
+      "breadcrumb": "https://www.taxslayerpro.com › blog › post › how-muc...",
+      "highlighted_terms": [
+        "How much should"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 90,
+      "rank_group": 80,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/shorts/mBjxdT2Ggq8",
+      "title": "How much should you really pay for a CPA?",
+      "description": "Wondering how much a CPA actually costs? You're not alone—and the answer really depends on who you're hiring.",
+      "breadcrumb": "1.1K+ views  ·  1 year ago",
+      "highlighted_terms": [
+        "how much"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 91,
+      "rank_group": 81,
+      "position": "center",
+      "serp_features": [],
+      "domain": "profitjets.com",
+      "url": "https://profitjets.com/blog/cpa-tax-filing-cost/",
+      "title": "CPA Tax Filing Cost: What the Quote Leaves Out",
+      "description": "Sep 13, 2026 — Business Tax Return Costs ; $150-$400 add-on to personal return · $500-$2,000 · $600-$2,500 · $1,000-$5,000+.Read more",
+      "breadcrumb": "https://profitjets.com › Blog",
+      "highlighted_terms": [
+        "Tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 92,
+      "rank_group": 82,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.accwire.com",
+      "url": "https://www.accwire.com/average-cost-of-tax-preparation-by-a-cpa/",
+      "title": "Average Cost of Tax Preparation by a CPA: 2026 Fee Guide",
+      "description": "May 18, 2026 — The average cost of tax preparation by a CPA ranges from $220 for simple 1040s to $1,500+ for business returns. Compare 2026 fee schedules and ...Read more",
+      "breadcrumb": "https://www.accwire.com › CPA",
+      "highlighted_terms": [
+        "average cost"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 93,
+      "rank_group": 83,
+      "position": "center",
+      "serp_features": [],
+      "domain": "wingassistant.com",
+      "url": "https://wingassistant.com/blog/how-much-hire-cpa/",
+      "title": "How Much Does a CPA Cost? (2026 Pricing Guide)",
+      "description": "Sep 16, 2024 — A CPA typically costs $150 to $400 per hour, $300 to $2,500 per month on retainer, and $500 to $2,000 for a small business tax return. The two ...Read more",
+      "breadcrumb": "https://wingassistant.com › blog › how-much-hire-cpa",
+      "highlighted_terms": [
+        "CPA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 94,
+      "rank_group": 84,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.globalfpo.com",
+      "url": "https://www.globalfpo.com/blog/cpa-cost-for-a-small-business",
+      "title": "How Much Does a CPA Cost for a Small Business in 2026?",
+      "description": "Small business CPA fees typically range from $300 to $2,500+ per month depending on services. A CPA can assist with tax planning, compliance, payroll, financial ...Read more",
+      "breadcrumb": "https://www.globalfpo.com › Blog",
+      "highlighted_terms": [
+        "CPA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 95,
+      "rank_group": 85,
+      "position": "center",
+      "serp_features": [],
+      "domain": "dabneydta.com",
+      "url": "https://dabneydta.com/how-much-does-it-cost-to-hire-a-cpa/",
+      "title": "How Much Does It Cost to Hire a CPA? A Texas Guide",
+      "description": "Sep 26, 2025 — What You Can Expect to Pay a CPA in Texas? ; CPA Services Type, Cost Range, Explanation ; Individual Tax Return (Form 1040), $300 – $800, Depends ...Read more",
+      "breadcrumb": "https://dabneydta.com › how-much-does-it-cost-to-hire-...",
+      "highlighted_terms": [
+        "CPA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 96,
+      "rank_group": 86,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.advisoryhq.com",
+      "url": "https://www.advisoryhq.com/articles/cpa-fees/",
+      "title": "How Much Does a CPA Cost? (Prices, Rates Per Hour, Fee ...",
+      "description": "They estimate the average cost for professional tax preparation as ranging between $152 to $261 depending upon the complexity of your taxes and whether you have ...Read more",
+      "breadcrumb": "https://www.advisoryhq.com › articles › cpa-fees",
+      "highlighted_terms": [
+        "average cost"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 97,
+      "rank_group": 87,
+      "position": "center",
+      "serp_features": [],
+      "domain": "mycountsolutions.com",
+      "url": "https://mycountsolutions.com/how-much-does-a-cpa-cost/",
+      "title": "How Much Does a CPA Cost in Dallas Texas?",
+      "description": "Hiring a CPA can help you with any tax complications, tax returns, and claim tax credits ensuring that your tax return is filed properly. You have IRS Problems.Read more",
+      "breadcrumb": "https://mycountsolutions.com › Blog › CPAs",
+      "highlighted_terms": [
+        "CPA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 98,
+      "rank_group": 88,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.dimercurioadvisors.com",
+      "url": "https://www.dimercurioadvisors.com/learning-center/cpa-firm-cost",
+      "title": "How much does a CPA cost for small business owners?",
+      "description": "Jan 26, 2022 — Hiring a CPA firm to do your taxes will typically cost more than tax software — but you have the potential to save a lot more in taxes over time ...Read more",
+      "breadcrumb": "https://www.dimercurioadvisors.com › learning-center",
+      "highlighted_terms": [
+        "CPA"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 99,
+      "rank_group": 9,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "How much does a cpa charge to do taxes per"
+        },
+        {
+          "url": "",
+          "title": "How much does a cpa charge to do taxes 2022"
+        },
+        {
+          "url": "",
+          "title": "How much does a CPA cost per month"
+        },
+        {
+          "url": "",
+          "title": "How much does a CPA cost for individuals"
+        },
+        {
+          "url": "",
+          "title": "How much does CPA cost for small business"
+        },
+        {
+          "url": "",
+          "title": "Average cost of tax preparation for individual"
+        },
+        {
+          "url": "",
+          "title": "How much does H&R Block charge to do taxes"
+        },
+        {
+          "url": "",
+          "title": "How much does a CPA cost per year"
+        }
+      ],
+      "searches": [
+        "How much does a cpa charge to do taxes per",
+        "How much does a cpa charge to do taxes 2022",
+        "How much does a CPA cost per month",
+        "How much does a CPA cost for individuals",
+        "How much does CPA cost for small business",
+        "Average cost of tax preparation for individual",
+        "How much does H&R Block charge to do taxes",
+        "How much does a CPA cost per year"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 100,
+      "rank_group": 89,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=tIJQ4sNAv1E",
+      "title": "New Tax Preparer? Here's How to Set Your Prices the RIGHT ...",
+      "description": "And most tax preparers never test it. In this conversation, we break down: • How beginners should think about pricing • Flat fee vs hourly ...",
+      "breadcrumb": "4.4K+ views  ·  9 months ago",
+      "highlighted_terms": [
+        "tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 101,
+      "rank_group": 90,
+      "position": "center",
+      "serp_features": [],
+      "domain": "skylinefinancialcpa.com",
+      "url": "https://skylinefinancialcpa.com/how-much-does-tax-preparation-cost/",
+      "title": "How Much Does Tax Preparation Cost? 2026 Fee Guide",
+      "description": "Oct 30, 2025 — How much does a CPA charge to do taxes? About $280 on average for a basic individual return, based on the 2025 NATP study. Returns with itemized ...Read more",
+      "breadcrumb": "https://skylinefinancialcpa.com › how-much-does-tax-p...",
+      "highlighted_terms": [
+        "How much does a CPA charge to do taxes"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 102,
+      "rank_group": 91,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.nycaccountingconsulting.com",
+      "url": "https://www.nycaccountingconsulting.com/cpa-fees/",
+      "title": "How Much Does a CPA Charge?",
+      "description": "Dec 10, 2025 — Factors That Affect CPA Fees · Tax Preparation: Simple individual returns may cost between $150 and $400 — while complex returns with investments ...Read more",
+      "breadcrumb": "https://www.nycaccountingconsulting.com › cpa-fees",
+      "highlighted_terms": [
+        "CPA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 103,
+      "rank_group": 92,
+      "position": "center",
+      "serp_features": [],
+      "domain": "jccastleaccounting.com",
+      "url": "https://jccastleaccounting.com/blog/how-much-does-a-cpa-charge/",
+      "title": "How Much Does a CPA cost For Small Business ?",
+      "description": "Apr 21, 2026 — Some charge by the hour; others set a fixed fee. CPA costs $481 on average for a CPA to prepare a given set of tax forms. The price could vary ...Read more",
+      "breadcrumb": "https://jccastleaccounting.com › Blog",
+      "highlighted_terms": [
+        "charge"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 104,
+      "rank_group": 93,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=bWuiTcZapzc",
+      "title": "How To Hire A CPA That Will Save You THOUSANDS of Dollars!",
+      "description": "The CPA you hire for your business will either… just cost you money ... A great tax professional will more than pay for their fees by ...",
+      "breadcrumb": "1.3K+ views  ·  3 years ago",
+      "highlighted_terms": [
+        "CPA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 105,
+      "rank_group": 94,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.answers.cpa",
+      "url": "https://www.answers.cpa/blog/how-much-do-cpas-charge-tax-and-accounting-services",
+      "title": "How Much Do CPA Charge Tax and Accounting Services",
+      "description": "Mar 6, 2024 — Average CPA Fees: What Small Businesses Pay. Knowing the average fees for CPAs across the industry gives you a useful benchmark as you assess ...Read more",
+      "breadcrumb": "https://www.answers.cpa › blog › how-much-do-cpas-ch...",
+      "highlighted_terms": [
+        "Average CPA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 106,
+      "rank_group": 95,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=urLiCi7FKJo",
+      "title": "How much should accounting services cost?",
+      "description": "MY PRICING COURSE: https://reframesociety.circle.so/checkout/reframe-your-pricing?coupon_code=1500EXPIRES123125 IRS SOI TAX STATS: ...",
+      "breadcrumb": "3.4K+ views  ·  1 year ago",
+      "highlighted_terms": [
+        "PRICING"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 107,
+      "rank_group": 96,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.taxreturn.cpa",
+      "url": "https://www.taxreturn.cpa/how-much-does-a-cpa-cost-for-tax-preparation",
+      "title": "How Much Does a CPA Charge for Tax Preparation?",
+      "description": "How much does CPA tax preparation cost? See TaxReturn.cpa pricing from $595 to $1295, what affects CPA fees, and your price before getting started.",
+      "breadcrumb": "https://www.taxreturn.cpa › how-much-does-a-cpa-cost...",
+      "highlighted_terms": [
+        "How much does CPA tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 108,
+      "rank_group": 97,
+      "position": "center",
+      "serp_features": [],
+      "domain": "milestone.inc",
+      "url": "https://milestone.inc/blog/average-cost-of-tax-preparation-by-a-cpa-for-a-small-business",
+      "title": "CPA Tax Preparation Costs for Small Businesses",
+      "description": "Mar 3, 2025 — For simple tax returns, involving straightforward employment income, expect to pay a fee ranging from $150 to $250. These fees cover the basic ...Read more",
+      "breadcrumb": "https://milestone.inc › blog › average-cost-of-tax-prepa...",
+      "highlighted_terms": [
+        "tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 109,
+      "rank_group": 98,
+      "position": "center",
+      "serp_features": [],
+      "domain": "skylinefinancialcpa.com",
+      "url": "https://skylinefinancialcpa.com/average-cost-of-tax-preparation-by-cpa/",
+      "title": "Average Cost of Tax Preparation by CPA | Pricing Guide",
+      "description": "Jun 16, 2026 — A bar chart illustrating the average cost of tax preparation by a CPA across different entities. Tax preparation fees are not standardized, but ...Read more",
+      "breadcrumb": "https://skylinefinancialcpa.com › average-cost-of-tax-pr...",
+      "highlighted_terms": [
+        "average cost"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 110,
+      "rank_group": 10,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "How much does a cpa charge to do taxes per"
+        },
+        {
+          "url": "",
+          "title": "How much does a cpa charge to do taxes 2022"
+        },
+        {
+          "url": "",
+          "title": "How much does a CPA cost per month"
+        },
+        {
+          "url": "",
+          "title": "How much does a CPA cost for individuals"
+        },
+        {
+          "url": "",
+          "title": "How much does CPA cost for small business"
+        },
+        {
+          "url": "",
+          "title": "Average cost of tax preparation for individual"
+        },
+        {
+          "url": "",
+          "title": "How much does H&R Block charge to do taxes"
+        },
+        {
+          "url": "",
+          "title": "How much does a CPA cost per year"
+        }
+      ],
+      "searches": [
+        "How much does a cpa charge to do taxes per",
+        "How much does a cpa charge to do taxes 2022",
+        "How much does a CPA cost per month",
+        "How much does a CPA cost for individuals",
+        "How much does CPA cost for small business",
+        "Average cost of tax preparation for individual",
+        "How much does H&R Block charge to do taxes",
+        "How much does a CPA cost per year"
+      ]
+    }
+  ]
+}

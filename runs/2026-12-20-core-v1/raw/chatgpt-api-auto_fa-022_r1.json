@@ -1,0 +1,273 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "My restaurant's books are a mess. Who should I hire to clean them up and keep them current?",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_0bfd2ab0b2ae2e6c006b286893197887d1b9b30e6bc2367db9",
+    "object": "response",
+    "created_at": 1797810323,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1797810343,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "rs_0bfd2ab0b2ae2e6c006b286893e1f487d1bd6fd52e0d906651",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGinDwE3o7FQKawEKoUiER8_csa5jUwu0RcPO1n4F_N1VFRjTMUvAgFNAP_SCskgG6t0g3DM5MyVL6_PDEvz3JL5herfIhOr-7DgziMfsaIWfxYixSSHam4mEZ7-yOLVrNl-kvjEtUq9P47X1HdnUYp-_rB-kJNEIG-FXtrsNBwi2wTGgTKr1UtWbkqi4loJ3udbLH8l9W8TT4053iv31fWRKInJYJGR1j1qZ7BRvYhASiqZ1cDXR0WuLof1d8TGWjfaUxhgJ1GGCR_KhxyXWKF4X53C3PUvDxM4ws3UtSOKJk8lI797JF0m7Por2XOZhYJUw6eJdvm3W7WHcbUieq9fRxip2T8CQX5_eUK0MvLcEqin0bxE5fpROR27E3RjCif9ZmtEDDJpoPlir6gRFclJLphr__FDMKhI66Fu49B1yR1K9lwopAuqNcw6cxfgx4FVt7WvWO8htlNYMt1wIJ84oQuyOxqjzLGyMwbLZSQcpkUZ0D6ydjK38VcrljMZF7xOXFpJx5SgLs2on0kA3jl4UbgWCpHg0lmmyJm2DMQP3ez9uxEcN5OztSK3en6cs0bbHdK7pI3rvmzwfWdsfBVQB-lAUexBUotLcR_QMqlxvRFgoGI8JmSR0wJ0gKiMWQoxwe4qvFyo_fWv4sp47EJRDyOOlLfZdNPesIlUagqhDF042CWRT2RZTkUz5hcf223YQqo4HQQqjg_9qtslB7oNulrnz96S6BUcXxX7rbTV1Oi3XRlhvPpKVuDNhdNbtfEeV7MsoX8faa7eFeYS0WI83UUrkLGCdnV_HxASzQlFyKKkMmlS-xWRv0A0VR3fpGXxlVT0L55Jt7kaMXhXG0WYfdb-LsYK2S2_o0pFDsLKn23CtSuts2keZX2FwePdJuBut6EVXVCZV9IAgfaHlX6knD36lFa_z5jJZvjnn7X3z8YRHjxP6TXIy1cVcp9uoH6hSvbw7qAW7lvjTdvNLiFk2sU6P2H_YOSu6gZT9LpdX1m6xQ9VnDCvp5c0jxhzsx9u7txGu6jOZnc8-s4Ft3k9CirtGjbUyvvVgeOMUmSUi14ya6TAhNx63BZs924MiVZOvp-7mkRlso4NYsjTBibzEnKuY82Bp8HGrvVi6ivls2qps4ljDhylKh84wcLrKH_yefZf2-aZ-7UhowOhvoK_OqGg9yhuvzEzhTSKmS2y32WJs_JE355HNJYSHszfyyVqhOceyUuO8kj5rmAn0YHMLyqHADFookgqgDC90R67sKAb5S4vA7bffwRQ1O19nL2soeE6Wxdf05QpduQJKdKUnLPKWSvqm5dheBBHmOhzrearbNb2LTUnEtfMdY26kYhfPZpfUsSoPI66a6I15Ty44dARuwk7kGIXARvl8sflVYVWMDU5ujJ1dmH9CUFgtpZFtWnO3sNrwvmAnN5FvcEVng-4DDuokIe3v8b1yC-UYDuJe5L4ier6MhtpUb3YTwkF9us1BfRNAH4gazb_LjgRJDJyBCOZydf_EF4-cDus5R8AtFzM7TJTGQtQUH4tkGpJ9geXDpc_M9pGdbqwq0oTr9jGkGeBsHiKKJJKSl0LgNvgt13PmSz6DwCROmaLnUiQXrMTyjpEXs2CfT1PGnezYHT3PKEs0M77xZcZXnMMJGK8F2-TK7IJ7W_R9o5WkIPpgOXuZmZZT0w1rIQVp4QsmWujsv5urGgxvFuEEevmSw86f2bsWzm8LuZhQKoUih_mur-joPKGfknjWuQshAGd7gcCsAVq-2HWW2QOHdugbd9fg1HUp1RF4Bm_aZriXb5KeTqMG1oh4BBfH1n73GPeJBjpnKuGj0y7nrZPlE0lO4f3A466wPJaXj2ChKH9Iy_aTNxpVfIeM8lWLjRxNfgUE6BDUJCfOkuxsTcgZYhWLs2grwjxvx114QsHyk63Toa_wPsKHXKw2W82QkOPEf2DPK8LeHvUcTrakaXKVd0qE_fcQ58gzLR33CIDzNpvyA8sfYz8cKtFZX3j3zGVogQoZDIgbjTkE_ac7mVraSDq5D5M-ioT-NqwcmCE0mQLI5t7-FxSyUZbcSH63GQO9wrB_Bt3x64tGvNUhO1RSKWDUL7po4FlgpvP1agU666zHVSk-QreZ6AgsA-XPTrR5DKQnAGDeqX9yE2Ol9sPaaMybIfE2iiCXgG3KiKnEcKnjpLvjXKEZe-CTf6VN8SJdmbtLW69fpL_j8ApiK65cpLvXz2itkiULY7X_OUg9kAw-lUcxL_K29LhLFiIq9uVykn9Z0otHg7PIa_iY2E3wftW-LwI19O0Hvo5yVZkvvQ_QN4PlP5wDXtOenoryzXMZoHX6tB-k4xrNl2TaUXPBzO-cr_AoX6k_uvlVUWgMo5gLoD1UIsLKBXKS97OWJBq6Y--ZYaAftM1O0n15uu8heo5CoBMH3_u5Hk18cVQe7NyMoNZPCiU1EjA0JwJbzNb5oVrp500t_67yt1fxyMlGd7nQeisD1EhVA_P-EEyzuJZyt_4114w9lR-rq15xw4-AN09H0JHziNg2lUZxa_x8skjpXfVfjdOhhCeWOkqewRGCGbYqFqgucnF4UBGA9kYGz4Jl6kac7Mokk0kR2Cz37SAY-x5OL9iY_XTqxProoyLOMGYPOABjAtpgkzFLMElDaI0xyMOh4K0wjGFWEcEUtRhw15J2roU-zz0-2vvqxRz5StU-y64zh3zEKfiy8lblucahGPqr6cId4Lfx9XPlCGQ8L8ht58cRSzFCEqbDsbvUJ7ol1gUAhYUgxhEKsiv5CzRacFhtApIqmi2NjFJv1bdzoo4IWjhyYDzOYCmDAtwvqLPtj70eLPyFOAgLdIZ-QAhhhcXyRmrpYJY1b-3UF9SrZkbMtxa758p_wAFH69sH08-3l4UpHsRTJZ4kmX6Nkk1O38aLi4frJIKl0OuMuqqH374r7wyPY1UvJx-_xE9yBWcVv14aXOwsAZKdQX7AAwDS1dDLXLQX9VDKMW_546abSKujl3---A1pyZ7ir-IxP8gfGAAJOv2M_C9-JY_QX3khhlqZNmiS4VZWrple2tmEgARarCswX_xzmVupBpf2oNru0FC1ADSkD2vI3NwMjxlbs1MvGwbheD1aaYqdJe69jwo2s-2SJevGUZMHbZf-fOqI2wP-JG37ua4WWV7NRNKnNqyyj3CaAP03_iINTiJQOn4vieT-ARME--ci7euPy-k2cyLAACcyoLz5YYCaQiGo_2HRaW--1ZWB8mQQZ6YucpyPx4mSHZioHJNZQT2DSUHLMkvaJ9q8P03X8cSiZ9u-mpoNpEiurPgFdorfl8zK_5Wvw5OzG7SQxw9BsWCArtLUfxnGniidrMGnhI4DnyWMjpcbNGIi-vzQLnO2J8TQ5AHvzFjXtpBBHlQl5BRQOx3z9ZqG6tw8FJ41xf6r6qlhBIltmSbbkqbV7iZZxKsIgBSh41XpimFzIXUdCv6IqTiuctyOUgfdQlgONOkjtjTRLfHIsKbxYy6XJ35HjQkCkOZznZloiVVIxjJd6m7CId0TU9L4EhXtO2-1u4J-hsJiNgNBNJ_gDDnqw5ntSDGoibbNIdjO6sNPnUMm8R7DCqXrTX-Vc7zOxD5jedyi9Xz6pxjXNe22BKe613N2JU0zkjAi3LjsMKkZY8dYffcPHMqW5t0k2IlOiodNxFrZF5whandWzoIxDvIX4lrVqrsGytAUKdbBDjo1Pylm4UM-jAqo8Jf9dYBzS91qPdKFj8dV10aGGcvTvZnLIbTPQZuVpCFmkqy3sB_UEix-EMD8JX4oR7IrKrJOuNTxJJ4t1glfZ2iikRsY0VRVICFQV24tbVFqXBuo5UHwGmme7rVbzJqhK0Hg-AMcN-zoPSwKU9vOLGYL4HZwQ-qdOUnLx1eqL7KOGI8URpNgsnB0tcwMWzffzOA7VzgOyaJd5MuNN3OyA==",
+        "summary": []
+      },
+      {
+        "id": "ws_0bfd2ab0b2ae2e6c006b2868958f1487d1bfa04829cf43258c",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "SBA hire accountant bookkeeper small business records taxes payroll",
+            "IRS business recordkeeping employment tax records accountant bookkeeper",
+            "National Restaurant Association restaurant accounting bookkeeping POS payroll inventory cost controls"
+          ],
+          "query": "SBA hire accountant bookkeeper small business records taxes payroll",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.sba.gov/counseling/manage-your-business/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.fdic.gov/consumer-resource-center/mssb-m13-ig.pdf#page=27"
+            },
+            {
+              "type": "url",
+              "url": "https://ramp.com/blog/when-to-hire-an-accountant/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.padgettadvisors.com/accounting-for-restaurants/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.gotapconnect.com/help/bookkeeping"
+            },
+            {
+              "type": "url",
+              "url": "https://nttaxgroup.com/blogs/tax/hire-accountant-or-bookkeeper"
+            },
+            {
+              "type": "url",
+              "url": "https://www.growsd.org/media/userfiles/subsite_30/files/res-lib/Recordkeeping-in-Small-Business.pdf#page=15"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/what-kind-of-records-should-i-keep?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.webstaurantstore.com/article/134/restaurant-accounting-tips.html"
+            },
+            {
+              "type": "url",
+              "url": "https://extension.umaine.edu/publications/3010e/"
+            },
+            {
+              "type": "url",
+              "url": "https://quickbooks.intuit.com/oidam/intuit/sbseg/en_us/quickbooks-online/web/code/How%20to%20get%20your%20books%20ready%20for%20tax%20season_eBook.pdf#page=17"
+            },
+            {
+              "type": "url",
+              "url": "https://cloudacc.com/guides/us/bookkeeping/doing-your-own-books-or-hiring-a-bookkeeper/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.netsuite.com/portal/resource/articles/accounting/restaurant-bookkeeping.shtml"
+            },
+            {
+              "type": "url",
+              "url": "https://katterhenryfinancial.com/small-business-bookkeeping/"
+            },
+            {
+              "type": "url",
+              "url": "https://stephsbooks.com/industries-served/small-businesses"
+            },
+            {
+              "type": "url",
+              "url": "https://media.score.org/wp-content/uploads/2023/02/05065626/SAB-08-Accounting-for-Your-Business-Carol-Kerwin-1.pdf#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://e1.nmcdn.io/assets/loudoun/wp-content/uploads/2024/10/HIRING-FINANCIAL-SERVICE-PROVIDERS.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p583.pdf?trk=public_post_comment-text#page=12"
+            },
+            {
+              "type": "url",
+              "url": "https://www.netsuite.com/portal/resource/articles/accounting/restaurant-bookkeeping.shtml?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sba.gov/counseling/manage-your-business/?utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0bfd2ab0b2ae2e6c006b286897cebc87d1a533ab2b5d99c770",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGinfdUrOkMKt5J5SuVyDslJT6JTzfBm_zoPiS5nEBXTNkqH27jzYNHpb-bXvk9qJE_O6OwAv3WVBOc5mzUngxgzN0CpKp0F5ZjVW3xmhkdu1-0mnJcQ0-xhe-RIyh598KOca0hM2M0jdYjvRNwB1Hmi5pwZEOvs1F6Y_pxuWEjRe9qAI4XcTcTxFQFRtykBAnmW5fZu8tX4SU3VN4Y34VBH2q0snZMyHSAs1bt41K7zF4msMS72UHoW23qbQuMbhlkB1r4GeBNWoRW6eBP0iMxK8qL3PYLkY35vkA0Twpe79IvhuvkIPlwPYMxmukLLjbgDxjGSYPH9QdLb_5UU3cL6KFUnyJmresYKIGDoBGoH2WwSJc1hybAHN238aqg8DHAux9GNY-KSroLtVk4uB0VBz_HITCiya2uNmWuVVoDsGmVZyHPd043sWa4DH7YQpx_ZFmU7twid7N2mQ8S-es5qpegEVvfbTNmxMITGbEVKEsMEfnK6GiL7zR5qVYYPRJkGzw1rct6Z6iuC0dIMj7TrI5OtzxkRiQPIRjfqd2Ilp8oniPrOv5n6XKiDJUO-Oe06cqywQ6KnX-67qM5AXvNy0VRFrJ4bboBl2JcXLRGdqZDp_0vbomfekqsGaHqu0Fhjpm93x3utJjW12kMdan34BqI3UQILUiwC3qts3-RV6Z-knl9zTE_vCpPrPSj7dOAVTSIcjHTmQ8Pkw7b7iDuHUdU7OkcI9ESoJ_hmFA6awA3vPY49oGtvK9QwzfGz_Bt6rdYocFAIvn7IulP3PzbpQPILcigh9gtD6tO3RT0og10G_a3Mi2z3a8rRDs_ElUSujiUHcWGjdqrtUNC1rdihaiHZAMyHGG6MA2tg-2LAYkaaSJCAFy7ZZqEcensx-F7j4vw4mPNTrJqr54G6jbiAiBcSRxIyStCp_o9bBBpq_CwXHtrBF9V4KQcxI-oZWoH_c3Vmpsa7cYE9GDQhh5ivCzSAKZs6F55X2HApNZtBxu1yBqNXpWFiNnXqZ8YXf3leqP2j6ToztFwGtqug5zHw98yBAuHMoKqv-aJNFrB-X5G2Q6Zift_bo5ng5D94D0q-rQ1I63MZnIHM0EHu7OxxYH_9spx_zLmmxVJHUt6pNZNH-oQpCWQeRWIwG2RvYbDlvc6ZRAan-ER5J6Ng3KwLM8ZBK-ojG-KUD1NdH9uzVoxiokbzk8MJP8feJ82MCjeCs_GjRZeCV2Dlqp7aCOyVnop1u9P9-yKsfJfZ0A21reG3oppO66WHJezq3YeWP0-vReeExX8tf4RKWLMmswlgSuWdnUvuzcDSJ3Fe8rtdwLiyrgO-_dKUqsSKp0EMeo6r5p25Lbevh-F3Eeib6vr27jIYCtpcXj5_A838iL6JgPbk1vcIKRzo1Uwbc96Yr64JVrUW2KzZYHezx0cuwp_eRLV7pUWLQs41xufncHiwS2BEhMUtwLIg5Xj_3Gtv3r5PTAFBtxQc9PJH11hf6GbGwgOBmQsflW_AxddBdHmK0xU2MbDpLUuAVaWAQnYvI2Kar1E0TKaFL7qq7K97uhS_DsxihH88ZjIRQl61-1YjiXZGMBG-eZo6CxdDD_WHqyw_Wt4PyYa1ri_btRrf4wjYMkLlpkxuMcmfSP47cYmR9jhlwKqvJTKiJPj5rXN-W8R0YC0lG2ooppg85i0AXXTfAoZonGKC-ETZm0VlGTjWT4oFQdraxAd3gSFrrchwPtu9WKciXqGSWzoxLaR8kDQLGBgA5zu6aJC8tVDX4LQtqaKf0jsm-OUlJBRcp5iH1udKJvEhDCzy3kVhz68_dTyLNHCKzcDMzTQlcgi2dva4NKXcUzgT584XigAvKyQXAtO-ovVJLAbitTEKfO4fP2Kpypa_691S9C875SuyFrBOyiAzsPefm99ThAiNKsJNA6bYI844xWXYCDnr3Sb47r3IUfGhxWF7EU8ZrNIGPTg8FJTdGKiznOkOwwgEmc_wJNTDLYVL3TFVByxx6jg9ZhoylQYTu7sG2KXBxUAjBlFZcTdTykooPYwGWSgHmohj2wPrPwx9uwk8BsaEl1idH-1muLSWNmyB_7AO5vj-rY-RxJeEvu5iDqX4KYXQJlTlNmw1vjfdYEFFdJuryDFFt8YS03gSNZ5ji6FIv8LIL2_2QHJpcU2p2FSGvZP3Z_ArkEziNPH4tJyv0mf_xLmtQ1tN65tc6wc6Hmv90EDVMTBVw8Kvmw3jiPHrzvN096Fk7O2Ln6wiJRNNWzkWCAsv9mWXJPJQo9bkH8dVu9EBoG0ZuQays8Ro-JDDM4LZ8H0uTgemUse_pU5PhDQ9aE3KeRt-9qq45iifackFIBBorS_Z6Ctb7vHV4CteMR8yll7gisZstAEsf72j353khfqc8Se_yF-PFhRSpfxij7w8TiV6uyJEtT3OfgJIm6s5uoehfuqgH89m3UACBFfd4KZVFca6vZ7ZsYcC6ZSfMHnI_uSXH-Yxn_4FC1SM9kOHXU6zwtxHawmS6Cpt2KW7GyLE4ztHM3X7SUd-njo83mUDPWO8snx6KSYO_9vHe4Wg3Ji1Kzjnaf2_FApfAE5fvGL5mGDP765E9PJpspJQLntq7YXcOwp3nENRovNDZqSYB8mZsDyAsorD5MbiUDweDPRNN6qc6FNsLoHYLaw4QTBhCE-VhDFIXGI-kbTcmD_c2bN6S4Cx5Qvd_q_kVF9iI1jMArAeWU8b1egTTaDKsECOad8D9815fiIzlwKz3IUQnQ7lTJXdUb4sDvNtDVeo7wH5bqn_zn2_9oxGdx0cNXSG52b1byA5MSuMTkrvMLUAIdpRlWBitG78-MzsOvK39d6lekdDyD_2eOsxYAA1T2qfrAtRTrPtTbBiNaEcKp1XKZlzQPYdkzeI7kQylKb7KAnplSGAelwRDg80yD7TcMpK9DF6nU9ikFNHmV-xPNn-j6EHAP5BeeUUjPAMPmOFphIJ-2_PuVSUl23RjZ0oGMcqqIx5wPcO5rvK_1w95CtnuFeOufNTHX-k-CdPVq0fGU3rQBiV06S6J_kbz2xYD_3GYiB-TgZTXLf7a7YRaNuLTE-OQMvZVLTTharmYOsKe_ACxyRJdldnOoTiXOv7UzDrFe_jGW085B20J1Ul_83FxmAsp36DzFPMM3HD9wx1v5PNDtpZ0wZORaEMSXUh50fcf5W5cHtwg3NGj94aU7oXTuMIZ-x5fSNvHl0gcD5HR5FvsufDjjcf7i3Vib7kha3qF6SisX-Qv-GvSOdEFo2FVm3o8-DgX2_q3nDXXs6DNDOpFAZBrw6hKMU2JcUPu4qosfAUjxBEZFMyi9oqVIhSdXWDWr161djsVQ0lXtcYakiWaWO1Wq_9ljD4bBEU0eoJEH0UzaV-DF4cqCNTdm4r0v3xz4u9XEV2y6gIuaQl1OGg6mMFGgsaT629V6LZA2p-iYm2yi9FIRV5FnpQ_KdiYsh0fMTrWORrCkBEQlnuyOmhXwZCVOjO5P4M7Vulu_p5SPrAApBnFMUHpsrYeoAjaiWsmS_KW2-oFwCGOZtLRg2W0El2XWjFY3CxXfqvl_sA4FMqEJvm7OlM8p5lvmeXo0lbyHMhWAcjSxdZS5QIuuNJd0f-Nnsw5a5hKtUMvQpKPwW0WyVecEKSQrM4yaBDR_hUFpXiWCxmIzoDTn8nfJS6snYgHtyKJRMPWmmljWHugAT-ocwXbasQFplbJzYtK_HBImhyeSo9h95ptTRSqGprKk3xnqVWqpAEFOR8tgtjAhjX-xT1tHGc2gxF9Egkn986kiNtcmUPug3JjgAC_Q-5IBL2jlfOz2gbTONtwW-MPkd2itppQtpczwx69KcBUnEsAaz1Jl6KHehlyGKJ7hREVA_qWF8aYs_4fV_Fwy_0-vqKvhHsw6ERaLvoGwco1KT77PhFx45pjIYle3_ZjvOhtVow5thPP2S_riepP-uUpAdQk07gDL4yLw3R9bvRxAWVms_e7OyPqk4eddL6AeJStGqjgyk-WzfxLHdW2vJD5hPAG-rzGigv-c9mirVSnHepqrMeh1nopSRY0y9lhl3QOz5v0A==",
+        "summary": []
+      },
+      {
+        "id": "msg_0bfd2ab0b2ae2e6c006b286898ec9c87d19df6fa7b5a19febb",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 1245,
+                "start_index": 1120,
+                "title": "Restaurant Bookkeeping 101: An Expert Guide | NetSuite",
+                "url": "https://www.netsuite.com/portal/resource/articles/accounting/restaurant-bookkeeping.shtml?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1770,
+                "start_index": 1687,
+                "title": "Manage your business - Small Business Administration",
+                "url": "https://www.sba.gov/counseling/manage-your-business/?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 4392,
+                "start_index": 4265,
+                "title": "What kind of records should I keep | Internal Revenue Service",
+                "url": "https://www.irs.gov/businesses/small-businesses-self-employed/what-kind-of-records-should-i-keep?utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "Assuming you’re in the U.S., the best setup is usually **not one person for everything**:\n\n## Who to hire\n\n### 1. **A restaurant-experienced bookkeeper for cleanup + monthly maintenance**\nThis is the main person you need. Look for someone who specifically works with restaurants, bars, cafés, or food service—not just generic small businesses.\n\nThey should be able to:\n- Reconcile bank, credit card, POS, delivery-app, and merchant-processing deposits.\n- Clean up old transactions and fix misclassified income/expenses.\n- Track sales tax, tips, payroll entries, gift cards, comps, refunds, and delivery-platform fees.\n- Produce monthly **P&L, balance sheet, cash-flow snapshot, and prime cost reporting**.\n- Integrate or coordinate your POS, payroll, inventory, and accounting software.\n\nRestaurant bookkeeping is more specialized than basic bookkeeping because you’re dealing with high transaction volume, POS deposits, food/beverage inventory, labor costs, tips, sales tax, and sometimes multiple ordering platforms. Accounting software that integrates with POS, payroll, and restaurant systems is especially helpful. ([netsuite.com](https://www.netsuite.com/portal/resource/articles/accounting/restaurant-bookkeeping.shtml?utm_source=openai))\n\n### 2. **A CPA or EA for tax review and higher-level accounting**\nYour bookkeeper should keep the books current, but a **CPA** or **enrolled agent** should review the books for tax treatment, entity structure, year-end adjustments, depreciation, sales/payroll tax exposure, and tax filings. The SBA notes that bookkeepers handle basic day-to-day accounting functions, while CPAs typically provide more tailored accounting and tax services. ([sba.gov](https://www.sba.gov/counseling/manage-your-business/?utm_source=openai))\n\nFor a restaurant with employees, sales tax, payroll, tips, and possibly inventory, I would strongly prefer a CPA or EA involved at least quarterly and at year-end.\n\n### 3. **A payroll provider if you have employees**\nIf you have servers, tipped employees, tip pooling, overtime, or multiple pay rates, do not rely on a casual bookkeeper to “figure out payroll.” Use a payroll provider, and have the bookkeeper record/reconcile payroll properly. Payroll tax compliance is one of the places where messy books can become expensive.\n\n## Best practical hiring structure\n\nFor most independent restaurants, I’d suggest:\n\n**Restaurant bookkeeper:** weekly or monthly  \n**CPA/EA:** quarterly + tax season  \n**Payroll provider:** ongoing  \n**Owner/GM:** approves bills, deposits cash, reviews reports\n\nThat is usually better than hiring a full-time in-house accountant unless you have multiple locations or very high volume.\n\n## What to ask candidates\n\nAsk these before hiring:\n\n1. **“How many restaurants do you currently handle?”**  \n   You want direct restaurant experience.\n\n2. **“Which POS systems have you worked with?”**  \n   Toast, Square, Clover, Lightspeed, Aloha, etc.\n\n3. **“How do you reconcile POS sales to bank deposits?”**  \n   They should understand merchant fees, delivery apps, cash deposits, gift cards, tips, refunds, and sales tax.\n\n4. **“Can you clean up prior months/years?”**  \n   Cleanup work is different from routine bookkeeping.\n\n5. **“What reports will I get every month?”**  \n   At minimum: P&L, balance sheet, bank reconciliation summary, AP/AR if relevant, sales-tax liability, payroll reconciliation, and food/labor cost reporting.\n\n6. **“Will you coordinate with my CPA?”**  \n   The answer should be yes.\n\n7. **“Do you work in QuickBooks Online, Xero, Restaurant365, MarginEdge, or similar systems?”**  \n   The exact software matters less than whether they can build a reliable workflow.\n\n## Red flags\n\nAvoid anyone who says:\n- “Just send me bank statements at tax time.”\n- “Restaurants are basically the same as any other small business.”\n- “You don’t need monthly reconciliations.”\n- “I can do payroll manually.”\n- “We’ll categorize everything from bank feeds only.”\n- “Sales tax/tips/gift cards don’t really matter.”\n\nThe IRS says businesses need a recordkeeping system that clearly shows income and expenses, and the type of business affects the records you need to keep. Restaurants have enough moving parts that bank-feed-only bookkeeping is usually not enough. ([irs.gov](https://www.irs.gov/businesses/small-businesses-self-employed/what-kind-of-records-should-i-keep?utm_source=openai))\n\n## My recommendation\n\nHire a **restaurant-focused bookkeeping firm or fractional restaurant accountant** to do the cleanup, then keep them on for monthly bookkeeping. Also retain a **CPA or EA** for tax review and filings.\n\nIf your books are badly behind, structure the engagement in two phases:\n\n**Phase 1: Cleanup**\n- Reconcile all accounts.\n- Fix chart of accounts.\n- Tie POS sales to deposits.\n- Correct payroll, tips, sales tax, loans, owner draws, and vendor payments.\n- Produce corrected financial statements.\n\n**Phase 2: Monthly close**\n- Books closed by a set date each month.\n- Monthly reports delivered.\n- Sales tax and payroll reconciled.\n- CPA gets clean year-end books.\n\nA good search phrase would be: **“restaurant bookkeeper cleanup QuickBooks Toast payroll CPA”** plus your city/state. If you want, I can also give you a job post or interview checklist you can send to candidates."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 8567,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3712
+      },
+      "output_tokens": 1401,
+      "output_tokens_details": {
+        "reasoning_tokens": 288
+      },
+      "total_tokens": 9968
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

@@ -1,0 +1,348 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "Should a startup use a fractional CFO, an outsourced accounting firm or an in-house bookkeeper?",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_0d140448314f8bbb006b2868a7ec9487d194cda454dac354fa",
+    "object": "response",
+    "created_at": 1797810343,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1797810372,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "rs_0d140448314f8bbb006b2868a879e487d18f3b3a6098d1f2cc",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGjEalnJvtSqFeCeuSp9J1OsDnwLMCOD_3nXdCEEOzNtx-sVvd6nnqm-88H6_Wz8DiLemo0Z0AQX8E6BViEZOZFJ0b8tczV__LXK2j-vx7XRjEjs0I_5hLzGeuUIFJmX0BihSWvEXiJkvZIgptLxeaHh_yD1-TXq4VbFJkFtkMV0WVEJk7fss65den-GJz-MEnEVSDleJL_7wzBM-cTELAAIDkW0uYcZhaTw-hX3N-e2ZmkxcjNyYMmTU425OTLSTHzi16YkLHAT0IliMQ8g5PEcxAbS0jB651ulu4ir49QH1l0cBk5SdTpCI0sed2Y03zzBlPZTDvELnPZGsoYHMmp4IdAZUDR1hU1-0y2tbcqaQpuCEzdvmCogq2RddJL6U42Zw_8CBkIGhAjwLWS1amZcYJmt1LvKjDgRYWeneX8y3TN6A-Y1GH_HX-08WKvPXjAREcKS_0vD5twMfm9WUEKruuXDpYB-6jcefaU5WNc3Tb-AG1fIkXo-ma1AV-0XLJ6dH7t07Fyo-EsfhbDvqHDi5W0yxej2mihele7d-ajp8OdmhPrfA3viu378YJKaQffCOTO9BkGsioCEly0eCKXmTVLAZzrvPCmparuZgEtRoX6z9qnoAdbFng-eBNfXkdmQ8YhPxj9Ef1fsdDznqYXZ_orJGkRqXp8crik5g-topc1EXsLd8gccc_R_2c67964eiZgzYjIeCrXtKflY_HRCLhY2LYtFvWM6tzPPXfBmp2UsVD_Qbzw5WxO-eKZ1ZIeVPghzmJx_Jsx2Mn9j6ncVUtJWW9Cp2oROYKVkJQ3xa6cUXBm5x9XHqz0xrie1theX93RHF8jgkL09OyhlXFS3ahaI6u3x5H3X65og1vRNSUS6WXOsBJtPzMGu9usu6cSSUl92fvuNKAK1VuYgrOYAHAxuxnW5ANy6sBWKJVeC2SUNExa0BCjgJr2EytXGICsLyoCdUziScHeBBE_vmoSXiLH3hgmqeqoJvg0aS2SY3HOc11wuvWcyIxqT3u6xbDZkQfJIg-ikrx2MDDUc19e3a4i2GWtkidAyAUZ2ICQ2oJma9B3tb3-JARxoW2U3sSY7r_LHND6NlW_7tPuD6UpIOFek-I62Nyfd1NGfxDFuszZQPwdycAvVl2Ji6jRLo-ut18JihSde0-RWdXpdpokhQwKra77VKJ0CjG9MRptqJUzYXuU9YOr7aDNNW4ejIUiSgHMrmHfSxhEoBPhA3ZLMIggs2P-C-zMhDQnCmj9aUWIv_zGR8lSjA6oAeRHDlBCy9BBisikKzTcynMl1Vv1hc_yC0mUpgc8Qr-pEhWGs5VIyaN6_DBoSrqU_m-gadqNznA0FgB5450WhRSeRbKg81RNcJfQQuevdvSZ7RlUDMC0oAdeE9eOHBpcGXKHl3V26ZuwQG_GqXcs0lUyv1Uez1A7rnqIKe4DYSiiH2iefhtKBYrXcaRGFU-njeW5rmRAqCgINoL0F_qECqjV1eDlDJ6vq3Zi2DtCIop6yjvJVGUW49F9MnZb_yPVzJWAMLT3E4Rx_mdtk21V9iVn5mFZSYmvqlydxNCAgTI6l-Gm3aJ3_LBNEvHlSinxreIMr_DNtPR0RFZOt0mCQZfACavy-WlpPHzP2ls9dgM2AB0baii6zkhpLbhxdT5xpy7XWaKec_iNRc7781cKUXIySTFl0VKjbF9XVfVqDAaoyQ2CoKdYkFaSfDwH-qEQ2wlaYZVuIW2udr3YCJ40Tf1Q7kCOg2ciCB2XzqVObcauSGokFWmU81TRaF5UUftGkkeuoAashlutdUsWQeTyK_LqDCWU6TWDPW6hczUaasfd1qkQIeUC6MRDOjQOx3gLATpmn0Q2BXtsVy3LS91ct7CxCqvKE1Gcs0qmS8GwlfBNMkmFfdIYLRbf_9eu3HtdH9ck9bowXgBNWW82VWNrX2e1by5yleL1PqQHBfRpJ56GYv-t35Te-36TYiTr_egYuV1D9Zt06QwABw0ENX40Kr-6K-ij9jdBapv9NYZbSsu7nMgUcDMZIRCgfAXIGdm63ZJUE6NqNl9MzwTfyDztL0kv1cSNDtCwkXt7xCZul7UZzhq0-KVQX1nksAzIrGglkoGr6Jo_NlCJpBJ3z-1SOq6wkIruLaNBnBe9yQsz8Sh6eMSOQQhNppg6BiU5tes7yxCLrm1hmdDK7CmI-49vzy-zj9PeGTHt_9dBdPcT9NYqqn2IXFuyxwIUptti5VyQocYpZ7_iQoDrdXVXaGc-JqeOjtqMe1eqtJOKqT5dYBdobAw9ftY2NpnvBw2nYSnBp9NWz_3lR5YCTWUaDrU0B-2Qv3xu5bKdbb1aLbKUJn7ZTMWOjsuHeeDrvxq0irExBHC-SFKD8JXf1JXVxHSpqHYTazbq0AwTqY5g-1gXFwjRAvNZXxnYjGtr68AVDXL_qby6uHoIbDucSjQhE47ymqYL1G9ehKAvc2waSOPyg5r96gfcejtRM3Ryec21y0eF59C_5gY7c765FZJBJxv1fDT480Eqt0dZ2LMZrQiDgBDapnmPXac50Dwzmavi4VnAvTEtktMVx2vbIpFSkBHqls2yDthvUNWZ2YtZIACGgq0L4uloUnrptYJ1ZDMgSbCh03WUrdGKLrqMY0RBRCFHLAs48j25pRNHmTgRqD46T1i3cZVdEV8BXq5MiQQ3D7N20x2vIWJHErdEUbZH5GwwX-8k9eIKfbN1YGqRnzg7MDM3G0Q0BB7yYYbfPVUfF2yUQtkrqf8OlyA8EIWuLB0BTRiN54jJW90FFvFDtCjtbWmI_tCa-P50SrPQE-iX4R0p4NQQTpta-X1KhgjO3ZxuSmzdfnSmbnWoNNfI9rR-s7oYXUbyaQDsQWYX3TU2TrKd7fDsaTqRsV7ApL0IY3dYS4HogNc_yVFZqFgwiISLL0U6Q9gJkpwYKqU2iesmUTx_jnFeQ3fZr7n6xd5JhkY56I9ONgT18mQBhACWUSXQH2fsi_41P_3IV-QKnsqO6d0AouuB-NwCq9S7hGQd03S8-Ke509KyOmek1G_Wx9klxnn3WDUFguXE_HCOKKnmG_scjo2VDadC4w6pYSR_0YC6gRZ7GF4n9_kqmzZKd0ctwyygabn1TLyveml-ZmM3AEBwstYmw4hZ1A25260qW7HlBUzuJt2XaugFXP0XmSFcIatsE5TwlnDFIiDccEIv4eLn-9Da06_NCSG1d8jW_w481-gdFwz7yiW5yngtSLra80GXBcJoU-k4nGq8ytSoysTelbIaCIILNx6L2xYGv1CrftKF1wz3WY1qu56S6xIL2hqSDig4j1EzdZO1aNfr8EpUDeTTcEZQ_SqNDcRC-DFH13jmF8MCvNSBaOXvuxwKDySIPsxSetQI=",
+        "summary": []
+      },
+      {
+        "id": "ws_0d140448314f8bbb006b2868a9726887d19b5d840f348743f5",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "startup when to hire CFO controller bookkeeper outsourced accounting firm fractional CFO",
+            "SBA bookkeeping accounting startup financial management hire accountant bookkeeper",
+            "Carta startup finance hiring fractional CFO outsourced accounting controller bookkeeper",
+            "Pilot startup bookkeeping CFO services when to hire in house finance"
+          ],
+          "query": "startup when to hire CFO controller bookkeeper outsourced accounting firm fractional CFO",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://mercury.com/blog/choosing-an-accountant"
+            },
+            {
+              "type": "url",
+              "url": "https://mercury.com/blog/when-to-hire-a-finance-team-for-your-startup"
+            },
+            {
+              "type": "url",
+              "url": "https://www.score.org/articles/when-transition-bookkeeper-cfo/"
+            },
+            {
+              "type": "url",
+              "url": "https://sprytax.com/resources/outsourced-accounting-guide/"
+            },
+            {
+              "type": "url",
+              "url": "https://pilot.com/blog/qa-bookkeeping-services-for-startups"
+            },
+            {
+              "type": "url",
+              "url": "https://kruzeconsulting.com/blog/outsourced-startup-accounting-vs-in-house-controller/"
+            },
+            {
+              "type": "url",
+              "url": "https://growfl.com/wp-content/uploads/2025/02/Nperspective-CFO-vs.-CPA-vs.-Controller-White-Paper.pdf#page=3"
+            },
+            {
+              "type": "url",
+              "url": "https://blog.amcfo.com/blog/bookkeeping-for-entrepreneurs-a-2026-startup-guide"
+            },
+            {
+              "type": "url",
+              "url": "https://ascentcfo.com/resources/when-should-a-startup-hire-a-fractional-cfo-key-signs-and-strategic-triggers/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.startupfinancetoolkit.com/content/files/2024/05/SFT---Finance--Fundraising-and-Financial-Performance-for-Technology-Startups.pdf#page=7"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sba.gov/counseling/manage-your-business/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.cypherfin.com/outsourced-accounting-for-startups-founder-guide-to-services-costs-and-scale/"
+            },
+            {
+              "type": "url",
+              "url": "https://inflectioncfo.co/blog/fractional-cfo-vs-controller-why-founders-confuse-these-roles-and-pay-for-it/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.pegacorngroup.com/insights/hire-vs-outsource-framework/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.tylerkurz.com/content/files/2023/11/The-Great-CEO-Within--1-.pdf#page=97"
+            },
+            {
+              "type": "url",
+              "url": "https://gfi.org/wp-content/uploads/2021/02/GFI-Startup-Manual-2021-0212.pdf#page=23"
+            },
+            {
+              "type": "url",
+              "url": "https://get.spendesk.com/hubfs/CFO-Connect__How_to_Make_It_Startup_CFO.pdf#page=12"
+            },
+            {
+              "type": "url",
+              "url": "https://www.hmvcpa.com/wp-content/uploads/2025/08/Heard-McElroy-Whitepaper-The-Benefits-of-Hiring-an-Outsourced-CFO-CT-8739.pdf#page=4"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/Accounting/comments/1q1kgei/fractional_or_inhouse_cfo_or_controller/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=v4cLzGclmvM"
+            },
+            {
+              "type": "url",
+              "url": "https://en.wikipedia.org/wiki/Accounting_outsourcing"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=P88pbzQsbbs"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/FPandA/comments/1ic4wjs/fpa_at_a_new_software_startup/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/startup/comments/1oig29p"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/FPandA/comments/1gl19nk/trying_to_be_fractional_cfo_without_accounting/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/CFO/comments/1sk9ldb/at_what_point_does_a_small_business_actually_need/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/CFO/comments/1o6bmgx/cfos_founders_for_a_bootstrapped_saas_keep_fpa/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/Accounting/comments/1pmww2h/worth_hiring_an_outsourced_cfo_if_you_already/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/FPandA/comments/1j6zqjg"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/K38Consulting/comments/1yk7ihu/how_do_you_find_a_fractional_cfo_near_you_without/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sba.gov/counseling/manage-your-business/?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://gfi.org/wp-content/uploads/2021/02/GFI-Startup-Manual-2021-0212.pdf?utm_source=openai#page=23"
+            },
+            {
+              "type": "url",
+              "url": "https://mercury.com/blog/choosing-an-accountant?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://mercury.com/blog/when-to-hire-a-finance-team-for-your-startup?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.score.org/articles/when-transition-bookkeeper-cfo/?utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0d140448314f8bbb006b2868acb75c87d18339d2b9d69afff0",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGjERjHBmp_Ylw_FsLO8yRq7S-C-ycXUxoilB5qIFkU9MeJmGveSPtxmgl6qjDYubBc4gB7QPp8dQw8nYYQ5UPDq6Z_a7GI7A_CdXTYDCX9ICFDfOfVfQuI5K4OoN5Q78R5r6wvH5GgeKMrcohLkOBhuMGbZoawv8NYfFf2tX2dfDzMv_gBschYiupCSumzdSwy2NJig-Aws0bwOCt10qtCuqKGy-NBePj9z36WrK-pEiVT7SjUT9HxC-T4bg__gBubrNcOmnXJ-GZSkVF-2KNrLg-zel9o9g0Ltx3gB2d6esXO8BJ7_5c4sAcPCexVKtJlECjNUvrUPvSEStZFEx58GUxhRCbcFa7a3ES0gOtkEQrEIABFuCnZCn5wPB0dq9EqGHyb3f4Kixb1jaDKxtpwGHLmVYZ_CEBo52_rERIfZ2VDcqVMD9DEl156Gs5PtQ9EYEw--kw2YOH-vLg4HWJ85KjRz06w8A0MTfY-xxCAAqblb6x6kLLh88dsNJlWw2yjAlTTQabrgVRGvBfwT-P_m8gnzOrWHIBNLlF8dxwc-lBKvZrboMxWXj30Vu1B4rHh3bVaEC8OdRi-JQcYstMxNuiTkibqyxJ-gkSWqFIhRCx-b36S41MgJtNivUTXDda-ovgiAdy1khpV2X-ojt8dnOTqEt34gkBDNU0BNFIT__vzZa8NqD7giJ-OEHONT1KfPabNB7kHggrPRY2Bu1HFu0hwa7rtQYJHxOyXReRIK2_dR3q8DRuzurS11BNd09twiRiBpsWE-YApbdsX26bTcJXicaUZFEre6a6uex98WtOUdqvM4FRDUV7SSR5LPvWj7ChNPRhd9Q66JTfTrTHLL2AT66vdplGq4KYRjt8YKsV5LsWOf44IbQhpn3zwDDvSOzzozYRYG7dbOAy9Hmf6C9FCqx79qhHhh1UuSIgCAuijJKarYGb2zTHGTH8VKMdjIw2Pxx-2G4pOIeld5ftp3WVLVFmzzKEMk-iAg9KH223g2d0OJj5N7YtBOLfTzGVFQtU-W1xqtove-qlXNwqKRRlcv2nYhZcHgHf2-9eklOggiGnx6Ygkn3uA5GXqHIC0d7wKWhanEcyMZFXl1PMfIXiiRcUXF0ISmkLioOOWNBCem0euRUfnCeixpaJfgo0TnOfa7OxWFg55yqwHCYu0K1zuRGPGkIbCRYJlxY8PxQnRpHNg-Za1-M2F05rarRNYi6DwqanAyEe7ImZEkqu7eJi_WB37EhNX_2Cejy_2qPWXijysRq8wlj3f7fiZrvfHQYqAO5WDi4b4jHURpYK1sQQVPtTrfOpRhnXN4ZYdJ6Pk8R60W_-e1VRhVGZwP8CJVwC0_ljX5BUcy0XhZKT9x4P8pk4lEgMMrY4AbD4ACG2WJNT7bM4XxsjJy0qFcRW_wYnMzsDatk6VQpE8tRB8DxKw_0HdZvbw-2XkyiR8v0JOWaVKKAMbP5KcEu_Aw3GPYah-idwkAoAuC73HFeiaVsWiWQTWRqUHT0IOFUeDmufx1ciAwJOP88hSEvvKaBTyrwpXBWEB9ksVB7REg2tolZTfyuNAYELabE2815gnPnJ_Vz4JLTk0bwNQ0VWOdoZuaoCOfhty_NaUEcUufPb___grgp_13gS3k42ObT0BUZyg1VFLoRXIaClKrxZIvuOjh35ciHt746XLBmoc4oXx2ZYFUdwIBshjxT9zat0in3JiqU1Qiumux4R-PfZNBxlxxj2ZrDqqWoVZojkFm_L4Xv1OV-RwiHFF9zkY3mMCEaOc96KP_n-7uR2p4twQDKh1goJddJw1lhZI4CjZl_lGsBJkKVg486d1w7wRCCY-YYDbRs1W1kPXjv6iQE1etQAXYOCbAY-8RNi2defzHNnOclmZ1DV2RpktKLZeFvIaxFI9WlVSKKFzz7z810uib4tLp9-0uA9B-sS0Wyr5R6J3BTvH6D_FPIxymcWMk4yFu1zqXe1B9DfiswIu5ZJ97XB7D267blblPW3zGGDZz2dDFw2ufeWjiu7eOMGfv395S_jht2Na_-V3fG8e9CQanne9lGu6vXoUCud_9ZTDdrig6ipZh-6D4xY-HQjlrw8veS4HVIuLJT4B_Vu1fTx_3Yo7lJ8PLH0YNx8Aptziizm7gl6t8r4OiMz1U88xpbX6VM51GWUNtCNDD7Lklq_T1lF8OH2Ca0-StzJOc0qcxIJetWrUkeC-vAZ_1_5PTdHpLIubqjFHTG6YcLS4dSDqqv5E4moHvnRA-mU5d6hF5XU6944sZDYYwndrHQfbUAcwo5Pf_1D7j2p1Ev7Xgc3rfWayPnTQNbCEt6573BwnS-hKxIFwJrnalLtlJwA7BrpLN8fiGB3ux6MPFbF5SwHAdf-AEpvA6Wq9Si37gmbhMYssh-r-2qFRtsWoU2bTK6bQ36UlPtFw-b28-Si68q6wwp2GZqiTv5TaPrTA7cemIqi3hQi78QmgZjiHOA7uP7Qhnm1Yt2TO7jB-Q2cWvhgqUIU-SpZbylVPvd2WWsWCeT-bNMd8FoBSwlv4Ik2oIvaYNSHLB7A21u3Z4uVfA9t82u8wWctMck9ASo9OCAX4ClMwbFuEAmj4cWNsRqifPGwBn_GJH19eqSsA69bBX8YZg39i1GKcJA6lZ3b1drr9BL4kxBhYs0CS8tGojX9zvlBc6eJHvuvYMGWPuWnBGa0b2bPMmu1Ru2DM5ybO24B3oGq4DDTK3TEVtkDAyABYMWsiBJOV789hYZmgSXfkVDAZAgk38lLQy4AArZL7tvtSfYlu2cVHyPYe5cAosDTcqJIHaEU47EY7yKLzwo2Y8W_lOTvX1eF9_d_FP7OpbBvTOhFu4Mr0Sxw5ZulmipnbihmunulXb5PB46jrls65dnjH_sAS_u2Ohwrv2iJujmsAnR82dDCrtN5eluLv1NhDzGvu-F7e7LzSr9vqAEx27KrwCROS3TxqS-5i9bt3-LpKpQyRkYvvNISqkeDxaAlJoizn0DxJj9mVxRIFsUKdW1qFceSzNZ2pOZstu6tv6RGi-ZzqZjs1qYwPyTDJueo7ge4xKxlLfUVcj6shG6q_vUfhyFBdBU1QQBSWUCeNa1xudDAreNH78Q8hxNs25H4_jGaoeQGnIn13D3Nw9x2W1BMDY3QHfiI7SypuxFAqQpsgLc7M8dWb-WTMRifGL1SZEkcbPHa5Pw-ZJWxdOfII54PAPLYJf3-otkIUPz_40y6GKWcKDaQuH57-NzD4Mim9xYwLQ0YDCX4FARFTuDGPSjSBDh_N2WxQS7d0xGmReZWATQL_BaV-k_rQh3GEJlVR4pj0_wHHdTiiB3hkFkMXdK43onwba-6annIIEN4IydObtvm6Xvr4OOGvncpy4y2zCv2wy0Eax4f9sf-faUqZ-SOiZrRmun1Lj1-Q6U5ITqHrayNpA0N-N88ndwff6WjU-X1G1zOKBNmX-rpYI4rcBoAGpFBBabSZjcQoCfib5MjCsOFMbS2h3wACaqlqZOWgLQLzbuJ69VhpFLi2-yUcSR7p_jLbElSIaEdpldGosXthP9MgJc1KnBZ37O7hIrNb4jOdMSq3WkBouDE6UFUNraIXm9OKfzxKpeLg9ztIrzmFsLytPWjl6xS_V5MbAVp0EC2bSQslBMfqARQNd4LE2x-HAzKjcJy6imLJspmD6U5_5l8zCxuAOthCoNzZ2hj0wxrksuuk01Mnk3YC4oR-NTikEzgpO1mBOyWSb8ZyNUb2jCTuTs66kXQLWfpCghUnyNjAlxTQ-KfsZbP1P1yvIaKphG9X9bdRcGuAzt7WgDUYB9KWJ-r2q15JeC7J-CzhrkYY4G_RPXLDQ0TlLK1dMYhWAnoHeIi1NsthgobDGmfxUIfXYl6U4kcC_pn1tz0X354LPM1HrY52szXB_ZSFisjU3-Bgha80g-mXUVJ5vvrt8O75_HPJmqfZBaonDk_OHmONknocHCHlP_YdKdZGtb16wANEUN619asNxSd7LzpfPgldQg-i5y55psyX34gJREf4nccJ0UWnWILF-mzuiqeWhLWpre99qLvlIxKSyZ7PN1KnxUfchT53Wrvl0xIQowPHgyPHip_r7ghZ82X9tU1CcGY1Pura0ffh3zHyfo2fxtvOnWtcELyFzOVL7PFIYa0kiMbMadJI-MNRUPIXloxnMVsQpelm98c7Xtx3y8H7eH0sFIQ8JNJ6vaGiX0003SiGWQU2vQZmYBwZwjnoKM_M8XtrgsF2FN-AwUaPfwMHN3UgrFf4LxDbI_l2bGUnGy6snFBn7RCdnf1-M_G5oloqQr04U_0IAZzBE4y_QkbZ99IV9NyA38S_lVvAs7k-UtSKtHjoXcnQ7OeusCXkztLYn3u0NMzxP3cIp6ozBfOUL7zYGU2x9aAoiwKlbtTdvWNLiRpsZIPSdV8tS2muZvetLvL-va6CoiGmtPcXOMF4mbIQHRNkaGGXfkcAwhHK2nfd06jdaRbpIeKish15XmMkB10GhRihH4ofSUR-pJGMZNhK5aCKHilVpKjU9BXbkVaKTUQuZvsrGPMq1ar0hZ8Zp4LMYGf98Zf3pnYRAz7WJ__mi4OBv1cDlw9BTupBv1yhiUwUGeSDfFVi_S1TFm_q5yPCzNSdN3rqI8SyOt24kfc1W5dkZ-80YBnGVSuHEseiuVdx9-d1GaYLq_8omomnaw70pzpH0f8p5gEeiNSkHWaBvkRrbp1-NV_DZrwQxXfPFAOb_lgVpIS4cys_S7WR3jKdmt2cT16gOal9m5LXfK10mkvNSWhunD_5O55y61qPuwvx6AeG1w60U_MdszN6KH9Af2z1STcrSRNi8leB7aUJpsg1apmj2s8PYTDikWdavf3qrcrbt54y450YTTU0TDBzlEFlcx0VGBsF3Y7obVkBHgpfe8C3sXMeY8E66FRG8XTM6p_xs8g6KcLgHqAHu9fPK7xVEtWyvXJTtdaw_jpp4uucHVS1E2GpRof3PbAoA0IJNJLZj1BYvXBPuRWpeN2c_cyZBLE2ko6NDq0ACmpbLualSSB6c1fkDDEsXtT5-ndnyoM1XqPOSCjd8YQv5lP05vcb20eemhxRHdI1ECOUKhxGtvOi6N6fUy8yRPFq9ng0pfULrJ_UTegoCEgjAnAxT4FlPL6hYAbF3DTJkZPQXJDVf0UFs1KqN8Hl19g3GZAKj3HTU9Ic2JsZFT28ZB7DZHusBsMB0260l4FyvyxFFsdUTSCwnnhas1OwgvWZz-3SLE-cA_pcK9f41PqbzRLS2A5zM3FgoYL0fP2SuWncSKr-PrxD_7JkkBgrD0ZADZG5hD3hwixpq_V1mUEvF0vZDKjyVEbjPi29hpAsoMqUNYe8eofRXq7BjqCFHjNh-7AXp0oKk4efkK1LUJL-64ilDwo2KgK3tv2VXOeg-q-H-lYdbuEDNlmIcGRDuc3wwGXPaN-BJIaGvkSPNhGT7lhXbaLMa-R1ZdqXFSWuhj54JV85Dz3vWVRUWUFOy0quFYoW7uJIbXJExwoDkbae3if-UVgM06F0JjjLKd6Dy9mQ0k_k1OEynxiPWdb3Vsnzaj_KGjTauJBK2kxh0gMQdjABz--4yt8x5_I7IO-Zenw-Py2AHhl243Y2_wR8NFk9g2qbBLKJ_Sg64SE-LklkJhtIFtRqCZtfZw7nJgsQQVjnKQGHf1mkF64qx8ps8AgsyAZ66TLLYb3T4r9uVEQ-1OheV6dRhV_QWrcDN7_E6GczrJRfx535z20GJQ8wUy1l3vUzPzUqD5luvnNtXLif0akrDifjbaV8j337Z9FI9NFu77q-10UAGqubBaZO8NGAJDm2lG9kf0dJ6bzFtfcfHx5OkJxEFpW6OGzZhEZ5qUkXUeRD6H_zoG321FnPiFntUgogg6yFIVvp_NvBjDXNX7g8ugZVdzXMxoghOpqVr_BtLY9asuX9t_9jCPgFwyeBcray7LOBtFOnGlvKVTj9SZLEuuNWaVqMtqhcfL1EyWBslsNeAt2ee2mcJQXytywfK5sQhsa8G0_v-kQIeNjM4oyQjIBfiJfNxVlrDHe1Pitqq8-2-vHKR0jw9fxH5FTDBZgw83jmucfnz3Vkr08lbKwnJQ4jAGNvmcnrgzEXeF6x0f2ck_OjC3SS7t_8HXD3cOWFIURv4EolHKIiXRsWx3DQarV6Td9rpsqCg0jxjJO5swlcd__BsJLkRQn8DdXOSQhBxgBwJAs6eaBxmADza6QjMi4VWeFZM0NkSumGrn5-akCrpI-VsnndVu4HdQDajc-uL5dCx7GpN-BITSnEwjj6cVu5sw9xce-kYhq7XLH8CT67-qczftSidW7XpLdyJBc_JdnZBGYVcE9O1KaQMvwjohGaGEOLsrDskiPTq4QWsoAzCGAlyMpSNVFu1PvbM8_8OoLOjGdweiMWumk6k2w4ZZYdaYm1Pw5IqXpYtXth3_hLPXhIM7pcP1_xqPO6NlbVTNdzNHAQ5zKE_luZy3IMkuTxsVBGaoZgIan00ZlEbnwoanB7Ha_TZ6gNqoNNzeLERvALDBo198LPzzW72sTL9CNOgJ1f9MRv3zES5dwuUgNoCztt_zdOYYzBKY6CKlvi2kV5SfDgj_SSyiW9lUQQKLKZmqF9i8v_mzzVJoPI5H0lp7Qx0x5SNvRV4m6IB-92hClbSNQej_JLXs3AdX40OG_WTzb9fGfv_Ut8onCMId2qymouhUyNkTbs3n1g17dnkkwJrVl2OU-JPliuOX0VGr0fDsRXLc1dyOB3v_QU8ilThXYYVhqAUYokXf0h17TMx-p6r3WKviKOq0XvecTFuEPrsM1d4npL_7bvXng8A2O3cZxik0SvmFJsnUWRNPtyX0XSu50-TuvuHqDZuIJUhtkH_ZzR0I1imF4yQpbBnvBJINfAx3TLHy3mLMOd56c49WZejTfbr7Ms8WBkhErnFmb45G3oT4_NKTIPUttJk1tUQsutA_QDWZa8yaN6yp-sgkLt4VEuEr0lPUTnop7Uh4e2vCUqOLpB2DL2EHzpVp52CMKZ2JsEGAtiudeufOSatZK4jy0JrGOEQHdTBBkS2OuPhQ2xnCZLGKL1rFXVzubQ2vNhyuVBYVLIPzo41-7hZO4rdN9GXzsVvmnROinpNvfnoI9vIJChZjzYwTmOY8k7VNj05nRSKTH1wTB3pKHFna2Vrq_y_fj9TMHGx98b8DiGkDIusDPAjNtCSyG5UuvUaPfs7QirBfG6S1jtFklDgsI-lrBXQmpCpDbX6G122kUWEQXbZVTKAmX9UE8eqI9Lyxgha8SkbDm6aaWzBJ4ChFd_L7X31fLWcSdIBs0uKaxEtTGO01I5ANe61tIHOhjoRnWyhHNXaKmtyUuw0TwkYPfNDsvjMsymUX0W6O9HYmkC_hnRqIMg2xqyNJp42NjAl5bcz7Rv6t87g861n-qW6hh2TpjtYnbdOaT3MpatrFgKqGpCyNMYLlyDq6rAd__p7pasDaanrcFXTfySqIfAOwpciNsw65Wbg6tu3xuGWTIcWAsc32_3rjJVG_7NcOrAyCVGjpAUNdl5_AmJP2Ja_LLzlMRhCORCbt4Ij_5IjkoSxYg2YAxH6dC4iiIvo9lHLRD2ihbqR-EJpLJrNrWUrtfiD5s3aEK4apufa2EWeux_NiDqVMV2yKJTZ-DRpNIzommNRZY5xVz4OMB2cqo_ViYNEdgz_Bg_ZApbmw3ZT5eRUy8EKnDvNRXGxTP0XD0ivRAXInRajPk7IqIuWUaau6PnWhzYyLVHZ1vMJybvMKnWKmOYwtxRV3gXrjaZRUfcMNuCHMKIJjS626dpHB9ER0wJssywVI9VVA8y5MNGAAQREU7tJNidPt94d4X5H5JsD5QYJFnVqw0ynHJzEPvdIqfI9vACpIBi0AjbleK5Gu1kiOyr1u6YJv-J8RwhptN3XfRzOluBccHbo7-ZBPK9o3JE21qtnQVfw8r7q1YZqc9HrwywsO0zetlSAZUz8gAU0KDLpTVxc-1zufKxssDkvcvYG91k1ffB0i-RvAwzRX1nved6p4gUld7UhuDTSL89w3ED3oCjgyARCudJAy0skLk-QSeU-KSTyE9Pnrn22DqTcZ33kn1THXODpzShZkKjtbKGMYlqwsIk3FfCgFjvydtahr0SqRf47O6J6hqSHrrpaOkEn9nqIFZNboH-BNKfh3gnQH58bEbHfzBqrigOCrtHVGNStvGdyyVPLA8iU1-ECBPazVxhU7JaqXNTSoLB3OuMqm7Dfht8PkNGMkInySQoYw_kFMjrTQcwYLiUneLB2dslTFe3rQFpCG7ZQghZCOK8nqjTv6wkoeYQlUxHbHZqVTxuHXGhHmsbnxWH8R3bqf430N7KkKJd94bD9Jvlyt2kRAoWar94JJqTDByUA4UgiJiHDrF4MyTnXEgDgNdV8T3jBOhJH6v_a5qlabSh2SfBChxil1Eoc3Vz0gB63Dp3jJyhBDXtFhcPlUMryAf1D7wPL-6brl9zm851RUErsTZPBQWrf6CL1IisgTW8Pxzz_nmI2PLB8yaOFzF9Ujy06leZmdBuXIvUYusdUdiz4iDA_W0b-mG0X6C-EWLpSrwZl6nnjUwjK-mx6bpQ8S6orXOnR1wrRkE47ToJOB0FgXudrj-Xc1jCYpkxCfTR0K6ReqhdFRtT1aoAF5iNQ6rUunt0zRJ-lQhLIM1Ulos_pZjF9tBLcUhCFnv7o1KIgaDqVKFpxF4ll5EoNp7akVdyHG6Y2b_zPVugQcEbYooc3_f0AkljKLeg-DOuJgSAzVtweMty-90zlc2M6N_Fq1gZ7gJ3D8ZSDIIA-0r1Sok4d_OjXlsaeF7LeSt4tvE-B2TWXNEyt65h6AFoEKIRsjoSSqn2YQGZAAQEJtgBGxEvdXJacLe-Is7rAmw_RZi3QneZbxkEFXx6edTVeigweWIgIcKU02IPm2_I0yNkqldO-Pac6WFNaiGuo769n9nPoOJgg4x61thlVnwTchOD7zLMBkNlKJaDCG1cWJTq-uXe0k4-RgVhR2dr33kTFESdvCZlV1NMLvUAclTYSZTQbVlks9jae__fI7ppxsSi5_avKgYxEBLuRIFBZjuK0M0RF16ptGkCcxke_dEBptDRe",
+        "summary": []
+      },
+      {
+        "id": "msg_0d140448314f8bbb006b2868b2aac887d1ab3f30c7ee347b9c",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 967,
+                "start_index": 884,
+                "title": "Manage your business - Small Business Administration",
+                "url": "https://www.sba.gov/counseling/manage-your-business/?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1387,
+                "start_index": 1273,
+                "title": "STARTUP MANUAL",
+                "url": "https://gfi.org/wp-content/uploads/2021/02/GFI-Startup-Manual-2021-0212.pdf?utm_source=openai#page=23"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1763,
+                "start_index": 1681,
+                "title": "Does your startup need an accountant? | Mercury",
+                "url": "https://mercury.com/blog/choosing-an-accountant?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2222,
+                "start_index": 2118,
+                "title": "Founder guide: When to hire a finance team for your startup | Mercury",
+                "url": "https://mercury.com/blog/when-to-hire-a-finance-team-for-your-startup?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2661,
+                "start_index": 2566,
+                "title": "When to Transition from Bookkeeper to CFO - SCORE",
+                "url": "https://www.score.org/articles/when-transition-bookkeeper-cfo/?utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "**Short answer:** most startups should **not choose just one**. The usual best setup is:\n\n1. **Outsourced accounting/bookkeeping first** for clean books, payroll/accounting processes, tax coordination, and monthly close.  \n2. **Fractional CFO only when you need strategic finance** — fundraising model, runway planning, board reporting, pricing/unit economics, debt, M&A, or major hiring/budget decisions.  \n3. **In-house finance/bookkeeping later** when transaction volume, complexity, or response-time needs justify a full-time person.\n\n## Simple decision framework\n\n| Situation | Best choice | Why |\n|---|---|---|\n| Pre-revenue / very early, few transactions | **Outsourced bookkeeper or light accounting firm** | Keeps records clean without adding payroll. SBA guidance explicitly suggests considering a CPA, bookkeeper, or online service for small-business financial management. ([sba.gov](https://www.sba.gov/counseling/manage-your-business/?utm_source=openai)) |\n| Seed-stage, employees, payroll, investors, monthly reporting | **Outsourced accounting firm** | You usually need reliable monthly close, reconciliations, payroll/accounting workflows, and tax support more than a CFO. Early-stage companies often use outsourced accountants rather than hiring in-house. ([gfi.org](https://gfi.org/wp-content/uploads/2021/02/GFI-Startup-Manual-2021-0212.pdf?utm_source=openai#page=23)) |\n| Raising capital, board reporting, runway pressure, major spend decisions | **Add a fractional CFO** | A fractional CFO is for forecasting, fundraising support, financial strategy, budgeting, board packages, and investor communication — not for entering bills or reconciling bank accounts. ([mercury.com](https://mercury.com/blog/choosing-an-accountant?utm_source=openai)) |\n| High transaction volume, inventory, multi-entity, complex revenue recognition, international ops | **Outsourced firm with controller-level support, or first in-house controller/finance lead** | Once revenue recognition, multiple entities, or transaction-driven revenue become complex, bringing finance capability in-house often starts to make sense. ([mercury.com](https://mercury.com/blog/when-to-hire-a-finance-team-for-your-startup?utm_source=openai)) |\n| Finance work is daily, close process is painful, outsourced provider is too slow, or managers need constant numbers | **In-house finance hire** | At that point, you likely need ownership and speed, not just periodic service. SCORE frames the progression as bookkeeper → controller → fractional CFO → full-time CFO as complexity increases. ([score.org](https://www.score.org/articles/when-transition-bookkeeper-cfo/?utm_source=openai)) |\n\n## My default recommendation\n\nFor most venture-backed or growth-oriented startups:\n\n**Start with an outsourced accounting firm** that can handle bookkeeping, payroll accounting, monthly close, basic financial statements, tax coordination, and controller review.\n\nThen add a **fractional CFO** for specific strategic needs, such as:\n\n- fundraising model and data room prep  \n- board/investor reporting  \n- runway and burn planning  \n- annual budget and hiring plan  \n- SaaS metrics, margins, cohort/unit economics  \n- debt financing, M&A, or pricing strategy  \n\nDo **not** hire an in-house bookkeeper as the first finance hire unless you have a lot of day-to-day operational accounting work — for example, heavy AP/AR, inventory, collections, customer billing, purchasing, or constant vendor management.\n\n## How to avoid the common mistake\n\nThe common mistake is hiring a **fractional CFO** when the actual problem is messy books.\n\nIf your bank reconciliations are late, expenses are uncategorized, payroll entries are wrong, or you do not have reliable monthly financials, you need **bookkeeping/accounting/controller help first**, not a CFO. A CFO needs accurate numbers to be useful.\n\nA good stack might look like this:\n\n**Early startup:**  \n> Accounting software + outsourced bookkeeper/accounting firm + tax CPA\n\n**Seed / Series A:**  \n> Outsourced accounting firm + controller review + fractional CFO for forecasting/fundraising\n\n**Growth stage:**  \n> In-house controller or head of finance + staff accountant/bookkeeper + fractional CFO or VP Finance if needed\n\n**Later stage:**  \n> Full finance team: controller, FP&A, accounting ops, tax/audit support, VP Finance/CFO\n\n## When each option is the right answer\n\n### Use a fractional CFO if…\n\nYou need help answering questions like:\n\n- How much runway do we really have?\n- Can we afford this hiring plan?\n- What does our next fundraise need to look like?\n- What metrics should we show the board?\n- Should we raise equity, debt, or cut burn?\n- What is our gross margin, CAC payback, or unit economics story?\n- How should we model pricing, headcount, or expansion?\n\nA fractional CFO is best when finance is becoming strategic but you do not yet need a full-time CFO.\n\n### Use an outsourced accounting firm if…\n\nYou need:\n\n- monthly close  \n- bookkeeping  \n- payroll accounting  \n- clean financial statements  \n- investor-ready reporting  \n- expense categorization  \n- accrual accounting  \n- tax support coordination  \n- basic controls and processes  \n\nThis is usually the best first move for startups because it gives you a team, not a single person.\n\n### Hire an in-house bookkeeper if…\n\nYou have enough daily work to keep that person busy, such as:\n\n- lots of invoices  \n- frequent vendor payments  \n- customer collections  \n- inventory or purchasing  \n- complicated reimbursements  \n- constant reconciliations  \n- high-volume ecommerce or marketplace activity  \n\nBut be careful: an in-house bookkeeper may still need oversight from a controller, CPA, or accounting firm. A bookkeeper is not usually the right person to own accounting policy, tax strategy, audit readiness, fundraising models, or board finance.\n\n## Practical rule of thumb\n\nIf you are under roughly **20–50 employees** and not drowning in transaction volume, I would usually choose:\n\n> **Outsourced accounting firm + part-time fractional CFO as needed**\n\nIf you are over that size, have complex revenue, multiple entities, inventory, international operations, or constant finance requests from leadership, then consider:\n\n> **In-house controller/head of finance + outsourced tax/audit support**\n\nIf you are still very early and simple:\n\n> **Outsourced bookkeeper + CPA at tax time** may be enough.\n\n## Bottom line\n\nFor most startups, the right order is:\n\n**1. Clean books first.**  \n**2. Controller-level oversight second.**  \n**3. Fractional CFO for strategy/fundraising.**  \n**4. In-house finance when volume and complexity justify it.**\n\nSo if you are choosing today with no other context, I would pick an **outsourced accounting firm** first, then add a **fractional CFO** only when you have strategic finance needs. I would make an **in-house bookkeeper** the first hire only if the company has daily transaction-heavy accounting work."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 10779,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3712
+      },
+      "output_tokens": 2041,
+      "output_tokens_details": {
+        "reasoning_tokens": 638
+      },
+      "total_tokens": 12820
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

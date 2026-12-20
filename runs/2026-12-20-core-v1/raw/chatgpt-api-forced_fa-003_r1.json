@@ -1,0 +1,251 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "how much does a CPA charge to do taxes",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_01ce019b049eb8e5006b28687069a887d1be0e62a57c576de0",
+    "object": "response",
+    "created_at": 1797810288,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1797810295,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "ws_01ce019b049eb8e5006b286871491487d18208873f995fb4c1",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "2026 average CPA tax preparation fees individual tax return United States 1040 Schedule C"
+          ],
+          "query": "2026 average CPA tax preparation fees individual tax return United States 1040 Schedule C",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/ask-the-tax-editor-december-using-savings-bonds-to-pay-for-college"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/h-and-r-block-usd5-million-settlement"
+            },
+            {
+              "type": "url",
+              "url": "https://www.usenino.com/blog/how-much-does-a-cpa-cost"
+            },
+            {
+              "type": "url",
+              "url": "https://cpaadvisor.us/articles/how-much-does-a-cpa-charge-to-do-taxes/"
+            },
+            {
+              "type": "url",
+              "url": "https://bpa.tax/average-cost-tax-preparation-cpa/"
+            },
+            {
+              "type": "url",
+              "url": "https://strataxadvisors.com/average-cost-of-tax-preparation-for-individual/"
+            },
+            {
+              "type": "url",
+              "url": "https://expertiseaccelerated.com/blog/average-cost-of-tax-preparation-by-a-cpa/"
+            },
+            {
+              "type": "url",
+              "url": "https://taxstra.com/resources/how-much-does-a-cpa-cost/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.carsonthorncpa.com/news/average-cost-of-tax-preparation"
+            },
+            {
+              "type": "url",
+              "url": "https://wallethacks.com/how-much-should-tax-preparation-cost/"
+            },
+            {
+              "type": "url",
+              "url": "https://innovatureinc.com/how-much-does-a-tax-preparer-cost/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.traywicktaxlaw.com/blog/how-much-does-tax-preparation-cost-in-2026-real-prices-compared"
+            },
+            {
+              "type": "url",
+              "url": "https://www.teamdigiworks.com/guides/how-much-does-a-cpa-cost"
+            },
+            {
+              "type": "url",
+              "url": "https://cpaadvisor.us/articles/how-much-does-a-cpa-cost/"
+            },
+            {
+              "type": "url",
+              "url": "https://abjtax.com/wp-content/uploads/2026/01/2026-Price-list-for-preparing-2025-tax-returns.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-dft/i1040gi--dft.pdf?mod=article_inline#page=129"
+            },
+            {
+              "type": "url",
+              "url": "https://tonyduea.com/wp-content/uploads/2026/01/AD_txPrepCosts.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://gdccpa.com/wp-content/uploads/2026/02/2026-Welcome-Packet.pdf#page=3"
+            },
+            {
+              "type": "url",
+              "url": "https://iandsaccountingsvcs.com/reports/is-pricing-guide.pdf#page=5"
+            },
+            {
+              "type": "url",
+              "url": "https://s3.amazonaws.com/asset.theinfotechbeat.com/2601-AMER-PricingBenchmarkReport%281%29_260227011922.pdf#page=5"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/llc_life/comments/1v4mz60/what_is_the_average_cost_for_cpa_do_file_your/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.usenino.com/blog/how-much-does-a-cpa-cost?utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "msg_01ce019b049eb8e5006b286872ddb087d19c09860fb7e9f93e",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 913,
+                "start_index": 825,
+                "title": "How Much Does a CPA Cost for Taxes in 2026? | Nino",
+                "url": "https://www.usenino.com/blog/how-much-does-a-cpa-cost?utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "In the U.S., a **CPA commonly charges about $250–$500+ for a simple individual tax return**, and **$600–$1,500+** if your return includes self-employment, rental property, investments, multiple states, or itemized deductions.\n\nTypical ballpark ranges:\n\n| Tax situation | Typical CPA fee |\n|---|---:|\n| Simple W-2, standard deduction, one state | **$250–$500** |\n| Itemized deductions | **$350–$700** |\n| Self-employed / Schedule C | **$500–$1,200+** |\n| Rental property / Schedule E | **$600–$1,500+** |\n| Partnership or S-corp business return | **$900–$2,500+** |\n| Back taxes / amended return / IRS notice help | **$300–$1,000+**, depending on issue |\n\nRecent fee surveys and market guides commonly cite around **$280 for a basic Form 1040** and higher ranges once extra schedules, states, or business income are involved. ([usenino.com](https://www.usenino.com/blog/how-much-does-a-cpa-cost?utm_source=openai))\n\nWhat affects the price most:\n- **Complexity**: business income, rentals, crypto, stock sales, K-1s, multiple states\n- **Organization**: clean records cost less than messy receipts/spreadsheets\n- **Location**: big-city CPAs often charge more\n- **Timing**: last-minute tax-season work can cost more\n- **Whether tax planning is included** vs. just preparing the return\n\nA good rule of thumb: if you only have a W-2 and standard deduction, a CPA may be overkill unless you want advice. But if you’re self-employed, own rentals, have a business, or had a major life change, paying a CPA can be worth it."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 8694,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 446,
+      "output_tokens_details": {
+        "reasoning_tokens": 40
+      },
+      "total_tokens": 9140
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

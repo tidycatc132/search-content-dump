@@ -1,0 +1,148 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "QuickBooks certified bookkeeper",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_0cbc320c4da71f92006b286695a5b087d1b5002c80285a98e9",
+    "object": "response",
+    "created_at": 1797809813,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1797809819,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "rs_0cbc320c4da71f92006b286696507487d1a8fcd824273ba695",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGabbIPhX_5iFNEAChcl0aNAR8Z8brkICWRytNmNZYrRC2j9D_4a1iXufoSa0DW2JzeNn9WaNVSJvp6MTIWrMtOfLPNhwcOTErXQShVKxa6dc06h6rYyf7lS5P9sBgKxsezwCR95NFBx5kfGJHtGeq7jbPJwoxyLr3VvSiTLLw1wYgMHGojCs6LkjmmxVW8PG9JQhwcjlUCJxdhACEnvcSeVELS_cVcR44PgZxLLWNPKaFufdIW4gOMkUMxjoeVM6O5hKtIpHZ3zCchHe9-YFtBURJdCgr_RTBuoGQW6zBSqT_CZ2rATYmHpvDJvXDXkcCfKeqK3QtwzRUBEtkTf9xARhfpXtQWnGDnKQ4hDG8mBoL6H5JRr5HnVqKyFePnRA5O5X3r68FjDF2WznUNy52N7fFKkkV0gRtAhAM2YWdhnQzVkOVfFvSv0pIo-8Q8WNw60Gw9wRG7BJlVJX3G3k96Sla1oMeWlbaA0G1Bd2DqJZujopHUXdvQtQIfoUv5dmiv7FTPuKB3eyVhPN2dZR3WdPzI0STGJcBg8_auXIw-EpS4-jlR8_OR4FfKK5BSplNnh9o4XNnIctGKoPNPrTghTZnSu9L04me-zXnRfp7D2lDutOYYlo4lLcMg-Q1Yh634PJ1wu8Hm2Qjf5NnYqWgzyHDc-k156iSp2XGHMANpYiFdbSahZh20fwVXsQKAicZCfEoEe0HUwxahvdWWA6lXO8bavMtwIT5cSqwBrGRRBIyXaE5Gp3hMCCZzVpbQ5Q-h4FiDByMjWvkAjFTdUlZ4l5UOyNrhPV9K6stJTAeXwjlV7ow-2d_RZibaBREFVeqxmUQC78KihOyXBeJOh_vKtq_XkEdUzKiuyByVlOCR8-nzImqpTxnaqVwFl4Cg5O6lXTFIRANnlbaN93Oj3K66R36KWGvkL3yneFdG0xRb7TjQ5zJEfhd4Bpq9_GCXrZt-fBnzLe9OseO8iAG1WiX89gSUQdDbEtsMLspY9k6r2o0FM8gy30u800d1lull8OpYmrckqtd8jlUDp22djmXvoDlmvEueCg5ocAIzISN7Jm9pWNkWrRxUXz8xUaTZTCn8OCH_tbaXAfpkqUaXfmjIqg_zOrZRmXI96j3YPGzYjhknkNJpde2RQ5hzBq9l2AgQzQmjgaFMERBlimgHV6bukasuLpszEwsBoaKzzqbec0Y4J41fA8GiKVnyGRrIMqA-7QbICJPXhdkprk1NA2UCaMursnF2i-fSLWRQLj2muoSAcL10CxEhVqJtERcD6febvvYEn5PA0EOzQU157s1beCI_XUE2GDRVgbaaoprTsintczN4BkRrurnMKGb-USBbS37Soe6JCS9zauCjcE2nri6wxF9wzMQmChWpTroS5q6AMlCBNenrO3kJRJVF6KEE6JogCDM2bEAKPxlX5XcLnz5kUsEEpovOglo0Z9MBH-ANngwB6LHVWhidOSw_se0zX3CWYbgy9ugeL8uB7w1St1GxR76q9skkXDP_gNEzY3ocoM5RGS_9Vco-en5GPpaN7ekP65jSSbcRcE33dOGjvZNxvjHjL1mRURbQ6j6wbzyJTsT6DjzLC82tQJFaxduc5l_1w4Ys_jJ-HVawSJirJR30MRYJup_nv8vrF0G278kh1-AvHQzYcFgRhI-WQmHp_jhwmw7gKq_MITX770hXPQNa_MkEg3sMr2scVlzFYFfkLq12jxlgQLeIkND-F8vvzB_VLjURUx7DHTegp6KU7NtIKOaLtyy9R96_08D1lagINwIYlhq0bkgWE6VTdPWeoegA67zoOdPpbm1B2hFotTPfugxpDvMlFahuOlLbuAPe_u2nFF0dJvuJFeg02HTBMZGt0g5s9rlIPD9kS7FvMQxPUYLacKXFVtf8FZjQA8UAQwkmcDyO-qWrRJynxNcAI7c3ogwKU6koG14LalNh3NwUTK4cuJ1QPrM-iXbe4eMWI5sj2K-UIKe3E0dORKC1yT-5j7ZXUr1XWZGZhaJxkIN_chABxJ-rFKlAmYnYte5iGlN8QNGPFWVY4NZNUPwHwV2B-sOmx_Bt4blg58yTQJBjxHr5fN8Urx8P84EWCsV-6tBxiS4UbZZtLXFoFJuMZbH6iwOwr3nDQ7OVfAwLG55etjVNQFp5hvjFudDPlSoB7CtnqdoPNBdwLQug1VK82fy2zGgF5v9YMCjQChUXCNpE2THTTu4uCdLK5nGIbNWgtMnPOAk4PDAN_VcK-8hTaXbLDdC_QLPF1Y-J6woYegDkh2lKlksOpNSKNV0uwSyjj2BrG643wEQJzrzP1sjH4WA4z4rBug6K5Rr6zYoFj0v-ov6Um91K3LUmSYaSOVKujUBuRl8kjiFqYJqKLkRQUC9mOu9PMfKhIsafmbUiEuemlD1C4auVSltxnSTGZVwoo5ENOh9OOFutn6Vldvqqa9UL2vuFqdlX17hrnQX6VoHexxuzvr6uckmgJ2otcuHOhCsXF42U0hyoaboDCZqyrwD_yTXquRz-ySs3muWicaAeDrI3bCk6oha1mIkaJvUIon1tCHSBOdQHv4e6Ird5zgTKQC1vae1alRoRllOb32S4dMJobWjy_hkdEy27VjMG3XBsmqPqQP__OuUz5r_zUEi_kqPzszZjKp-Inv-ffrkHtU7ROrOWNz_qzwUOX9ko_cN8qBo5aYMgU_MWPNLUWPawyhdQqRHYhNjvTP1rV7XYMjUI2vgkIUlcMOfwD0EEL7oHLvh64GkettQE-x72JHfXMvfQqF7vHDXlIlQb3hRgEUskxPdN9sNpl4ei8sZHDk3PzjvQnF9tysim6SSCiXQj_3PUqhA4i9XFN2DdjBjO73Ddjv2u_OI9Psdl3t-Se39m45G3lLGnCd1iovxHgxgXS2_OJHjPDietorqjdGF4t7ySkjfAz9oHENYsNlcg7Da-2M0VNZ0kUKofpLMdIZUFdSfsZieIMyBBG574Mlt_39WnsEgwwFz252_s6VSARSgZ58SLiY3zMtr5zhouWyNG0g-wbqXosvJq-h4sWx3JESQHBI6mFmlNB6RCEy2YDwBYOTZLwLRzTftzphx-aQJxJtZ2uDlZZfGeowlXKWrjT1if5Z6O1GLRI5h8QM6SaI-vda8ElEHKkav300Y2ZDiiuyY7KRPQeszkbOxfh56FWukyg5ICD45FPzZ-HORREq9efj64T3gU1QBxL3_T34ETkDnLKhpB9qGxWPG79kenjSqC5yRVbbuDjnAUc1Hdj20HuPnZGQJtVq30pA7w98Rwr6rHKNzIrh5ThPFuu47PaBnHDFLFTlZUbT-RiHLBsxdq24w43JO6Mq-KGEf7tU2Ygm72VUEch0MKhRtx1GIVgHQuG0T3DCMFJaxWFIvuoQgIxVJ8l7jqnfP5the-kePDecLOAg881mzJlBAkze-acVlXvjunth7zU3_gLiW7EpfNEd_EsbgMQjPfeTuB5cxibrYkW4jzyNsmr5LlcTcdCQzD9hU4qyEK0qZYAbvLVF-KjlnmjsWZ14KjCKsqakdYVxtYjFkXRFfoF3TDbr-98Zq3onNYpOFBFQAsalOTXsiGjamp8hLy3xi91J_SGVErkRehBi_PAZTmx5BhccqthqN3MtMdDPDuvi-R65aVJIeykMQeELC6Bd5J-lp_UTIlaQvhCMOxfA9VyNxawv9OFmN8oJgagCYbUQ8JOtndoCCOLx6fsX5xb-JcHJVFG-uIlYiJRYFlGx7OhM785l1L5VZZED-ep1XAxMW20z7kmYo-H6SuX8Ks2TBDHI2fo-1DUw7lWM8xk1YictNKB2wYyKUlxnbrgRJ5i89bMpSrXGraUlOwBaIAFlsjtMBaVcmhrcQkdz-rRZAFYinT4FFrbrVyJVzPFdsiowQQjXhv7VvPDIEV_Cj9exZjNs61iif9vPJLfOuRFiBhZDD6LACW4mE9N3HRCI10xvNEdLop7uy-EyxZJKTkhrCO1azHBTR70clR6JvEoKkztz4pNeV5sMFMYVpQN-fl6KVMzpQZd67AiFsqEQg9cX94_YMNvwOxp8qbBStsSC881SXHgKyL86Oxmfxr-emIEscmeW-FeStKks50yTSGNCocnOjYXzLPqW_gbxdj4yAHohu175NMrE0ZJgejUmjz8HFXZpubS8QxLpRiqUaomWOeaXhHJcppjUujgbdprWwbJNWnvIfrtY5yZugMV2D3ozUUwgFr_u65m5rMuALYCmJmXkayIfoPPTp9OB7eitWg46i4SOmKRPm6GodbXIQribhzzm3s0UEKqVyXGUapMC6fsRX4HEfHzUJbEMZXOr3ZMaU94Ffkn8SvNH7vn9RHgjYefrgXq34imRsBGfjy6T4-H8AomEESSVLC8-HcQt2ltIQHAIcxSptxeaNd09tNKknT8xVHbwbScx0JsX2-tSr-1otx-6HVEXNoBqC6V0CIDxanaqo6H3DYdTsiGND8jaklkIFmR_deNIunwwl-UW8kgGpOCU5Kq0yAoe8uXTTHO1-mZ_g==",
+        "summary": []
+      },
+      {
+        "id": "msg_0cbc320c4da71f92006b286698709887d1839e19e61fbd52e7",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "Do you mean you’re looking to **hire a QuickBooks-certified bookkeeper**, or you want to **become one**?\n\nI can help with either:\n\n1. **Hire one** — I can draft a job post, interview questions, or a checklist for finding a qualified QuickBooks bookkeeper.\n2. **Become certified** — I can outline the certification path, skills needed, exam prep, and how to market yourself.\n3. **Resume/profile wording** — I can help write a professional bio like “QuickBooks Certified Bookkeeper.”\n4. **Business setup** — I can help create service packages, pricing, and client onboarding documents.\n\nIf you’re hiring, a good QuickBooks-certified bookkeeper should be able to handle:\n\n- Bank and credit card reconciliations  \n- Accounts payable and receivable  \n- Payroll coordination or processing  \n- Monthly financial reports  \n- Chart of accounts setup  \n- Cleanup/catch-up bookkeeping  \n- QuickBooks Online or Desktop support  \n- Tax-ready books for your CPA  \n\nTell me which one you need."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 4447,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3712
+      },
+      "output_tokens": 373,
+      "output_tokens_details": {
+        "reasoning_tokens": 155
+      },
+      "total_tokens": 4820
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

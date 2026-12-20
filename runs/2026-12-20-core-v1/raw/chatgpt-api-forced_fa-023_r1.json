@@ -1,0 +1,283 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "Should a startup use a fractional CFO, an outsourced accounting firm or an in-house bookkeeper?",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_0c021eedbf395bbf006b2868c9b97087d1b6b6096e205b10ca",
+    "object": "response",
+    "created_at": 1797810377,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1797810396,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "ws_0c021eedbf395bbf006b2868ca72cc87d181b5bb2fb4cfc3a7",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "startup fractional CFO outsourced accounting firm in-house bookkeeper when to hire guide"
+          ],
+          "query": "startup fractional CFO outsourced accounting firm in-house bookkeeper when to hire guide",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://mercury.com/blog/choosing-an-accountant"
+            },
+            {
+              "type": "url",
+              "url": "https://kruzeconsulting.com/blog/outsourced-startup-accounting-vs-in-house-controller/"
+            },
+            {
+              "type": "url",
+              "url": "https://blog.amcfo.com/blog/bookkeeping-for-entrepreneurs-a-2026-startup-guide"
+            },
+            {
+              "type": "url",
+              "url": "https://claracfo.com/in-house-vs-outsourced-bookkeeping/"
+            },
+            {
+              "type": "url",
+              "url": "https://sprytax.com/resources/outsourced-accounting-guide/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.smecpa.com/outsourced-cfo-vs-in-house-cfo/"
+            },
+            {
+              "type": "url",
+              "url": "https://resources.vasquez.cpa/project/when-is-the-right-time-to-outsource-your-accounting-and-cfo-services/"
+            },
+            {
+              "type": "url",
+              "url": "https://prudentaccountants.com/when-does-a-small-business-need-a-fractional-cfo-7-signs-bookkeeping-alone-is-no-longer-enough/"
+            },
+            {
+              "type": "url",
+              "url": "https://mercury.arktrix.app/blog/choosing-an-accountant"
+            },
+            {
+              "type": "url",
+              "url": "https://www.fatizllc.com/blogs/fractional-cfo-vs-bookkeeper-which-does-your-startup-need"
+            },
+            {
+              "type": "url",
+              "url": "https://taxsteady.com/learn/industry-bookkeeping/accounting-firms-for-startups/"
+            },
+            {
+              "type": "url",
+              "url": "https://growfl.com/wp-content/uploads/2025/02/Nperspective-CFO-vs.-CPA-vs.-Controller-White-Paper.pdf#page=5"
+            },
+            {
+              "type": "url",
+              "url": "https://www.cypherfin.com/is-a-fractional-cfo-package-worth-the-cost-a-bookkeeper-vs-cfo-decision-guide/"
+            },
+            {
+              "type": "url",
+              "url": "https://growfl.com/wp-content/uploads/2025/02/Nperspective-CFO-vs.-CPA-vs.-Controller-White-Paper.pdf#page=3"
+            },
+            {
+              "type": "url",
+              "url": "https://gfi.org/wp-content/uploads/2021/02/GFI-Startup-Manual-2021-0212.pdf#page=23"
+            },
+            {
+              "type": "url",
+              "url": "https://earlygrowthfinancialservices.com/wp-content/uploads/2019/10/Guide-2-Everything-you-need-to-know-about-raising-VC-1.pdf#page=47"
+            },
+            {
+              "type": "url",
+              "url": "https://earlygrowthfinancialservices.com/wp-content/uploads/2021/09/Guide-2-Venture-_Capital-1.pdf#page=41"
+            },
+            {
+              "type": "url",
+              "url": "https://www.cfosimplified.com/wp-content/uploads/2022/01/QA-Responses-Worksheet.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/Accounting/comments/1q1kgei/fractional_or_inhouse_cfo_or_controller/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/startup/comments/1oig29p"
+            },
+            {
+              "type": "url",
+              "url": "https://mercury.com/blog/choosing-an-accountant?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://kruzeconsulting.com/blog/outsourced-startup-accounting-vs-in-house-controller/?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://claracfo.com/in-house-vs-outsourced-bookkeeping/?utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0c021eedbf395bbf006b2868cbdb8887d1b787c6252c8f283b",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGjdHvscur2eLHfbzMAaK-fnh3vcN9FqjvPv57C4blpZFksTW6uoyUyplLEODBXfn2qrKprkkuAiHwmsZrM2NXlREyEmaZVyV2KvY2A0mpF6KvquAhwPXU_J92LwhSRWz9HwW3xHyc705sLxqpvvO1HqBzmpV3hWSgfQBQXRhp9zLR7zLrwIvUYxikmE6SQABlr_fkRJ9MT7vaDCPHgwiLiurpv91fsNiCh301Gq1s8ma-DQ5wX9rqc19xRRK883j-T_TfL8TQDG6o5YBXdW8sB-KsEBJESlMCnU_kTpKxgUYvB7_jV5kdIu80zcogr6aduHEDrm-Bhj6dTrUKiriUNFtOJ306AATk7t4I9lYyM8tLrB6EHb0IbUMm21rGN8WBUvePbuOQGT9Twml-yT58cOACI82L59wn3mLNRdiHA2DWfa7LJkG5U7E_TBBDqbgyT1e-p6xOBceJ8LucPdipk5do6t67Tu5QJbbpEoaVpKZ9TMNsiBd4p7RB8-R-cCFVBWU5hrUg9SOpWfPxIorq8df3sD3-UXjHB69u7Msk2-5svz1xfhCFBfvgoT-SBVaU1rqOMHP_nLcGoH5a5Ed-mVCj0diu14stU6jmqNKMXqvNJsCln7MkOS0GG2bhhUcLAIBC4_Mk3js2gqjWr06-uxUlhYjpPz_Uf-5gJzJ2FQREJfoglj8yOf8J5633l7okW2cVEGISseIn4SwtR3wR1VTVoo20TGmF0HB4bF3X2bXGZNW6PRW2eivJ2g-mXOELh586sElHwV65sNP7aNya-aR9yhr20naAJV27vBsLaDypCthBdg0CPnjjXRgvI0_6zvz7D53arQ6Owjsw-fPxOU4pmsfZNjZ66STvWx4eCkXovUklxHDG58_597Y5Ziw5JbXaZYS1zT7hTOoints9c2rxOlPzvfjVeDKU0SD7gfzFnpjRBAcKvjusqN5HtizBMo6UJBJE_Ln_XMAUj03_U5ic2ESWj8RyGH20ZTUvbJ5EXyTguN13iATHST4t5225xOibQWz7brRdNigGGO_SIKk-NVCAJTfB4EwNZWuzPSVHKwsW0ikdLWHVIlrciVf2sZAK3_Vo3WibQgUig4eqmeYhQgM3XZx-8UYbq7w2BRRmDWUAGx8VdJqiuUZnuD0Q06eati4CmOZgGrxBitffIeKIhQtkOi6BVEKX20q5cnIfKEGKfx8o8DZoQUiJB1ysFzUGf9AHXueHMZTPINXo1YEpOZud75BqRpDSZZ8-rJItpDEYBWjqT2-bcj4nYFwL7uJOeVGaTFGGi3PFR6mxYOE4QGhdCDDMD3x5V4It9Dx8Vl4xbU3WE-_6sojETvL_2g18V3TM30c-gUpZrf11jd5ojkvv4YQCCYG6Ee2NrBVbWBuXqgnyTnTf0z0JDr3ebQlz4ZWgXHFh-nJbdhwhhvb4D0cXSVDagM536we5_Gyp43mmvg2jVbVr38KpDEq2lHGlc-xTEzWlPsPIWRgdMw3RjuhFt4YnEjwLUv8sGudSe3PnyVH9lenfTKB11OvcSOJWmd1eFswp__kSxonVjH27stUrioRs0MljO0yAFcoCYO8dWsvWPaU4CJLQu75XDblaN48vb0gdpjbqlQnr7qF4ElcCHXaBSW7WxziQeAVmc2J-SuBBnI8633jYO1TftdBp63NcgE-tDO6Sw9UJGHxlDGEA6V_0eI7BVJRTw0uVO6hjJp-wN88l5dij-c50p1omZ7ZlY4K4CN3JIvalMIyQ_vSNcTfkQzKssAbdDKdbRCJwIbyTj32ILSKLsdhcBhqp9pGiiR3DTZf7D0Z57W9MGwkSaCyyaLduqZOcQGjcYtkKLRZZWGG-86otfYws0bUiVlIMlSvDjb53He2WsaCH2FItLRl-hy5Wp5gfofQv-5qO5vPJZlsWUyu2VqKU8scJxeEhbG9zwqeyJxDlqgAvuIIv-UVZ2AcRiS-dbLZD3lhaq_o30e1ZlPJkdx72y1pc5MD3IPNikPOWf8BHxjtSTrxZd4GP2m1HK8O-ObM6uqx3URVhrS3MBjM7RmSa7MQg1Qurq0iBVfesCSA93ElzvQlYKOiaYVGGKWsKQExFEly_7Cjqg4R0kLp13HC_n9RQBV8xOMmWFcdGi1RnelxvYWX90LGvW3WiDHmmICz4eZ4Pz2og0lZSReqv-hFlwKqLR-TJMt8Q71jf9PrwzBdZZlfxAMbqKU5Hr8a7Lu0eoyhxqiQmbRCBSF-Xb5BuxDkwX14XTsmIIeNP30R8_wKwfzDwGd5H84ih2vwgPZgB0lFgTbLW2m8uwRwdunRbczOdw_HRh1c1JAC1tttkeuEj5dgsazWCZXpKZgwmTmnpHm7SpnWKp4KnR7s22_7FzHMoM7cPeym6-dUbQgWUVmZAMaZg6P5Y-jEaH_pllOgJaqVeKihoFd-IPZPK4m4TuES_Ri_tEvYc4bQp__W6uOLjW_FC0I-WxxpqtAdwBgg-RKTJ8_2-QQqI-J_Qat4X1KioQPS09x18soIF9UaqFKgPGY2zKotSNigroQPtVyJO0DFjMEm6uPTYyrg0TBqdPkTp8v8q92m8A2Bv66nlQ769-_ObXETZ12fbvqC95oDDMj9Nv1ygciNftvuo6FfgTNgX7i3pqRrco8Omongm7UxnMJaq4ky6S5igYgR5krF5WC_-h3jZdFhCSDsFZ3-2Pu2vfoa7bT--_E18IiPPxui436l6CWqQOWvpBt6EgvzheYUuz-pfD9EoACo_pA2cMWSdOQP318vrQbinty0ML9iiBHqzpDzIuJYpwk5z0lAHAEbBekaMvrZ08ImTnjVSV_EqhbyLKi5DcaFsF4mBBqURpAhl30ha9ZQtLcFqBZQLsxQSOoqpj3wd03p7-T6hb9pGEHyKQMNWPQL6Dcm4AmNEz6D7TsmEnsYozX5_2r5MQBdJ1IDyYF3eWWg8lFGDeLZQZ1eSAtBCdGf3-fpelW_3377dYsrTyuMtgsUBATY6JesgPwZ_ccaVbqFenovOt_P6r6iOyvn6JaH6uPaQnqz7noyZBkDQSC9PWPj8dYlBc-pW_5g_utSpKZcwsIpRV5DFeOeBRPer8cL76Ssxs-Tgod0CyXLd_tSlTdaju-fV0LidJYQTZDotaBStQGaiK8",
+        "summary": []
+      },
+      {
+        "id": "msg_0c021eedbf395bbf006b2868cc644c87d19351416f4c0d04bb",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 727,
+                "start_index": 645,
+                "title": "Does your startup need an accountant? | Mercury",
+                "url": "https://mercury.com/blog/choosing-an-accountant?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2332,
+                "start_index": 2250,
+                "title": "Does your startup need an accountant? | Mercury",
+                "url": "https://mercury.com/blog/choosing-an-accountant?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 3396,
+                "start_index": 3267,
+                "title": "Outsourced Startup Accounting vs. In-House Controller",
+                "url": "https://kruzeconsulting.com/blog/outsourced-startup-accounting-vs-in-house-controller/?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 4254,
+                "start_index": 4162,
+                "title": "In-House vs. Outsourced Bookkeeping: When to Switch",
+                "url": "https://claracfo.com/in-house-vs-outsourced-bookkeeping/?utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "**Short answer:** most startups should **not choose just one**. The usual best setup is:\n\n> **Outsourced accounting firm for the books + fractional CFO when strategy/fundraising/forecasting becomes important + in-house finance hire only when volume/complexity justifies it.**\n\nA **fractional CFO** is usually not a substitute for bookkeeping; they provide financial strategy, forecasting, cash planning, fundraising support, board/investor reporting, and oversight. Routine transaction coding, reconciliations, payroll coordination, and monthly close are typically handled by a bookkeeper, accountant, controller, or outsourced accounting firm. ([mercury.com](https://mercury.com/blog/choosing-an-accountant?utm_source=openai))\n\n## How to decide\n\n| Situation | Best fit |\n|---|---|\n| Pre-revenue or very early revenue, few transactions | Founder + tax CPA, or lightweight outsourced bookkeeping |\n| Growing transactions, payroll, invoices, expenses, investor reporting | **Outsourced accounting firm** |\n| Need forecasts, cash runway, pricing/margins, fundraising model, board pack | **Fractional CFO** |\n| Daily finance operations, many departments, high transaction volume, complex AR/AP | **In-house bookkeeper/accountant** |\n| Series B-ish or larger, audit, multi-entity, complex revenue, finance team needed | Controller/VP Finance/CFO in-house, possibly with outside support |\n\n## Option 1: Fractional CFO\n\nUse a **fractional CFO** when the startup needs senior financial judgment but not a full-time CFO.\n\nGood for:\n\n- Cash runway planning\n- Fundraising prep\n- Financial model\n- Budgeting and scenario planning\n- Board/investor reporting\n- Unit economics and KPIs\n- Strategic decisions: pricing, hiring plan, burn, expansion\n\nBad for:\n\n- Day-to-day bookkeeping\n- Receipt management\n- Bank reconciliations\n- Payroll processing\n- Routine accounts payable/accounts receivable\n\n**Best time to use one:** before fundraising, when burn is meaningful, when hiring decisions affect runway, or when the CEO needs forward-looking financial guidance. Several startup accounting guides distinguish CFO work from transactional accounting and note that a CFO typically oversees or guides the finance function rather than doing routine bookkeeping directly. ([mercury.com](https://mercury.com/blog/choosing-an-accountant?utm_source=openai))\n\n## Option 2: Outsourced accounting firm\n\nFor many early and growth-stage startups, this is the **default best choice**.\n\nGood for:\n\n- Bookkeeping\n- Monthly close\n- Payroll coordination\n- Accounts payable\n- Basic financial statements\n- Tax coordination\n- Investor-ready books\n- Controller review, depending on the firm\n\nBad for:\n\n- Deep company-specific context\n- Instant daily availability\n- Fully custom finance operations\n- Strategic CFO-level decision support, unless included separately\n\nAn outsourced firm is often better than a single bookkeeper because you get more coverage: bookkeeper, accountant, controller, tax coordination, and sometimes CFO services. It also avoids hiring a full-time employee before there is enough recurring finance work. Startup-focused guidance commonly recommends outsourced accounting in the early stage, especially when the company is not yet large enough for a full-time internal finance role. ([kruzeconsulting.com](https://kruzeconsulting.com/blog/outsourced-startup-accounting-vs-in-house-controller/?utm_source=openai))\n\n## Option 3: In-house bookkeeper\n\nHire an **in-house bookkeeper** when finance operations become frequent, operational, and context-heavy.\n\nGood for:\n\n- Daily transaction processing\n- Accounts payable\n- Customer billing\n- Collections\n- Expense management\n- Internal coordination\n- Quick answers for the team\n\nBad for:\n\n- Financial strategy\n- Fundraising models\n- Tax planning\n- GAAP complexity\n- Investor reporting\n- Audit readiness, unless they are unusually senior\n\nAn in-house bookkeeper makes sense when there is enough recurring work to justify a dedicated person, or when outsourced costs plus coordination friction are approaching the cost of an employee. But one person usually will not cover bookkeeping, controller, tax, FP&A, and CFO needs all at once. ([claracfo.com](https://claracfo.com/in-house-vs-outsourced-bookkeeping/?utm_source=openai))\n\n## My recommended path for most startups\n\n### 1. Very early stage: outsource bookkeeping\n\nIf you have simple finances, use:\n\n- Accounting software\n- Payroll provider\n- Tax CPA\n- Part-time outsourced bookkeeper or accounting firm\n\nDo not hire a full-time bookkeeper yet unless the founder is drowning in admin.\n\n### 2. Seed to Series A: outsourced accounting + fractional CFO as needed\n\nThis is often the sweet spot.\n\nUse an outsourced firm for:\n\n- Books\n- Monthly close\n- Reconciliations\n- Payroll/accounting coordination\n- Financial statements\n\nAdd a fractional CFO for:\n\n- Fundraising\n- Runway model\n- Budget\n- Board materials\n- Scenario planning\n\nThis gives you senior finance help without prematurely building a finance department.\n\n### 3. Later growth: bring finance in-house\n\nConsider an in-house finance hire when:\n\n- Monthly close is slow or unreliable\n- You have lots of invoices, vendors, payroll changes, or collections\n- You need daily support across teams\n- Outsourced fees are approaching the cost of a full-time hire\n- You are preparing for audit, debt, acquisition, or significant scale\n- Finance has become operational, not just administrative\n\nOften the first internal hire should be a **controller or senior accounting manager**, not a CFO, unless the company is large enough or complex enough to need executive finance leadership.\n\n## Practical rule of thumb\n\n- If the problem is **“our books are messy”** → use an **outsourced accounting firm**.\n- If the problem is **“we don’t know what decisions to make with the numbers”** → use a **fractional CFO**.\n- If the problem is **“there is finance work every day and outsiders are too slow”** → hire an **in-house bookkeeper/accountant**.\n- If the problem is **“we need all of the above”** → outsourced accounting + fractional CFO, then gradually internalize.\n\n## Best default recommendation\n\nFor a typical venture-backed or growing startup, I’d choose:\n\n> **Outsourced accounting firm now, fractional CFO when strategic finance or fundraising becomes important, and in-house bookkeeper/accountant only once daily finance workload justifies a full-time role.**\n\nThat avoids both common mistakes: hiring too junior and expecting strategy, or hiring a fractional CFO and expecting them to clean up receipts and reconcile the bank account."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 8526,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 1454,
+      "output_tokens_details": {
+        "reasoning_tokens": 84
+      },
+      "total_tokens": 9980
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

@@ -1,0 +1,275 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "accountant for self employed 1099",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_096c1e66d747f2ce006b2868889cbc87d1aca9b1f6b5238119",
+    "object": "response",
+    "created_at": 1797810312,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1797810326,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "rs_096c1e66d747f2ce006b2868892c9487d1b37d965ef4a889b8",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGiWfrYe244bQOYi1tL3dMRq-vVnMQiZC-mj3RmbOXPFK9l0IYWjE7qjme4rJmhWZNwF6uXPy5La6k8BnFfkay1WLgDB2yeFse22bJUhQYPpOObnNenjspVSIldozeGY5rbIGIsCy7jWu94ohFGhdFT6bzNwKSndTPmvSnUfF4zsuoJAMnCnBl3ZhgopqD5tbyh_j1ych48HNMp3jt2EWjUr95tXtIx6kz0WwHush6587FNXDdmqlG-sZPCbt542FW_yDi_Ao5fGo_z4eAfv52l8146txiKcQ3CnVL1Xz3APR33Cy0M3FQEe6kNT_4SpY55cZ8BfSBkzfv1DJ3e7mF90gQucV2HKzDeEak34RDCYAKWbSHSNwv8l1UtCVhGrhMOgU0roy-xH-8F1FIZXS0KKae5M413XA7Z3hK6BvlvWxceeJYdWbLORrlt2_ycQ7tM9cMvbxgC_E0yF28HzkWz_rqZEbKCtHW3jaACFHO9nrQPUNzXgy1qra3DZRQCinbSBrwFQMf_uXumiV5i1f8dwieD_PRSNWHy6v8D0YNoyxWm4aElr47OCWX5Lr7ymCF2tudXFBcjR5yecKXfAeok1AGNvl5U8Y6uFDBBCJ8hvVuvJUH-KObZ6i5fgbxFdzOpNK73PRxHPHED12F2DuTkMbtbgwtiP7qltvttG_iuSgIEfyOzvgMA1lM2ySNOM4Fxn2O5MdnqpcKd9pCqh66D0Jh75w_xjf1b3pSXKkHbAhFCsDsQHGbUno99cITiOwDVIqcfbiDb3CkEy67ZPInIimFerZrSHQ6TKPfUaE9f4VnlTNNvQzgTPyPiFzByy9cLelR0JfISF-lm1f5NviVDlMCLEGetSIOxQOaRUxcM7w4ORcjHcfKE6KqCYTRnUovNQnvRrbhQblrDyQFziCSPN7OWWELr6iwiBIzVzsouvMdfhpdQUbaDLDtlY25rEkW7FQK6G6bqSQtGo7wC4VBEGbJcsVq-qMnQXfa1VCzK84FMbehCGshrvNmRhV2-eIjmTnvikczwJToILBNPnV8yc3vy21jG9i7UZ-ypGSs9ATJafKr2I4DOrv2NszqLRIy12j-AH_93C2kKrSEuB2itXyXyqGHrk7KcKDfQzQbuV7OeKLCOxDd-c3HGVk5XqKUSJ9-k3rQPUfewdXyQ-jGsY0FiYzmWOENlvdjlypkqwQVNcMFWUMHqRJYI1ajcNNRTt73NKRmZbwdBntlSP1o21d1UxOUkolHlEaY_vgYIkOh1vTLKkXeB1z4ZYrPTNkfqkMKvPgHY1AadmsMm1uRC9vHNaF5frxyWerG97BF9LuW3kHFwIedQXNR9C5lZ3qtqnyVQCYXN-znZFOCG_b4MxuZsqB_sugRyXMTuLedr1b9cqaYmrK1T3vx4EA9rRDtLE304aQ3Ek0JKTEUp1KzormIwAiRLZZIKJRMWU5qMtIODkYVnd4q9UVM_3OK2P2202a98zsuWC0K5wuYSoW9Xrt8WshhLbjeFmHnERuQORRPm3SX4lU19FgoYBfb0aHsenH1HlczDBN9aHO_ePNcTZ6InyqsoTAj_3vi59VrR7UWlFLsWFTfxJ9TCp2vENr3wPzryVNqPwmhOaS_vMhK3rRZr5e-5GU9uy6iSRyBl82z1pKuKHVOFJ7ssfQCoF8y6IpdOUGYYB1H26_GsWiEHBhEfP-OPFElGTOnxPey5jHtAT3YyMhFzeMEOr18cZ52lJaInGMIf_k81ovBeZZqO4PVGW9pN2mt9JQVu4ILpAtRVf5osrBRp4OqWr_rnfCmqS7RxRWCIRV86EAfbwoDM3_8nVq6yvNI1qUdIpMKgKjG2ZuPk35bH2giCb2WyYyF5vsFV4tXGqTmU5wXKuJV_X97KCO1FmPzxbhK3G7Ga1rERCGZ0PVmGErdq8FN7DqJlnHXLOQP7QoNMyDcCKZnX7B28tJUsAnaVe3ceierDTexHhWm49egx2L_ytW6lcM9ds6hICMGxrd-D08aDPoZZpkC5KGO4nzMLz_WrxsDD493zTLGCijicuquphHDyjX-JnRxU5lWrHDivh2pgwb35nbdXPH-PwoXvme20s6PuaYfvuG3FYK9w6oAiXalvwq5toAbYWROh9uA7eSLQddMNxiLyUvRpjR8_AM2_xZ0HDMU13mf5w1LybiGv-QC6-DQeMscQ0Z7bcQ9b1wOM1FucpnK3F9xw_Xey2OGPjNRXO4lgMjHBxtZbpvwikc71ZwhK2MyCjXJeroyHU2rIyENrjU4lUt5vWMcA9KXCodipGfL2E_PmaLq2IJ38AjX7K8M7mPpiGFw2oUmNQ7BKdYgaiqojfb9-EQXiyluTxUwtEfJY5gsYZWStQgjnmKsNoXVTkL86AFfV5WSvkxVuRrm82a6Ei7Dot8Pvb-fCRBOdNQD2UzoQkyGbe8oASMlKxOk3beOAzsv4sp3fYaRbVIISAEVjq1p-pFf5TMsj0bq-wX4Jaz8Htjo4ldS-5pZ8uiMHVoAXq7CY87lkvok2AmQVAN3DXp10Fj1m3xX2h_l1ThjWMh8cWqr30uxKi9osxhyV1OK4P_FcQjCTk8WiyZiAJGxIS1mxLnpDiYgNZZgiRXQp8lSYdv2dhs9G5N4pFrPbRyX_PM6PWQzWDtilcF_sAMpFZvVEMT8_pPenDssy_y9GYHuRLdYhbtuKKPYc_7lMXoqZalwpF3DMWUjQSylzwb0u7rMuhwxaUiIV4F-LiFRMiJn4IyhXo-nymX6cZ0kbpCvlDbaj8UbDy-xUOxA1QNJHO2ecbh6MW3X4Pn44SippcB-tigQaLeoHJXAEldvodBPCCDOEfbnhLdT61jwHyoU6gAPCFaQXCk-Un8rvtyG5lxLw0hfHcqz3Cl3Xu96d3O9lkYRB445NNNmKW1BCcbSngRhrDfgB876VR8_JZh4Mcy5ZTbK0GQPnM2LKKuEMpGAcxBMCRl6hfSn4OTiNGjeXLzhw9-4M618RTW_vJR-oDN05NhHprN2UO5To1EKmafq9WNPir2lmgZMed9ivpiKE_tNqV2UUCZecqn8bYEmka1wLZGvszKNgdyAskp6ED1I69JFNbBTa1jT4t-7L-B4HqV9zeFIQUXDsRpKuW-90q3IEEhqm3MhQ6tQNbnle00HwcTEHp_kpOoCDJnw7MNt6B7CPlwTXxdEskPPdtd_Kw8-3SEVJZWzpU3C-VyqbOIhjnI4k-scnKFdZMqnk1_uyKDHAMdMmzifh8vNxRqZJigLw-Kqtot3UA7OYfrIMv",
+        "summary": []
+      },
+      {
+        "id": "ws_096c1e66d747f2ce006b28688a18c887d1990adb86de2ae08a",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "IRS self employed individuals tax center 1099 estimated taxes deductions Schedule C official",
+            "IRS gig economy tax center self employed official",
+            "IRS directory of federal tax return preparers with credentials and select qualifications"
+          ],
+          "query": "IRS self employed individuals tax center 1099 estimated taxes deductions Schedule C official",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/ask-the-tax-editor-december-using-savings-bonds-to-pay-for-college"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/retirement-planning/2027-retiree-calendar-social-security-medicare-taxes-and-market-holidays"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/h-and-r-block-usd5-million-settlement"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/trust-and-estate-tax-changes-to-watch-in-2027"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/manage-taxes-for-your-gig-work"
+            },
+            {
+              "type": "url",
+              "url": "https://irs.treasury.gov/rpo/rpo.jsf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employed-individuals-tax-center?ftag=YHF4eb9d17"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i1040sc?ref=blog.limewire.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/faqs/interest-dividends-other-types-of-income/1099-misc-independent-contractors-and-self-employed"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/eitc-central/eitc-due-diligence-and-self-employed-taxpayers"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/faqs/interest-dividends-other-types-of-income/1099-misc-independent-contractors-and-self-employed?trk=article-ssr-frontend-pulse_little-text-block"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/gig-economy-tax-center?os=vb..&ref=app"
+            },
+            {
+              "type": "url",
+              "url": "https://www.taxpayeradvocate.irs.gov/notices/paid-return-preparer/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/faqs/small-business-self-employed-other-business/schedule-c-schedule-se/schedule-c-schedule-se-1?ref=freedomafter45espanol.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/i1040sc.pdf?ref_lead_source=fb#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/faqs/small-business-self-employed-other-business/form-1099-nec-and-independent-contractors?utm="
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-access/p5924_accessible.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://irs.treasury.gov/rpo/Preparer_Directory_User_Guide.pdf#page=3"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-access/p4693a_accessible.pdf#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p5227.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p516.pdf#page=12"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/faqs/small-business-self-employed-other-business/form-1099-nec-and-independent-contractors?utm=&utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://irs.treasury.gov/rpo/rpo.jsf?utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "msg_096c1e66d747f2ce006b28688c29e087d1808fb39600b4a67a",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 1075,
+                "start_index": 929,
+                "title": "Form 1099-NEC and independent contractors | Internal Revenue Service",
+                "url": "https://www.irs.gov/faqs/small-business-self-employed-other-business/form-1099-nec-and-independent-contractors?utm=&utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1835,
+                "start_index": 1759,
+                "title": "RPO Preparer Directory",
+                "url": "https://irs.treasury.gov/rpo/rpo.jsf?utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "If you’re self-employed and get **1099 income**, you usually want a **CPA, Enrolled Agent (EA), or tax preparer experienced with Schedule C / small business taxes**—not just a basic W-2 tax preparer.\n\n### What they should help you with\nA good accountant for 1099/self-employed work can help with:\n\n- Filing **Schedule C** with your Form 1040\n- Calculating **self-employment tax** — Social Security + Medicare\n- Quarterly **estimated tax payments**\n- Business deductions: mileage, phone, supplies, software, home office, insurance, etc.\n- Bookkeeping setup — QuickBooks, Wave, Xero, spreadsheet, etc.\n- Deciding whether to stay sole proprietor or consider an **LLC/S-corp**\n- State/local taxes and business registration if applicable\n\nThe IRS says independent contractors generally report 1099 nonemployee compensation on **Schedule C**, and most self-employed people owe self-employment tax if net earnings are **$400 or more**. ([irs.gov](https://www.irs.gov/faqs/small-business-self-employed-other-business/form-1099-nec-and-independent-contractors?utm=&utm_source=openai))\n\n### Who to look for\nFor a self-employed 1099 worker, I’d look for one of these:\n\n1. **Enrolled Agent — EA**\n   - Tax-focused, often less expensive than a CPA\n   - Can represent you before the IRS\n\n2. **CPA**\n   - Good if your income is higher, you have multiple businesses, employees, investments, or need tax planning\n\n3. **Bookkeeper + tax preparer**\n   - Useful if you need monthly expense tracking, not just annual tax filing\n\nYou can use the IRS’s official **Directory of Federal Tax Return Preparers** to find credentialed preparers near you. The IRS notes that it lists preparers with credentials or select qualifications, but does **not** endorse one preparer over another. ([irs.treasury.gov](https://irs.treasury.gov/rpo/rpo.jsf?utm_source=openai))\n\n### Questions to ask before hiring\nAsk:\n\n- “Do you regularly file returns for **1099 contractors / Schedule C businesses**?”\n- “Can you help me calculate **quarterly estimated taxes**?”\n- “Do you help with deductions and tax planning, not just filing?”\n- “What’s your fee for a self-employed return?”\n- “Are you a CPA, EA, or AFSP preparer?”\n- “Will you sign the return as a paid preparer?”\n- “Can you represent me if the IRS sends a notice?”\n\n### Typical cost\nFor a simple 1099 Schedule C return, many preparers may charge roughly **$300–$800+**, depending on location, complexity, bookkeeping condition, and state filings. If your records are messy, expect more.\n\n### What to bring them\nPrepare:\n\n- All 1099-NEC, 1099-K, 1099-MISC forms\n- Total income, including cash/check/Zelle/Venmo income even if no 1099 was issued\n- Expense records\n- Mileage log\n- Home office info, if applicable\n- Health insurance premiums, if self-paid\n- Prior-year tax return\n- Estimated tax payments already made\n\n### My recommendation\nIf your situation is straightforward, start with an **Enrolled Agent or small-business tax CPA**. If you earn higher income — say $75k–$100k+ net self-employment income — ask about **tax planning and whether an S-corp election makes sense**, but don’t set one up without professional advice.\n\nIf you tell me your **state**, type of work, approximate annual 1099 income, and whether you already track expenses, I can tell you what type of accountant/preparer is probably the best fit."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 8789,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 2560
+      },
+      "output_tokens": 893,
+      "output_tokens_details": {
+        "reasoning_tokens": 129
+      },
+      "total_tokens": 9682
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

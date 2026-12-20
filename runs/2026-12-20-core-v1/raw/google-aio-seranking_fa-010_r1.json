@@ -1,0 +1,112 @@
+{
+  "_note": "Reduced copy: the tool returned this result inline, so only metadata, the AI Overview and the organic top 10 were kept.",
+  "request_metadata": {
+    "keyword": "Recommend some reputable online services that connect individuals with a tax accountant.",
+    "device": "desktop",
+    "location_id": null,
+    "language_code": "en",
+    "tag": "core-finding-accountant-2026-12-20",
+    "crawled_at": "2026-12-20 23:34:57",
+    "serp_url": "https://www.google.com/search?q=Recommend+some+reputable+online+services+that+connect+individuals+with+a+tax+accountant.&hl=en&gl=us&pws=0"
+  },
+  "summary": {
+    "SERP_features": [
+      "ai_overview",
+      "people_also_ask",
+      "related_searches",
+      "video",
+      "reviews"
+    ]
+  },
+  "items": [
+    {
+      "type": "ai_overview",
+      "position": "top",
+      "overview": "I would start with TurboTax Expert Full Service or H&R Block's Virtual Tax Prep if you want a well-known platform to match you with a credentialed professional, or Taxhub if you want a dedicated CPA year-round without retail software upsells.\nTop Online Services for Connecting with a Tax Pro: TurboTax Expert Full Service ($150+ promo / $199+ standard); H&R Block Virtual Tax Prep ($99 federal + $75 state); Taxhub (custom quote after 5-min call); TaxAct Xpert Full Service ($99+).\nTips Before You Choose: verify credentials (CPA/EA), check the IRS Directory of Federal Tax Return Preparers and National Association of Enrolled Agents; IRS Choosing a Tax Professional guide.\n[Text shortened in this reduced copy.]",
+      "sources": [
+        {
+          "title": "Tax Services of 2026: TurboTax and H&R Block Tested | WIRED",
+          "url": "https://www.wired.com/gallery/best-tax-services/"
+        },
+        {
+          "title": "Choosing a tax professional | Internal Revenue Service",
+          "url": "https://www.irs.gov/tax-professionals/choosing-a-tax-professional"
+        },
+        {
+          "title": "File Taxes Online with TaxAct",
+          "url": "https://www.taxact.com/"
+        }
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_group": 1,
+      "url": "https://www.irs.gov/tax-professionals/choosing-a-tax-professional",
+      "domain": "www.irs.gov",
+      "title": "Choosing a tax professional | Internal Revenue Service"
+    },
+    {
+      "type": "organic",
+      "rank_group": 2,
+      "url": "https://www.hrblock.com/tax-offices/virtual-tax-preparation/",
+      "domain": "www.hrblock.com",
+      "title": "What You Need to Know About Virtual Tax Prep"
+    },
+    {
+      "type": "organic",
+      "rank_group": 3,
+      "url": "https://www.reddit.com/r/tax/comments/qj3ylk/how_to_find_a_great_virtual_tax_accountant_for/",
+      "domain": "www.reddit.com",
+      "title": "How to find a great, virtual tax accountant for filing and ..."
+    },
+    {
+      "type": "organic",
+      "rank_group": 4,
+      "url": "https://www.wired.com/gallery/best-tax-services/",
+      "domain": "www.wired.com",
+      "title": "Tax Services of 2026: TurboTax and H&R Block Tested"
+    },
+    {
+      "type": "organic",
+      "rank_group": 5,
+      "url": "https://gettaxhub.com/",
+      "domain": "gettaxhub.com",
+      "title": "Taxhub: Virtual Tax Services | Online CPA Tax Services"
+    },
+    {
+      "type": "organic",
+      "rank_group": 6,
+      "url": "https://www.consumerreports.org/money/taxes/how-to-find-a-reliable-tax-preparer-a4557499190/",
+      "domain": "www.consumerreports.org",
+      "title": "How to Find a Reliable Tax Preparer"
+    },
+    {
+      "type": "organic",
+      "rank_group": 7,
+      "url": "https://www.thumbtack.com/ky/louisville/tax-preparation",
+      "domain": "www.thumbtack.com",
+      "title": "The 10 Best Tax Preparation Services in Louisville, KY 2026"
+    },
+    {
+      "type": "organic",
+      "rank_group": 8,
+      "url": "https://www.chandlerknowlescpa.com/areas-served/nationwide-cpa-services/",
+      "domain": "www.chandlerknowlescpa.com",
+      "title": "Online CPA | Chandler & Knowles Accounting Firm"
+    },
+    {
+      "type": "organic",
+      "rank_group": 9,
+      "url": "https://wcginc.com/blog/online-tax-accountant/",
+      "domain": "wcginc.com",
+      "title": "Online Tax Accountant"
+    },
+    {
+      "type": "organic",
+      "rank_group": 10,
+      "url": "https://www.nerdwallet.com/taxes/learn/cpa-near-me",
+      "domain": "www.nerdwallet.com",
+      "title": "How to Find a CPA or Tax Accountant Near You"
+    }
+  ]
+}

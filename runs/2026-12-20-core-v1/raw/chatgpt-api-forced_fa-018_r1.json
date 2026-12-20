@@ -1,0 +1,316 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "QuickBooks certified bookkeeper",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_08655de38b35f4df006b28685dd54887d1af54a5b570d6980b",
+    "object": "response",
+    "created_at": 1797810269,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1797810276,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "rs_08655de38b35f4df006b28685e8b1487d19ecb12a7a5a7a9eb",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGhlGWztaiHqj9aLhiB9sVftke4S9sn2lIfypTSyMs9PWNqXskPuR9Fp-IIWygsrLoI-7r0-RoRM2HwQlR7xey83jPzqcVFFcTvYAY5MhQXIMApiMcSoqh7NYZwwt-YzvrOhjZdalEZGmA1j9aN8Pt3RFbrKpefCUdiEKHdBwb6grsQ5_DU4Q7JpQa_0QvAGZ8KT_VAJdms0xAyuPJ8NlKB8HEsbohSa-z2NHkXI2sDbFEmRlUoYKl015isavEhjTeGADIQnRlVrCKwXsnCN_RkMkr9y_gIFvazAeKSrDeg4jRh7MlERP5v4pyOUUMONDVMjw788uK_pZIXPTNMP7w4yQes7MXNx3euKgkVL2VNEqSgXyh8C3dzAkGzj30XF0pV9rQ2K54FuCDRo9LZLe_6ChFR9zEkQm-obLgY1UcNjM3gjkG3Atm9-_z8nH9xirL8UVSXbPyFY5Kggb6JvNm3zqJSxCFEv4BYQV_daKg-WW2Ss4dzgIu0sEc93GtQArPBix4l-yXxhline8HYSPLPyqKtZqONxeDJiZ2yx14dAV8xNysSC8d2PhnJ7DTH1wkmu6AtKSlxBLh0GfrHkIJ9R8Hd0cgGstfPlM655oONEgSk1Nj0CHs9yd3U5vX48w51sGWvKuSvfWuSlY6uIeCzc_5joH-xRAglHsnNARWW1XbyFJu5sDjdgTWXMQ2cbY9VmhUhKH-ioc7MNTN0RXt60mrMJg26FOX1RrHFN-YZjECjxdB93PH_q_0wPNpVrliG2UvJL9a0xa1gXTetWQkpcRyLVpU1VR-NOwaF6qvinYGxWzSxcm9EhVWAMtbZfeOLv8dmIFGUzfQxC1fkxEaG_5wnetve-thNNw5SvqzumFKdtK3jYSfLfMPZtHYaOnVL-3xOvZiyz1iw8nkOvDFR8bWf-vQbzxOabGGhCI1z-mSWjnFJCXPUWGMy4jIpuHGGOgJ_Q7kCAa3UBBbh3h1GJsIxEuhfLdUcAmKWZyHmj1D9EfNiLF3N5cVzTVh__Z31IvZArFzuaFk8VizM8J2r3YzaIvYiJL2Qe08wcsNfX8m79lEZpn_Z60UTg6iY3GAnbSr5lCM2Jx5XbxWIiAgehftYKGBaHIUhrg8e9GaIlsVuVxvTDe5Wo_vucR3UMIbPXgMlZjn2P3MghfuTSns52lGcHCHDosVwU3kirKIh_wV-inZ4PUCKlrOd6rsb_wCT4ljaJg1c5UG-X2XLkWl4H3Sn50auWtAiUDx7F018UG8p_nS3R0KvwIEwpOmnm_pJ2IHF2BceBW804Ue7MzbiR3HeN5izAh4synpti6inEh6gzqJHYdmNS67HYisRsy4RZcZJXZU57eQfpyvCE7ljGASYKSCmSpv7Hw8YUvPYewi8nQYtMAT3oJARGcOVda8qfsfjgxtOPMjyiZ5iPGRV1nPc1r9Yc4WYDA1gjX1RVa8-Q-oft7KtHWzmj_MNtte4_X8MlMJh3iELs_dqri2Fq0lxe0gvg-3fhhDaSvZdyaqWM76R-GSxlyNpbIa-QCW46JhKw3wvzOn_It2SHyXkAMOjUHedBLiMP2CggezUfCzxAQ9zqaGptooXbym9za8YEjczx33Xt25xTFQsS55fNz5UEujdna_2a7-JEXWwMB-k9xUNU10uIZZR43gOizCpYDImta2thYg5gKts5FdZoxtrZhXquSf4hLHZXsHm4TuzGMCDKx_CYhXgtcXobVfpvvYP3XKPdOJ3XgiOOnqrIN2-PuEAsa9Ovcz_2nio0gpl2FKHeDjJCya4T__GxVqwNV8xDBO94grnYolx2a65c_weeIvZ3Yq3w77yw1rxyFCvz-E4OCkWRupUskZOuQhtkrUFKg6ck36qVFSampNZub-c-3jGHSI7YT5JB2UD09hh48mm_Wo2jHdha5boMePdDJ290PRcfAMzd73TflyaFc8pFrzk3glPL1hnk8WglLZXRqwJt81TLoLN1CvV_eKkuHLcGddte99YYBHzdwOVroXe52-REOZ-zr5jN7SxCo5pk5A6ZuVPnfpmUf4YRNsdhHBXbl4PPTz62lcqluuWWiD67SpRtIgeumIkD4qHtU1FKjyTh1-IAHMqZQslZKJAs7HJ8SSHnYSZqHS38d9W6LB5sSQe7G1PEZ7b7Lo7dHW1Srtrq9zGqMNVXxtSLl9yhUIaehavhB7KkymnsSEk0W-AYfZTrt98A9rxpho1HO5Chg63Jb5hRhHuzPtfDhSgFdrxCapKEH1pAQEiiqpeEdXjCvgsHYCfgvIp2VrpyCA5pejIev-1M_6pkteMkwkAW7EIgAmtGrgenZUW8gbLfL4mHwcbUwUUdQJj2udwJoxPJWxe-Cz0BKqGUNV0LlnkONyEIf2hd4EVbnPyRhyvUGDOXT9ncKLJByt9QwRt8g2OHHI6sQYaMlfC5t0ioV14NZX84giRnLrqwbX-ZH3eEXBFL3IYt7ZCJ4pSpuiX0aWXwY2hbG4MwJEEp8ckue_apSY6rrpvk4LelrskGSYwpDjQQE5FFnXzGdiDqX3_nZZ8N0hbvQ-aMH6O6Jdf0MM3cJqWVx2N92Sry1ixKYRqn6iU18GCtKx770ghZfcFdalFyqSLTZjyIG-495lpBNvjcdbG0fuy728v1eMgO3lm2coDraAG95ecFYaQIF-NVnY3KFDTyOQDNTzZv_Zkm6IyrVfexzBTsmwcPvOy3u3C6xICbYvmu4FCPdqOuJjpeedfEX8Hh10c1gmmpvL_Tf7OkwMf63rISH_dK7E3LyNirKoG8uYDP4TnWBierqa_GYuezu9ZvgvNc1mmX6m3HjOpdIrnIWQMr7-uG9Fe1PqzkxjZAMh_pAHWA0jwu03GohnvgM_LYdwCO3p2kIBwrUXt60SCgNXXGI6AZoCYEYwT8TDAGUlVjx1dUhPQBVjz_GCM=",
+        "summary": []
+      },
+      {
+        "id": "ws_08655de38b35f4df006b28685f383087d1ae96754ca21ddb4e",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "QuickBooks certified bookkeeper Intuit certification official"
+          ],
+          "query": "QuickBooks certified bookkeeper Intuit certification official",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.nacpb.org/certification/intuit-quickbooks-certification"
+            },
+            {
+              "type": "url",
+              "url": "https://quickbooks.intuit.com/learn-support/en-us/help-article/new-subscriptions/learn-quickbooks-live-bookkeeping-service/L5lZiwlRS_US_en_US"
+            },
+            {
+              "type": "url",
+              "url": "https://quickbooks.intuit.com/learn-support/en-us/help-article/accounting-bookkeeping/quickbooks-live-expert-assisted/L0iMjOpdX_US_en_US?uid=mh6eij5n"
+            },
+            {
+              "type": "url",
+              "url": "https://quickbookstraining.com/quickbooks-bookkeeping-certification"
+            },
+            {
+              "type": "url",
+              "url": "https://www.intuit.com/expert-careers/resources/"
+            },
+            {
+              "type": "url",
+              "url": "https://quickbooks.intuit.com/learn-support/en-us/help-article/new-subscriptions/learn-quickbooks-live-bookkeeping-service/L5lZiwlRS_US_en_US?uid=m5zqbxb3"
+            },
+            {
+              "type": "url",
+              "url": "https://www.pearsonvue.com/us/en/intuit.html?elqTrackId=ce977c54deb846a8acad11985d7f6dff&elqaid=2920&elqak=8AF6C3DB9B21404E06826951072F0BF63C87231CDE341A5BC42EB8D8A8BC7DE6EFA8&elqat=2"
+            },
+            {
+              "type": "url",
+              "url": "https://quickbooks.intuit.com/learn-support/en-us/help-article/accounting-bookkeeping/quickbooks-live-expert-assisted/L0iMjOpdX_US_en_US?uid=mi142gv2"
+            },
+            {
+              "type": "url",
+              "url": "https://quickbooks.intuit.com/global/accountants-software/events/certification/?msockid=1006b48be7a06b832b29a253e6ca6a0d"
+            },
+            {
+              "type": "url",
+              "url": "https://quickbooks.intuit.com/global/accountants-software/events/certification/?msockid=35674bbeef096d10176e5ddeee346cea"
+            },
+            {
+              "type": "url",
+              "url": "https://academy.intuit.com/courses/intuit-quickbooks-certification-level-1"
+            },
+            {
+              "type": "url",
+              "url": "https://quickbooks.intuit.com/global/accountants-software/events/certification/?msockid=0548f6cf593d6e5b34dbe0be58736f57"
+            },
+            {
+              "type": "url",
+              "url": "https://digitalasset.intuit.com/render/content/dam/intuit/accountant-channel/en_ca/other_en/FY26-Marketing-Development-Fund-Program-Guide.pdf#page=12"
+            },
+            {
+              "type": "url",
+              "url": "https://digitalasset.intuit.com/render/content/dam/intuit/sbseg/en_ca/quickbooks-online-accountant/web/content/Marketing-Development-Fund-Program-Guide-2025.pdf#page=12"
+            },
+            {
+              "type": "url",
+              "url": "https://www.certiport.com/Portal/Common/DocumentLibrary/QuickBooks_CUser_FAQ.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=Wte9Lc1QbLA"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=cVNEnXeOUdA"
+            },
+            {
+              "type": "url",
+              "url": "https://www.certiport.com/portal/common/documentlibrary/quickbooks_cuser_faq.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://quickbooks.intuit.com/cas/dam/DOCUMENT/A2JFLVqJb/finding-the-qbo-certification-exam.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://investors.intuit.com/_assets/_91b55db72fe57b96da1c1a33fb4e55ed/intuit/news/2024-10-29_Intuit_Showcases_Product_Innovations_at_Intuit_1218.pdf#page=4"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/Bookkeeping/comments/1lqe2v6"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/Bookkeeping/comments/tg0hdd"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/Accounting/comments/1vgjbdk/bookkeeping_practice/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/Bookkeeping/comments/1sh3eh5/how_many_of_you_went_the_certified_public/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/QuickBooks/comments/1eapxu2/quickbooks_certification/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/quickbooksonline/comments/1xrhi6y/help_for_preparing_for_certiport_certification/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/QuickBooks/comments/1x9kh8e/intuit_academy_and_quickbooks_live_bookkeeper/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/Accounting/comments/1rxam58/quickbooks_certified/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/QuickBooks/comments/1lnqcki"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/QuickBooks/comments/1dnbn5m"
+            },
+            {
+              "type": "url",
+              "url": "https://quickbooks.intuit.com/learn-support/en-us/help-article/new-subscriptions/learn-quickbooks-live-bookkeeping-service/L5lZiwlRS_US_en_US?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.pearsonvue.com/us/en/intuit.html?elqTrackId=ce977c54deb846a8acad11985d7f6dff&elqaid=2920&elqak=8AF6C3DB9B21404E06826951072F0BF63C87231CDE341A5BC42EB8D8A8BC7DE6EFA8&elqat=2&utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.nacpb.org/certification/intuit-quickbooks-certification?utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "msg_08655de38b35f4df006b2868612b5887d19d449f3828230b1d",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 662,
+                "start_index": 476,
+                "title": "Learn about the Intuit Experts bookkeeping service",
+                "url": "https://quickbooks.intuit.com/learn-support/en-us/help-article/new-subscriptions/learn-quickbooks-live-bookkeeping-service/L5lZiwlRS_US_en_US?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1088,
+                "start_index": 867,
+                "title": "Intuit Certification Exams | QuickBooks, Bookkeeping & Personal Finance",
+                "url": "https://www.pearsonvue.com/us/en/intuit.html?elqTrackId=ce977c54deb846a8acad11985d7f6dff&elqaid=2920&elqak=8AF6C3DB9B21404E06826951072F0BF63C87231CDE341A5BC42EB8D8A8BC7DE6EFA8&elqat=2&utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1478,
+                "start_index": 1378,
+                "title": "2026 Intuit QuickBooks Certification | NACPB",
+                "url": "https://www.nacpb.org/certification/intuit-quickbooks-certification?utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "Do you mean you want to **become a QuickBooks-certified bookkeeper**, or you’re looking to **hire** one?\n\nIf you want to **become certified**, the main options are:\n\n1. **QuickBooks Online ProAdvisor Certification**\n   - Best for bookkeepers/accountants who want to support clients using QuickBooks Online.\n   - Often expected for QuickBooks bookkeeping jobs.\n   - Intuit says its own Intuit Experts bookkeepers must have an active QuickBooks Online ProAdvisor certification. ([quickbooks.intuit.com](https://quickbooks.intuit.com/learn-support/en-us/help-article/new-subscriptions/learn-quickbooks-live-bookkeeping-service/L5lZiwlRS_US_en_US?utm_source=openai))\n\n2. **Intuit QuickBooks Certification / Certified User**\n   - Validates your ability to use QuickBooks software.\n   - Often taken through certification/testing providers such as Pearson VUE or Certiport. ([pearsonvue.com](https://www.pearsonvue.com/us/en/intuit.html?elqTrackId=ce977c54deb846a8acad11985d7f6dff&elqaid=2920&elqak=8AF6C3DB9B21404E06826951072F0BF63C87231CDE341A5BC42EB8D8A8BC7DE6EFA8&elqat=2&utm_source=openai))\n\n3. **Certified Public Bookkeeper + QuickBooks certification**\n   - If you want a stronger bookkeeping credential, consider a bookkeeping certification such as CPB plus QuickBooks training/certification. NACPB lists an Intuit QuickBooks Certification as part of its certification pathway. ([nacpb.org](https://www.nacpb.org/certification/intuit-quickbooks-certification?utm_source=openai))\n\nA good path is:\n\n**Learn bookkeeping basics → learn QuickBooks Online → get QuickBooks Online ProAdvisor certified → practice with real/simulated company files → apply for bookkeeping roles or take clients.**\n\nImportant note: **QuickBooks certification proves software knowledge; it does not automatically make you a skilled bookkeeper.** You should also understand debits/credits, bank reconciliations, accounts payable/receivable, payroll basics, sales tax, financial statements, and month-end close.\n\nIf you want, I can give you a **step-by-step plan to become a QuickBooks-certified bookkeeper**."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 8802,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 441,
+      "output_tokens_details": {
+        "reasoning_tokens": 70
+      },
+      "total_tokens": 9243
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

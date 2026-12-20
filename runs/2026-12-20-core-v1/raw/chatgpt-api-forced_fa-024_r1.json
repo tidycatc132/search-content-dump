@@ -1,0 +1,307 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "What questions should I ask when interviewing a CPA for my business taxes?",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_0e62856a42fd41de006b2868dd4a9c87d1bf82644900ec8c23",
+    "object": "response",
+    "created_at": 1797810397,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1797810419,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "ws_0e62856a42fd41de006b2868de001887d18c3dcaaab3903d1d",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "IRS choosing a tax professional business taxes credentials PTIN CPA enrolled agent",
+            "AICPA choosing CPA tax preparer small business questions"
+          ],
+          "query": "IRS choosing a tax professional business taxes credentials PTIN CPA enrolled agent",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://mycareer.aicpa-cima.com/career-resources/finding-talent-4/how-to-hire-a-tax-preparer-154"
+            },
+            {
+              "type": "url",
+              "url": "https://www.simpleprofit.com/blog/interview"
+            },
+            {
+              "type": "url",
+              "url": "https://webcast.aicpalearningcenter.org/resources/article/how-to-choose-a-cpa"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/newsroom/selecting-a-tax-professional-as-a-small-business-taxpayer"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/taxtopics/tc254"
+            },
+            {
+              "type": "url",
+              "url": "https://meet.bench.co/rs/729-JTY-427/images/Client_LegalAccounting101_Bench_March21Update.pdf#page=6"
+            },
+            {
+              "type": "url",
+              "url": "https://www.aarp.org/money/taxes/how-to-find-accountant.html"
+            },
+            {
+              "type": "url",
+              "url": "https://turbotax.intuit.com/tax-tips/tax-pro/how-to-find-a-good-cpa-for-your-taxes/L0cNUmy2Y"
+            },
+            {
+              "type": "url",
+              "url": "https://www.your-virtualcpa.com/find-a-cpa/small-business"
+            },
+            {
+              "type": "url",
+              "url": "https://cpalocator.com/blog/how-to-choose-a-cpa-for-your-small-business"
+            },
+            {
+              "type": "url",
+              "url": "https://www.aicpa-cima.com/news/article/top-10-questions-for-tax-practitioners"
+            },
+            {
+              "type": "url",
+              "url": "https://www.soriagacpa.com/post/how-to-hire-a-cpa"
+            },
+            {
+              "type": "url",
+              "url": "https://www.rubricfinancial.com/resources/choosing-a-small-business-tax-accountant"
+            },
+            {
+              "type": "url",
+              "url": "https://us.aicpa.org/content/dam/aicpa/interestareas/privatecompaniespracticesection/financialadminoperations/startingacpapractice/downloadabledocuments/startingyourownpracticechecklist.pdf#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://icm.aexp-static.com/content/dam/contenthub/us/en/images/us/small-business/openforum/wp-content/uploads/2017/03/open_forum_tax_guide.pdf#page=4"
+            },
+            {
+              "type": "url",
+              "url": "https://vpf.mit.edu/sites/default/files/forms/Tips%20on%20choosing%20a%20tax%20preparer.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.houstontx.gov/obo/solutionscenter/guides/ACCOUNTANTS_LAWYERS.pdf#page=4"
+            },
+            {
+              "type": "url",
+              "url": "https://extension.usu.edu/ruraltax/tax-topics/how-to-choose-a-tax-professional.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=YE5y1KvFJus"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/smallbusinessowner/comments/1tw6fpe/do_you_love_your_accountantcpa_please_share/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=Tf0SkYTOOeU"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/smallbusiness/comments/1cr0b2z/what_to_ask_an_accountant_during_initial_interview/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/smallbusiness/comments/1kqtebc"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/tax/comments/1vcom7k/how_do_you_find_evaluate_a_cpa_for_complex_tax/"
+            },
+            {
+              "type": "url",
+              "url": "https://webcast.aicpalearningcenter.org/resources/article/how-to-choose-a-cpa?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/taxtopics/tc254?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/newsroom/selecting-a-tax-professional-as-a-small-business-taxpayer?utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0e62856a42fd41de006b2868dfe98487d1a69ba6fb9ec8bdf0",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGj0BV3p6xh3sgboemfP-wMWN2mId0t2DRRhgIslIacS5FPdZa9ZOjnTW9XXmuaX3QfR_-XB35nddeim2gxsbA5iPRVN41S7Zlq2VYfyxIZqhCgXh9iUVC_Sj3KzrGtTD3bhR393i3ReZXVD9hNod4uL9s-zTCzK2FvVYTvhewHYXlvxSF9ZoYGQvoyJ2LJeaoyqsFewKOPrpWLEIc6FUGJYfLe-vBKw9W5DaK58JGp4VbYTx_1JYwbU5KDNQpQSZ6DS12Ig29-r2DKtBVtXYtDhhN9gvlak7e13z5hMjrRSTygJdIFukPtHTicG8dS1UCu6EIeuAC0JKACWRSWus0ZIminaUJGK42uR8hjfOgVC4aElE_Mgvq0XlsGLOVTP2mK7YwM4TyfO17kBT8W4zS_DcwVYaYp-UBnuU5xk6rbyNKykYLyUU2_nwTuKIl6j750-zVjgDTdOUpiEDF6hwDV8zQXxQbfZXr_QOb1k_oQBnGQZTvkxEQIusuFqWI6sa5yJvxF7gbcnK4bMLN9azg8wK5Mq3UYF6-8SjiNqSwH5Cjgb0VwOyMmtMCOHDQoWV_THjCBpK--P1QaqasgjdGGAl2Dw9TxX-0hfLaRxVMHZ7jro-Gs7brxNuLFtXC_0UPVQ1O_YX-0yLT-MJ31_AKVtiOwEk_KGOvUQO7QQ2Sm-GE7FzbSa2t-wEwDRNBgoGDVowD9WRe1eKq-RJKMnREGXCvln91dj_xA-kAYY4uPMwa6vxtcKmSm6r-4Mkhgxt-111bgmP4PNUWU2lpbddGISkW4KSTY8G7q6euQA9Nx5wcdHrjBXt6oZ3KuRPR6Qupxp709XK1LPR4GYcVhTxz-Fp7Emb2uhoisgzHzKRNh9_p0ARYV1Z9m1aTjmLTo3kgFBXYQVo_SOwBluLOY7Ec9OfhCjRyAMEIcxWZSMSnRdjzR3AxBDxMjY5JhufP6GsfTx0MMuc8Vzlk4-spCX0AvneKfAntpzhjIVDJhSnvoUw2ThtxoMPiZChNJfPgop3xtQtNEf5buFc98c7c2Afhc706qWkYtGYSmi2bh1rZU5O3cjv4wB-XreVkEWBl27jwiuODhe4wrSRl9k6i8nhxiiTE4HWzJ0jg1xjHhmfF5OUGbhJq1CRGDEY_MyC21B3z6FIW4XTDrMdw-J9C9MtTkxex7zi1bJ8kowbQHEMvezXHWaFxlTfxjczwVS0-aoe-NDF2jTI5dKimZ4w0pWx6MjRQAn1drSN7B-pb0i0cFvKKhNp3v4e4-g47-15-rUQFoH-xVvGQjmwyve3j6fJN-R0DD1OURB7CEt1tqzKq86oAj7c6YxsyGxlNBKJow3DDYZMJaM0S2W7bt4yHz_gzpvA90v7wRekImrlGHwfMdWcP_gTk-T_79cdf7B8inmeULpieYn3w-VitWbiKX04xmHyGfKuBh3ssHfssYFP9vN7dmt8mf9XxPL29qHh2qontWOWfysoc9FM1ceeK3tsNAy02h8Jd_EF2Ug5ZWde984-0dHPBMqtWdi4oiFFs0t0Pv7R_-N5moaWXV9CRWeXBCcsyRQHBbEuMi1OxIowF4-JaoklNTLhOAOFlBHRsvgKrHLj_8B_AbOlIEUMqCS1IlRJUIaFPgtxIiyBY1gxBLQqy5toiin6ZmsZY6M8MSdNYNFKZ2peDqSEkZMpPdgndcgXmOrTOER_Qhe-ZNxTwjA7W_pGZ4YFJwECzIEvDmx4sv1k_kzHKrgxIBnJqvkGT4ZuTE5VnBx1j4U5A3pPeWhL6E3R-OXhHVqFXM7xTQT7_DVDQaG6JGFzpZKu-tZivfE43OwP-ALQv58f-TuyNavy6qFIKgGmhvt-9d8NVtMTV0JaFnpp8vyIw0Bv0xDwmKzpHhXBa5VF8Sp8NbLJSX1ABHUHOn4ZUiG6_ae7s_pnbPiLztvcl15VK-SuZuFIfDUCNcZXZ1eh9YlAPWOsqlhoNpumZvMOqn1ht1Ys96om34agFOUSehtfsGq_yw3qvrjCcvUHfstQ8rmUWPrgbbH8iro-CEW2ZRnrzkQ61V5Db3wIazg3r5L_kNABWTCFmqFGooy9_f_vZd2thkSr0wneeUavXnlRgfM32AkdoSkLWPU1-PqgqpKHgRJ8wTo12_2-HSfCR_Vdtm_bmO-YRj7QfhM6xene0tWxfuJTV5W4kq_jy0Jv6HUzGkGzg3Y-p0XJioRycJKBZ4ByTILi8BSziCZuAePzjoNP1p00h7UHXD_eAsNhmU_rJRS3jiGDdQvmbgVXysUaNhtaqfkKdbPBfMISMW3WdxLB6mL5d6p-s8A63SxjFx4zNX64w3mHsYtv8S_LFNvKBXSEUPV-oPlYclF6dKbgrp7gd8M_Ko-stwQm-Vt0tdH90JMlUEzmh7uxmgACroGTQLSfEEFZ6XNIiRQX6eWYJmTIkQ63UG3R5ajhrtEy2fBgV3oiSlX66G2wN8xkjA4ZRad0bRPN_IPzHJ1jmovd-Zv2yipUTpd3iM-bApUzHYt9h9VJY-xhDRMxTAGTCaSJxmDriI-K6NVnEQigOWNXyTWZN7kzfKjkMFM53w1RlHK8eD5OFDDLh4RUnpzabuHRq3xF5ZhdhXdyneazqxknwQzi9NgDgPnIqo1feW2ELUCbUV-BQYN6SpgzN2-WeF0y20oLlRmfIcg5ZZpz1gkrJAGZae1hI2S8L0voUS5aI8D_yaGNvpbiaGEsevDY0SMqe4wd5CRKU1qXEhzhQQEPsPE3AtsQsBNp3NVF5hDAw6xm2Z_78lf5qQpABT-8ITOGrwXa7AkY4yhoIxSfq3sBNmx6Ki_rCUJvKlnWBX0CBdTIAEKl0vH-W8WXyRXhUo2Tmm0LjcuOMfXfJAVrOt6NaAsQ0daR7ZLutp3Mo5ogjz_aizgoNxRDRiSSa1YsOJ_k8BkC96PytORhpdmpf9E2k2__PSP8yiDpG1W8iNkB9PT8fKiTzGrX51nUpm_UfrPVMQhib1rJjbzQq-TsLRs5DtFeovtOfD4y_EFPReCCe_reHF99dMpqOTynlbmURHna2wxrCtg0hgTn0GHbSN7W2kIIQiAG8GXqhn9rWClt0OtdTBje_VajFhIh4nlz_gletpU5PUw7gPXAESOZcUWIauLVSWb0XEO-MKDiPZcs8nql168WhKL0r_GDI-losCrIa9UJm4uTCmpb_2DREqRPjzXBl-sQdGSSbUSkF4FCYrk3sXspFAZtfQ-fC7v68vMJrAJGXDeaQUcmE6OUQV5L-o9l3q5hNe7OVvO",
+        "summary": []
+      },
+      {
+        "id": "msg_0e62856a42fd41de006b2868e07bf487d19f5624dd17ff4aae",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 1046,
+                "start_index": 914,
+                "title": "How to Choose a CPA",
+                "url": "https://webcast.aicpalearningcenter.org/resources/article/how-to-choose-a-cpa?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1386,
+                "start_index": 1320,
+                "title": "Topic no. 254, How to choose a tax return preparer | Internal Revenue Service",
+                "url": "https://www.irs.gov/taxtopics/tc254?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2071,
+                "start_index": 2005,
+                "title": "Topic no. 254, How to choose a tax return preparer | Internal Revenue Service",
+                "url": "https://www.irs.gov/taxtopics/tc254?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 3602,
+                "start_index": 3485,
+                "title": "Selecting a tax professional as a small business taxpayer | Internal Revenue Service",
+                "url": "https://www.irs.gov/newsroom/selecting-a-tax-professional-as-a-small-business-taxpayer?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 4287,
+                "start_index": 4221,
+                "title": "Topic no. 254, How to choose a tax return preparer | Internal Revenue Service",
+                "url": "https://www.irs.gov/taxtopics/tc254?utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "Here are strong questions to ask when interviewing a CPA for your **business taxes**.\n\n## 1. Fit with your business\n\n1. **Do you regularly work with businesses like mine?**  \n   Ask about your industry, revenue size, number of employees/contractors, inventory, online sales, multi-state sales, real estate, professional services, etc.\n\n2. **Do you have experience with my entity type?**  \n   For example: sole proprietor/Schedule C, LLC, partnership, S corporation, C corporation, nonprofit.\n\n3. **How many returns like mine do you prepare each year?**\n\n4. **What tax issues do you commonly see for businesses like mine?**\n\n5. **Do you only prepare returns, or do you also provide year-round tax planning?**  \n   This matters because not every CPA specializes in tax preparation, and the right fit depends on whether you need return prep, planning, bookkeeping support, payroll guidance, or broader advisory help. ([webcast.aicpalearningcenter.org](https://webcast.aicpalearningcenter.org/resources/article/how-to-choose-a-cpa?utm_source=openai))\n\n## 2. Credentials and compliance\n\n6. **Are you a licensed CPA in my state?**\n\n7. **Do you have a current PTIN?**  \n   Paid tax preparers are required to have a Preparer Tax Identification Number, and the IRS says the preparer should sign the return and include that PTIN. ([irs.gov](https://www.irs.gov/taxtopics/tc254?utm_source=openai))\n\n8. **Who will actually prepare my return, and who will review it?**  \n   If a junior staff member prepares it, ask whether the CPA personally reviews it.\n\n9. **Will you sign the return as the paid preparer?**  \n   A major red flag is anyone who refuses to sign or asks you to file as if you prepared it yourself.\n\n10. **If I receive an IRS or state tax notice, will you help respond? Is that included or billed separately?**\n\n11. **Can you represent me before the IRS if there is an audit or collection issue?**  \n   CPAs, enrolled agents, and attorneys generally have unlimited representation rights before the IRS. ([irs.gov](https://www.irs.gov/taxtopics/tc254?utm_source=openai))\n\n## 3. Planning, not just filing\n\n12. **What tax planning opportunities do you see for my business?**\n\n13. **Should I consider changing my tax classification or entity structure?**  \n   For example, LLC taxed as sole prop vs. partnership vs. S corp.\n\n14. **How do you help with estimated taxes?**\n\n15. **Will you help me plan before year-end, not just after the year is over?**\n\n16. **How do you evaluate reasonable compensation for S corp owners?**\n\n17. **What deductions do business owners in my situation often miss?**\n\n18. **How do you handle owner draws, distributions, payroll, reimbursements, and fringe benefits?**\n\n## 4. Bookkeeping and records\n\n19. **What bookkeeping system do you prefer I use?**  \n   QuickBooks, Xero, Wave, spreadsheets, etc.\n\n20. **Do you review my books before preparing the return?**\n\n21. **What condition do my books need to be in before you can prepare my taxes?**\n\n22. **Do you provide bookkeeping cleanup if needed? What does that cost?**\n\n23. **Will you give me adjusting journal entries after the tax return is done?**\n\n24. **How should I track meals, travel, auto expenses, home office, equipment, and contractor payments?**\n\n25. **Do you help with 1099s, W-2s, payroll tax filings, and sales tax?**  \n   The IRS notes that small business tax professionals may help determine obligations like employment tax returns or excise taxes, so clarify exactly what the CPA covers. ([irs.gov](https://www.irs.gov/newsroom/selecting-a-tax-professional-as-a-small-business-taxpayer?utm_source=openai))\n\n## 5. Communication and service\n\n26. **Who will be my main point of contact?**\n\n27. **How quickly do you typically respond to emails or calls?**\n\n28. **Do you offer meetings during the year? If so, how often?**\n\n29. **What is your process and timeline during tax season?**\n\n30. **What happens if I send documents close to the deadline?**\n\n31. **Do you use a secure portal for documents?**\n\n32. **Will you explain the return to me before filing?**\n\n33. **Will I receive a complete copy of the filed return?**  \n   The IRS advises choosing a preparer who signs the return, includes their PTIN, and provides you a copy. ([irs.gov](https://www.irs.gov/taxtopics/tc254?utm_source=openai))\n\n## 6. Fees and scope\n\n34. **How do you charge — flat fee, hourly, monthly, or by form?**\n\n35. **What is included in the fee?**\n\n36. **What costs extra?**  \n   Ask about bookkeeping cleanup, amended returns, tax notices, planning calls, payroll filings, 1099s, sales tax, and entity advisory.\n\n37. **Can you give me an estimated price range before I hire you?**\n\n38. **Do you require a retainer or engagement letter?**\n\n39. **If my return is extended, is there an extra charge?**\n\n40. **Do you offer advisory packages, or only annual tax prep?**\n\n## 7. Risk tolerance and approach\n\n41. **How aggressive or conservative are you with deductions?**\n\n42. **How do you document positions taken on a return?**\n\n43. **What would you do if I asked you to deduct something questionable?**\n\n44. **Have you handled IRS or state audits for businesses like mine?**\n\n45. **What are the biggest audit risks for my business?**\n\n## 8. Technology and workflow\n\n46. **What software do you use for tax prep and client communication?**\n\n47. **Can you work with my bookkeeping software directly?**\n\n48. **Do you require bank feeds, reconciliations, receipt storage, or specific chart-of-accounts setup?**\n\n49. **How do you protect client data?**\n\n50. **Do you e-file federal and state returns?**\n\n## Red flags to watch for\n\nBe cautious if the CPA or preparer:\n\n- Will not sign the return.\n- Does not have a PTIN.\n- Promises a specific refund before reviewing your records.\n- Pushes aggressive deductions without asking for documentation.\n- Is unavailable after tax season.\n- Cannot explain their fees clearly.\n- Has little experience with your entity type.\n- Does not ask questions about your business.\n- Refuses to provide an engagement letter.\n- Wants you to sign a blank or incomplete return.\n\n## My short “must-ask” list\n\nIf you only ask 10 questions, ask these:\n\n1. Do you work with businesses like mine?\n2. How many clients do you have with my entity type?\n3. Who prepares and reviews my return?\n4. Do you provide year-round planning or only tax filing?\n5. How do you help with estimated taxes?\n6. What bookkeeping condition do you require?\n7. Will you sign the return and include your PTIN?\n8. What happens if I get an IRS or state notice?\n9. What is included in your fee, and what costs extra?\n10. What tax strategies should I be thinking about before year-end?"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 8648,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 1630,
+      "output_tokens_details": {
+        "reasoning_tokens": 108
+      },
+      "total_tokens": 10278
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

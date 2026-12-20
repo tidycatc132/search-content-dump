@@ -1,0 +1,114 @@
+{
+  "_note": "Reduced copy: the tool returned this result inline, so only metadata, the AI Overview and the organic top 10 were kept.",
+  "request_metadata": {
+    "keyword": "how to find a good tax accountant",
+    "device": "desktop",
+    "location_id": null,
+    "language_code": "en",
+    "tag": "core-finding-accountant-2026-12-20",
+    "crawled_at": "2026-12-20 23:35:27",
+    "serp_url": "https://www.google.com/search?q=how+to+find+a+good+tax+accountant&hl=en&gl=us&pws=0"
+  },
+  "summary": {
+    "SERP_features": [
+      "ai_overview",
+      "people_also_ask",
+      "discussions_and_forums",
+      "related_searches",
+      "video",
+      "reviews",
+      "images"
+    ]
+  },
+  "items": [
+    {
+      "type": "ai_overview",
+      "position": "top",
+      "overview": "Start with the IRS Choosing a Tax Professional guide to check credentials and directories, then shortlist pros who match your return complexity, verify their license and disciplinary history, and interview them on fees and year-round availability.\n1. Match the credential to your situation (CPA, Enrolled Agent, tax attorney, PTIN-only preparers; VITA/TCE).\n2. Where to search: IRS directories; AICPA, state CPA societies, NATP, NAEA; referrals. On Reddit's r/personalfinance, users emphasized verifying active licenses and testing competence with real questions.\n3. Verify licenses and record: state board of accountancy or NASBA CPAverify; IRS Office of Professional Responsibility; BBB.\n4. Questions to ask on a quick call (specific triggers, billing, availability after April, audit representation, e-file).\n5. Red flags: fees as a percentage of refund, promises of big refunds, refusing to sign as paid preparer, refunds routed to accounts not yours, cash-only.\n[Text shortened in this reduced copy.]",
+      "sources": [
+        {
+          "title": "Choosing a tax professional | Internal Revenue Service",
+          "url": "https://www.irs.gov/tax-professionals/choosing-a-tax-professional"
+        },
+        {
+          "title": "How to Find a Good Local CPA for Your Taxes - TurboTax - Intuit",
+          "url": "https://turbotax.intuit.com/tax-tips/tax-pro/how-to-find-a-good-cpa-for-your-taxes/L0cNUmy2Y"
+        },
+        {
+          "title": "Tips to help taxpayers hire a reputable tax preparer - IRS",
+          "url": "https://www.irs.gov/newsroom/tips-to-help-taxpayers-hire-a-reputable-tax-preparer"
+        }
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_group": 1,
+      "url": "https://www.irs.gov/tax-professionals/choosing-a-tax-professional",
+      "domain": "www.irs.gov",
+      "title": "Choosing a tax professional | Internal Revenue Service"
+    },
+    {
+      "type": "organic",
+      "rank_group": 2,
+      "url": "https://www.reddit.com/r/personalfinance/comments/mj7vha/what_is_the_best_way_to_find_and_vet_a_good/",
+      "domain": "www.reddit.com",
+      "title": "What is the best way to find (and vet) a good accountant?"
+    },
+    {
+      "type": "organic",
+      "rank_group": 3,
+      "url": "https://turbotax.intuit.com/tax-tips/tax-pro/how-to-find-a-good-cpa-for-your-taxes/L0cNUmy2Y",
+      "domain": "turbotax.intuit.com",
+      "title": "How to Find a Good Local CPA for Your Taxes - TurboTax - Intuit"
+    },
+    {
+      "type": "organic",
+      "rank_group": 4,
+      "url": "https://www.aarp.org/money/taxes/how-to-find-accountant/",
+      "domain": "www.aarp.org",
+      "title": "How to Find the Right Accountant for You"
+    },
+    {
+      "type": "organic",
+      "rank_group": 5,
+      "url": "https://www.nerdwallet.com/taxes/learn/cpa-near-me",
+      "domain": "www.nerdwallet.com",
+      "title": "How to Find a CPA or Tax Accountant Near You"
+    },
+    {
+      "type": "organic",
+      "rank_group": 6,
+      "url": "https://www.revenue.state.mn.us/choosing-tax-preparer",
+      "domain": "www.revenue.state.mn.us",
+      "title": "Choosing a Tax Preparer"
+    },
+    {
+      "type": "organic",
+      "rank_group": 7,
+      "url": "https://www.irs.gov/newsroom/tips-to-help-taxpayers-hire-a-reputable-tax-preparer",
+      "domain": "www.irs.gov",
+      "title": "Tips to help taxpayers hire a reputable tax preparer"
+    },
+    {
+      "type": "organic",
+      "rank_group": 8,
+      "url": "https://www.cstcsociety.org/find-a-tax-preparer-consultant",
+      "domain": "www.cstcsociety.org",
+      "title": "Find a Tax Preparer/Consultant"
+    },
+    {
+      "type": "organic",
+      "rank_group": 9,
+      "url": "https://www.youtube.com/watch?v=ziLZ4WwYXts",
+      "domain": "www.youtube.com",
+      "title": "How to Choose the Right Tax Accountant (Ask These Questions)"
+    },
+    {
+      "type": "organic",
+      "rank_group": 10,
+      "url": "https://www.bogleheads.org/forum/viewtopic.php?t=440604",
+      "domain": "www.bogleheads.org",
+      "title": "how to find a tax accountant?"
+    }
+  ]
+}

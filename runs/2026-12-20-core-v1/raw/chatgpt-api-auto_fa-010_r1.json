@@ -1,0 +1,616 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "Recommend some reputable online services that connect individuals with a tax accountant.",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_01efa0bc8456154d006b2865f5047087d19e30afbcbeb7c44c",
+    "object": "response",
+    "created_at": 1797809653,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1797809681,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "rs_01efa0bc8456154d006b2865f5c1bc87d1bdd583590f031ed7",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGYSRmE8lvcvhfV076CHILHrbPCA0yYo5c8Ak2Bf2lUJMX5DnniihsA9m2ke4pRgkm0hliBwwdXadJ0MXsRmMw3aG4eQWNXlK4GXOYRk9CexGuA8CYBNqxa5gXj0eWu5wItf3Sy0XbqP5a80p4ItIeWbPgNp_RxA4c7-Jx4fl-w5QiBvLHLEbCeJ7rTwQxRpzGLCGwQb-zOuuedRQ0WrVhs7Ie4_I5dmY0Y5q2L1FhukLW1nx6s0R6UscqZq2-RXnQrp2EoJdXtjfl7TfUT5VgIkwu6imNxqxj5N_ToZcipYDZWOGWOb9klDxflruLEEItGtAbo8rU97E9dG6lhUq0hw65dH7j7I9hsXTWyzsfh1bnSF3klzE8X3tbs4PR4hos7jmN3KwrnAIoTv4dtccYN5bmdMjgy2lRi8geTZXKeG7rj-s9xrE6oDKWmBcBJ4LnxE3T2UC8T4r3UVsRa-Eks6rprR_UvuK0YL0DvmRFlU2Fn3PBTTMHB1kXkq839iKnZaoG27OXtPTGQgbmygV1Igo8xyq185FiZsrygE6zR9ya0Mkg9CDTbQaits6lpZbIMm59DyaZxRTDJ-6GGKvBMnqMw4wwXHi0FKQ1FqR8JFlk6NvfeTkwtv-8-UYk-T0O6N14e18tQz_UX1YokDBNSf4dnHkHcf19a3wt8XZTBrIIsuaDG48Rh0N34ftGyEG1jaV6KodRYITULkkg3VClyR4tA36Wt7qm5tIVnA-g9GnSo8tTxon-b5meDCvGhz_VAEQnnEhQKjz2QdtAp7zDMTcDJm-aQnjF-5nwzPoAeSlD09FFG4TCddZy65dPJF33qvXVtTMvWc1bM9WLb4YQYMCxHlu54xfzhaEMCCSH6d76Rc5BVfkAKaAQfNXikoNWw-Wv29Cp9XUsbTrz9OzXNvRwMXcJAeLlOI_ds5rn0wclCMZYjjvUtdDNKpoHWHFzW4AmE47zcfKYfYgB-s1oNp16ZKpVgP7XGLlXZtOivIkbY9aX1qlFYx-y6ytrffq41OSrgBLUTeSGchkQOmKfZluhhjHtxlTEcKVW9xYsIF87hjR6J6ALJy9xU8etw0RNRpzjCcLPzZMnowvxyg2VreHkG0l32EeJOGc4Vo-hFuItE_ZIGtIStGeB_o64BLlU75J4dfI5QlQVV0aWA68Oicp019CQW6ltkmz2rtXz-NoUaSSY0oVXEKcnWHW2zVHMl0NE_xh94KjBwLS0uxDn1TKyhJ4c49goq9AQWq_-_XN_83Sy7cb7V3K9VRNOiPUvfMG9Gu0V8jDtNAjAhfTYMf75zQxeYAmwPN5GC6jCltPkFuI4MSMHsFh87gWIhysbwA-IsRza8DEQ5Ve7JcSeBEl4-3XN-mIWlNRT1GhYUnIwgA-aN-NwgnjAs362RTpTr8D9YpcVP_wbnppydjzqNqqQ-HaB2CE1o8v7LGBA4Q5zucneX44Rut5TWAXMo3B6nyiGzhwoc6WBitszKEj4gRy-BEroYpm0iPnNXdi0xJ0AHtLTJF0h3QL1Xzsko7yTWbKXAAGERND3Up6M_uYfkAzDaUOYJoDfL2sdf3xqAx4n4rPM1JYZg8ns12HOJyHmkt79FCQ2fUEdJ4H0FLIft7gz2XjKaZojwVn3lXPVi-EN68n-0JAL7kzB36YU0efK2G6tEyZt5ev8W3--ti17MBG6WqZK0UYMsL9OuBbllmWPebe8a6dgSipQkDmVyte6Pyz2wpi4cGh68mQwaynu5S52g37ayH5_nYBIHz_-r6zF9ZoGDblQ205ghdkPKSp-I6aRYI7S83VYX9UesL41jp7xnKBtMnc76MLVxk5xRwA8I9pQzHQd_d1ZiogkXdJEUfJwLNfZy-MV5RthJQ6Iup9iGhdL2r8TraqfeXmMfzCmXMg901YhSR2GIC0YjzuqkHHaGAvq_nM0ElytM4muGH7cDoG2bPvbintxmq3xBdwH4yitAfB45fizHWgEmfawCo5nuziBEovq4aqrDCaeeUGT0DxiLgWDSPCm7vLUXVCoXkUXQfT68e4YUvwfoPB01uOCITs1QnPRtTq_8m4oCRXldx6NTdCjB4PIKFuJ5dI6EeTkVP4t3VZkS6uVFEaqdeyVSmGp-OQd3M-tZhOUQW0RCJ-CZvDi26WeXGymFbT4jQBSoFTIpaV4HG_B1ayCC-y3AyuyQ_6pdITQONzapW8K3l3u9qK_4cHJYBJKRPSXln3LQKBmmNfdsWS0L4U_elGCDSlMAZDn-xnCKWqjAKdQL6X2qq8sN9vFrQTWgq_84fn_tV9ZnZZQoslPCRFhRG461feWVA8u5MKzJI8JhjH0RZf4Be-yH80KzonaYUopaz8SeHKfUFa9MgUFD_7k9erT71l92RBm-h5ZuWvrSHTqEmZDOwr1EGmm9aKrjQASjpOV4pu-Crl8g4s_REzJ8A1qs3242TxubwLlAegguycv3yHHEutR-BIvwnbtKiruJS8-V75aU04HmyfhnJ4Rwrgl9fWMtHxjExdMsjuXLvuAfPAedNvNgiGvjMrQCfaLm5McgkyZV-XfmvUBOABwsBJUBr55eqiOB82c-jZBa6Mk9uW2r9G2uebMfQdobrOVrqkj5ESFJh8QOkZsuMfLVlzgJZrKaChzmh70TrsNFYGlbdi6smNy8j50QKvFpNMso0ofgl8ZS3H6leb7YqW3fJ6nJBTlZDUuxMdiNHYGABXRKoAxabjv3u-2aT3AdY4Wpx2DIKYZxgDx8099uUMVayRQAs8srkT6PIaAEcC_D2u9KR2ht4vk5JtlfKDv9g9bnprdfqJzu5VQK3tsFvUi-maaNn44m9Em1TOGZ5yAWdieeRrrjCHDfZLBrp2kvMlbEGPeM2Jf0vyvI5kmY_jagLZSr8O7pFHcW0ZFKrtMFx9A==",
+        "summary": []
+      },
+      {
+        "id": "ws_01efa0bc8456154d006b2865f62f5887d1b343e98f7987e9d1",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "best online tax accountant services connect with CPA individuals 2026",
+            "TurboTax Live Assisted Full Service tax expert CPA EA official",
+            "H&R Block online tax pro official individual tax preparation",
+            "Taxfyle individual tax filing CPA EA official"
+          ],
+          "query": "best online tax accountant services connect with CPA individuals 2026",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/h-and-r-block-usd5-million-settlement"
+            },
+            {
+              "type": "url",
+              "url": "https://www.taxfyle.com/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.taxglobal.com/"
+            },
+            {
+              "type": "url",
+              "url": "https://turbotax.intuit.com/local-tax-offices/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.taxfyle.com/about"
+            },
+            {
+              "type": "url",
+              "url": "https://turbotax.intuit.com/local-tax-experts/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.douglas-cpa.com/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.taxreturn.cpa/"
+            },
+            {
+              "type": "url",
+              "url": "https://ttlc.intuit.com/turbotax-support/en-us/help-article/intuit-product-orders/get-turbotax-live/L2kcnq0BN_US_en_US?uid=ll4d4z0v"
+            },
+            {
+              "type": "url",
+              "url": "https://www.ramseysolutions.com/taxes/tax-advisor"
+            },
+            {
+              "type": "url",
+              "url": "https://www.taxfyle.com/lp/business-filers"
+            },
+            {
+              "type": "url",
+              "url": "https://blog.turbotax.intuit.com/turbotax-news/new-turbotax-expert-product-names-126961/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.hrblock.com/find-a-cpa-or-enrolled-agent/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.hrblock.com/tax-center/wp-content/uploads/2026/02/HRB-Reviewers-Guide.pdf#page=14"
+            },
+            {
+              "type": "url",
+              "url": "https://www.hrblock.com/tax-center/wp-content/uploads/2026/02/HRB-Reviewers-Guide.pdf#page=12"
+            },
+            {
+              "type": "url",
+              "url": "https://treasurymetric.com/briefings/briefing_taxfyle.pdf#page=3"
+            },
+            {
+              "type": "url",
+              "url": "https://www.hrblock.com/pdf/hrb-factsheet.pdf#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://www.hrblock.com/pdf/HRBlock-Online-Services-Agreement.pdf#page=6"
+            },
+            {
+              "type": "url",
+              "url": "https://accountants.intuit.com/taxprocenter/wp-content/uploads/2026/04/From-Lacerte-to-ProConnect-Tax-Why-Our-Firm-Made-the-Switch.pdf#page=7"
+            },
+            {
+              "type": "url",
+              "url": "https://www.techradar.com/best/best-tax-software"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=Gmf6WDzJJgo"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-filing/how-to-find-a-tax-preparer-what-to-look-for-in-a-tax-professional"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=C2JGXyZ2htM"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/taxpros/comments/1yo8sob/question_for_new_solo_tax_practice/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-software/kiplinger-readers-choice-awards-2026-tax-software"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/taxadvice/comments/1waohko/introducing_myself_a_cpa_who_moved_from_tax/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/smallbusinessUS/comments/1tvwe0o/cpaea_for_tax_prep_and_advice_for_next_year/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/taxpros/comments/1t033xm/im_the_cpa_former_irs_agent_who_went_solo_a_year/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/personal-finance/the-best-tax-prep-software-for-every-tax-situation"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_01efa0bc8456154d006b2865f88c3c87d1aa4f4d12e69ecaaf",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGYS0Jc_6JJgHf5U0fg21FChkL_Wji9wUlJSYYACQcSdL01DeV-Lcv8TlB2dx5YwAh1G0WPljmT0fU3BG86Hge3QbS1ys1gDro_I3aKPYzxrjCLvEYZR_LyCAP9PMZDSJy5UjmKQX36srPu_j9VU3zUBkRphGMkhMqSE58X8joqu0MCadgAlVa1nA2tAAKaO5nXwKO_VL2u15ZktHRsdjGK5iIZK7fExb4YxcaolStchMq3GNB2DDcx5XIgoCV56S1tpPj0Pk811Q144vUFzXWBmlNs76QqOrBJ0Fwi1GdZkS3LSicuIRaAtnlGEFFdDffCtHuNsidoG0BexqxKP2lSdRaqF6ZjuK4fU2ExcKYbajLB7UlWTLLkNpARsV3CEbzn8Y2QogF-P4Cg5jl-g0A5wMHNC_rOqnEvpebMSqaw3yi6FWdA__ygEsO8ZGeOG6mEUGBsw2Lk-OO2ULGkUIPhGBnbgnO13fjcTb2-Mjk0kT9jPsIU59hvjgsPaQEy98N_ELhSq4Vtv9WYum3VfHK0UJCQw9Uj4m-bkw4IiX6PctLw8X9H4kUyi_HSkJKOK9s5R0RebZlEb3ue1hF4UUAquLNfHzdu9H-y40dV4nGAJHA-KnO_ZQXhzPMYPLhHs9aebO43CD3F2lZJ5e7XQRZ7F1h5LZiRpfMcu6_r5daS0XP6awrat8-_EbbaRzaEKGTE6MQDCWZ492ooy0ZyeYZgf_heJUm2tUOO2joP9JDU9kDSkaa_Ecdo6KmYr2lpn21APd3TidWic-3OcDEkg5dmbdtmaOPm3UrMoYcPxVSWQqZWWhyyZp0xMD9iCyEkjmPqtUjqvxWPvIhAoupXFp3LwOiBr8e4wt4j9YvJqGg-rSHs-fKQuBBa3lN-sfG47T_aBw1MJU1GnWO7QTviImXYP55SpRhPHc7b3m8XY_warSdZbrpRJt1_VZIeZit8ixbkojcgDG_p7svfC4Fg8LUxGAjN-lpZ4sSY2I7om0Vdv4mj1qJe7wNVNSIi1YznRP0pKFpxx0K0WpReGYRlV1MQOLUDZcWjKvdmt8XuNN42NQknb51TUSLRVysljVCakfkFXRHv7z50WkebrBRENz-8kzZWTOnpRmiPPhDTDK0XRXyIPfIMJzEGE8LtPVECo10yo0A0shpCnm81d0IZYeuIVggx5UlrLHfuFHv-MnPFKKJpiRBczQ7emB1K3QzEvwdzJH6E76BR76isPMI0PBxwLvcU2LcZiLRou60ny-dSqVu5QTMZzAFzjYjA9_uRZUbObqryjufWgZAlolDxO2FLMOsm9cTQEH7l69qIMmqrxyK28h4C_vvtPpe7sWv_IeywnRC2_eP-Ej_RNJvWzMwvbzbn3oo5s8zrTSTeoE_1vfvKrLOGnL2zVleI3TSf0I0XMAIdWlenZjD3wd-1XHUM2gvoRsTplwG-hSvfIQccoELXh_MQCiAL59kOZn0_F-Bu7J4brf-m5Ml_Ry1JbikIqV8-I68gSwEulx5bD1h1YcOAegs9DI--38A3sPJncnDlLL1Pikb4ceQJyb8cbO6TI09cdAC0WWVNkdSjOPg8O2d0nwH2s8FtP6MrHZ7DZeOdC_RyEk2iZEgHHJMnPwYuFdDDtfl6hAEuO8lAEUt0LwLDdY9yPA3jjoWgdO5qTf5yZitzBqdPxWNxoThz5asgLX2AFvavyng2lSFW0pk6r6E4O_u2o4LNvn4ojFs3W5P29iSCY_VUmfSdr_Zo3gDzA6JzYGhBT9bvIEZaxLS9zw-VBIXyrUrzJezYol4qWhvVKYon4o2kwz49RLSn0yGqRubRh97ZcwDTvqi1ZDl1kDtUUw6cjjcKOywDWD4m8bu9DhU3Womini9NDW5TnlwoFt-YDMtbY_PNWNKL_T6dyhQfp8y4lU7k3lJQALlx05GKRUX7KdYfjqLpoqSoFzTG6djfIYZqjLz7HDS7F6Bc5FjDVkzOVcHRBzOP7f8LPORg5Q8ULUd-oWqtU6c4IEMLzU7fFgNGjVGdIhC3dyiUPmHukYS5R3de3__Wx5Xh3uhuqvdt3Szo_Egn-HDlhBiIIQ4j-qIe0OqhWWAEdkf-UOAonxxYNScvwkoVNi05gfPCa_KxRKz57Tv13NS0Q2o1q2JNhObpIk__OQGVlyNBDZruJ9GZmk-0CQHTvGhtfNIAi6YHHGYFFQ2jiPF7O7BPtSQfbVV7f_xdkID5_20hqesZH3yIul0BqFYV2MV_NQIblfXaXtGMpfRDn0EXYwRkz2Qek0gjimxJAfRjfwlUesWIQHCJskrswcVG45fQiIzJKCit9VL-iTvzDATVulvRfh_i-ApxTrPJSIGaFweBXszZVZpsv0J0LSPELF2ro7wk_ByoK1Q6X7dobyLEIKelihEg4s2ZwdteiS4p1E-59pQETPN7jBpnXg9b8QHPY3Evon4qruiuncFcoO4jBWa1c5AnLXwrQztiHKAWRk7fF3IH67yoAXwDLQ4RrZ93xNUJV-bPDvUUvti8qO045bpXy66SmrhKJe7qvwmJZoemBH9qlATs1ybgdU273sqXJVbD86vx0s33vuHVXSDawZR8bAmNQDzgFZl4fIzNk463AVtfKyHIMKqg6HkpcQ7_yvA5Y6vL67EEQ84RLR3Y6KUr7ZQusZaDKroFT2aAEsSlTPaTqdODfTgk1OUmkM98n146eX9P9-3WimHbUoydb6y8pZ93gIKQoKXDzCtTLOq56FgLQecm7XNKp_EeWpb-520UQvMWdhPTjJgBuexRawNFhq1ZlYSFPx2otvALnzu2RHlRof0Qo6dMw0fFNP-DLn7JQJgOOvs1z--NNb74JzPOMZAkBZc2RrNMt-0G_ObW2JIhGGrklxq7aOnimlF5_B0qw0VzicV4HJ-uvFa3Xfp4NapWl_fnriUCpLVYmb2lrcBrqdmmX1LM-io7FBXJzJRZXvPvTZ-rAxOv_N6gSoaAuq1dpHGNKJW4GIDUfuOWHTe133e52qpBjJfCAUEFt8zRIngBiuOJ5HdUYo0JNpMSKow==",
+        "summary": []
+      },
+      {
+        "id": "ws_01efa0bc8456154d006b2865f8e98c87d1b9741c83b569e08d",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "IRS directory federal tax return preparers credentials and select qualifications official",
+            "AICPA find a CPA tax accountant directory official",
+            "National Association of Enrolled Agents find a tax expert directory official",
+            "Thumbtack tax preparation CPA online reviews tax accountant"
+          ],
+          "query": "IRS directory federal tax return preparers credentials and select qualifications official",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://taxexperts.naea.org/expertdirectory?trk=organization_guest_main-feed-card_feed-article-content"
+            },
+            {
+              "type": "url",
+              "url": "https://www.naea.org/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.aicpa-cima.com/membership/landing/membership-directories"
+            },
+            {
+              "type": "url",
+              "url": "https://www.globenewswire.com/news-release/2026/03/26/3263350/0/en/naea-highlights-find-a-tax-expert-directory-as-taxpayers-navigate-ai-driven-filing-season.html"
+            },
+            {
+              "type": "url",
+              "url": "https://cpadirectory.com/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/choosing-a-tax-professional?mf_ct_campaign=tribune-synd-feed&utm_content=syndication"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/taxtopics/tc254"
+            },
+            {
+              "type": "url",
+              "url": "https://www.taxpayeradvocate.irs.gov/notices/paid-return-preparer/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/newsroom/tips-for-choosing-a-tax-professional"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/faqs-directory-of-federal-tax-return-preparers-with-credentials-and-select-qualifications"
+            },
+            {
+              "type": "url",
+              "url": "https://www.naea.org/what-is-an-enrolled-agent/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p5227.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://nasba.org/wp-content/uploads/2026/10/2026-NASBA-Annual-Report_FINAL-v02.pdf#page=32"
+            },
+            {
+              "type": "url",
+              "url": "https://pr.mo.gov/boards/accountancy/newsletters/2024%20Winter%20MOSBA%20Newsletter.pdf#page=4"
+            },
+            {
+              "type": "url",
+              "url": "https://a-us.storyblok.com/f/1015104/x/f745a68642/0623-california-cpa.pdf#page=8"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/CamGirlProblems/comments/1s5u83s/cpa/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.houstontx.gov/obo/solutionscenter/guides/ACCOUNTANTS_LAWYERS.pdf#page=4"
+            },
+            {
+              "type": "url",
+              "url": "https://us.aicpa.org/content/dam/aicpa/interestareas/personalfinancialplanning/resources/practicecenter/youngemergingcpafinancialplanners/downloadabledocuments/08-yepcpafinancialplannerbrochure.pdf#page=3"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/AskCPA/comments/1wxwa1p/how_to_find_a_cpa/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-filing/how-to-find-a-tax-preparer-what-to-look-for-in-a-tax-professional"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_01efa0bc8456154d006b2865fad97887d180e4c64b6d8347c7",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGYSRiUpHVODgpNNodwUN_9WzGLVMr7QoVlGm0iX3hUuQddL0DPp5CU_cHAY4yvWaNe7g0-PizaluBmF02y5Lb1PG0UP1ULbhMVe62XS0aIoYXtUU6fodBz9URQUoyOetSF8XAcldBSXEWH-a1YMEldBoaRjM2WQ3qU6g9BfiJMJ6ngY1-ix2E-a10mgV45_JUA4Gt2rANNcB0fokQ4CI4aU9wBI7HvqVrPDc4Xbiw4B8zg1mmbHD76nFoErm4fDxgq5tAuF9bZ35UTlaK8NdUeAh2asT4Vm7cwhkYxQ5EgWq8bBgAElJSb-BLQVr5xu6gJG314ATXrUokvVOD9SzH9dUZQg8gYIH2KHoQDfPrsJDMN0yYzMcW8lK3OqmFORZ8cHbWaoOmXhzXTs2hRaD6I7z8jXcUQfyIGSQsHOtkEiUhT-IlP846TPdTGYa0R_bD9Bu5n9LYIt7ROsyIYeB-UeZ6s8GNV6R4LLkmFgUgwai-Sy7EmmnDtBbtLupXtvChTjaKyyfcH5zA55e5i_WekzsqP1ePyg-2tjfwrU9qNEK0vDQ2YL3ZFUWcPEVbeBaGZkCZ_FmEljoleFi36GEhV3EDL0yZ87JOcAEIG6sTE5eGKxZWUw8uTa6isN9RgdGEpBnUnPavkriFyrAFsz8W-pcoitkLLf18ThK9KiOlWCMo2De4CIYvimxtx8sR7v8WDqNt9x_5EZHGWQ1aabatl5JPXgPR3qSXvEMy6aWk5iZMscS4ZtDY6G2waR1kvVj1qmccullmiNeq-jLwfHMvJvC0vztSEdTwfxWkaVUWrqFdXTEuiFUqe5jGSFrfDXOkAZ-oGN8VyBAo6S-ojKd0M4m1uJHwFxqEpZHLbEIqtOl2r9b0ZiIphzEpIN3m1AcmIa6GbGDatDGkoNLpodfXaidsmp7fdid12VBzXxdqKscS91JYG--95ZAWMxWcubujpb0KRLDzU3xwd2O4KdjvJgg5XlD1kXL-o5U21yGSOfRy9gKqwKwStsTl-E7ihAOccpkXy92O5-UNeKHz4JY4UC8AQJoOQmx5hlbZ0HIe1DParOnTQzaTZlcA5M3tDpknpQB9qMJEB9TA0-X6uXOiU7sjxPaRuV1edi5mYVoWogNLwBmuK18F7jTld99LjUyxt_yceuqdTu-iffsN0aibtmeP8Xx6-slJQm7rZcMdAAe59fScPgN60Sy7XPgbsCjLkbi6LdR6492WYDTA3rO3bKHEegG4yiv6GzjII4hEiA_xx6-slrDhOluetFtRNcrHqY5pmVF28ODkBq9hcE0-7eb38CVd7yY3mVDO-FlF_PW0YWTif4gDmOKEe-yqYfpTAWEiRQB6uaOGhiIkRccFLorzZOmkuXm0O2lDNeswi7bt_qMqLZj_CPIF3f3PadOycQoAJrpInZhhv2Q78ykUrbGgNDnXdCA8TwPqusEGitInjwxpAwWr93zO5W5QFOx9nzvdAiE7dUHD-Zbl9jOO0mw09b9YH9qJSwKmXMw9Q2ntSXIe32GujUhQswmbgtYpIDVmQ0eRALP-PBLcPBBsWGIrp_EFC5ilbu_MPxfROENHFJZboHe5D-j7TJg9xuo-DDwkiKLynZTYaSBkmUA_m6hYKocsz4r6Lm4e0HjRqWzxVo_GFn4Eg6fGEyiWhZKlbbnYhu46Tfgxk4zXRe72TOJhjjujdYx4cx60_LeonqrJMEJzdu6e7vUZJYq4IVTzxkQ-XzZ1Rpu6PBfhnNEqWh3F1mszICO-aqeRbddxVxoYpMrnzHwqdvqs7hjl7C9JHqYyqxvPhwq3SvvIX1KtfpgCIza00fMyv_24zg004wp-C2mm4QpGVSN2DCEkNTiMM6T3dgTVFFNZNdqalyq_P-8zeeeb7KNLaophmmtG19-nefV8jZH_iZ70fRm-BUdYSW_V_WcWcUfHQDh0IxKIsrxE3MUyoNi4fO5oBhtKVfBHm8ht9U6Cf6jIZBniU9meevC1J1P_k1pYVTXxTJrwhSnvXONUjbyqm6q1Y8w4mOxPBE3CP0_83YDQjPfXe7Flsb2BWZBeDIW01aiGZ4rmW-weVtmWRs-B0aP5MxxVCI4jZFU82H2a_r2p0g0LXB6DPHNk23vh1XSESEZCmy9tBhveCjkbO1X_z9ATkdf8-FlYZg8JS7ru0coHKUVcbdy_51gm41Rg7y6xnWYakDBK3fgo0ildigEyDHEAAeGyeBfkApENP5uqZm2KW-XGRp4SlcPGQmnyGP5AMi5-Dd1foDjwYxq614jeGSrhlsMiM43v7tD0fiiDgighs6UEo6nuBh3JDt92Lro6HtVgupbXSbJj3q6rJg-sGab2R0VtdpBCrbNXKpvbZPRSLdeWvbe3VLrv9Dw9c5NFl3z9NLQr-tGgW-i-RR3YhL0s3vXpPkOmiF8iZRs-VWi0dQ7XUE7w14eVqzs-FLl4eVdfrCh8BFbnk2RuDFyD9Qfn4fnlPLm__TJumoOcsQNPawJYeDDm_rzrKf7K7domCTY2DcSz5i2wbScgfxgQflQp9AAA958ziBJQMcf0nmnH4rPkjuiWbY8o_AjCrkxpFgMJyGFGhHV0skTCSzK2j0ghxUdU7uhZbRLBQma3HBKhPd5B7QMVzSAaFAZwl-y7PwW8KcdiJYto2bJ4SxOZgLlSziProLPe-lN--i7dTRBullVsoirGgwqJ0yrSXcyiMR-Gj9P4MKu6roEpzksPTi3UlrZ0NBMdTD9BL61yGwCyZzD_rxZcKGkSu6i4T2Kbl73bOlLcyvVLKiS08DAqnZtFXFuMjJ0ek9o8mceJRcayHBah-0uNx570QXLT1ORG0M4O1Hr0904jcBrodUoUiJGBqKTdZaJFqHUn3hyYtDeJVnVMlIDKcIpG2o0Qi2NOjWPBVR7QXVZavQUVEckGgN9CsgfBtBYRoZSOQPCm5jZWC6D9N8pCAvo9YD9Sc8KNykr17a2Ry_Ck9atjohOve8rYy-wI3eIfcmYB51jx9zTuGeFy3Rq4T4etP7qk5HGuEHF3YCYuFZtQH-XdDA1u8YZi71uMDy25Bsejb3FxFrOJmqT1SYuGkU5LIIV4u8G6xwIgDhF23yQxUT82NZvYRiaXQQHgRiHsf8wL3_YKzrbRnPS74tVxvenpx8dUk6D4nMBfOpWXYA4rtHScYwMMM7ATzOGfvAvaR3roygQhVDiUGxM6CSudVLQ5PbaaO3Fk0VzV9m_WSK0zJC5AM1GKERO9bGK_g9X7X139Rji14TLbnRKFpeqrV-4FZaixTTpBBL9_x22sRZxZ1atpwxgi-uH_z7YxNSTK0EsgWaxDJ31wl5P544uxpG-ksi9LHgQhbJZ0THg8mwK0EzVhe4OnNLu4jg18SMy5dLYWQFU9TIf2en9yfUVdC9aLDCpF7VezLafjcAMUngyW-bOyXWgqFqRGYObjePmsJv1HKnCWY5LsfWXbSzchzgaONMbL4j273QgTh4Yml1K67yvQ3KBlGyp7XTl5mDu9M-2D3IXSo3jVifLdRLj36rNuPwXIQfL0elJYfbHkOrYtkCX-6-N-6ONzmB_yaBYKG6YKWMOR6p6hiVM-M32vvyPbnCsaBtbwATZN3ij7gjrPpb11JKhLuGzDnH8LJsZYphGyh5X8F2xyPW2vtZHj1OI3UYvAcjVSIwNRYZEeWcQbYL3zy4YAIteFb2oL91ZOeBu-PAohEz3NmLChdZ9t4mdpXqwR2LiZJb1Fioe_Ehzf-gKlTPh2BqnmRz4h2l2CVjd4y0z-uHMtOCR1GPDYVO6W0fHSSyw_inOxtnjErZUm6pRLquu8PuPxLCzjxMeaeQ1rIfTISTg5qKjNWft_SMH_VDy6b0IDrbzYW3EDaQl387TvfC0815kEUb6wbheyoElvl5fIAhS0KPd8Qh1UGLRGUyUKxJI4DSuFdx5dZ6PLPSUR1cthvacuIELzMiDYf8jjWvHJp_n8z3vtJ70IZrhOIIlf_uXHfSX0F734cs96ZbIQ_anrCPaNcYHA4hXSIkZ4A6hbJ9VzJvOWi9-ttqCJRKgsw-cAKas3so7IPJCLsc6LwvR2xMmE6miM2Fo6ER6RR7WYIhQLEO3Cw3ld68XanqFGOgiOG8iJ7qny9jlTzLlidChIEz3XdGtZAdipvkqZ-jletEX7stuiTbkZkjiOCBFM6zPOoojcSBq_vcRPU3WNLcroatCI2Rsxy3DwXb22GFkPfr9ZkiHGMLOkgp9NzoIUF5SBKA6cuecA5FkB5Xov_tQLR-egdaflFiF6lDDPLYyH7nkDj-53emJ5fIKlzliihtcnh99pnvezcBDkHGyI_hObMaQEV5CCFMwaGY6PmvlQKUZgybU0XxgkhsWkabg9V5k_tC3AAL4h4UGofbrvlOWVHquEbm48lDFi3SR1WJJ8a1fdugBMvTOY8IJYnrbazr7KwffeFFTuV8M6e-KdATDWbLPVMKVby-aU2RQ7n1yB4IN5bi8NOVeK72Ut1FXrl7ON_0BnsMHeAxInQOx7wM82o2VtfZ5M3hzkRSuq3UGItS6SXrlWLKLxNqROM_do_tkzRTUeGEY0yo_-OI4uq-0kgwccrNyg-9R57is3ZWFbmgtawcxhZwLvj9UrzRVD4mBsezw_TnKJ2KdLX_kKy5ue8ee23D6Yvl80Wd6WLpAX4Hsq8RuMtdviFbTbHX-LLFEVxiD2PnWdWJ7RnHKs98RBcORoD2WBY_83YZZEVpKhBWmArVAIuWkpsUSmn383ztLyyUz4vItFYdkv8QkK9TARo95KVeElD_RhsaZVnuU61JZGxYUabW2IKcpXgK6mDwEOJYoYwx57zU-Bfn1joCUamM5IUnm9hbSVJgaMWn0ciagSznvDl4WlA58zdBxgxSYO5C8YfTeO-Fz6RYpbrAkYwH4sHCT_YiLG-Ak4ChrOZpeEWA3a1vE4ZWJV2nyE37SDoztsMJeLbnYQzftXmEZioDuPQGhy3Txn6Zz7tVR1gKlqGj6-2tBUUTW_sDer2JUPCW_REl-LM55jXNYCeJHB1a6pD-4eNcHD6dOqKpHaD5wYHJlmwB6AYp5koNp5HK4GCfE-l6JFrm8DGCNqvAkdhnzCyCysIb6AzyZOVlUALx0tlKr1KEPKrBqCoHOvn5txbeVja-lAjzfg==",
+        "summary": []
+      },
+      {
+        "id": "ws_01efa0bc8456154d006b2865fce06887d1b818b2261dc07885",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "IRS Free File official 2026 income limit VITA tax preparation qualifying taxpayers",
+            "IRS Volunteer Income Tax Assistance VITA free tax help official qualifying taxpayers",
+            "TurboTax Expert Full Service official CPA EA tax expert prepare file return",
+            "H&R Block Tax Pro Review file with tax pro online official"
+          ],
+          "query": "IRS Free File official 2026 income limit VITA tax preparation qualifying taxpayers",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-planning/year-end-planning-for-high-net-worth-families"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/h-and-r-block-usd5-million-settlement"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/retirement-planning/smart-tax-retirement-and-estate-planning-moves"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/usd2-000-charitable-tax-deduction"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/education-tax-changes-hitting-your-wallet"
+            },
+            {
+              "type": "url",
+              "url": "https://theweek.com/personal-finance/dont-overlook-the-charitable-tax-deduction-this-holiday-season"
+            },
+            {
+              "type": "url",
+              "url": "https://turbotax.intuit.com/tax/software/full-service/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/newsroom/use-irs-free-file-to-conveniently-file-your-return-at-no-cost?utm_source=chatgpt.com"
+            },
+            {
+              "type": "url",
+              "url": "https://turbotax.intuit.com/personal-taxes/online/live/full-service/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/newsroom/free-options-and-resources-for-preparing-and-filing-taxes-in-2026"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/file-your-taxes-for-free?ref=financial-freedom-101.com"
+            },
+            {
+              "type": "url",
+              "url": "https://turbotax.intuit.com/local-tax-experts/how-it-works/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.hrblock.com/tax-center/support/online/while-filing-online-return/using-tax-pro-review/"
+            },
+            {
+              "type": "url",
+              "url": "https://ttlc.intuit.com/turbotax-support/en-us/help-article/customer-full-service-product/full-service-work/L5xb6JkMD_US_en_US"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/newsroom/2026-tax-filing-season-opens-with-several-free-filing-options-available"
+            },
+            {
+              "type": "url",
+              "url": "https://ttlc.intuit.com/turbotax-support/en-us/help-article/intuit-product-orders/turbotax-live-full-service/L7EoTUi2q_US_en_US?uid=lddlt7bg"
+            },
+            {
+              "type": "url",
+              "url": "https://turbotax.intuit.com/tax/software/assist-review/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers?utm_campaign=WDYT_5895&utm_content=link&utm_id=SPEC&utm_medium=flyer&utm_source=web"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p515.pdf#page=80"
+            },
+            {
+              "type": "url",
+              "url": "https://www.hrblock.com/tax-center/wp-content/uploads/2026/02/HRB-Reviewers-Guide.pdf#page=25"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p596.pdf?responsive=true#page=25"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p505.pdf?mf_ct_campaign=aol-synd-feed#page=44"
+            },
+            {
+              "type": "url",
+              "url": "https://www.hrblock.com/tax-center/wp-content/uploads/2025/01/HRBlock-2025-Product-Guide.pdf#page=23"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p509.pdf#page=12"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/irs-direct-file-what-it-is-how-it-works"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_01efa0bc8456154d006b2865ff787087d19bc6df470caf2ebd",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGYSWrh_w9__J3VfxP47d1IcpqpjQiDFTwkq6Ns1L2XMo7M_lqrFEOCNDG1WcGHLX14xoZ63hW4QkH3rUUIkbuhdXLKtdBdrU1Ydr3i-VWmdgWLJoTVXFdUb_0tC9SpsO9i7PwxUkxJEB96qJKmRn_fUuYhsFJLBKPnQ_T4AzLIJhA1JQZrRrftfREp1GJYS7c-o2ZlQyw25MSZnKJdCkPItC8NdJ2gRWfy4hILMYjfeBPTV56lUAddATPOiSCi0YtngVEDH0Sxjd0vdPwq05qcreaIcgRaqUunMNtobjpEqjcnhlM-rM_Q2J2owi5TnIGGHRuWMjRn09cm-6ZTgXrq7J0IYTtKN_eKERt4Fv0RL4yT2oONgsngMw1qi9Rm6TnW6X0iIEGqSAMBRKM27uJvJ0AzB1F-VLq8yXl3bMKshBg-k_8urpgBWZGBQEe-oP2RKMiivI-D5gKyS-BKoQbm24yQ8PeCmElDlome4eOwd2qoAfBMPgO6tek2jvtGPElq3O2joFolj9Iuk5sLqw5FELdVIFgbpWRR9_CNDdDdAzsvuW5knYjC6q_jsfXzOJ8cY9CNwehexMdUcKFAMLvZ8oKXMSp2aAtwzVYUrJqNy5HWbagl5q7JZ0wgQjya4mV5FHHpUXwRwFn5eF0znv_s0HP5Rarkx2C23PGiDdvFtS9aM21TqYfSPNiYtsK__azTYGzYs6d6hWQJ-ccjB1lVxMCHRASWALO33gT35OGUQc3N-UBjc8aN8UBgMqBVKD6Xylw0MOyVyp3gS0931XsJPl-tcPVzQPzPIVKVPQ1rbcd61TQ6z8iPEreh37FkW0pPe35uDsFOlVrp7ANUdlkZGYCs6IbIlUK4de7CzK9938BxzfzNz5Npc5dgNrpY9l1azQC-CT_2JU1Y9_Lw8KNoQAmxDaXetobgM14Cv8zqcRbOUEiIGgA2H0i-Xn_1ohCftU9ICOe32QwMtV1Dz3sxLqSDPYu_Feav81qsLT92htGrGnbzmik9UlutFf_9T_ouUBdqxmH3VmxfMLUHKD1rxDT6LXiNkJN8Vrg_wt9C_IE_EHESwOjEppHlBa1BePjiNb_OS5PTDLhUhK6vZG4_6oAfP9MUfQp8faY-lI-AO_NRRBN2NwqsD7KwLX5WJflx9tRfW9sxio_LwRtYuTqeEdVInjkN5xMTuXfHcmHDO2q0MH7MRFeQpewvDSOFxpEZs7ozQxryrowjXPX7YN86pJFch7Q-OyIejnm2C4sk-vcuIjoGJUA_OVzFr23gqvuPA0wYfbWiMRpZUz0Sh6JYaDBY-3t8B01eCDn185cbbQzFobCGbLPZTPw_9nWNUo6cDsbM9j_uojUvMmoUyDmHQe_2ppfZa-KE63W4y6COK8adi8bpgX-6E1daVfyBpYc2UdWzyZMnYanW5kFg-2v5MHyPFgHZaRiLVDH0Ps8h7vLv6VLT-aUMAfOKdE8PuSs_s0qLSXiInwWVhEGKHUozPbVAN0wsbIQzM9vBIIIdccJTtcqzG_dun-2r5xeSgMR6y6E4p2XqVJX3cVpCN24Y9_mve7Jha8KQBkAojPjS8RUP9x_Ion8fYxYF91-wCbARMLytHdrVx7VDOHiT1iZ77nLPI5RNc3ieEyel8GywQ1C5Ur69QIKFXABTtasuu3IlGHdG9oBIgWv-aqa9uObdIIJeZ0JLcTA25CNiKQnuLmaC1GQDdipTGrVkvKkSFXuX68I9zPPmBeqW4oTKHLLyz-szNndylUTu2QgsXPrYmRSUYlec00uFR2q7zfbC28pvUDJALT1nSlS2DVjYcvQWwhNmal9kajLAcUsK_ikpD4u5tmUU7D0MrxTUKsIGInCe16E5Lqj-QT1HyJ49vXKyjFpQXcSPUfpNLyTKo1qdBiJgfoGEDvTAV2tRALCdFA3e2hc6BLF1atlwabsSH4DcG3t8zWIRWeXo9XAkJQdU81g_EgNvmZnUFRM-6IYakxSpGuBfte8vQiH42MPLJmul9dGK0RTGO5q0pHhYq14J31cxX1vzERFoqyFt7_cA1s4OpGVa0BCwxVxyl6Uxjae4skM8a9lOY88LlgRG1685DKtiIfIAm4bicA4l8unKnXgug250glfDWJzYnu5nsm8jITrD_NLgA58Rv6tCebfR8zLwRcrWDIjZz8i0YWo4PpLRInKrZt5seCYMA7F1Maf4tuMucJ9Z_iw8zBWI6kPYHjvUGXL0T7vO8OXylIGgvEuPdP8xwPBGwYEt_7cuyn0TNuWhvHLY-33XwzZMA45PAT09QfW4pMJJPchpbqA2DYWz7Mj58dR4kacrQ5Wa32G9YPQNIMcWG7a1wx_kFk4iMFPpxQ1xm-bFNAT4F2GYoTO7t-kbRyg00ZVOYvBYhVi_gpHp180u3LSeirhsfJ8e4v4Qe75me7TqCphL0S-Yi4ByDdj3o6-QPGv5JcL6itnkqe4xjWPexppJE_oh_lAUwk-fAmcWYx8svJu5zPBGivDWkKEsI5hqH1vgPI03hY5iEGFvo7C3D_g7h7e1-tzdIIW_NWg14vpz1wmGLAlTj87XqfoaeUUsSk4YAmiqRhOyPEt4Ix0-jgoHgIJWvSiwxbNoRkMTedmGsyl8W8_mtZ-Klkq3aUE5FlpmT56vNedVqrg87o-NSB1R10yuM3FIZot5ta4FHXjOz586FElhq4DkZoiFKJC7yzrtcQcfbCa8DQb22zasfYRCOWeJ_mH9ulYRmci79qhiilO6kh95IBF2WM6h8_qTQWotq9EgkntU8hJe5CwWt33fjhhaUdZRSzJNEnuRUdLnlk8FWeuC-4rfnvD_NRv5wIXE0eamU2MZMfDevgYYWfAnw9Xf0VINHDLroTRfcyaK88ufakNu-kCiDGS0GwOyuqzRd9AoQZ8Pz_BjPkjXd2CmBpgKnVhRWPk7IAy2Xrl3-amvISpcn-oUKjkBD_sppdZkoH2t-J7NpvDxNBIVLVa2nJEpyfKMxEEL-490mNY8q_Njra5nxjHj1P_lXfePtqNSchUUPp35i8xZDlih5h5D30Kpubu6Ex2ySBcz30QmVEKt32x4tP75fexnqhl3JiXDFWzs6Wbzk7iMlpgvBgR7VFRz3wzFqQmNCZ7KcfuZDAEue-PlKtfvv38lj0529JPrTS38bAXtzvByx3lTuUsRjoE-XvsrRv4FMqXA7aDaB6s5Tm1H65McWxF1Hgwc1sFAURz-cDnd9ymheFL3BCebd01_9m7Xu3OlxMt0-i4n3gva3iytXmE3xoenFW-CVWTpNldWXo8NAS3ZYD8dDc4P9urk2il-v-1TtAYMn3qEK93zFtyZ20lBZuwGEE86gP3PdyEWMc2udalFiRW4qXuE105ibQsBhpbiBNpcphvbpBxxYPbx1mZR9YPkCOqg9apKVIf8_QfJgI9opIZs7n9dFNkYK5BiF5vYbBi1pyVZHpcc0zNHvCeJL0HzrLInX7wCBkElrAnKkDtm4WJrU2Htj3on7oAdUnhB5E3Jt5OZKHMeU0yrMGh29pZBoYGP7NYXrB0cX5V9mJSdX93zB-HXw1Jk0Bw9QZe_VPhdakkyn-cKXCu-Wb_ZYZID8VgZ5wbTtoK4lFMNzUpaPh--s-lH0g45Xmgw1pFCKux4URhwjXzubeUVK1A38xMIoHcAx4DNNxi3ghnaGo4WUxynC_n0kyT6v0EC-xifno-iyCP--EkhdFQH45ScdgitKo1GHwtvbGYmNZ8oSFsnM8xDNWmpaZ3RNsoCz7SVpW1wyJQTU5VJ06OHUWWl2Rut0FXkX30IijdyV8PYwlsPZvQ3NetVN7miS1uesgfp18NN0oOi7DhP_QKLESe0FDYPlHNwwwipMCB3rd5l4jWkxXL2d6tw8sqQMVmfHmog=",
+        "summary": []
+      },
+      {
+        "id": "ws_01efa0bc8456154d006b28660029e487d1a975744cefe94f2d",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "open_page",
+          "url": "https://turbotax.intuit.com/tax/software/full-service/"
+        }
+      },
+      {
+        "id": "rs_01efa0bc8456154d006b286601883887d1b2c106264436bc84",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGYSIGFCi_gR_DipNNLPRKmKx8RA-iSFoDgBXOWLBGaQfLZOVpLJ9lOMQMc7ytXIFEMysblFhFdyDHyhAaSb9fDd4kU0f4vyhmgdj0peuPMYX6Y1r1lJ8poXihGvBOG5Xs7KvnhxohU35frF7PY9XSEwG5IOrlSQZW2ukh_Wzn-1XaQoItznPMFwWTT4K2FyLLqrBF1Rl_dQPRa9-B_bDCEea4TJ1fgVqLk2frDm0fVIjsmRsWGedO2SvtXV-CY8hxjHzqcvSN_ZpPuiJkwudEvQ2YBiWijBQBUNawhlmA-w7Fy1rvL-MDCTiwv56CB9CRU4upFHFPXFgy8UuIn2dli_iHf34VASNj5sCPwQArQX4HgjpYqO_C8pXLeZKDbddOAWP2ZF7kT-GELk6Ue6XXBpzhhFjpUuPT5Reml89jqonNp1Ad8XP8Oa6rc3QtgRBfCWSk2r8JnLa3AZ9wThZ_czluFUpZi7SdQ2IikUY8lxDSS3aEYLwwc3M97by7B_aTOBeeE6JGwfA6yauJTqocsGO7A8-M5CpmtVeGHJs-2uws9sO4QeLGcgSyXaGrJ4WIRhOL0aTfdnrliZtVQiPEzWGq_YQj_XtzjsFjm4KYSiFhKJgA6ONw0tfLILZc7KO1Y1_riyHIMw-xGGY14RkQZgOyL1RS8uEHEZ01WEtt412i6JWrhL0-uMzXT3b5-28sO9YavVlgFX3HBs0_wGILPmLxJgd-24CsLLqerOGCJsOSw8G2qdmiJYNBGfpAH18DP4bnSp2-TkV-3sPKcONzS-x5TlbpzsE3CnIIfZcgSKSJLoJJFPJTtii0PI-tKD1GlCCpEK1uUf2-TAaMylLtHZOK9iSUUCkzZpszJ3IIyS5qVIc-J3tRb6pdYMvVXsK7S94L2NJcOYHwJgXSP72A6FuTjBKk4SFXLc8E9STi1RotH4HlVxZ1tAn9h457oJc1_Tl3-rcsICCJUMBB3hohPIQdLrchDMix1LJlC3kKxL0pXXu13DeKNhw4VZSNADnl3Kz3wd7y6e62SXTKYmqIE7SxpY20Nqd5eobqPHWwa4YqfvUgYGGCF5qBnpmR3FPhBDnf9qhh-hUHXL4M67VuEPGJwJ_CYd8FTBfoCG8ITIGEwb_fVDicbjJmJVR1pGf0dgGIcl_3wYwPHXXuKDbWi7b_B6y-1oyOpOB_geRxkBlvgVSoYLAFibz71a2WaJFj9iwh-7XuJ_9tmvS_KkX9_EDrCMzzmrSX6WrxQlug7tpgzTeOxiY0cRp7zDPmxfXciWJyB6TvJdZxXUIDRoJYqd9KKbjpH0rwkGk8ky1XRZQCTRdE5jfwSNQvIwFwBWqnLzIjAbsUf5IbnPuXvtIhXfeKT3d6iPY5hZ1bNlM1wRevEl7-e13DcMf0SurIhqdAt2l2o5NJA79Q-d33yJx6suHj1zn-BqUhB0-E0nJfhE1_EQsna6fVam_wmSZMvBTEqAX4DcBkoJWeL6UTxy9FDwQJ96ApQYNfMEAZVC7rmJ8dfmzucRgzQpH3xGaD8wwOzkJFbWPsCGBk7eFeG6HXK8xFcnODgjSSlyg4hSV6XYYm8onZT_N8Vumr1VXL4QcdRsnb33go-ti1V-7Es58q5dhS3MCZ_MrCqyZdYjwp-SVFoCLy1JbhHCTrFt742ykDUgZ6I4ovErDtRKSkOaQfobwqeymgAPQz41l_GiJ4dStDObgbDoFd_samKDEGuzJngmq-qgKTSfLgOl5Y-JIZxHdBSrau71MEuGD2SKqjPhzqNMucxWyGN-U1_GrFNjwaWqE-GHMwfyaYBndHxxLNops54QW9s1W9pdXhfTdihZDX8g4fHDyOP59tG_mX6Qo2C4RO08m-GqiGTSDbMHwy0lQE8aPvuL9h0r0bJtREx2X7h8Y9iQ3w1OtBKxHbQbNu14gqht77GRcmKxV11Q25p_FydzEafkbfKexp2-NizlHk4x3TWxZUa5Y17sPtQP9O9hW8O1r-_PWyED8H_mPMj8ILOLf4CLdOKeMNS0h8trGvD5QqPN0gHmlCgX6A-0-nyNERkGVp_EvBlLbt37kN4irOUFPuUAwtcRYXYDlq9MPer7sc-R1fpyrh7hNfIJ0IWD2SeedqMp3rgET8ATQbdIyrH8zOE4g2l0-s1J8bGQOFqLhkqtLBqZETlLoMkgzc5mNrkp1x59hlQTKvidFH87cVS0DPSSYVaYuqFuwv5ZI0efva7Uj1U1Ezhk7QZUcLRU8cv7CmFFnz0nlgTEQ6se7r23HaRmJIWVASlj_ETMZ6OIGn9wYmw6RXdZbHPpQsYTnkA6NdUn_RACFJSThoqKWmKEHTHvhbdYSS7WB3WxLXfjSbD4M5lBE8cTwwXoOHVUD7sNOGru8F8aqpnGc9j4zcaVmET_HkyJAOKMvanqr2q_9TYDc3DRaxJNhfg-Dr0nekaN2x4GC2f4O-8mrB7ghF2gdpW6V6e3WycixeFOO4fLFffRUwEVe1BpZ0k6X_tdh7xwPZy-y1Scp7GJjvMB_zRDFruc-xfdroAeblEMkL26Myo-g74zKXizMm45xZc9XiUAzhjjXpQa7fS_76Vh43SiHOo_AuXbOQrO-xsRKPSho7Etd4-BSXyU8da7WWAt7VHNu10T-lug5ucuF-p1bFbsXKHK353ApTynrqN4S3UmZFJVjJR5-htw1cvSZbPieZqcCfh6f9a7vmpA5c_s9d_SDcq_Lt3KLwlLWGxSQfR-ljX1iFMVxH94PEWHY2BwHHIHIAaC9Z2XvZbVUpzHMqWmDTesFuqhGYAQ6BdjrAkyMM4PV_04k0UQzBROIWKAHjKQjJFv2N3EvmqptGNnBb5cdOC_mRLTdqiZKkWSNmEN4R5OG0bnXIhV14aCUVNgiCwYwBCfztzVGlfqIfFNWKGVpDE3oera7ah2wBHkucgOGj2kMv0XrgH6z3BSgeUyLZKJ1DGXEUar6UrZL4tQkuHd6Yk0kcAQ3dpF0w_PQA6C-5jR0GfxuxldBfQczjKOww9YHXxowQwmRjOMBruXsOltB3Yh6qKVdI58vaD8uk4tlWeylgLGUl1WKg-ZSs6ON_1i8lTMoqjFHssfBCnrldz7JIHQzf9OsN0alX7iJj7pD2W9UnzM372c65o1REn9i0q4YGdBELV7E6HQNT8wVYlqfgatnJztuR3EUNq3BYGPxW3wI32p0kcPoMLrkTcKzngyJnab0S9HkPCZOBs-0sEzrOtECP46REQq9HdU_8V3HLsfGA-qKE2EaCrQTiXfHFaFEXedLg1O86KqzkYGEqRjliqbdT_S7QoLnPJI7hljQbHSPS5jHgCF0J1jn3r_QHRv0kPeVGomfvCViEJrpnHp0cLEzS_W90j7h--q6Wg=",
+        "summary": []
+      },
+      {
+        "id": "ws_01efa0bc8456154d006b286601e8cc87d1af0dc2ae0d0d72d8",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "open_page",
+          "url": "https://turbotax.intuit.com/personal-taxes/online/live/full-service/"
+        }
+      },
+      {
+        "id": "rs_01efa0bc8456154d006b28660326bc87d19394847e781238e9",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKGYSiX164FOZTnHzC1Od2yksZKayon9ArVPrSIod7x3rqZXLLc4ZQfsPGW-UBaur0htSLg0mkhkVTyC6I-JCentBM2giu60j8IL7iPRx6BdF-umzvsPGnw673fzF5ZIOB2O6QnpVdNTU8yG8oCbu4sO1HtuigNdIq9N4VpfNFgCnEO8IXVi8TKPLiaqmtNlJT3wtQ7yWIdZCt51GnqUHsxosti8PRQYGjB2ypffqHHDHsD-5DTMQt40AvGO5BP9ma8AqeXInh3hF6OebFSFScdhKtfnMuCbqL_Ask4D2urG1ZZmPPZkZIXNiPuQ10hmCkkV3108wy3rI9JyE5UG0EzE7p75QBzUY8GSzpfm3iDiEuqdnvCCac9oqiJCHTxhLePzMRPnXZlQ-NFcATypoAj5ur9uRAWRJ3CXK2FHvAd948-ZJbuNC31f1TxXMStfGHahnrYRIfiV8LPxU_4tC7Lo6BwlZJ0b2eyu2tnxCLWetuKcl_y6PbLvBzF0SzerhUr4N4bZCsdyEcds9ZtXxQFHVMr14RQJJeIAN2NoFdWHK075Ahs6A3uK4NSZ2KWleusq1-aY5fqa7_59QjhNDK9jQoMpBodV9Pq-1kPOoaaDh2B6BXXD9_VCvmLUcmCJTv078t2rOZGoZE8XIajEO4-KcSELX9pW8oRdY_Hozu4b315eI7xVCY8ejTsPoP3w7m0P8As2gw8dz5abtJA1xut-0VWNUWTqujgKVm_Bkvn2WwUpgBLCZ7g0OMszE9OViEyGMPRrSCMl3OL2Gfe7OWJp7g5UfvZahh4d1cvocmN5oi-bM1Neor02V3tmRNgBbuSwfb9ykzhKTf0NlpSWhgi6m2uuGirWCDvt-jQftQctIBWXTQLt2UNHS9gkRzrfI0ReWYzp2JtVpsnbcFigiADnoAcKudJ-fPzfc0gg5Xn_NkXH6506AeKgzBmQ0zhE03XZCOy-X7aW5bSaBMOijvNeARwaC31R4TzHaodzzEz7H1PggVSXfzxu6k-n4y1kIA2mScSbbFEPpjTqEwhsTbXcZ80a8YQZy0QPNK2NM6AmP5H7-SqIIzU35OQVasrckZB12bwPY5kGqaCuMjC8-rB2a_PTy0s6q4rbTE7ri-u-pKNdGA7oq0Qy6xC3WBGGmVYDrzYavyPgWGAHzg-OzMdrIJPKHD87cMwsM53q47OrDk-zn-UzR7AcEVQC6HOKLOfpaCn7Y6aEKq0zMq6JMXZLsGzNl5ndfT3oJjW1Pu7PxKTv6HGA--QM7UXsEkV44nOp6FGViGhZL66JrxnX_XE6Z3OV_Er-BdJNZBq6KvQLuaowolxaYhEEeTuac2QlyXpRkvWc4dAuRpTz_To1C9yni7YHsOlE9toampKTuZ3zzmD2JIppbyxd-mayJzSnqfsFEwFG1EEkXvTgF9cEBApKuNV96J8CpF2twjRd7kmd5jDJnUVGCnlwWpfM3ZJZ-hXljmHy2ipWuvDdZfzrEW1TJMmzI9YJmm2cFHtY7p-kbHnlt4gxPMWggjX7rCueoKf_NQvwiAEg_cbW0wh6vfgjbUgiErbmSEmUwMIF1j472QLiIe_OlH6xGVmYSMuhKt8RUvsGOtbT-DD7HK0bM45S5-RcRF7d6S2THIJmi_UvprKzEPhMr18gr8UKsewh1NWa5Q8UqabWY5yVvL2Hh2I6mWesWOX7mcxyCw8XpTkdqFVoPtjmZ_3e_JXFCGdZhAfBe-PV3OsvlYpDZWPrR0omsJeLrFKwjJu3tWNwb_iuLwm0jOcfuMtT6RmGkWKCtZCJljknBwLMZet-RQFTu8lQl5mUgvmBlZL1582UzwjC06LNY1SL07PwyaIzU3_E0uau8ApjMMPbig7XQN4keiCdl5E47lW5X0GG6jQqHvvNJUAT_qlNGJVK2NvnhSCC5aEHTVJr_inIKGw-rx_-GGe_h94tzJ5Q-abXIGge7NdAx3oP3-DjQEorHwgebvmz480Rd7uGCp_GR3JuLseh26IPZljzImvr8FaE5G5-1FHloFMZpvkdcoNu5ebhw2BIEdd-QF8dsplXdpoE7wygWXxepfO_VKv9UCyBNBOsTiT1dgHqqXmG8hysfbA8lcW-itEHCzC4UcKvLFsfZOnDfiqoR_obNFF1qCTS8gf5pJShLWh6sAUsEr2iP5kxtUXgzyyA5BH9BkYLKsw1E6rSMBRN4jGw16Uon_8u4hizHzCc-I8AExtwHaJnU0HPkM2IQ3IIcnGz2lmUgIZfqNrQAyJpgSe-Dik_8uRrKiuj23ZRnPaK-zu4lgABL7jyPpUG4Wj2MZPP3hd_7sbldOUsayBC0sjY8MW0oxO84Tuu6dlAKTjT0YVtKhRnn9QtXAr0bojJ3ydnbLaXhZNqVWFRDtW6I3zEGg8Vu_cW37-6u_YnGufxR1V6hvtaEslEWVGBIBQRnNAg0ZhErgrAfIM-mWDQVSfhPspBLnF7UpyPB0FDVyZ45u2qdRZtmXp8EMjwW9n4ZHuXkqb-gjAkaJbdDkqTrJtHve2Dfok9OYFtX-XFHc_ufkAucA8k5v6EoAFHjNqAMCAigZ6nh3Bdx5_Y9hAoI2BKEBkeZYL69RObzH_uNSb3p6josw8NJKDdUQvY-KWN87X3z4kejCOqgTtYWMLFiVUcLwO48ONnuJuoKBh_TyK8-uxDGUlCbCxx7njnBFwe0t_ZrFLHituwwxhUXLmzTvwdjQkfxKyYqW477at6f1ZvxSMPOXlLj2NRc9dN4K-xSVGaqG5OBxP9pPy_DIv4vPh2uqtJQ_S8eaEyk5Q03_sQSPNCzexsQXZsrg9-XOtx07faiJu2HjtYRCutbFt8PSgvnVVrjaEpSv5vorGPRwcFPrjIAunvQ2S5DLyogDb5oa7rOc5BkQoUdbvAZPZT-AWPFeDKwMzXlb4PRx0JDAXsyrdRXXxSsCXy4L8b2SvC5GRW1EL16PwDqsSXGRSZ4yPtsiB9qI4GG-I6VFdya9aNMx17P07jgQ2sWfRDaBTeUdMz2f7bFiKID7ugcFH6MPdAQdURiEi5lm_hj1OKwYDniyl9tfxAgwIu7s6I0kwE9wkp456JS_FWjLTi75poJYQmWQyWL1T5363eH5iQqktn9rlyH3cct63CugjiToAa7qvxhUZOMSrmb-W9Tf45kni6GGMMJZdPhR7QHQbPGFZs6qX3tmU_Y2IMtLBpONWmAai8QHvBnx9BlkvZL1hIzjlBxPaqeiQrtK0uPRFyGDTk9ZeThKalgWPWYSaphs_67rzRcVApT1Y92dK4JU77V2R2KuLDh868WhTx1kbs6sBrSLdfjvEvo24xKQqM_9CUPFP76GxrsbIQWkirqezBpgKIwuA6ED6qrjlpAHuu9xjs9KXm4eKNpFUdOk1mnjtA5GjljFq-3p8sHaP_Ryj4YFGh31H63J9GZpFxJZA2T5jF5pFGea8b6vGvFE5o0a4Gov5ls2q_fe3oVPAwAnZe6yj2zoyLSELh50iZ_xd_fOVh9Lgn62fh9ZRwD5sMqioDEQmQxxOeQJsCePctk-qDJkLJfWIEPm3biRJTfQt1CWB_nhe7JDGhO-QtAFXvDFSrgFHbOgqjo7K-05y8x_qy8j_UzzPm0nDMNrXdZFTCDG53Rb8R_G2NDX6K9j74s0LK1PG7j-ZRwWxeeUxmf7eac2hpMJKevz6I3gFC-5GgEZYriJcvyVdSJhzkfZ5qe6h85OrZxAk32lyPlax-4bC92Iminya64PDroH6-bDMChAM1wVRSjLYTfzUvOm2dBzYx4j4fmlYl6sNH-xXXKS4x4M-eXKwZkSZw_4ieEFFC4CCCej79Wv2_uDEjBeZj7-H_A2q4ZMkxPyuIVksbntsb3UctWYuNTi5A7V2-IM1vrhqh8xKE_pjGgSlGKkaR0i5CMsmpAucD4bU6kLvB-p4x-wUimJ0wpdU2sGyVZWTVh5iWOsV9LfpjyT_ziFz6fkZyCqE5mDsz03NLHtdcwIs28Z8UW6u9BbLSRE9xplbVPt9nS2dw8WMPxBH3U94gr-piPxHrqP0eMWIp6UBbAJOwnI1p7PrA9-fWy3IGtcXbY73ujGp5Us6mhWy8200e-7iSHR6i-5fW_Iy4A5n2ts6uLjVoJXmHopYBfn4vL_bNh8Z36Kzfl2uO1A2zNGb9ztAwOKIKSknAb7a2XAvw4I8iqCUFzRaqohlu4NzYh6Jb4s1eruaOcJB_ziSchbRxXeHAZ7fb1Xcu1cYDXy5SFGqaDvL-94FdJlTAUaSNQeE5wqF-8S4S1ULTKafZcEcDJoCLajbgKAGA7Oj7ZahkYXQfvsAEMCOQNZFKHVp6D60gbCYI175GWCOiCJbx1ODoCSdZB0HlfbucnyIvS1eZQ4YnlQ3TbabbwAUleh7tsDVu4bj08YyBtzfJ7OmU8_Pw7E1_tQmWuhFMTZ7eX4a80o2UWaT27mVubyTaw_vCdShGt3awwfLW9vGUCWT6xMpIecOQJMnA2HvB40Z8nHNCDoVFc8Al8bQdZ6LwLHS0W-0QxBvnrhGT1IYqVxIDgMgEPI78vqqYFX6i2ikYjzS-X3RtGKLEhH4gH-Q4zyfLxZhuVHm5T8j_wldOJWLidFWDAxM_IQcmvi-zxp6lDQ2rPsz59fzkuSQapXsRzZ5ySfB0kwgBLH29tbMk6gSdpnDPC6IGCUpJFCnOe3rPuEiNlTFhsI7wQwGxaci9fUqVF5qKd0CRLeQPnFPplbN0xzXoYbp75jCocbQHaIAFLmNizxNPc3KSXTItCfngQHYdS3QvYGHy1z-HnV2xdhJz-ULhvuYnMMB7NDo-e0Tt7zNgd6Afw5EDXn0R9Z7INb5uKBntwIeYdlumOOa11qLJDTAhdty4DTH6d8YwA-5jJYrHLCyBqN1wjiZ6rLpAwllHL112svq1oADMPJdwDY7AM7aKnTbGTHtgOBROPvP7qbevyAOeLhYtR0v95o3ENUPYBWi1IGggDe72hgJoctRaTZ_J9Gd1cXXweubVomT8SWTFTU6YEOEwmG8XPKPlC448sJLpgd5_MEeBa5eX8P8wQKkePwyojShBYPnaUIaU0ACQZ7oG5c2gK0LLH9x1L_YclRsSDv0vKcMuFHUEfydkzW-GiZJp3gdRrOmNs3OO4YoJJJVFKrHO152KoNG4Rh2f_noakUPQObBYtDUACx3u4L1d8YM4qqGnWj3lz4eLOr5mV_s0fUT_XWINkdSzXRo_k64XhVGpVLuc0m8w-4uLwmtXo6xsYzDSW94j-zqmHj_9J4pvOQITfeEV2U63JY26sRnNNFIMmz-FyJEZiaaGc1ZyzpH-bRRPQZcjI4_jqNLyzFN1ke6qLwr08OTqqtL2Us47flo9Tm5-YN_QILNa28DXD_pcn1_P44X7Bu3M27rAzPGgbzmS2RYjXE20Ho3lcZE6F6JJgmpxoVXd_7rUjLN3j3mrE3scQZ07OAMc65jqzXGZFl6NwPhQPCuGtGnps9AJTaUT2ckMcOeNjSQJi9ekDsnnOpt3-5gdAJ5MhPvltapbd6iQHZsNvK1uNtB-fpDO0JXbPDmMi_KCreRmZryqOkFz_b7-pD_y5mOZMmlLyrSeJoWT1Rn7Urn9yi0dZjcnSmdC6Vrsq3ZA3OyBRqZ3PPaXn4tkOSG0m3MmqiytoYZlC7TsanZaUiIoqF3mYUgC0RgUjih8TR6TTV0sUDv7sshjTArXKQ72HTdOj5y670W9vj_-NM_JnjyyTOKPsOeJMC5G28MAHLKWJYf0N4IqYFnpQ4O2X9G2ZSBdwDL-js2k0Z0tq2aK1-BNDAaPm74tqn5LORLdAODySE7YnMV2arludf9ij0kbXadVvvWLhso6jokzE70M8zB19-MFf3IIc6o0sAYqzfb3rT5p8qGO5RmHPLpKvvuwLdj_6yMiHoDq6J_kZPU1vHm4zTVuiqAcSXCzyWXRACMglGSjdjMJQY0olg6pniNBydNVvhNL2SnxHoZBxEKmYoHYqwuihRncBNknokT7TD20DkCPrA1ecrETHnF2aDd9yQXJnaQXtDVKXzZgoYUAJudwX0O3TphF_6Rp4CzQvW_2lsIuzOVZWyEIcHwZjV8pwIntkR3hKTmG5IKklOcogDDgFIoHw3QkouLncJmIcHI3kSZa3Y4IcBcL2QalqtkWW-NV6cnwBUIbJ3Qx5zSJPl21l2qLqdfi4Vvsi-3RTNu09BCrcePYpJyUFjZa_D2217i3OOaRSS91RuV5in1DUXsCz54XG4GqYF5wGAqUTQD6ciIBDenDjZhgn8fbW7kCfOeB2VhR3GAUJqNyVTgcgXXL75nw0d2ByV0mGo6x6B-NU-Cv9i7ClK7ZMVii08jBhsza7VswdeAEp8nPRiBrUGnKZxH70iLT40lYQVH84SKFT4Rdm3TuMztar_BbpCoWiXAnkcx1yEZ8ZOSWqJPZPBRx3ps6wsQPd4Dx8-BDEXA3cXHnWw0P2HBgHL7tO3QbWPOy5aVs0AEH7Wz7rUlwVO43dt_09G9qqMZQIG2LXovSK2VyVKzqrdkXSBW0PzUMoByTb1MPZNoj_P4aiJwe2tQgWjZ_L_l2gOTVcpoHZ59pE9_m6zg3Eqe5f4GeeOe1Axp3A6CwPAFgu9KN4KED94c7Rh9yC6gzxY68IkCTJ7Tm-aY_nlSPk2mGxISrQlSmh6X4Gplm-YZsB4uId7ZCaey7wlf4X0cmZnRX6OYT0U1AwQVadB0ndYi94MkD8mPlEu14EB5nehvKWP_4paeI866aSlTdIbnlOPFBgvHT0F3Q9p-wzADq8-KKT_WMgeG_cZIO1Tl61uaGHoFfq6Iy4KuDF3KdYJaO-5yF_yKTf8zdBCnpGcoHgxqaQIAiTwL6Kgincro0Zmu6OYuqxXcdMc5TVTt8s4TT4rt6-Z1y7-3ouyWR7m26d-z5fo6l4913VRmIdIpx7cIPcyx-Z_7NUhSayag3us1-vNA4yWPkzwLK1YQJnEiu36ruXAOuljRmKpK64OpPar4w1Y6M9jIkqBFb-QHTBNPpvLw2pe3g_7qr9rJW-QqapJGPKfpTS9uUyJ9XxsTdb7FZ6Yi2SSe0RvWxd4QBoU5KO85rz30o--mHZ4Q4z6C6-N6NSpd7RnPm5IoN5XT2QoWcEPMEy0Mir-4Capr6n62b2ywVpRYCyJBNaynJgI4uj4tx2mKYuviTw1QogeMIEzaT1I5ENBhKYcweTQfvNY6nsHJN4U2K7r0XlI0d-isQTUeUg9Fi9OUZxrvlr7QSKyHwc2vRur5b-zpyAe0o8lA7RCICjmZsqRp6UiaVA7R6bSNssZPqX5z9bXwxKT1MmcX2ZB0QpK_SlUo9mkKy-Nxlg-X4vCW-Q5HTvPZ7MyNgSQFGh9oUSrfZsomV92U9kzn4cvP7hI7L-frdjZ-fogP_BGnU6LdOwlKY2arwhoyUueG9VOUliQuFoJC4wWldXh9TGgJIh2n6Xwm3oi4dZwu7FNZQuvQYUTxHhaf9fQMcYxkqbosLNT_Ern0FanZ-t2F5NQikxHnTGgS9jhvYMr_lwvuWpYr0Ayuh1EeX6gdFKj18351M_exd8Wg7vm_HQCGw9e9AOfx8eRZ13YLkRMBcMXR7mh16UjW6WttO7GmlDvByaaOTa5iT4BMfBWGRlg760rk7StR4M5567Yjjzyb6axIeN1ssLKZS_9PkwlinEYq1U9hgW0aZAxpwLVonrmMeNFL1Ud-sOKd5dW94DwXz4C4cbWuTghBNCh0K9bG8sG-Kz8UWdZ3a68E3Ku0gFNr9THUncHKfZ5AjByxLJB0cuGax_CoNrZPw0J558PUS_TMozIAKnTorKKvSBt_c2zoLhb4E9MLnZ382_o05rHCjSVe3gjfbciQgKssojQXz35R_0HYkZGN1wfbEpUZe6RfLEmGb-3pjHI7zQvMwY7hnMDzzfI9RgN4FbGrtm-VY44zZr5Gu3W1N8tgPGrg-uNfdm6jrI8-uKwj74R9KT8QRaDNCVVJ_Bfb79Rq26LYRAvXOhsKMRrjVcLqfNZoe1ULsVVpM4QzjBV6ByN8QRyz6PQSIZlUfBAPxaODFp6ewYG_a2woCYFO3VEn06ht7SGa7PUrz_Ntv39QFaQbHB7bEjwcrUheoHfQAhOx_Gv7J4ygaFr5oVYr627Pd9gidbcrDyz7wI6ai8RKQw7CWaNmu-6F1Vn-me6uT8c7WaWionYo8NFkONpemRDTNgc1fVRp9oyj8WeAs31iM3dDCog1ZKXFWPNU4vKhuaZmrJGCq4AdJEmMwqLTiphX8-5Vf3jxaH_ATRrehQrn971n9XolBwUln34f349TWtTfjmbXHD9yXmmvkDXCgPc5XcGviX9ruvNEuYXf4r8qEzAF3Im3hNRrVY-fduJgLxaruBSYs1VGy9RGrRZ0NeFMQtEDZeV_Ljv5Fvdusnd3ltDnpB7GmGMDm1a4lM1daes5J04UYBoQLP2kyHhxLhbwJK59Tw9NhPQisLY_dmbsWcPUmw_FBy0vUlL3GNf25EAzGsKPXv3Lqi0eLbppbWQoQy-l1s7G8834XlWKpVm8o54d3aaIakNZAh5BWmAFaF_tUTrBOD_Ukm6he_LjbmpCYCLVGkQJOFkl5OxRnHcCe1yaJfOr7eQmRhDuTUV6jM0598rRm_SfpkQBWBA0iITtaqhvHAo6DJFoK7fIxqStedh3cNB7NEEDIeOk6Rkj-Hwofm1OaoINhKNdKiLzQ3KYDyAu73cU9XKVKJ4MJi5Q0BFrq5bT8LwGi8aukT7LCamwcWOl7xjEshIIF32VU4Ak1nsW1rNrDBOYjmCsv7p6Qo3-iUjsk2HdbcDT7_HNhGhGcidIoWD6LR4sesGMNvdh1JqIOovTynOhopLT7iRngbmfUX-STAfhXyDw8soGJ89i5aBv-ZExc0-eo7TF_KMRoHf0kIpte511PLLQYSaKRpzYQt1ewsDJDP9T3hVZjqMVoJ-3XbGuwhceGcOOVerAr3lBrgGPDxDiqcBOTAwRBXhJhKUtblG3aejncx8FjJ-Rp0rDYuQNP6OOg_j14gD-0tIcpSNu1wtC_vMB3E62kecYgZuol3UjKv3sNg7_W2IMuKLq7ncdtVPE2-7g1Kdct0fIB8b6h1OKPZGbdIGiY-vAhhq4ZD_PVX0cjUGId2vVlHkc4VTYPKIL4bol1r3QVnNdrvQkyHP3JOVOQ3lMURgn-qd9vqz64Bnj0_PGo_hVkimyxfPiIwCAbYFftyNrCiPcfTg9fQUzYkmpryM6zVIhqmVs7hs0HvHxUeA1Sigyvroj_MmFJOOhZkaZSFpck8mZj9Teq_ZJCQG1ntgOdcsrpwxUnEGDOo_m5g_R4e3Z110mrblE-wW9af_RW2JeaSfdzOq2zvryHPgbLfk_Z453w7PBwl4p1k9RpWR3LNRzopjQrpWCHFRqO6GvdGEASaayvpYTl6eHFzNGOc27NijmLswfUkQN-u2zAneIVF2hyViz4fnB8XCn7OYYBiWnxqK4swZ0P-A8pVCpge3fSJS6wXeQQQ0Xwzrev4PWyx66or8WKeeePf",
+        "summary": []
+      },
+      {
+        "id": "msg_01efa0bc8456154d006b2866083ac487d185093d0121782e82",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 834,
+                "start_index": 741,
+                "title": "TurboTax Expert Full Service | Get a Tax Expert to File Your Taxes",
+                "url": "https://turbotax.intuit.com/personal-taxes/online/live/full-service/"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1292,
+                "start_index": 1222,
+                "title": "Find a CPA or Enrolled Agent Near You | H&R Block®",
+                "url": "https://www.hrblock.com/find-a-cpa-or-enrolled-agent/"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1684,
+                "start_index": 1643,
+                "title": "Taxfyle | File with a Pro: Credentialed CPAs and EAs",
+                "url": "https://www.taxfyle.com/"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2098,
+                "start_index": 2024,
+                "title": "RamseyTrusted Tax Advisors - Ramsey",
+                "url": "https://www.ramseysolutions.com/taxes/tax-advisor"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2578,
+                "start_index": 2451,
+                "title": "FIND A TAX EXPERT DIRECTORY - Tax Experts Directory",
+                "url": "https://taxexperts.naea.org/expertdirectory?trk=organization_guest_main-feed-card_feed-article-content"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 3054,
+                "start_index": 2919,
+                "title": "Choosing a tax professional | Internal Revenue Service",
+                "url": "https://www.irs.gov/tax-professionals/choosing-a-tax-professional?mf_ct_campaign=tribune-synd-feed&utm_content=syndication"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 3357,
+                "start_index": 3310,
+                "title": "Find a CPA | CPAdirectory",
+                "url": "https://cpadirectory.com/"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 4074,
+                "start_index": 4026,
+                "title": "Topic no. 254, How to choose a tax return preparer | Internal Revenue Service",
+                "url": "https://www.irs.gov/taxtopics/tc254"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 4415,
+                "start_index": 4234,
+                "title": "Free tax return preparation for qualifying taxpayers | Internal Revenue Service",
+                "url": "https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers?utm_campaign=WDYT_5895&utm_content=link&utm_id=SPEC&utm_medium=flyer&utm_source=web"
+              }
+            ],
+            "logprobs": [],
+            "text": "Here are reputable online options to consider, depending on whether you want a **done-for-you tax preparer**, a **credentialed CPA/EA marketplace**, or a **directory to find and vet your own accountant**. As of **December 20, 2026**, you should still confirm current pricing and availability before hiring.\n\n| Service | Best for | Why it’s worth considering |\n|---|---|---|\n| **TurboTax Expert Full Service** | People who want a fully online, done-for-you filing experience inside TurboTax | You’re matched with a dedicated expert who prepares, reviews, signs, and files your return; TurboTax also offers online or in-person meetings where available. Current pages list separate tiers for straightforward vs. investor/self-employed returns. ([turbotax.intuit.com](https://turbotax.intuit.com/personal-taxes/online/live/full-service/)) |\n| **H&R Block “File with a Tax Pro” / CPA or EA search** | People who want a large, established provider with virtual and office options | H&R Block lets you work virtually or in person and says its tax pros cover a broad range of tax situations. Its CPA/EA page explains that CPAs and enrolled agents can help with complicated tax situations, self-employment, and major life changes. ([hrblock.com](https://www.hrblock.com/find-a-cpa-or-enrolled-agent/)) |\n| **Taxfyle** | Individuals, freelancers, small-business owners, and people who want to be matched with a credentialed pro | Taxfyle matches users with independent credentialed CPAs or EAs, shows a quote before payment, supports secure document upload/messaging, and can handle individual, self-employed, business, amended, and prior-year returns. ([taxfyle.com](https://www.taxfyle.com/)) |\n| **RamseyTrusted Tax Advisors** | People who want a vetted CPA/EA for filing plus broader tax advice | Ramsey says its tax pros must be CPAs or EAs with at least two years of full-time experience; it connects you with one pro and can rematch you if needed. Good if you value a more advisor-like relationship, not just software support. ([ramseysolutions.com](https://www.ramseysolutions.com/taxes/tax-advisor)) |\n| **NAEA “Find a Tax Expert” Directory** | People who are open to an **Enrolled Agent** rather than only a CPA | EAs are federally licensed tax specialists. The NAEA directory lets you search by location and specialty, and NAEA describes EAs as able to help with tax prep, IRS representation, back taxes, business tax support, and year-round advice. ([taxexperts.naea.org](https://taxexperts.naea.org/expertdirectory?trk=organization_guest_main-feed-card_feed-article-content)) |\n| **IRS Directory of Federal Tax Return Preparers** | Verifying credentials or finding credentialed preparers independently | The IRS directory helps you find preparers with IRS-recognized credentials or Annual Filing Season Program records. It’s not a concierge matching service, but it’s a good due-diligence tool before hiring anyone. ([irs.gov](https://www.irs.gov/tax-professionals/choosing-a-tax-professional?mf_ct_campaign=tribune-synd-feed&utm_content=syndication)) |\n| **CPAdirectory** | Finding a CPA specifically | CPAdirectory lets you search and review CPA listings and says its CPA profiles are reviewed/verified for profile accuracy and licensure. Still verify active licensure with the state board before hiring. ([cpadirectory.com](https://cpadirectory.com/)) |\n\n**My shortlist:**  \n- For a simple “do it for me online” experience: **TurboTax Expert Full Service** or **H&R Block Tax Pro**.  \n- For a true CPA/EA marketplace: **Taxfyle**.  \n- For ongoing tax advice/planning: **RamseyTrusted** or a CPA/EA found through **NAEA / IRS Directory / CPAdirectory**.\n\nBefore you choose, ask: **Will you sign my return and include your PTIN? Are you a CPA, EA, or attorney? What is the total fee? Are you available after filing season?** The IRS specifically advises using a preparer with a PTIN, avoiding refund-percentage fees, never signing a blank return, and choosing someone who will be reachable if the IRS has questions later. ([irs.gov](https://www.irs.gov/taxtopics/tc254))\n\nIf your return is basic and cost is a concern, also check whether you qualify for **free VITA/TCE tax prep**, which the IRS offers to qualifying individuals. ([irs.gov](https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers?utm_campaign=WDYT_5895&utm_content=link&utm_id=SPEC&utm_medium=flyer&utm_source=web))"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 3
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 33955,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3712
+      },
+      "output_tokens": 2211,
+      "output_tokens_details": {
+        "reasoning_tokens": 1274
+      },
+      "total_tokens": 36166
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

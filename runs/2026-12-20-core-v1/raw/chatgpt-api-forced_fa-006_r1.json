@@ -1,0 +1,266 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "how to find a good tax accountant",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_06683b8712326479006b28689691b887d1a2b4ca491757ba43",
+    "object": "response",
+    "created_at": 1797810326,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1797810339,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "ws_06683b8712326479006b28689768f487d1b9fb8210678e8c96",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "IRS choosing a tax professional credentials PTIN directory enrolled agents CPA attorney"
+          ],
+          "query": "IRS choosing a tax professional credentials PTIN directory enrolled agents CPA attorney",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications"
+            },
+            {
+              "type": "url",
+              "url": "https://irs.treasury.gov/rpo/rpo.jsf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.taxpayeradvocate.irs.gov/get-help/filing-returns/choosing-a-tax-return-preparer/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/choosing-a-tax-professional?mf_ct_campaign=tribune-synd-feed&utm_content=syndication"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/newsroom/selecting-a-tax-professional-as-a-small-business-taxpayer"
+            },
+            {
+              "type": "url",
+              "url": "https://www.taxpayeradvocate.irs.gov/notices/paid-return-preparer/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/frequently-asked-questions-annual-filing-season-program"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/faqs-directory-of-federal-tax-return-preparers-with-credentials-and-select-qualifications"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/taxtopics/tc254"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/newsroom/tips-for-choosing-a-tax-professional"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p5227.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-access/p5924_accessible.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.aarp.org/money/taxes/how-to-find-accountant.html"
+            },
+            {
+              "type": "url",
+              "url": "https://www.nerdwallet.com/taxes/learn/how-to-find-best-tax-preparer-near?msockid=18d410d8b0ed6ac82cbc060ab11f6bd3"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-prior/p5227--042026.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p5924.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-access/p4693a_accessible.pdf#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://extension.usu.edu/ruraltax/tax-topics/how-to-choose-a-tax-professional.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-filing/how-to-find-a-tax-preparer-what-to-look-for-in-a-tax-professional"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-filing/ask-the-editor-march-27-questions-on-the-tax-filing-season"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/TaxQuestions/comments/1cuzzp4"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/should-you-do-your-own-taxes-or-hire-a-pro"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/taxtopics/tc254?utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "msg_06683b8712326479006b28689928b087d1ba12cdc1c1e2e6fe",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 884,
+                "start_index": 751,
+                "title": "Understanding tax return preparer credentials and qualifications | Internal Revenue Service",
+                "url": "https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2225,
+                "start_index": 2159,
+                "title": "Topic no. 254, How to choose a tax return preparer | Internal Revenue Service",
+                "url": "https://www.irs.gov/taxtopics/tc254?utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "Here’s a practical way to find a good tax accountant:\n\n## 1. Choose the right type of tax pro\nFor most people, look for one of these:\n\n- **CPA** — good if you have business income, investments, rental property, equity compensation, or need accounting help.\n- **Enrolled Agent — EA** — federally licensed tax specialist; often excellent for tax preparation and IRS issues.\n- **Tax attorney** — best for serious tax disputes, legal questions, or complex estate/business matters.\n\nAnyone paid to prepare a federal return must have an **IRS PTIN**, but a PTIN alone is not a strong credential. The IRS notes that credentialed preparers include CPAs, EAs, attorneys, and certain other qualified preparers, and it maintains a searchable preparer directory. ([irs.gov](https://www.irs.gov/tax-professionals/understanding-tax-return-preparer-credentials-and-qualifications?utm_source=openai))\n\n## 2. Search reputable directories\nStart with:\n\n- **IRS Directory of Federal Tax Return Preparers** — filter by ZIP code and credential.\n- Your **state CPA society** directory.\n- **National Association of Enrolled Agents** directory.\n- Referrals from financially organized friends, business owners, attorneys, or financial planners.\n\n## 3. Match them to your situation\nAsk whether they regularly handle cases like yours:\n\n- W-2 only\n- Self-employment / 1099 income\n- Small business / S-corp / partnership\n- Rental properties\n- Stock options / RSUs / crypto\n- Multi-state taxes\n- Back taxes or IRS notices\n- Estate/trust returns\n\nA good accountant for a simple W-2 return may not be the right person for a business or multi-state situation.\n\n## 4. Interview 2–3 candidates\nAsk:\n\n- “Are you a CPA, EA, or attorney?”\n- “Do you have a current PTIN?”\n- “How many clients like me do you handle?”\n- “Who actually prepares the return—you or staff?”\n- “How do you price returns?”\n- “Will you sign the return as paid preparer?”\n- “Are you available after April 15 if I get a notice?”\n- “Do you provide tax planning, or only tax prep?”\n- “How do you protect client data?”\n\nThe IRS recommends using a reputable preparer who signs the return, includes their PTIN, and gives you a copy. ([irs.gov](https://www.irs.gov/taxtopics/tc254?utm_source=openai))\n\n## 5. Check for red flags\nAvoid anyone who:\n\n- Promises a huge refund before reviewing your documents.\n- Bases their fee on a percentage of your refund.\n- Refuses to sign the return.\n- Asks you to sign a blank return.\n- Pushes aggressive deductions without documentation.\n- Won’t explain their work.\n- Is only reachable during tax season.\n- Wants your refund deposited into their account.\n\nRemember: **you are still legally responsible for your return**, even if someone else prepares it.\n\n## 6. Verify credentials\nBefore hiring:\n\n- Check the IRS directory.\n- Verify CPA license through your state board of accountancy.\n- Verify EA status through the IRS.\n- Check for complaints or disciplinary actions.\n- Look at reviews, but don’t rely only on reviews.\n\n## 7. Understand pricing\nAsk for an estimate in writing. Pricing may be:\n\n- Flat fee by form type.\n- Hourly.\n- Based on complexity.\n- Separate fee for tax planning, bookkeeping cleanup, or IRS notices.\n\nA good tax accountant may cost more, but they should save you stress, reduce errors, and help you plan ahead.\n\n## Quick rule of thumb\nIf your return is simple, a qualified seasonal preparer or EA may be enough. If you own a business, have rental property, stock compensation, large investments, or tax notices, look for a **CPA or EA with specific experience in your situation**."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 8704,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 838,
+      "output_tokens_details": {
+        "reasoning_tokens": 36
+      },
+      "total_tokens": 9542
+    },
+    "user": null,
+    "metadata": {}
+  }
+}
