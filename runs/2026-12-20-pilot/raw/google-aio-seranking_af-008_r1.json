@@ -1,0 +1,2106 @@
+{
+  "request_metadata": {
+    "keyword": "what business expenses are tax deductible for an llc",
+    "device": "desktop",
+    "location_id": null,
+    "language_code": "en",
+    "tag": "pilot-acctfin-2026-12-20",
+    "crawled_at": "2026-12-20 17:03:25",
+    "serp_url": "https://www.google.com/search?q=what+business+expenses+are+tax+deductible+for+an+llc&hl=en&gl=us&sourceid=chrome&ie=UTF-8&uule=w+CAIQICINVW5pdGVkIFN0YXRlcw==&pws=0"
+  },
+  "summary": {
+    "total_results": 130,
+    "organic_items_count": 98,
+    "status": "success",
+    "SERP_features": [
+      "ai_overview",
+      "people_also_ask",
+      "video",
+      "related_searches",
+      "reviews"
+    ]
+  },
+  "items": [
+    {
+      "type": "ai_overview",
+      "rank_absolute": 1,
+      "rank_group": 1,
+      "position": "top",
+      "overview": "Yes—an LLC can deduct ordinary and necessary business expenses to lower its taxable income, as long as you have records (receipts, invoices, logs) to back them up. How those deductions flow onto your return depends on how your LLC is taxed (e.g., Schedule C for a single-member LLC, Form 1065 for a partnership, Form 1120-S for an S corp election, or Form 1120 for a C corp).\nCommon deductible LLC expenses\nWorkspace & utilities: Commercial rent, office utilities, dedicated business phone/internet (or the business-use share of personal lines), and a home office deduction if a space is used regularly and exclusively for business.\nSupplies, software & equipment: Everyday supplies, subscriptions, and smaller gear (often eligible for safe-harbor/depreciation rules on larger assets).\nInventory (COGS): Costs to buy or make products you sell—generally deducted when sold rather than while sitting unsold.\nPeople & services: Employee payroll and benefits, contractors, accountants, bookkeepers, and business legal fees.\nMarketing & education: Ads, website hosting, branding, licensing/permits, and job-relevant training.\nInsurance & financing: Business liability/property/cyber coverage, bank fees, and qualifying business interest.\nTravel, vehicles & meals: Business travel, business miles or actual vehicle costs (excluding normal commuting), and qualifying business meals (often 50%, with specific rules for certain events/promotions).\nStartup & owner-level items: Eligible startup/organizational costs (subject to IRS caps and amortization rules), plus owner-side items like half of self-employment tax (when applicable), retirement contributions, and health insurance rules depending on tax classification.\nExpenses that usually aren't deductible\nPersonal & household costs: Groceries, everyday clothes, haircuts, or personal rent/mortgage outside a qualifying home office.\nCommuting: Driving between home and a regular workplace.\nFines, penalties & politics: Parking/tax penalties, political contributions, and non-business entertainment.\nFor official IRS starting points, see the IRS Credits and deductions for businesses page and the IRS Guide to business expense resources. State rules can differ from federal treatment—for example, in California, check how state conformity applies to depreciation, meals, and entity taxes before filing.\nTo narrow down what applies to your return, share your:\nLLC tax classification (single-member, partnership, S corp, or C corp)\nState of operation (federal vs. state conformity differences)\nSpecific expense you're wondering about\nI can point you to the right filing rules and documentation basics.\n",
+      "sources": [
+        {
+          "title": "Credits and deductions for businesses | Internal Revenue Service",
+          "url": "https://www.irs.gov/credits-deductions/businesses",
+          "domain": "www.irs.gov",
+          "source_name": "IRS (.gov)",
+          "snippet": "## Claim credits * Employer-provided childcare credit Businesses that provide childcare for their employees are eligible for a tax..."
+        },
+        {
+          "title": "Guide to business expense resources | Internal Revenue Service",
+          "url": "https://www.irs.gov/forms-pubs/guide-to-business-expense-resources",
+          "domain": "www.irs.gov",
+          "source_name": "IRS (.gov)",
+          "snippet": "IRS Publication 535, Business Expenses: Discontinued after 2022 revision; 2022 PDF holds full list; chapter 6 Worksheet 6A is now ..."
+        },
+        {
+          "title": "LLC Expenses Cheat Sheet: 15 Tax Write-Offs for 2026",
+          "url": "https://www.rippling.com/blog/llc-expenses-cheat-sheet",
+          "domain": "www.rippling.com",
+          "source_name": "Rippling",
+          "snippet": "## 15 LLC tax write-offs: deductible expenses Fortunately, many LLC expenses are tax-deductible, which can help reduce your busine..."
+        }
+      ]
+    },
+    {
+      "type": "people_also_ask",
+      "rank_absolute": 2,
+      "rank_group": 1,
+      "serp_features": [
+        "people_also_ask"
+      ],
+      "position": "center",
+      "title": "People also ask",
+      "links": [],
+      "searches": [
+        "What can an LLC write off on taxes?",
+        "What is the $2500 expense rule?",
+        "What are common LLC mistakes to avoid?",
+        "What are the 10 most overlooked tax deductions?"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 3,
+      "rank_group": 1,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.irs.gov",
+      "url": "https://www.irs.gov/forms-pubs/guide-to-business-expense-resources",
+      "title": "Guide to business expense resources",
+      "description": "Travel, Gift, and Car Expenses · Charitable Contributions · Miscellaneous Deductions · How To Depreciate Property · Tax Benefits for Education · Standard mileage ...Read more",
+      "breadcrumb": "https://www.irs.gov › forms-pubs › guide-to-business-ex...",
+      "highlighted_terms": [
+        "Travel, Gift, and Car Expenses"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 4,
+      "rank_group": 2,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.rippling.com",
+      "url": "https://www.rippling.com/blog/llc-expenses-cheat-sheet",
+      "title": "LLC Expenses Cheat Sheet: 15 Tax Write-Offs for 2026",
+      "description": "Provided your purchases aren't “lavish” or unreasonable, you can usually deduct the cost of tickets, lodging, baggage shipping, and dry cleaning or laundry. 14.Read more",
+      "breadcrumb": "https://www.rippling.com › blog › llc-expenses-cheat-s...",
+      "highlighted_terms": [
+        "deduct"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 5,
+      "rank_group": 3,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.paycor.com",
+      "url": "https://www.paycor.com/resource-center/articles/tax-write-offs-for-llc/",
+      "title": "20 Tax Write Offs For LLCs: LLC Expenses Cheat Sheet",
+      "description": "Jan 27, 2026 — Common deductions include startup costs, rent, payroll, insurance, marketing, and vehicle expenses. Proper expense tracking and documentation ...Read more",
+      "breadcrumb": "https://www.paycor.com › Resource Center › Articles",
+      "highlighted_terms": [
+        "startup costs, rent, payroll, insurance, marketing, and vehicle expenses"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 6,
+      "rank_group": 4,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.irs.gov",
+      "url": "https://www.irs.gov/credits-deductions/businesses",
+      "title": "Credits and deductions for businesses",
+      "description": "Sep 28, 2026 — Deduct expenses · Energy efficient commercial buildings deduction · Home office deduction · Standard mileage rates · Business interest deduction.Read more",
+      "breadcrumb": "https://www.irs.gov › credits-deductions › businesses",
+      "highlighted_terms": [
+        "Energy efficient commercial buildings deduction"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 7,
+      "rank_group": 5,
+      "position": "center",
+      "serp_features": [],
+      "domain": "hd.carelonwellbeing.com",
+      "url": "https://hd.carelonwellbeing.com/hd/find-legal-support/resources/taxes-and-audits/legal-assist/deducting-organizational-costs-for-single-member-llcs",
+      "title": "Deducting Organizational Costs for Single-Member LLCs",
+      "description": "Organizational expenses are the costs you incur to form your LLC, including legal fees for drafting an LLC articles of organization and operating agreement, ...Read more",
+      "breadcrumb": "https://hd.carelonwellbeing.com › resources › legal-assist",
+      "highlighted_terms": [
+        "Organizational expenses"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 8,
+      "rank_group": 6,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=-EDRduJ11ag",
+      "title": "15 Popular Tax Write Offs for LLC & S-Corps (Backed by IRS ...",
+      "description": "Today I'm going to show you the most popular tax deductions that LLC owners actually use. This comes from real IRS data. We'll look at what the ...",
+      "breadcrumb": "6.2K+ views  ·  1 year ago",
+      "highlighted_terms": [
+        "tax deductions"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 9,
+      "rank_group": 7,
+      "position": "center",
+      "serp_features": [],
+      "domain": "tax.thomsonreuters.com",
+      "url": "https://tax.thomsonreuters.com/blog/how-are-llcs-taxed-llc-tax-benefits-and-tips-to-reduce-taxes/",
+      "title": "How are LLCs taxed? LLC tax benefits and ways to reduce ...",
+      "description": "Feb 8, 2024 — The IRS allows LLCs to deduct initial start-up costs — e.g., marketing materials, travel, permits, legal fees, research — and thereafter allows ...",
+      "breadcrumb": "https://tax.thomsonreuters.com › blog › how-are-llcs-ta...",
+      "highlighted_terms": [
+        "marketing materials, travel, permits, legal fees, research"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 10,
+      "rank_group": 8,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.northwestregisteredagent.com",
+      "url": "https://www.northwestregisteredagent.com/llc/taxes/deductible",
+      "title": "LLC Tax Deductions",
+      "description": "An LLC can claim a tax deduction on any business expense that the IRS considers a “necessary” and “ordinary” expense. LLC business insurance premiums are ...",
+      "breadcrumb": "https://www.northwestregisteredagent.com › LLC",
+      "highlighted_terms": [
+        "any business expense that the IRS considers a “necessary” and “ordinary” expense"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 11,
+      "rank_group": 1,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "Can I write off LLC expenses on personal taxes"
+        },
+        {
+          "url": "",
+          "title": "LLC expenses cheat sheet"
+        },
+        {
+          "url": "",
+          "title": "What business expenses are 100% deductible"
+        },
+        {
+          "url": "",
+          "title": "Small business tax deductions checklist"
+        },
+        {
+          "url": "",
+          "title": "Tax deductible expenses list"
+        },
+        {
+          "url": "",
+          "title": "IRS business expense categories list"
+        },
+        {
+          "url": "",
+          "title": "List of business expenses that are tax deductible"
+        },
+        {
+          "url": "",
+          "title": "LLC expenses cheat sheet PDF"
+        }
+      ],
+      "searches": [
+        "Can I write off LLC expenses on personal taxes",
+        "LLC expenses cheat sheet",
+        "What business expenses are 100% deductible",
+        "Small business tax deductions checklist",
+        "Tax deductible expenses list",
+        "IRS business expense categories list",
+        "List of business expenses that are tax deductible",
+        "LLC expenses cheat sheet PDF"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 12,
+      "rank_group": 9,
+      "position": "center",
+      "serp_features": [],
+      "domain": "mercury.com",
+      "url": "https://mercury.com/blog/llc-expenses-cheat-sheet",
+      "title": "LLC expenses cheat sheet: What you can and can't deduct",
+      "description": "Aug 5, 2026 — Sole proprietors, freelancers, independent contractors, and LLCs can generally deduct ordinary and necessary business expenses. Whether an ...Read more",
+      "breadcrumb": "https://mercury.com › blog › llc-expenses-cheat-sheet",
+      "highlighted_terms": [
+        "ordinary and necessary business expenses"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 13,
+      "rank_group": 10,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.brex.com",
+      "url": "https://www.brex.com/spend-trends/expense-management/llc-expenses-cheat-sheet",
+      "title": "LLC expenses cheat sheet: 19 tax write-offs for businesses",
+      "description": "What qualifies as deductible: Monthly account maintenance fees, transaction fees, wire transfer fees, overdraft charges, and interest on business loans are all ...Read more",
+      "breadcrumb": "https://www.brex.com › ... › Expense management",
+      "highlighted_terms": [
+        "deductible"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 14,
+      "rank_group": 11,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.insureon.com",
+      "url": "https://www.insureon.com/blog/write-off-business-expenses-on-personal-taxes",
+      "title": "Can I Write off Business Expenses on My Personal Taxes?",
+      "description": "Apr 6, 2026 — Single-member LLCs · Business expenses are fully deductible; Deductions reduce personal taxable income ; Partnerships · Business expenses are ...Read more",
+      "breadcrumb": "https://www.insureon.com › Small business blog › Taxes",
+      "highlighted_terms": [
+        "Business expenses are fully deductible"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 15,
+      "rank_group": 12,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.quora.com",
+      "url": "https://www.quora.com/What-can-I-legally-write-off-as-business-expenses-for-a-single-member-LLC-to-lower-my-tax-bill",
+      "title": "What can I legally write off as business expenses for a ...",
+      "description": "What can I legally write off as business expenses for a single-member LLC to lower my tax bill?",
+      "breadcrumb": "30+ answers  ·  5 months ago"
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 16,
+      "rank_group": 13,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.nerdwallet.com",
+      "url": "https://www.nerdwallet.com/business/taxes/learn/small-business-tax-deductions-guide",
+      "title": "24 Small-Business Tax Deductions to Know in 2026",
+      "description": "Jun 3, 2026 — Your business can probably take more deductions than you realize. Examples include accounting fees, insurance costs and advertising.",
+      "breadcrumb": "https://www.nerdwallet.com › Business › Taxes",
+      "highlighted_terms": [
+        "accounting fees, insurance costs and advertising"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 17,
+      "rank_group": 14,
+      "position": "center",
+      "serp_features": [],
+      "domain": "ramp.com",
+      "url": "https://ramp.com/blog/llc-expenses-cheat-sheet",
+      "title": "LLC Expenses Cheat Sheet: 22 Tax Write-Offs for 2026",
+      "description": "Nov 19, 2026 — LLCs can deduct ordinary and necessary business expenses to lower their taxable income, with deductions flowing through to owners' personal ...Read more",
+      "breadcrumb": "https://ramp.com › Blog › Expense management",
+      "highlighted_terms": [
+        "ordinary and necessary business expenses"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 18,
+      "rank_group": 15,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.fylehq.com",
+      "url": "https://www.fylehq.com/blog/llc-expenses-cheatsheet",
+      "title": "LLC Expenses Cheat Sheet: 34 Tax Write-Offs for 2027",
+      "description": "Nov 25, 2026 — An LLC can deduct any cost of running the business that's both ordinary and necessary, unless it's personal or has to be capitalized. Ordinary ...Read more",
+      "breadcrumb": "https://www.fylehq.com › Blog",
+      "highlighted_terms": [
+        "any cost of running the business that's both ordinary and necessary"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 19,
+      "rank_group": 16,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=3-sES48Tqgo",
+      "title": "Maximize Tax Savings for Your Single Member LLC Essential ...",
+      "description": "Learn how single-member LLCs can maximize tax write-offs with detailed guidance on deductible expenses, documentation tips, and IRS compliance",
+      "breadcrumb": "160+ views  ·  9 months ago",
+      "highlighted_terms": [
+        "Learn how single-member LLCs can maximize tax write-offs"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 20,
+      "rank_group": 17,
+      "position": "center",
+      "serp_features": [],
+      "domain": "insurancenewsnet.com",
+      "url": "https://insurancenewsnet.com/oarticle/llc-expenses-cheat-sheet-16-tax-write-offs-for-businesses",
+      "title": "LLC expenses cheat sheet: 16 tax write-offs for businesses",
+      "description": "Oct 14, 2025 — New LLCs can deduct up to $5,000 of startup costs and $5,000 of organizational costs in the first year if total costs don't exceed $50,000 .Read more",
+      "breadcrumb": "https://insurancenewsnet.com › oarticles",
+      "highlighted_terms": [
+        " startup costs and $5,000 of organizational costs"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 21,
+      "rank_group": 18,
+      "position": "center",
+      "serp_features": [],
+      "domain": "bizee.com",
+      "url": "https://bizee.com/taxes/writing-off-business-expenses-llc",
+      "title": "What business expenses can small businesses write off?",
+      "description": "Dec 11, 2026 — Small businesses can write off ordinary and necessary business costs, such as rent, supplies, insurance and business driving at 72.5 cents a ...Read more",
+      "breadcrumb": "https://bizee.com › Taxes",
+      "highlighted_terms": [
+        "rent, supplies, insurance and business driving"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 22,
+      "rank_group": 2,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "LLC expenses cheat sheet"
+        },
+        {
+          "url": "",
+          "title": "What business expenses are 100% deductible"
+        },
+        {
+          "url": "",
+          "title": "Small business tax deductions checklist"
+        },
+        {
+          "url": "",
+          "title": "Tax deductible expenses list"
+        },
+        {
+          "url": "",
+          "title": "IRS business expense categories list"
+        },
+        {
+          "url": "",
+          "title": "List of business expenses that are tax deductible"
+        },
+        {
+          "url": "",
+          "title": "LLC expenses cheat sheet PDF"
+        },
+        {
+          "url": "",
+          "title": "How to write off business expenses on personal taxes"
+        }
+      ],
+      "searches": [
+        "LLC expenses cheat sheet",
+        "What business expenses are 100% deductible",
+        "Small business tax deductions checklist",
+        "Tax deductible expenses list",
+        "IRS business expense categories list",
+        "List of business expenses that are tax deductible",
+        "LLC expenses cheat sheet PDF",
+        "How to write off business expenses on personal taxes"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 23,
+      "rank_group": 19,
+      "position": "center",
+      "serp_features": [],
+      "domain": "ttlc.intuit.com",
+      "url": "https://ttlc.intuit.com/community/business-farm-10/where-do-i-list-my-llc-business-expenses-839784",
+      "title": "Where do I list my LLC business expenses? - TurboTax Support",
+      "description": "Jun 5, 2019 — The answer says: If you're a sole proprietor or single-member LLC, your business income and expenses are reported on your personal (individual) tax ...",
+      "breadcrumb": "https://ttlc.intuit.com › ... › Taxes › Business & farm"
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 24,
+      "rank_group": 20,
+      "position": "center",
+      "serp_features": [
+        "reviews"
+      ],
+      "domain": "www.legalzoom.com",
+      "url": "https://www.legalzoom.com/articles/llc-tax-write-offs",
+      "title": "20 Tax Write-Offs for LLCs and Other Small Businesses ...",
+      "description": "Jan 7, 2026 — For example, LLCs can deduct business loans and credit card interest up to the amount earned in investment income. LLCs can also deduct monthly ...Read more",
+      "breadcrumb": "https://www.legalzoom.com › ... › Business Taxes",
+      "highlighted_terms": [
+        "business loans and credit card interest"
+      ],
+      "review": {
+        "rating_value": 4.6,
+        "review_count": 34498
+      }
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 25,
+      "rank_group": 21,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=fXLmiFcih8E",
+      "title": "17 HUGE Tax Write Offs for LLC Owners in 2026",
+      "description": "... Expenses (10:30) Phone & Internet Expenses ( ... 17 HUGE Tax Write Offs for LLC Owners in 2026 | Every Business Must Know These!",
+      "breadcrumb": "25.5K+ views  ·  9 months ago",
+      "highlighted_terms": [
+        "Phone & Internet Expenses"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 26,
+      "rank_group": 22,
+      "position": "center",
+      "serp_features": [],
+      "domain": "venturesmarter.com",
+      "url": "https://venturesmarter.com/llc-tax-deductions/",
+      "title": "LLC Tax Deductions(What Expenses Can You Write Off?)",
+      "description": "Sep 29, 2026 — Federal tax classification and business purpose determine how an LLC reports deductible costs. · Personal expenses and personal-use portions ...Read more",
+      "breadcrumb": "https://venturesmarter.com › LLC",
+      "highlighted_terms": [
+        "Personal expenses and personal-use portions"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 27,
+      "rank_group": 23,
+      "position": "center",
+      "serp_features": [],
+      "domain": "1800accountant.com",
+      "url": "https://1800accountant.com/blog/tax-benefits-of-an-llc",
+      "title": "The Complete Guide to LLC Tax Benefits",
+      "description": "Jul 22, 2026 — Common LLC deductions include the home office deduction, self-employment tax deduction, startup costs, and ordinary business expenses. Some ...Read more",
+      "breadcrumb": "https://1800accountant.com › blog › tax-benefits-of-an-llc",
+      "highlighted_terms": [
+        "LLC deductions"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 28,
+      "rank_group": 24,
+      "position": "center",
+      "serp_features": [],
+      "domain": "andersonadvisors.com",
+      "url": "https://andersonadvisors.com/blog/you-dont-need-an-llc-to-write-off-business-expenses/",
+      "title": "You Don't Need An LLC To Write Off Business Expenses",
+      "description": "Aug 13, 2026 — One of the most damaging myths online is that an LLC allows you to write off virtually anything. Under the tax law, that's simply not true. If ...Read more",
+      "breadcrumb": "https://andersonadvisors.com › blog › Business Owners",
+      "highlighted_terms": [
+        "an LLC allows you to write off virtually anything"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 29,
+      "rank_group": 25,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.insureon.com",
+      "url": "https://www.insureon.com/blog/small-business-tax-deductions",
+      "title": "22 small business tax deductions for your return in 2026",
+      "description": "Apr 7, 2026 — Corporations and limited liability companies (LLCs) can deduct the full expense of the move from company taxes, including transport, packing, ...Read more",
+      "breadcrumb": "https://www.insureon.com › Small business blog › Taxes",
+      "highlighted_terms": [
+        "deduct"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 30,
+      "rank_group": 26,
+      "position": "center",
+      "serp_features": [
+        "reviews"
+      ],
+      "domain": "www.upcounsel.com",
+      "url": "https://www.upcounsel.com/llc-tax-deductions",
+      "title": "Tax Write Offs for LLCs: Key Deductions & Tax Tips",
+      "description": "Apr 15, 2025 — LLC Business Expenses Write-Offs · Transportation Costs (i.e., taxi or Uber) · Banking Service Fees · Dues to Professional or Trade Associations ...Read more",
+      "breadcrumb": "https://www.upcounsel.com › llc-tax-deductions",
+      "highlighted_terms": [
+        "Transportation Costs (i.e., taxi or Uber"
+      ],
+      "review": {
+        "rating_value": 4.9,
+        "review_count": 4660
+      }
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 31,
+      "rank_group": 27,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.irs.gov",
+      "url": "https://www.irs.gov/publications/p334",
+      "title": "Publication 334 (2025), Tax Guide for Small Business",
+      "description": "Travel expenses. Transportation. Taxi, commuter bus, and limousine. Baggage and shipping. Car or truck. Meals and lodging. Cleaning.Read more",
+      "breadcrumb": "https://www.irs.gov › publications",
+      "highlighted_terms": [
+        "Travel expenses"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 32,
+      "rank_group": 28,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.bobsbookkeepers.com",
+      "url": "https://www.bobsbookkeepers.com/blog/llc-tax-deductions-what-you-can-write-off-and-how-to-do-it-correctly",
+      "title": "LLC Tax Deductions and How to Claim Them",
+      "description": "Nov 2, 2026 — Explore the full list of LLC tax deductions, from home office and startup costs to vehicle expenses. Learn how to write them off correctly ...",
+      "breadcrumb": "https://www.bobsbookkeepers.com › Blog",
+      "highlighted_terms": [
+        "LLC tax deductions"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 33,
+      "rank_group": 3,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "LLC expenses cheat sheet"
+        },
+        {
+          "url": "",
+          "title": "What business expenses are 100% deductible"
+        },
+        {
+          "url": "",
+          "title": "Small business tax deductions checklist"
+        },
+        {
+          "url": "",
+          "title": "Tax deductible expenses list"
+        },
+        {
+          "url": "",
+          "title": "IRS business expense categories list"
+        },
+        {
+          "url": "",
+          "title": "List of business expenses that are tax deductible"
+        },
+        {
+          "url": "",
+          "title": "LLC expenses cheat sheet PDF"
+        },
+        {
+          "url": "",
+          "title": "How to write off business expenses on personal taxes"
+        }
+      ],
+      "searches": [
+        "LLC expenses cheat sheet",
+        "What business expenses are 100% deductible",
+        "Small business tax deductions checklist",
+        "Tax deductible expenses list",
+        "IRS business expense categories list",
+        "List of business expenses that are tax deductible",
+        "LLC expenses cheat sheet PDF",
+        "How to write off business expenses on personal taxes"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 34,
+      "rank_group": 29,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.lendingtree.com",
+      "url": "https://www.lendingtree.com/business/home-business-tax-deductions/",
+      "title": "29 Small Business Tax Deductions",
+      "description": "Jul 23, 2025 — You can deduct expenses like office furniture, printer paper, staplers, pens, calculators, business cards and industry-specific supplies if you ...Read more",
+      "breadcrumb": "https://www.lendingtree.com › Business",
+      "highlighted_terms": [
+        "deduct expenses"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 35,
+      "rank_group": 30,
+      "position": "center",
+      "serp_features": [],
+      "domain": "micahguru.com",
+      "url": "https://micahguru.com/guides/llc-tax-deductions",
+      "title": "LLC Tax Deductions: Checklist of Write Offs for 2026",
+      "description": "Nov 17, 2026 — Among others: advertising, bank fees, licenses and regulatory fees, repairs and maintenance, supplies, utilities and pay for employees.Read more",
+      "breadcrumb": "https://micahguru.com › Guides"
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 36,
+      "rank_group": 31,
+      "position": "center",
+      "serp_features": [],
+      "domain": "ttlc.intuit.com",
+      "url": "https://ttlc.intuit.com/community/get-your-taxes-done-using-turbotax-6/expenses-for-llc-99916",
+      "title": "Expenses for LLC | Community - TurboTax Support - Intuit",
+      "description": "Mar 5, 2025 — My husband started an LLC for a social media business he is building. At this point, he has not made any money from it, but has had expenses to get it ...",
+      "breadcrumb": "https://ttlc.intuit.com › community › expenses-for-llc-99..."
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 37,
+      "rank_group": 32,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.justanswer.com",
+      "url": "https://www.justanswer.com/tax/khq6s-llc-deduct-not-obvious.html",
+      "title": "LLC Deductible Expenses: Defining Business Purpose Limits",
+      "description": "Oct 31, 2022 — LLC owners can deduct expenses that are ordinary and necessary for their business operations. This includes costs with a clear business ...Read more",
+      "breadcrumb": "https://www.justanswer.com › Tax Questions",
+      "highlighted_terms": [
+        "expenses that are ordinary and necessary for their business operations"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 38,
+      "rank_group": 33,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=bTO-VRLJznk",
+      "title": "You DON'T Need An LLC To Write Off Business Expenses (The ...",
+      "description": "Think you need an LLC to write off business expenses? You don't — and the formation services pushing that idea aren't telling you the whole ...",
+      "breadcrumb": "5.5K+ views  ·  6 months ago",
+      "highlighted_terms": [
+        "LLC"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 39,
+      "rank_group": 34,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.slash.com",
+      "url": "https://www.slash.com/blog/llc-expenses",
+      "title": "The Complete Guide to LLC Expenses and Tax Deductions",
+      "description": "Jan 5, 2026 — These deductions reduce the amount of income an LLC is taxed on and can apply to everyday expenses such as rent, equipment, software, ...Read more",
+      "breadcrumb": "https://www.slash.com › Blog › Business Banking",
+      "highlighted_terms": [
+        "rent, equipment, software"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 40,
+      "rank_group": 35,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.rho.co",
+      "url": "https://www.rho.co/blog/llc-tax-write-offs",
+      "title": "LLC Tax Write-Offs Guide for Small Businesses",
+      "description": "Nov 5, 2026 — You can deduct up to $5,000 in startup costs during your first year of business, with any remaining amount amortized over 15 years. Eligible ...Read more",
+      "breadcrumb": "https://www.rho.co › Blog › perspectives",
+      "highlighted_terms": [
+        "startup costs"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 41,
+      "rank_group": 36,
+      "position": "center",
+      "serp_features": [],
+      "domain": "myllcschool.com",
+      "url": "https://myllcschool.com/llc-tax-deductions/",
+      "title": "LLC Tax Deductions: Expenses, Records and Questions to Ask",
+      "description": "Nov 5, 2026 — Discuss your tax classification, the business start date, asset purchases, mixed-use expenses and owner payments with a qualified tax ...Read more",
+      "breadcrumb": "https://myllcschool.com › llc-tax-deductions",
+      "highlighted_terms": [
+        "asset purchases, mixed-use expenses"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 42,
+      "rank_group": 37,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.bench.co",
+      "url": "https://www.bench.co/blog/tax-tips/small-business-tax-deductions",
+      "title": "17 Big Tax Deductions (Write Offs) for Businesses",
+      "description": "Aug 18, 2026 — Telephone and internet expenses. If telephone and internet services are integral to your business, they can be deductible business expenses.Read more",
+      "breadcrumb": "https://www.bench.co › small-business-tax-deductions",
+      "highlighted_terms": [
+        "Telephone and internet expenses"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 43,
+      "rank_group": 38,
+      "position": "center",
+      "serp_features": [],
+      "domain": "neubase.co",
+      "url": "https://neubase.co/blog/llc-tax-deductions/",
+      "title": "LLC Tax Deductions: What Non-US Owners Can Write Off",
+      "description": "Nov 7, 2026 — Your registered agent fee, annual report fees and state taxes such as Delaware's $400 LLC tax are all deductible business costs. So is the fee ...Read more",
+      "breadcrumb": "https://neubase.co › blog › llc-tax-deductions",
+      "highlighted_terms": [
+        "Your registered agent fee, annual report fees and state taxes"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 44,
+      "rank_group": 4,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "LLC expenses cheat sheet"
+        },
+        {
+          "url": "",
+          "title": "What business expenses are 100% deductible"
+        },
+        {
+          "url": "",
+          "title": "Small business tax deductions checklist"
+        },
+        {
+          "url": "",
+          "title": "Tax deductible expenses list"
+        },
+        {
+          "url": "",
+          "title": "IRS business expense categories list"
+        },
+        {
+          "url": "",
+          "title": "List of business expenses that are tax deductible"
+        },
+        {
+          "url": "",
+          "title": "LLC expenses cheat sheet PDF"
+        },
+        {
+          "url": "",
+          "title": "How to write off business expenses on personal taxes"
+        }
+      ],
+      "searches": [
+        "LLC expenses cheat sheet",
+        "What business expenses are 100% deductible",
+        "Small business tax deductions checklist",
+        "Tax deductible expenses list",
+        "IRS business expense categories list",
+        "List of business expenses that are tax deductible",
+        "LLC expenses cheat sheet PDF",
+        "How to write off business expenses on personal taxes"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 45,
+      "rank_group": 39,
+      "position": "center",
+      "serp_features": [],
+      "domain": "mycpacoach.com",
+      "url": "https://mycpacoach.com/blog/small-business-tax-deductions/",
+      "title": "34 Big Tax Deductions (Write-Offs) for Businesses in 2026",
+      "description": "Actual vehicle expenses: You can deduct a percentage of specific costs like gas, repairs, insurance, lease payments, maintenance, registration fees, etc.Read more",
+      "breadcrumb": "https://mycpacoach.com › small-business-tax-deductions",
+      "highlighted_terms": [
+        "Actual vehicle expenses"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 46,
+      "rank_group": 40,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.paychex.com",
+      "url": "https://www.paychex.com/articles/payroll-taxes/what-is-a-tax-write-off",
+      "title": "What Are Business Tax Write-Offs & How Do They Work?",
+      "description": "Feb 6, 2025 — Business insurance premiums, work-related education expenses, and bank fees are also typically 100% deductible. How Much Can an LLC Write Off?Read more",
+      "breadcrumb": "https://www.paychex.com › Paychex WORX",
+      "highlighted_terms": [
+        "Business insurance premiums, work-related education expenses, and bank fees"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 47,
+      "rank_group": 41,
+      "position": "center",
+      "serp_features": [],
+      "domain": "smallbusiness.chron.com",
+      "url": "https://smallbusiness.chron.com/can-write-off-taxes-llc-business-owner-23896.html",
+      "title": "What Can I Write Off on My Taxes as LLC Business Owner?",
+      "description": "Generally, an LLC can deduct the necessary costs of doing business such as salaries, rent, home office deduction, production costs and business equipment.Read more",
+      "breadcrumb": "https://smallbusiness.chron.com › ... › LLC Businesses",
+      "highlighted_terms": [
+        "LLC"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 48,
+      "rank_group": 42,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.freshbooks.com",
+      "url": "https://www.freshbooks.com/hub/taxes/tax-write-offs-for-llc",
+      "title": "Tax Write-Offs for LLC: 14 Deductions to Claim in 2026",
+      "description": "Apr 22, 2026 — Generally, any expense considered 'ordinary and necessary' for your business can be deducted from your LLC taxes. Check Icon. Common LLC write- ...Read more",
+      "breadcrumb": "https://www.freshbooks.com › hub › taxes › tax-write-of...",
+      "highlighted_terms": [
+        "business"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 49,
+      "rank_group": 43,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.keepertax.com",
+      "url": "https://www.keepertax.com/posts/do-i-have-to-have-llc-to-deduct-business-expenses",
+      "title": "How To Deduct Write-Offs Without an LLC",
+      "description": "A sole proprietorship is the simplest type of business structure that enables freelancers to write off as many business expenses as an LLC (or S Corp).Read more",
+      "breadcrumb": "https://www.keepertax.com › Tax articles",
+      "highlighted_terms": [
+        "business"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 50,
+      "rank_group": 44,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.waveapps.com",
+      "url": "https://www.waveapps.com/blog/llc-tax-credits-deductions",
+      "title": "Tax Credits and Deductions for LLCs (2026 Guide)",
+      "description": "If you use a part of your home exclusively and regularly for your business, you may be able to deduct home office expenses. Simplified method: A straightforward ...Read more",
+      "breadcrumb": "https://www.waveapps.com › blog › llc-tax-credits-ded...",
+      "highlighted_terms": [
+        "business"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 51,
+      "rank_group": 45,
+      "position": "center",
+      "serp_features": [],
+      "domain": "ebizcharge.com",
+      "url": "https://ebizcharge.com/blog/llc-tax-deductions-explored-23-must-know-write-offs-for-small-businesses/",
+      "title": "LLC Tax Deductions Explored: 23 Must-Know Write-Offs for ...",
+      "description": "Oct 26, 2026 — LLCs can deduct ordinary and necessary business expenses like office supplies, rent, vehicle costs, 50% of business meals, startup expenses ...Read more",
+      "breadcrumb": "https://ebizcharge.com › blog › llc-tax-deductions-expl...",
+      "highlighted_terms": [
+        "deduct"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 52,
+      "rank_group": 46,
+      "position": "center",
+      "serp_features": [],
+      "domain": "exentax.com",
+      "url": "https://exentax.com/en/blog/llc-deductions-with-proof-and-tax-judgment",
+      "title": "Deductible US LLC expenses: which records to keep",
+      "description": "Mar 5, 2026 — Deducting software, advice, marketing or travel through your LLC? Keep the invoice and proof of payment, and record how each expense serves ...",
+      "breadcrumb": "https://exentax.com › Home › Blog › International tax",
+      "highlighted_terms": [
+        "Deducting"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 53,
+      "rank_group": 47,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=46Edu8FHQKo",
+      "title": "LLC Tax Deductions Explained What You Can and Can't Deduct",
+      "description": "LLC owners may deduct qualifying business expenses, but forming an LLC does not create new write-offs. Your federal tax classification ...",
+      "breadcrumb": "60+ views  ·  2 months ago",
+      "highlighted_terms": [
+        "LLC"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 54,
+      "rank_group": 48,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.zenbusiness.com",
+      "url": "https://www.zenbusiness.com/llc-tax-write-offs/",
+      "title": "Tax Write-Offs for an LLC",
+      "description": "Oct 8, 2026 — If a business owner operates as a single-member LLC, their standard deduction when they file their 2026 taxes will be $16,100 (individual) or ...Read more",
+      "breadcrumb": "https://www.zenbusiness.com › Business Formations › LLC",
+      "highlighted_terms": [
+        "business"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 55,
+      "rank_group": 5,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "LLC expenses cheat sheet"
+        },
+        {
+          "url": "",
+          "title": "What business expenses are 100% deductible"
+        },
+        {
+          "url": "",
+          "title": "Small business tax deductions checklist"
+        },
+        {
+          "url": "",
+          "title": "Tax deductible expenses list"
+        },
+        {
+          "url": "",
+          "title": "IRS business expense categories list"
+        },
+        {
+          "url": "",
+          "title": "List of business expenses that are tax deductible"
+        },
+        {
+          "url": "",
+          "title": "LLC expenses cheat sheet PDF"
+        },
+        {
+          "url": "",
+          "title": "How to write off business expenses on personal taxes"
+        }
+      ],
+      "searches": [
+        "LLC expenses cheat sheet",
+        "What business expenses are 100% deductible",
+        "Small business tax deductions checklist",
+        "Tax deductible expenses list",
+        "IRS business expense categories list",
+        "List of business expenses that are tax deductible",
+        "LLC expenses cheat sheet PDF",
+        "How to write off business expenses on personal taxes"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 56,
+      "rank_group": 49,
+      "position": "center",
+      "serp_features": [],
+      "domain": "borismtax.com",
+      "url": "https://borismtax.com/llc-tax-deductions/",
+      "title": "LLC Tax Deductions: Write-Offs Business Owners Should ...",
+      "description": "Airfare, lodging, rental cars, and other costs of traveling away from your tax home for business are fully deductible when the primary purpose of the trip is ...Read more",
+      "breadcrumb": "https://borismtax.com › llc-tax-deductions",
+      "highlighted_terms": [
+        "costs"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 57,
+      "rank_group": 50,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.sofi.com",
+      "url": "https://www.sofi.com/learn/content/are-business-legal-fees-tax-deductible/",
+      "title": "What Legal Expenses Are Tax-Deductible for Your Business?",
+      "description": "Yes, any formation fees you pay to become a limited liability company (LLC) are generally tax-deductible. Some other expenses you may be able to write off ...Read more",
+      "breadcrumb": "https://www.sofi.com › learn › content › are-business-le...",
+      "highlighted_terms": [
+        "LLC"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 58,
+      "rank_group": 51,
+      "position": "center",
+      "serp_features": [],
+      "domain": "ramp.com",
+      "url": "https://ramp.com/blog/business-expense-tax-deductions",
+      "title": "Business Tax Deductions: What You Can Write Off",
+      "description": "Aug 7, 2026 — Freelancers and independent contractors: Self-employed individuals can deduct a wide range of business expenses. You can report deductions on ...Read more",
+      "breadcrumb": "https://ramp.com › Blog › Accounting",
+      "highlighted_terms": [
+        "deduct"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 59,
+      "rank_group": 52,
+      "position": "center",
+      "serp_features": [],
+      "domain": "cookcpagroup.com",
+      "url": "https://cookcpagroup.com/9-tax-write-offs-for-llcs-and-s-corps/",
+      "title": "9 Lesser Known Tax Write-Offs for LLCs and S-Corps",
+      "description": "Your LLC or S-Corp can deduct fees paid to accountants, lawyers, consultants, and other service professionals. However, the expenses must be directly related to ...Read more",
+      "breadcrumb": "https://cookcpagroup.com › 9-tax-write-offs-for-llcs-and...",
+      "highlighted_terms": [
+        "LLC"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 60,
+      "rank_group": 53,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.shoeboxed.com",
+      "url": "https://www.shoeboxed.com/blog/llc-expenses-cheat-sheet",
+      "title": "LLC Expenses Cheat Sheet: Small Business Tax Deductions",
+      "description": "Mar 30, 2024 — How are LLC tax deductions calculated to reduce tax liability? · Fully deductible expenses include rent, office supplies, and wages. · Partially ...Read more",
+      "breadcrumb": "https://www.shoeboxed.com › blog › llc-expenses-cheat...",
+      "highlighted_terms": [
+        "LLC tax deductions"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 61,
+      "rank_group": 54,
+      "position": "center",
+      "serp_features": [],
+      "domain": "paismo.com",
+      "url": "https://paismo.com/blog/llc-expense-cheat-sheet/",
+      "title": "How the LLC Expenses Cheat Sheet Helps You Save More ...",
+      "description": "Jun 13, 2025 — Expense Category, What You Can Deduct ; Startup Costs, Legal fees, state filing fees, initial marketing, licenses, and business setup services.Read more",
+      "breadcrumb": "https://paismo.com › blog › llc-expense-cheat-sheet",
+      "highlighted_terms": [
+        "Deduct"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 62,
+      "rank_group": 55,
+      "position": "center",
+      "serp_features": [],
+      "domain": "globalfy.com",
+      "url": "https://globalfy.com/blog/llc-tax-deductions-write-offs/",
+      "title": "How to save money with tax deductions for LLCs in the US?",
+      "description": "Feb 22, 2023 — LLCs are able to deduct any business loss that exceeds total gross income from the business since the losses are passed through to the ...Read more",
+      "breadcrumb": "https://globalfy.com › Bookkeeping & Tax",
+      "highlighted_terms": [
+        "deduct"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 63,
+      "rank_group": 56,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.brex.com",
+      "url": "https://www.brex.com/spend-trends/expense-management/what-business-expenses-are-tax-deductible",
+      "title": "What business expenses are tax deductible?",
+      "description": "Tax-deductible business expenses are costs that businesses can subtract from their revenue when calculating taxable income. These deductions lower the ...Read more",
+      "breadcrumb": "https://www.brex.com › ... › Expense management",
+      "highlighted_terms": [
+        "Tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 64,
+      "rank_group": 57,
+      "position": "center",
+      "serp_features": [],
+      "domain": "ltaxconsulting.com",
+      "url": "https://ltaxconsulting.com/blog/what-counts-as-a-business-tax-deduction",
+      "title": "Small Business Deductions: What Actually Counts as a ...",
+      "description": "Sep 14, 2026 — Business structure is one of the most important factors in tax planning. Sole proprietors and single-member LLCs deduct expenses on Schedule C, ...Read more",
+      "breadcrumb": "https://ltaxconsulting.com › blog › what-counts-as-a-busi...",
+      "highlighted_terms": [
+        "Business"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 65,
+      "rank_group": 58,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.taxslayer.com",
+      "url": "https://www.taxslayer.com/blog/can-i-deduct-business-expenses-without-being-an-entity/",
+      "title": "Business Tax FAQs for the Newly Self-Employed",
+      "description": "Apr 16, 2026 — Can I write off business expenses if I don't have an LLC or an S-Corp? ... Yes, even when filing as an individual, you can still write off ...Read more",
+      "breadcrumb": "https://www.taxslayer.com › blog › can-i-deduct-busine...",
+      "highlighted_terms": [
+        "write off business expenses"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 66,
+      "rank_group": 6,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "LLC expenses cheat sheet"
+        },
+        {
+          "url": "",
+          "title": "What business expenses are 100% deductible"
+        },
+        {
+          "url": "",
+          "title": "Small business tax deductions checklist"
+        },
+        {
+          "url": "",
+          "title": "Tax deductible expenses list"
+        },
+        {
+          "url": "",
+          "title": "IRS business expense categories list"
+        },
+        {
+          "url": "",
+          "title": "List of business expenses that are tax deductible"
+        },
+        {
+          "url": "",
+          "title": "LLC expenses cheat sheet PDF"
+        },
+        {
+          "url": "",
+          "title": "How to write off business expenses on personal taxes"
+        }
+      ],
+      "searches": [
+        "LLC expenses cheat sheet",
+        "What business expenses are 100% deductible",
+        "Small business tax deductions checklist",
+        "Tax deductible expenses list",
+        "IRS business expense categories list",
+        "List of business expenses that are tax deductible",
+        "LLC expenses cheat sheet PDF",
+        "How to write off business expenses on personal taxes"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 67,
+      "rank_group": 59,
+      "position": "center",
+      "serp_features": [],
+      "domain": "bizee.com",
+      "url": "https://bizee.com/llc-guides/tax-deduction-cheat-sheet-and-loopholes",
+      "title": "What tax deductions can an LLC claim?",
+      "description": "Nov 21, 2024 — LLCs can deduct most ordinary and necessary business expenses: home office costs, vehicle mileage, business meals, equipment, startup costs and ...Read more",
+      "breadcrumb": "https://bizee.com › LLC Guides",
+      "highlighted_terms": [
+        "deduct"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 68,
+      "rank_group": 60,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.doola.com",
+      "url": "https://www.doola.com/blog/llc-expenses-cheat-sheet-tax-write-off/",
+      "title": "LLC Expenses Cheat Sheet: Tax Write-Offs for 2025",
+      "description": "Jan 23, 2025 — Electricity, water, internet, and phone bills for business use qualify. ... Payments made to employees or freelancers are eligible deductions.Read more",
+      "breadcrumb": "https://www.doola.com › blog › llc-expenses-cheat-shee...",
+      "highlighted_terms": [
+        "business"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 69,
+      "rank_group": 61,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.insureon.com",
+      "url": "https://www.insureon.com/blog/llc-tax-deductions",
+      "title": "Tax Deductions LLC Owners Should Know for 2026",
+      "description": "Jan 30, 2026 — LLCs can generally deduct 100% of their ordinary and necessary expenses from their business income. This means the expenses you write off must ...Read more",
+      "breadcrumb": "https://www.insureon.com › Small business blog › Taxes",
+      "highlighted_terms": [
+        "deduct"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 70,
+      "rank_group": 62,
+      "position": "center",
+      "serp_features": [],
+      "domain": "businessanywhere.io",
+      "url": "https://businessanywhere.io/llc-tax-write-offs/",
+      "title": "LLC Tax Write-Offs: Maximize Your Deductions",
+      "description": "Oct 8, 2025 — All state filing fees, annual report fees, and registered agent costs are fully deductible. Working With a Tax Professional. While basic LLC tax ...Read more",
+      "breadcrumb": "https://businessanywhere.io › LLC",
+      "highlighted_terms": [
+        "costs"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 71,
+      "rank_group": 63,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=TVrUr0hnx8Q&vl=en",
+      "title": "20 Biggest Tax Write Offs for Small Business! [What the Top 1% ...",
+      "description": "Top 20 Tax Write-Offs For Business Owners & Self-Employed Individuals in 2026! Get a Free Consultation: https://mycpacoach.com/contact/ In ...",
+      "breadcrumb": "13K+ views  ·  9 months ago",
+      "highlighted_terms": [
+        "Tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 72,
+      "rank_group": 64,
+      "position": "center",
+      "serp_features": [],
+      "domain": "llcattorney.com",
+      "url": "https://llcattorney.com/planning-a-business/tax-write-offs-llcs",
+      "title": "Guide On LLC Tax Deductions And Tax Write Offs",
+      "description": "In general, deductible business expenses for an LLC must be both ordinary and necessary for the business. This includes office expenses like rent and ...Read more",
+      "breadcrumb": "https://llcattorney.com › planning-a-business › tax-write...",
+      "highlighted_terms": [
+        "deductible business expenses"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 73,
+      "rank_group": 65,
+      "position": "center",
+      "serp_features": [],
+      "domain": "felixaccountants.com",
+      "url": "https://felixaccountants.com/tax-deductions/",
+      "title": "Tax Deductions: How LLC Owners Legally Lower 2026 Liability",
+      "description": "May 21, 2026 — Business expenses are tax deductible if they are universally recognized as ordinary and necessary within your specific industry. Common examples ...Read more",
+      "breadcrumb": "https://felixaccountants.com › Resources › Guides",
+      "highlighted_terms": [
+        "Business expenses are tax deductible"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 74,
+      "rank_group": 66,
+      "position": "center",
+      "serp_features": [],
+      "domain": "andersonadvisors.com",
+      "url": "https://andersonadvisors.com/podcasts/tax-deductions-for-llc-preparations/",
+      "title": "Tax Deductions: Are the Expenses for LLC Preparations ...",
+      "description": "Dec 15, 2025 — (1) It's a flat tax. (2) C-corps can reimburse 100% of your medical, dental, and vision expenses, including those of your dependents. You don't ...Read more",
+      "breadcrumb": "https://andersonadvisors.com › Episode › Toby Mathis",
+      "highlighted_terms": [
+        "tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 75,
+      "rank_group": 67,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.justanswer.com",
+      "url": "https://www.justanswer.com/tax/u206s-sole-member-llc-deduct-business-expenses.html",
+      "title": "LLC Tax Deductions: Can You Deduct Business Expenses ...",
+      "description": "Dec 19, 2025 — For a single-member LLC, business expenses like laptops, desks, video equipment, and prepaid software used exclusively for business can be ...Read more",
+      "breadcrumb": "https://www.justanswer.com › Tax Questions",
+      "highlighted_terms": [
+        "LLC"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 76,
+      "rank_group": 68,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.upcounsel.com",
+      "url": "https://www.upcounsel.com/tax-deductions-for-llc-owners",
+      "title": "How Do Tax Write-Offs Work for LLC Owners",
+      "description": "May 22, 2025 — LLC owners may deduct business expenses like rent, salaries, equipment, and home office costs. Certain startup and organizational costs can be ...Read more",
+      "breadcrumb": "https://www.upcounsel.com › tax-deductions-for-llc-ow...",
+      "highlighted_terms": [
+        "LLC"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 77,
+      "rank_group": 7,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "LLC expenses cheat sheet"
+        },
+        {
+          "url": "",
+          "title": "What business expenses are 100% deductible"
+        },
+        {
+          "url": "",
+          "title": "Small business tax deductions checklist"
+        },
+        {
+          "url": "",
+          "title": "Tax deductible expenses list"
+        },
+        {
+          "url": "",
+          "title": "IRS business expense categories list"
+        },
+        {
+          "url": "",
+          "title": "List of business expenses that are tax deductible"
+        },
+        {
+          "url": "",
+          "title": "LLC expenses cheat sheet PDF"
+        },
+        {
+          "url": "",
+          "title": "How to write off business expenses on personal taxes"
+        }
+      ],
+      "searches": [
+        "LLC expenses cheat sheet",
+        "What business expenses are 100% deductible",
+        "Small business tax deductions checklist",
+        "Tax deductible expenses list",
+        "IRS business expense categories list",
+        "List of business expenses that are tax deductible",
+        "LLC expenses cheat sheet PDF",
+        "How to write off business expenses on personal taxes"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 78,
+      "rank_group": 69,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.heviacpa.com",
+      "url": "https://www.heviacpa.com/insights/what-expenses-can-llc-deduct/",
+      "title": "What Expenses Can an LLC Deduct? - Miami CPA Firm",
+      "description": "Oct 26, 2026 — What kinds of costs commonly qualify? · Rent and other qualifying costs of business premises. · Business insurance, supplies, and operating ...Read more",
+      "breadcrumb": "https://www.heviacpa.com › Insights",
+      "highlighted_terms": [
+        "costs"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 79,
+      "rank_group": 70,
+      "position": "center",
+      "serp_features": [],
+      "domain": "summitfilings.com",
+      "url": "https://summitfilings.com/dispatches/what-can-i-write-off-with-an-llc",
+      "title": "What can I write off with an LLC? - Summit Filings",
+      "description": "Dec 12, 2026 — Most people who ask it have a new LLC, or an old one with a first real year of income, and want to know which of the things they pay for count against ...",
+      "breadcrumb": "https://summitfilings.com › Dispatches"
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 80,
+      "rank_group": 71,
+      "position": "center",
+      "serp_features": [],
+      "domain": "otbtax.com",
+      "url": "https://otbtax.com/blog/llc-expense-cheat-sheet-13-tax-write-offs-for-small-businesses/",
+      "title": "LLC Expense Cheat Sheet: 13 Tax Write-Offs for Small ...",
+      "description": "Jul 10, 2025 — If you use part of your home regularly and exclusively for business, you may be able to deduct a portion of household expenses. This deduction ...Read more",
+      "breadcrumb": "https://otbtax.com › Blog",
+      "highlighted_terms": [
+        "business"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 81,
+      "rank_group": 72,
+      "position": "center",
+      "serp_features": [],
+      "domain": "llcguidance.com",
+      "url": "https://llcguidance.com/llc-tax-deductions/",
+      "title": "LLC Tax Deductions: Maximize Business Savings",
+      "description": "Jul 29, 2026 — Explore LLC tax deductions for home office, travel, equipment, vehicle expenses, insurance, and other qualified business costs.",
+      "breadcrumb": "https://llcguidance.com › Blog",
+      "highlighted_terms": [
+        "LLC tax deductions"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 82,
+      "rank_group": 73,
+      "position": "center",
+      "serp_features": [],
+      "domain": "startglobal.co",
+      "url": "https://startglobal.co/learn/taxes/llc-tax-deductions/",
+      "title": "LLC Tax Deductions: Every Expense You Can Write Off",
+      "description": "Mar 29, 2026 — LLC owners can deduct ordinary and necessary business expenses from their taxable income. Common deductions include home office ($5/sq ft ...Read more",
+      "breadcrumb": "https://startglobal.co › Learn › Taxes",
+      "highlighted_terms": [
+        "LLC"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 83,
+      "rank_group": 74,
+      "position": "center",
+      "serp_features": [],
+      "domain": "finwiselab.com",
+      "url": "https://finwiselab.com/blog/best-tax-deductions-llc.html",
+      "title": "Best Tax Deductions for LLCs in 2026: 18 Write-Offs Most ...",
+      "description": "LLC owners can deduct almost every legitimate business expense, reducing both income tax AND self-employment tax. The key is documentation: every deduction ...Read more",
+      "breadcrumb": "https://finwiselab.com › blog › best-tax-deductions-llc",
+      "highlighted_terms": [
+        "LLC"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 84,
+      "rank_group": 75,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.businessrocket.com",
+      "url": "https://www.businessrocket.com/business-corner/start/llc/tax-benefits/",
+      "title": "LLC Tax Benefits: Pay Less & Save More",
+      "description": "LLCs can deduct business expenses, reducing taxable income. Costs like rent, travel, marketing, and equipment qualify, along with home office deductions under ...Read more",
+      "breadcrumb": "https://www.businessrocket.com › ... › Start › LLC",
+      "highlighted_terms": [
+        "deduct business expenses"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 85,
+      "rank_group": 76,
+      "position": "center",
+      "serp_features": [],
+      "domain": "smallbusiness.chron.com",
+      "url": "https://smallbusiness.chron.com/tax-deductions-llc-business-715.html",
+      "title": "Tax Deductions for an LLC Business",
+      "description": "The IRS states business expenses are deductible if they are \"both ordinary and necessary.\" The IRS notes an expense need not be \"indispensable\" to the business, ...Read more",
+      "breadcrumb": "https://smallbusiness.chron.com › tax-deductions-llc-bu...",
+      "highlighted_terms": [
+        "business expenses"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 86,
+      "rank_group": 77,
+      "position": "center",
+      "serp_features": [],
+      "domain": "madrasaccountancy.com",
+      "url": "https://madrasaccountancy.com/blog-posts/llc-tax-10-tax-write-offs-expense-deductions-for-small-businesses",
+      "title": "LLC Tax: 14 Tax Write-Offs & Expense Deductions for ...",
+      "description": "Utilities for business locations include electricity, gas, water, trash service, internet, and business phone lines. These costs are fully deductible when ...Read more",
+      "breadcrumb": "https://madrasaccountancy.com › blog-posts › llc-tax-1...",
+      "highlighted_terms": [
+        "business"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 87,
+      "rank_group": 78,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.incorp.com",
+      "url": "https://www.incorp.com/resources/knowledge-base/llc-tax-deductions",
+      "title": "LLC Tax Deductions: 2026 Updates",
+      "description": "Apr 13, 2026 — Ordinary and necessary business expenses - home office, digital marketing, professional services, and ongoing operating costs - remain the core ...Read more",
+      "breadcrumb": "https://www.incorp.com › Knowledge Base",
+      "highlighted_terms": [
+        "business expenses"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 88,
+      "rank_group": 8,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "LLC expenses cheat sheet"
+        },
+        {
+          "url": "",
+          "title": "What business expenses are 100% deductible"
+        },
+        {
+          "url": "",
+          "title": "Small business tax deductions checklist"
+        },
+        {
+          "url": "",
+          "title": "Tax deductible expenses list"
+        },
+        {
+          "url": "",
+          "title": "IRS business expense categories list"
+        },
+        {
+          "url": "",
+          "title": "List of business expenses that are tax deductible"
+        },
+        {
+          "url": "",
+          "title": "LLC expenses cheat sheet PDF"
+        },
+        {
+          "url": "",
+          "title": "How to write off business expenses on personal taxes"
+        }
+      ],
+      "searches": [
+        "LLC expenses cheat sheet",
+        "What business expenses are 100% deductible",
+        "Small business tax deductions checklist",
+        "Tax deductible expenses list",
+        "IRS business expense categories list",
+        "List of business expenses that are tax deductible",
+        "LLC expenses cheat sheet PDF",
+        "How to write off business expenses on personal taxes"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 89,
+      "rank_group": 79,
+      "position": "center",
+      "serp_features": [],
+      "domain": "llcfounder.com",
+      "url": "https://llcfounder.com/articles/llc-tax-deductions-guide.html",
+      "title": "LLC Tax Deductions: 30+ Write-Offs for 2026 - LLC Founder",
+      "description": "Jun 19, 2026 — The deductions almost every LLC can take ; Startup costs, Up to $5,000 in year one, rest amortized, Phases out above $50,000 in startup spend.Read more",
+      "breadcrumb": "https://llcfounder.com › Guides",
+      "highlighted_terms": [
+        "deductions"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 90,
+      "rank_group": 80,
+      "position": "center",
+      "serp_features": [
+        "reviews"
+      ],
+      "domain": "www.legalzoom.com",
+      "url": "https://www.legalzoom.com/articles/are-llc-startup-expenses-tax-deductible",
+      "title": "Are LLC Startup Expenses Tax Deductible?",
+      "description": "Mar 18, 2024 — The expenses you incur as you set up your LLC are tax deductible, though you need to know important limits, exceptions, and rules to legally ...Read more",
+      "breadcrumb": "https://www.legalzoom.com › ... › Business Taxes",
+      "highlighted_terms": [
+        "expenses"
+      ],
+      "review": {
+        "rating_value": 4.6,
+        "review_count": 34540
+      }
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 91,
+      "rank_group": 81,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.lecpa.co",
+      "url": "https://www.lecpa.co/blog/llc-more-tax-deductions-myth",
+      "title": "LLC Tax Deductions: What You Actually Get (And Don't Get)",
+      "description": "Jan 16, 2026 — Tracking all legitimate business expenses (available to everyone) · Maximizing retirement contributions (available to everyone) · Electing S-Corp ...Read more",
+      "breadcrumb": "https://www.lecpa.co › Blog",
+      "highlighted_terms": [
+        "business expenses"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 92,
+      "rank_group": 82,
+      "position": "center",
+      "serp_features": [],
+      "domain": "yourllcpath.com",
+      "url": "https://yourllcpath.com/top-llc-tax-deductions-you-should-know/",
+      "title": "Top LLC Tax Deductions You Should Know",
+      "description": "If the expense helps your LLC earn income or operate properly, it may be deductible. If it is mainly personal, it probably is not. Top LLC Tax Deductions You ...Read more",
+      "breadcrumb": "https://yourllcpath.com › top-llc-tax-deductions-you-sho...",
+      "highlighted_terms": [
+        "LLC"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 93,
+      "rank_group": 83,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=WBq61dWOufQ",
+      "title": "Starting an LLC for Tax Deductions?",
+      "description": "In this video, I talk about the popular new Tik Tok trend and advice that you can start an LLC for the tax deductions.",
+      "breadcrumb": "4.8K+ views  ·  3 years ago",
+      "highlighted_terms": [
+        "LLC"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 94,
+      "rank_group": 84,
+      "position": "center",
+      "serp_features": [],
+      "domain": "buttercup.b-cdn.net",
+      "url": "https://buttercup.b-cdn.net/posts/can-you-write-off-expenses-with-an-llc/",
+      "title": "Can You Write Off Expenses With an LLC? The Complete ...",
+      "description": "Dec 9, 2026 — Yes, an LLC can write off business expenses. Learn which deductions qualify, how to claim them, common mistakes, and how LLC taxes really ...",
+      "breadcrumb": "https://buttercup.b-cdn.net › posts › can-you-write-off-e...",
+      "highlighted_terms": [
+        "LLC"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 95,
+      "rank_group": 85,
+      "position": "center",
+      "serp_features": [],
+      "domain": "longilbert.com",
+      "url": "https://longilbert.com/blog-and-updates/how-do-i-write-off-expenses-for-my-llc-or-small-business/",
+      "title": "How Do I Write Off Expenses For My LLC or Small Business?",
+      "description": "Jan 8, 2025 — Deductible Expenses: Business-related costs subtracted from taxable income, such as office supplies, travel, and professional services. Non- ...Read more",
+      "breadcrumb": "https://longilbert.com › Business Law Tips & Advice",
+      "highlighted_terms": [
+        "Deductible Expenses"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 96,
+      "rank_group": 86,
+      "position": "center",
+      "serp_features": [],
+      "domain": "lili.co",
+      "url": "https://lili.co/blog/small-business-tax-deductions",
+      "title": "Small Business Tax Deductions 2026: What Can You Write Off?",
+      "description": "Jan 8, 2026 — Workers' compensation insurance is also tax deductible, if applicable in your state, as are costs of outsourcing to independent contractors, ...Read more",
+      "breadcrumb": "https://lili.co › Blog › Taxes",
+      "highlighted_terms": [
+        "tax deductible"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 97,
+      "rank_group": 87,
+      "position": "center",
+      "serp_features": [],
+      "domain": "nchinc.com",
+      "url": "https://nchinc.com/blog/business-credit/seven-common-tax-deductions-for-llcs-you-should-know/",
+      "title": "7 Tax Deductions For LLCs You Should Know About - NCH",
+      "description": "Feb 14, 2024 — Self-Employment Tax Deduction · Business Meals · Phone & Internet · Healthcare Premiums · Business Startup Costs · Legal & Professional Fees · Car ...Read more",
+      "breadcrumb": "https://nchinc.com › Blog › Credit Tips",
+      "highlighted_terms": [
+        "Tax Deduction"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 98,
+      "rank_group": 88,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=ZXLWtpRRpNk",
+      "title": "Top 7 LLC Tax Write Offs That Can Save Money |",
+      "description": "00:00 – LLC Tax Write Offs That Can Save You Money ; 00:29 – What a Tax Write Off Actually Means ; 00:57 – How Tax Deductions Reduce Taxable ...",
+      "breadcrumb": "180+ views  ·  8 months ago",
+      "highlighted_terms": [
+        "LLC Tax"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 99,
+      "rank_group": 9,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "LLC expenses cheat sheet"
+        },
+        {
+          "url": "",
+          "title": "What business expenses are 100% deductible"
+        },
+        {
+          "url": "",
+          "title": "Small business tax deductions checklist"
+        },
+        {
+          "url": "",
+          "title": "Tax deductible expenses list"
+        },
+        {
+          "url": "",
+          "title": "IRS business expense categories list"
+        },
+        {
+          "url": "",
+          "title": "List of business expenses that are tax deductible"
+        },
+        {
+          "url": "",
+          "title": "LLC expenses cheat sheet PDF"
+        },
+        {
+          "url": "",
+          "title": "How to write off business expenses on personal taxes"
+        }
+      ],
+      "searches": [
+        "LLC expenses cheat sheet",
+        "What business expenses are 100% deductible",
+        "Small business tax deductions checklist",
+        "Tax deductible expenses list",
+        "IRS business expense categories list",
+        "List of business expenses that are tax deductible",
+        "LLC expenses cheat sheet PDF",
+        "How to write off business expenses on personal taxes"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 100,
+      "rank_group": 89,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.taxfyle.com",
+      "url": "https://www.taxfyle.com/blog/llc-tax-write-offs",
+      "title": "Maximizing LLC Tax Benefits and Tax Write Offs",
+      "description": "Apr 9, 2024 — Common deductions include business insurance premiums, vehicle expenses for business use, travel expenses for business trips, and even business ...Read more",
+      "breadcrumb": "https://www.taxfyle.com › blog › llc-tax-write-offs",
+      "highlighted_terms": [
+        "deductions"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 101,
+      "rank_group": 90,
+      "position": "center",
+      "serp_features": [],
+      "domain": "joinotto.com",
+      "url": "https://joinotto.com/tax-write-offs/llc-business",
+      "title": "LLC Business Tax Write Offs | Small Business Deduction",
+      "description": "Any ordinary and necessary expenses directly related to operating your business, including rent, supplies, travel, and services. Can I write off home office ...Read more",
+      "breadcrumb": "https://joinotto.com › tax-write-offs › llc-business",
+      "highlighted_terms": [
+        "expenses"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 102,
+      "rank_group": 91,
+      "position": "center",
+      "serp_features": [],
+      "domain": "smallbusiness.chron.com",
+      "url": "https://smallbusiness.chron.com/expenses-deductible-servicebased-llc-49598.html",
+      "title": "What Expenses Are Deductible in a Service-Based LLC?",
+      "description": "Service-based limited liability companies provide numerous tax deductions for their owners. The Internal Revenue Service defines a business expense as any ...Read more",
+      "breadcrumb": "https://smallbusiness.chron.com › ... › LLCs",
+      "highlighted_terms": [
+        "tax deductions"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 103,
+      "rank_group": 92,
+      "position": "center",
+      "serp_features": [
+        "reviews"
+      ],
+      "domain": "www.upcounsel.com",
+      "url": "https://www.upcounsel.com/tax-deductions-for-llc",
+      "title": "Top Tax Breaks for LLCs and How to Use Them",
+      "description": "May 22, 2025 — 1. What are the most common tax deductions for LLCs? Common deductions include startup costs, home office expenses, business meals, health ...Read more",
+      "breadcrumb": "https://www.upcounsel.com › tax-deductions-for-llc",
+      "highlighted_terms": [
+        "tax deductions"
+      ],
+      "review": {
+        "rating_value": 4.9,
+        "review_count": 4666
+      }
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 104,
+      "rank_group": 93,
+      "position": "center",
+      "serp_features": [],
+      "domain": "llcattorney.com",
+      "url": "https://llcattorney.com/small-business-blog/common-llc-tax-writeoffs",
+      "title": "Common Tax Write-Offs & Deductions for LLCs Guide 2026",
+      "description": "Ultimate guide to common LLC tax deductions: home office, vehicle expenses, health insurance, retirement contributions, supplies, and professional services.",
+      "breadcrumb": "https://llcattorney.com › small-business-blog › common...",
+      "highlighted_terms": [
+        "LLC tax deductions"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 105,
+      "rank_group": 94,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.tailorbrands.com",
+      "url": "https://www.tailorbrands.com/llc-formation/llc-taxes/llc-tax-benefits",
+      "title": "What Are the LLC Tax Benefits?",
+      "description": "Jan 19, 2022 — 4. You can deduct business expenses, and business losses may offset your other income, subject to IRS limits. Avoid double taxation. LLCs taxed ...Read more",
+      "breadcrumb": "https://www.tailorbrands.com › llc-formation › llc-tax-be...",
+      "highlighted_terms": [
+        "deduct business expenses"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 106,
+      "rank_group": 95,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.justanswer.com",
+      "url": "https://www.justanswer.com/business-law/w8hzo-llc-business-expense-deductions-startup.html",
+      "title": "LLC Business Expenses: What You Can Legally Deduct",
+      "description": "Sep 10, 2026 — My business structure is an LLC, and during the startup phase, I had to use a personal account to cover expenses since I do not have any revenue ...",
+      "breadcrumb": "https://www.justanswer.com › Business Law"
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 107,
+      "rank_group": 96,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=w4X248G917Y",
+      "title": "What Expenses Can You Deduct with Your LLC? No Personal ...",
+      "description": "When you open an LLC, be careful to deduct only expenses connected with your trade or business. If you saw a video on Instagram or TikTok ...",
+      "breadcrumb": "9.1K+ views  ·  5 years ago",
+      "highlighted_terms": [
+        "LLC"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 108,
+      "rank_group": 97,
+      "position": "center",
+      "serp_features": [],
+      "domain": "howtostartanllc.com",
+      "url": "https://howtostartanllc.com/form-an-llc/llc-expenses-cheat-sheet",
+      "title": "Tax Write-offs for LLCs - Maximize Deductions | TRUiC",
+      "description": "Oct 10, 2024 — More LLC Tax Deductions and IRS Insights · Self-Employment Tax · Startup Business Expenses · Office Supplies and Services · Advertisements · Business ...Read more",
+      "breadcrumb": "https://howtostartanllc.com › ... › Start an LLC",
+      "highlighted_terms": [
+        "LLC Tax Deductions"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 109,
+      "rank_group": 98,
+      "position": "center",
+      "serp_features": [],
+      "domain": "bettehochberger.com",
+      "url": "https://bettehochberger.com/quickies/tax-deductions-for-llcs-what-you-need-to-know-8349/",
+      "title": "Tax Deductions for LLCs: What You Need to Know",
+      "description": "Aug 27, 2025 — These include rent, utilities, office supplies, and inventory costs. For example, a retail LLC can deduct the cost of goods sold, which directly ...Read more",
+      "breadcrumb": "https://bettehochberger.com › Quickies with Bette",
+      "highlighted_terms": [
+        "costs"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 110,
+      "rank_group": 10,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "LLC expenses cheat sheet"
+        },
+        {
+          "url": "",
+          "title": "What business expenses are 100% deductible"
+        },
+        {
+          "url": "",
+          "title": "Small business tax deductions checklist"
+        },
+        {
+          "url": "",
+          "title": "Tax deductible expenses list"
+        },
+        {
+          "url": "",
+          "title": "IRS business expense categories list"
+        },
+        {
+          "url": "",
+          "title": "List of business expenses that are tax deductible"
+        },
+        {
+          "url": "",
+          "title": "LLC expenses cheat sheet PDF"
+        },
+        {
+          "url": "",
+          "title": "How to write off business expenses on personal taxes"
+        }
+      ],
+      "searches": [
+        "LLC expenses cheat sheet",
+        "What business expenses are 100% deductible",
+        "Small business tax deductions checklist",
+        "Tax deductible expenses list",
+        "IRS business expense categories list",
+        "List of business expenses that are tax deductible",
+        "LLC expenses cheat sheet PDF",
+        "How to write off business expenses on personal taxes"
+      ]
+    }
+  ]
+}

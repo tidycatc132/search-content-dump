@@ -1,0 +1,2103 @@
+{
+  "request_metadata": {
+    "keyword": "cash basis vs accrual accounting for small business",
+    "device": "desktop",
+    "location_id": null,
+    "language_code": "en",
+    "tag": "pilot-acctfin-2026-12-20",
+    "crawled_at": "2026-12-20 17:03:45",
+    "serp_url": "https://www.google.com/search?q=cash+basis+vs+accrual+accounting+for+small+business&hl=en&gl=us&sourceid=chrome&ie=UTF-8&uule=w+CAIQICINVW5pdGVkIFN0YXRlcw==&pws=0"
+  },
+  "summary": {
+    "total_results": 135,
+    "organic_items_count": 96,
+    "status": "success",
+    "SERP_features": [
+      "ai_overview",
+      "people_also_ask",
+      "videos_block",
+      "related_searches",
+      "video",
+      "reviews"
+    ]
+  },
+  "items": [
+    {
+      "type": "ai_overview",
+      "rank_absolute": 1,
+      "rank_group": 1,
+      "position": "top",
+      "overview": "For a U.S. small business, cash basis accounting records revenue and expenses when money actually hits or leaves your bank account, while accrual basis accounting records them when earned or incurred—regardless of payment timing. Most small service businesses can choose cash basis for simplicity, whereas companies with inventory, heavy credit sales, outside financing goals, or revenue above IRS thresholds generally need accrual.\nSide-by-Side Comparison\nFactorCash BasisAccrual Basis\nRevenue timing\nWhen cash is received\nWhen earned, delivered, or billed\nExpense timing\nWhen cash is paid\nWhen incurred\nBookkeeping complexity\nLow; tracks bank movement closely\nHigher; tracks accounts receivable, payables, and adjustments\nProfit & cash visibility\nP&L roughly mirrors cash flow, but profit can swing sharply\nSmoother matching of revenue and costs, though profit can outpace cash\nGAAP & lender acceptance\nNot GAAP-compliant; weaker for formal underwriting\nStandard for GAAP reporting, banks, and investors\nCash Basis: Pros, Cons, and Best Fit\nAdvantages: Easy to run without accounting staff, cheap to maintain, and intuitive if you watch your checking balance day to day.\nDisadvantages: Hides unpaid invoices and upcoming bills, distorts multi-month profitability, and doesn't satisfy GAAP.\nBest fit: Solo operators, freelancers, and straightforward service shops that collect payment quickly.\nAccrual Basis: Pros, Cons, and Best Fit\nAdvantages: Matches expenses to the period that generated the revenue, giving a truer read on margins and growth for lenders or investors.\nDisadvantages: Requires stricter bookkeeping discipline and can make a company look profitable on paper while cash runs tight.\nBest fit: Businesses carrying inventory, billing net terms, scaling for institutional funding, or crossing tax/reporting thresholds.\nU.S. IRS Rules to Check\nUnder \nInternal Revenue Code Section 448(c), eligibility for the cash method turns on a 3-year average gross receipts test (inflation-adjusted annually; reported at up to $31 million for tax year 2025 and $32 million for 2026). Exceptions still apply—for instance, tax shelters are generally barred from cash accounting, and businesses with inventory face stricter accounting rules for cost of goods sold. Changing methods later typically requires planning and IRS approval.\nFor deeper walkthroughs on mechanics and trade-offs, see the \nQuickBooks Cash vs. Accrual Guide and the \nInvestopedia Accrual vs. Cash Basis Overview.\nIf you share a bit about your setup, I can help you pick a method or map out a transition:\nBusiness model (services, e-commerce with inventory, subscriptions)\nEntity type (sole proprietorship, LLC, S corp, C corp)\nNear-term goals (tax simplicity, bank loan, investor reporting)\n",
+      "sources": [
+        {
+          "title": "Cash vs. accrual accounting: Main differences in 2026",
+          "url": "https://quickbooks.intuit.com/accounting/cash-vs-accrual-accounting-whats-best-small-business/",
+          "domain": "quickbooks.intuit.com",
+          "source_name": "QuickBooks",
+          "snippet": "Jun 2, 2026 — ## What is cash basis accounting? * It's important to note that this method does not take into account any accounts receivable or ..."
+        },
+        {
+          "title": "Cash-Basis vs. Accrual-Basis Accounting - NetSuite",
+          "url": "https://www.netsuite.com/portal/resource/articles/financial-management/cash-basis-accrual-basis.shtml",
+          "domain": "www.netsuite.com",
+          "source_name": "Oracle NetSuite",
+          "snippet": "Jun 26, 2025 — Another disadvantage is that the accrual basis might obscure short-term cash flow issues in a company that looks profitable on pap..."
+        },
+        {
+          "title": "Cash vs. Accrual Accounting for Small Businesses - Chase Bank",
+          "url": "https://www.chase.com/business/knowledge-center/grow/cash-vs-accrual-accounting",
+          "domain": "www.chase.com",
+          "source_name": "Chase Bank",
+          "snippet": "### Cash accounting Despite its simplicity, cash accounting has some considerations. Most notably, it may provide a distorted view..."
+        }
+      ]
+    },
+    {
+      "type": "people_also_ask",
+      "rank_absolute": 2,
+      "rank_group": 1,
+      "serp_features": [
+        "people_also_ask"
+      ],
+      "position": "center",
+      "title": "People also ask",
+      "links": [],
+      "searches": [
+        "Should a small business do cash or accrual accounting?",
+        "When to use cash basis or accrual basis?",
+        "Which accounting method is best for small businesses?",
+        "What are the disadvantages of cash basis accounting?"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 3,
+      "rank_group": 1,
+      "position": "center",
+      "serp_features": [],
+      "domain": "quickbooks.intuit.com",
+      "url": "https://quickbooks.intuit.com/accounting/cash-vs-accrual-accounting-whats-best-small-business/",
+      "title": "Cash vs. accrual accounting: Main differences in 2027",
+      "description": "Jun 2, 2026 — With cash vs accrual accounting, the cash method records income and expenses when they're paid, while the accrual method records them as ...",
+      "breadcrumb": "https://quickbooks.intuit.com › Accounting",
+      "highlighted_terms": [
+        "cash method records income and expenses when they're paid"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 4,
+      "rank_group": 2,
+      "position": "center",
+      "serp_features": [],
+      "domain": "business.bankofamerica.com",
+      "url": "https://business.bankofamerica.com/en/resources/cash-vs-accrual-accounting",
+      "title": "Cash vs. Accrual Accounting: What's Best for My Small ...",
+      "description": "Jun 29, 2026 — Cash-basis records income and expenses when money actually moves, while accrual-basis records them when they're earned or incurred.",
+      "breadcrumb": "https://business.bankofamerica.com › resources › cash-...",
+      "highlighted_terms": [
+        "Cash-basis records income and expenses when money actually moves"
+      ]
+    },
+    {
+      "type": "videos_block",
+      "rank_absolute": 5,
+      "rank_group": 1,
+      "serp_features": [
+        "videos_block"
+      ],
+      "position": "center",
+      "title": "Videos",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=kINTtyXPGwM",
+          "title": "A Simple Guide to Cash vs Accrual AccountingYouTube · Accounting StuffSep 30, 2025"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=EeCUIJO8Zm4",
+          "title": "Understanding Cash Basis vs Accrual Basis for Small Business ...YouTube · Be a \"PROFITABLE\" Badass Business OwnerApr 20, 2025"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=CRcHPo-gP1M",
+          "title": "CASH VS ACCRUAL ACCOUNTING: Explained in (Almost) 2 ...YouTube · Accounting StuffMay 26, 2026"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=ImeaTgoSYH8",
+          "title": "Cash vs accrual accounting: Which is right for you? (2026)YouTube · Intuit QuickBooksAug 13, 2026"
+        }
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 6,
+      "rank_group": 3,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.chase.com",
+      "url": "https://www.chase.com/business/knowledge-center/grow/cash-vs-accrual-accounting",
+      "title": "Cash vs. Accrual Accounting for Small Businesses",
+      "description": "Cash accounting records transactions when money changes hands, while accrual accounting records revenues and expenses the moment they are earned or incurred.Read more",
+      "breadcrumb": "https://www.chase.com › knowledge-center › grow › ca...",
+      "highlighted_terms": [
+        "Cash accounting records transactions when money changes hands"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 7,
+      "rank_group": 4,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.netsuite.com",
+      "url": "https://www.netsuite.com/portal/resource/articles/financial-management/cash-basis-accrual-basis.shtml",
+      "title": "Cash-Basis vs. Accrual-Basis Accounting: What's the ...",
+      "description": "Jun 26, 2025 — The accrual basis does a better job of measuring profitability than the cash basis, but it can create challenges for managing cash flow.",
+      "breadcrumb": "https://www.netsuite.com › ... › Financial Management",
+      "highlighted_terms": [
+        "The accrual basis does a better job of measuring profitability"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 8,
+      "rank_group": 5,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.smolin.com",
+      "url": "https://www.smolin.com/cash-vs-accrual-accounting-which-method-could-help-lower-your-small-business-taxes/",
+      "title": "Cash vs. Accrual Accounting for Small Businesses",
+      "description": "Jul 10, 2026 — Because cash-basis businesses recognize income when received and deduct expenses when paid, they have greater control over the timing of income ...Read more",
+      "breadcrumb": "https://www.smolin.com › cash-vs-accrual-accounting-w...",
+      "highlighted_terms": [
+        "cash-basis businesses recognize income when received"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 9,
+      "rank_group": 6,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.investopedia.com",
+      "url": "https://www.investopedia.com/ask/answers/09/accrual-accounting.asp",
+      "title": "Accrual Accounting vs. Cash Basis Accounting: What's the ...",
+      "description": "The main difference between accrual and cash basis accounting lies in the timing of when revenue and expenses are recognized. The cash method provides an ...Read more",
+      "breadcrumb": "https://www.investopedia.com › ... › Accounting",
+      "highlighted_terms": [
+        "timing of when revenue and expenses are recognized"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 10,
+      "rank_group": 7,
+      "position": "center",
+      "serp_features": [],
+      "domain": "stephsbooks.com",
+      "url": "https://stephsbooks.com/blog/small-business-cash-vs-accrual",
+      "title": "Cash vs Accrual Accounting | Which Is Right for Your ...",
+      "description": "Apr 9, 2026 — Most small businesses start on cash basis because it's simpler. Many should switch to accrual once they hit $1MM+ in revenue, carry significant ...Read more",
+      "breadcrumb": "https://stephsbooks.com › Blog",
+      "highlighted_terms": [
+        "Most small businesses start on cash basis"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 11,
+      "rank_group": 8,
+      "position": "center",
+      "serp_features": [],
+      "domain": "mercury.com",
+      "url": "https://mercury.com/blog/cash-basis-vs-accrual-accounting",
+      "title": "Cash vs accrual accounting | Which method should I use?",
+      "description": "Sep 16, 2026 — Accrual accounting offers a clearer picture of a company's financial health by including accounts receivable, accounts payable, and other ...Read more",
+      "breadcrumb": "https://mercury.com › blog › cash-basis-vs-accrual-acco...",
+      "highlighted_terms": [
+        "Accrual accounting offers a clearer picture of a company's financial health"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 12,
+      "rank_group": 1,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "Difference between cash and accrual accounting with examples"
+        },
+        {
+          "url": "",
+          "title": "Cash vs accrual accounting for small business"
+        },
+        {
+          "url": "",
+          "title": "Cash basis vs accrual basis simple explanation"
+        },
+        {
+          "url": "",
+          "title": "Cash basis vs accrual basis accounting PDF"
+        },
+        {
+          "url": "",
+          "title": "Difference between cash basis and accrual basis of accounting Class 11"
+        },
+        {
+          "url": "",
+          "title": "Accrual vs cash accounting which is better"
+        },
+        {
+          "url": "",
+          "title": "When to use cash vs accrual accounting"
+        },
+        {
+          "url": "",
+          "title": "Should I use cash or accrual accounting for taxes"
+        }
+      ],
+      "searches": [
+        "Difference between cash and accrual accounting with examples",
+        "Cash vs accrual accounting for small business",
+        "Cash basis vs accrual basis simple explanation",
+        "Cash basis vs accrual basis accounting PDF",
+        "Difference between cash basis and accrual basis of accounting Class 11",
+        "Accrual vs cash accounting which is better",
+        "When to use cash vs accrual accounting",
+        "Should I use cash or accrual accounting for taxes"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 13,
+      "rank_group": 9,
+      "position": "center",
+      "serp_features": [],
+      "domain": "thedolinsgroup.com",
+      "url": "https://thedolinsgroup.com/cash-vs-accrual-accounting-which-method-is-right-for-your-business/",
+      "title": "Cash vs. Accrual Accounting — Which Method Is Right for ...",
+      "description": "Cash basis is best for smaller businesses that want simplicity and a close focus on cash flow. Accrual basis is better for growing companies that need accurate ...Read more",
+      "breadcrumb": "https://thedolinsgroup.com › cash-vs-accrual-accountin...",
+      "highlighted_terms": [
+        "Cash basis is best for smaller businesses"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 14,
+      "rank_group": 10,
+      "position": "center",
+      "serp_features": [],
+      "domain": "jebrancpas.com",
+      "url": "https://jebrancpas.com/resources/cash-basis-vs-accrual-basis/",
+      "title": "Cash Basis vs Accrual Basis Accounting: Which Is Right for ...",
+      "description": "Accrual basis records it in December. Cash basis records the expense in January. Small Business Cash Flow Survival Guide. Download our Small Business Cash ...Read more",
+      "breadcrumb": "https://jebrancpas.com › Bookkeeping Services",
+      "highlighted_terms": [
+        "Accrual basis records it in December"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 15,
+      "rank_group": 11,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.jccscpa.com",
+      "url": "https://www.jccscpa.com/cash-vs-accrual-choose-the-right-accounting-method-for-business-tax-purposes/",
+      "title": "Cash vs. Accrual: Choose the Right Accounting Method for ...",
+      "description": "Jun 25, 2025 — “Small businesses,” as defined by the tax code, are generally eligible to use either cash or accrual accounting for tax purposes. (Some ...Read more",
+      "breadcrumb": "https://www.jccscpa.com › News",
+      "highlighted_terms": [
+        "are generally eligible to use either cash or accrual accounting"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 16,
+      "rank_group": 12,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.breakwatercorp.com",
+      "url": "https://www.breakwatercorp.com/accrual-vs-cash-basis-accounting/",
+      "title": "Accrual vs Cash Basis Accounting: Which Fits Your Business",
+      "description": "Oct 9, 2026 — Cash basis is simpler and shows you exactly how much money you have right now. Accrual basis shows you a more accurate picture of how the ...Read more",
+      "breadcrumb": "https://www.breakwatercorp.com › accrual-vs-cash-basi...",
+      "highlighted_terms": [
+        "Cash basis is simpler and shows you exactly how much money you have right now"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 17,
+      "rank_group": 13,
+      "position": "center",
+      "serp_features": [],
+      "domain": "fraimcpa.com",
+      "url": "https://fraimcpa.com/accrual-basis-vs-cash-basis-accounting/",
+      "title": "Cash vs. Accrual Accounting: Which Should Your Business ...",
+      "description": "Oct 7, 2026 — Cash basis defers income for a business that pays its costs before it collects, and accrual can defer income for one that collects up front.Read more",
+      "breadcrumb": "https://fraimcpa.com › Blog › Business Finance",
+      "highlighted_terms": [
+        "Cash basis defers income for a business that pays its costs"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 18,
+      "rank_group": 14,
+      "position": "center",
+      "serp_features": [],
+      "domain": "spenceraccounting.com",
+      "url": "https://spenceraccounting.com/blog/cash-vs-accrual-accounting-for-small-business/",
+      "title": "Cash vs Accrual Accounting for Small Business: Which Is ...",
+      "description": "Aug 17, 2026 — Accrual basis recognizes revenue when earned and expenses when incurred. Cash basis is simpler, requires no receivables or payables tracking, ...Read more",
+      "breadcrumb": "https://spenceraccounting.com › blog › cash-vs-accrual-...",
+      "highlighted_terms": [
+        "Accrual"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 19,
+      "rank_group": 15,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.auracfo.com",
+      "url": "https://www.auracfo.com/cash-based-vs-accrual-based-accounting-which-is-right-for-your-business/",
+      "title": "Cash Based vs Accrual Based Accounting: Which is Right ...",
+      "description": "Cash basis accounting may delay tax payments until cash is received while accrual accounting may require tax payments on revenue that has been recognized, even ...Read more",
+      "breadcrumb": "https://www.auracfo.com › Blog",
+      "highlighted_terms": [
+        "Cash basis accounting may delay tax payments until cash is received"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 20,
+      "rank_group": 16,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.linkedin.com",
+      "url": "https://www.linkedin.com/posts/bill-hanna-cpa-7653a851_a-quick-breakdown-of-cash-vs-accrual-accounting-activity-7376637380633452544-A9aZ",
+      "title": "Cash vs Accrual Accounting: Which is Best for Your Business?",
+      "description": "A quick breakdown of Cash vs. Accrual Accounting Method. Cash is king. But Accrual allows you to measure profitability KPIs with precision.",
+      "breadcrumb": "90+ reactions  ·  1 year ago",
+      "highlighted_terms": [
+        "Cash is king"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 21,
+      "rank_group": 17,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.nolo.com",
+      "url": "https://www.nolo.com/legal-encyclopedia/cash-vs-accrual-accounting-29513.html",
+      "title": "Cash Basis vs. Accrual Basis Accounting: Which to Use?",
+      "description": "Jul 10, 2026 — Cash basis and accrual basis accounting differ in the timing of income and expenses. Compare the pros, cons, and IRS rules to choose the ...",
+      "breadcrumb": "https://www.nolo.com › legal-encyclopedia › cash-vs-a...",
+      "highlighted_terms": [
+        "Cash basis and accrual basis accounting differ in the timing of income and expenses"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 22,
+      "rank_group": 18,
+      "position": "center",
+      "serp_features": [],
+      "domain": "oibmn.com",
+      "url": "https://oibmn.com/blog/cash-and-accrual-basis-accounting-whats-the-difference/",
+      "title": "Cash and Accrual-Basis Accounting: What's the Difference?",
+      "description": "In accrual-basis accounting, revenues and expenses are recognized at the time of the transaction—even if the cash isn't in or out of the bank yet. Revenue is ...Read more",
+      "breadcrumb": "https://oibmn.com › blog › cash-and-accrual-basis-accou...",
+      "highlighted_terms": [
+        "revenues and expenses are recognized at the time of the transaction"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 23,
+      "rank_group": 2,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "Difference between cash and accrual accounting with examples"
+        },
+        {
+          "url": "",
+          "title": "Cash vs accrual accounting for small business"
+        },
+        {
+          "url": "",
+          "title": "Cash basis vs accrual basis simple explanation"
+        },
+        {
+          "url": "",
+          "title": "Cash basis vs accrual basis accounting PDF"
+        },
+        {
+          "url": "",
+          "title": "Difference between cash basis and accrual basis of accounting Class 11"
+        },
+        {
+          "url": "",
+          "title": "Accrual vs cash accounting which is better"
+        },
+        {
+          "url": "",
+          "title": "When to use cash vs accrual accounting"
+        },
+        {
+          "url": "",
+          "title": "Should I use cash or accrual accounting for taxes"
+        }
+      ],
+      "searches": [
+        "Difference between cash and accrual accounting with examples",
+        "Cash vs accrual accounting for small business",
+        "Cash basis vs accrual basis simple explanation",
+        "Cash basis vs accrual basis accounting PDF",
+        "Difference between cash basis and accrual basis of accounting Class 11",
+        "Accrual vs cash accounting which is better",
+        "When to use cash vs accrual accounting",
+        "Should I use cash or accrual accounting for taxes"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 24,
+      "rank_group": 19,
+      "position": "center",
+      "serp_features": [],
+      "domain": "paro.ai",
+      "url": "https://paro.ai/blog/accounting-methods-for-small-business-cash-accrual/",
+      "title": "Cash vs. Accrual Basis Accounting: Best Method for Small ...",
+      "description": "Jul 28, 2026 — Cash basis is simpler and more cost-effective for small businesses, but accrual provides more accurate financial reporting and is better suited ...Read more",
+      "breadcrumb": "https://paro.ai › blog › accounting-methods-for-small-bu...",
+      "highlighted_terms": [
+        "Cash basis is simpler and more cost-effective for small businesses"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 25,
+      "rank_group": 20,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.expensepoint.com",
+      "url": "https://www.expensepoint.com/learn/accounting-method-cash-or-accrual/",
+      "title": "Accounting Method: Cash or Accrual, Which Should You ...",
+      "description": "May 21, 2026 — Cash accounting records income when paid; accrual records it when earned. Compare both methods, IRS rules, and which to pick on Schedule C.",
+      "breadcrumb": "https://www.expensepoint.com › learn › accounting-me...",
+      "highlighted_terms": [
+        "Cash accounting records income when paid; accrual records it when earned"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 26,
+      "rank_group": 21,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.xyplanningnetwork.com",
+      "url": "https://www.xyplanningnetwork.com/books/blog/cash-vs-accrual-accounting-whats-best-for-your-business",
+      "title": "Cash vs. Accrual Accounting: What's Best for Your Business?",
+      "description": "Aug 7, 2018 — Cash basis accounting is a more immediate recognition of revenue and expenses while accrual accounting focuses on anticipated revenue and ...Read more",
+      "breadcrumb": "https://www.xyplanningnetwork.com › books › blog › c...",
+      "highlighted_terms": [
+        "Cash basis accounting is a more immediate recognition of revenue and expenses"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 27,
+      "rank_group": 22,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.bstco.com",
+      "url": "https://www.bstco.com/news/cash-vs-accrual-accounting-which-better-small-businesses",
+      "title": "Cash vs. Accrual Accounting: Which Is Better for Small ...",
+      "description": "Accrual accounting provides a more accurate financial picture than cash accounting because it shows your income and expenses as they happen. It is required for ...Read more",
+      "breadcrumb": "https://www.bstco.com › news › cash-vs-accrual-accounti...",
+      "highlighted_terms": [
+        "Accrual accounting provides a more accurate financial picture than cash accounting"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 28,
+      "rank_group": 23,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.hmpc.com",
+      "url": "https://www.hmpc.com/blog/cash-or-accrual-accounting-choose-carefully-for-your-small-business/",
+      "title": "Cash vs Accrual Accounting for Small Businesses - HM&M",
+      "description": "Jun 27, 2025 — What's the difference? ... Cash accounting is the simpler method to use. It records income when cash is received and expenses when they're paid.Read more",
+      "breadcrumb": "https://www.hmpc.com › blog › cash-or-accrual-accoun...",
+      "highlighted_terms": [
+        "Cash accounting is the simpler method to use"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 29,
+      "rank_group": 24,
+      "position": "center",
+      "serp_features": [],
+      "domain": "info.quicken.com",
+      "url": "https://info.quicken.com/sim/cash-vs-accrual-accounting",
+      "title": "Choosing Cash vs. Accrual Accounting",
+      "description": "Cash basis shows actual money movement, while accrual basis shows what you've earned and owe regardless of payment timing. Most small businesses use cash basis ...Read more",
+      "breadcrumb": "https://info.quicken.com › sim › cash-vs-accrual-accou...",
+      "highlighted_terms": [
+        "Cash basis shows actual money movement"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 30,
+      "rank_group": 25,
+      "position": "center",
+      "serp_features": [],
+      "domain": "myiva.co",
+      "url": "https://myiva.co/usa/blog/accrual-vs-cash-accounting-for-small-business/",
+      "title": "Cash vs Accrual Accounting: Which Fits Your Small ...",
+      "description": "Dec 10, 2026 — Cash basis records a transaction when money is received or paid. Accrual basis records it when it's earned or or incurred. Most small U.S. ...Read more",
+      "breadcrumb": "https://myiva.co › Home › Accounting",
+      "highlighted_terms": [
+        "Cash basis records a transaction when money is received or paid"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 31,
+      "rank_group": 26,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=h4WjQffEMZc",
+      "title": "Cash Basis vs. Accrual Basis Accounting Explained",
+      "description": "Confused about cash basis and accrual basis accounting? You're not alone! In this video, Hannah dives deep into these two fundamental ...",
+      "breadcrumb": "13.9K+ views  ·  2 years ago",
+      "highlighted_terms": [
+        "cash basis and accrual basis accounting"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 32,
+      "rank_group": 27,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.rippling.com",
+      "url": "https://www.rippling.com/blog/cash-vs-accrual-accounting",
+      "title": "Cash vs. Accrual Accounting: Differences & Which Is Best",
+      "description": "Apr 11, 2025 — Because it's the simplest accounting method to manage, small businesses generally opt for cash basis accounting when they're just starting out.Read more",
+      "breadcrumb": "https://www.rippling.com › blog › cash-vs-accrual-acco...",
+      "highlighted_terms": [
+        "small businesses generally opt for cash basis accounting"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 33,
+      "rank_group": 28,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.findlaw.com",
+      "url": "https://www.findlaw.com/smallbusiness/business-finances/cash-vs-accrual-accounting-for-small-businesses.html",
+      "title": "Cash vs Accrual Accounting for Small Businesses",
+      "description": "Jun 6, 2024 — With the cash method, you record income when you actually receive payment from customers and have the cash in hand. Similarly, you record ...Read more",
+      "breadcrumb": "https://www.findlaw.com › ... › Business Finance Law",
+      "highlighted_terms": [
+        "you record income when you actually receive payment from customers"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 34,
+      "rank_group": 3,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "Difference between cash and accrual accounting with examples"
+        },
+        {
+          "url": "",
+          "title": "Cash vs accrual accounting for small business"
+        },
+        {
+          "url": "",
+          "title": "Cash basis vs accrual basis simple explanation"
+        },
+        {
+          "url": "",
+          "title": "Cash basis vs accrual basis accounting PDF"
+        },
+        {
+          "url": "",
+          "title": "Difference between cash basis and accrual basis of accounting Class 11"
+        },
+        {
+          "url": "",
+          "title": "Accrual vs cash accounting which is better"
+        },
+        {
+          "url": "",
+          "title": "When to use cash vs accrual accounting"
+        },
+        {
+          "url": "",
+          "title": "Should I use cash or accrual accounting for taxes"
+        }
+      ],
+      "searches": [
+        "Difference between cash and accrual accounting with examples",
+        "Cash vs accrual accounting for small business",
+        "Cash basis vs accrual basis simple explanation",
+        "Cash basis vs accrual basis accounting PDF",
+        "Difference between cash basis and accrual basis of accounting Class 11",
+        "Accrual vs cash accounting which is better",
+        "When to use cash vs accrual accounting",
+        "Should I use cash or accrual accounting for taxes"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 35,
+      "rank_group": 29,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.findlaw.com",
+      "url": "https://www.findlaw.com/smallbusiness/business-finances/cash-vs-accrual-accounting-for-small-businesses.html",
+      "title": "Cash vs Accrual Accounting for Small Businesses",
+      "description": "Jun 6, 2024 — With the cash method, you record income when you actually receive payment from customers and have the cash in hand. Similarly, you record ...Read more",
+      "breadcrumb": "https://www.findlaw.com › ... › Business Finance Law",
+      "highlighted_terms": [
+        "you record income when you actually receive payment from customers"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 36,
+      "rank_group": 30,
+      "position": "center",
+      "serp_features": [],
+      "domain": "apennysavedbookkeeping.com",
+      "url": "https://apennysavedbookkeeping.com/cash-vs-accrual-accounting-small-business/",
+      "title": "Cash vs. Accrual Accounting for Small Business",
+      "description": "Dec 8, 2026 — Cash basis tells you what moved through your bank. Accrual basis tells you what the business actually did. Which method do most small businesses ...Read more",
+      "breadcrumb": "https://apennysavedbookkeeping.com › cash-vs-accrual...",
+      "highlighted_terms": [
+        "Cash basis tells you what moved through your bank"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 37,
+      "rank_group": 31,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.xero.com",
+      "url": "https://www.xero.com/us/guides/cash-vs-accrual-accounting/",
+      "title": "Cash vs accrual accounting: what's the difference?",
+      "description": "Oct 6, 2026 — Cash accounting is popular with freelancers and small service businesses. It suits businesses that mostly get paid on the spot rather than ...Read more",
+      "breadcrumb": "https://www.xero.com › guides › cash-vs-accrual-accou...",
+      "highlighted_terms": [
+        "Cash accounting is popular with freelancers and small service businesses"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 38,
+      "rank_group": 32,
+      "position": "center",
+      "serp_features": [],
+      "domain": "lmrpa.com",
+      "url": "https://lmrpa.com/cashbasis_vs_accrualaccounting/",
+      "title": "Cash Basis Accounting vs. Accrual Accounting: Which One ...",
+      "description": "Sep 17, 2024 — One of the main benefits of cash basis accounting is its simplicity, which makes it an ideal choice for small businesses and sole proprietors.Read more",
+      "breadcrumb": "https://lmrpa.com › cashbasis_vs_accrualaccounting",
+      "highlighted_terms": [
+        "cash basis accounting"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 39,
+      "rank_group": 33,
+      "position": "center",
+      "serp_features": [],
+      "domain": "zipbooks.com",
+      "url": "https://zipbooks.com/blog/cash-vs-accrual-accounting-explained/",
+      "title": "Cash vs Accrual Accounting: What's the Difference?",
+      "description": "Businesses that use a cash-based accounting system recognize revenue when it hits the bank, rather than when an invoice is sent. This accounting method is ...Read more",
+      "breadcrumb": "https://zipbooks.com › blog › cash-vs-accrual-accounti...",
+      "highlighted_terms": [
+        "Businesses that use a cash-based accounting system recognize revenue when it hits the bank"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 40,
+      "rank_group": 34,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "study.com",
+      "url": "https://study.com/academy/lesson/video/the-differences-between-accrual-cash-basis-accounting.html",
+      "title": "Video: Accrual vs. Cash-Basis Accounting | Definition & Examples",
+      "description": "Cash basis accounting only recognizes revenue when money is received and expenses when they're paid, similar to how most people manage personal finances.",
+      "breadcrumb": "https://study.com › academy › lesson › video › the-diff...",
+      "highlighted_terms": [
+        "Cash basis accounting"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 41,
+      "rank_group": 35,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.ponderosataxbookkeeping.com",
+      "url": "https://www.ponderosataxbookkeeping.com/blog/cash-vs-accrual-accounting-small-business",
+      "title": "Cash vs. accrual accounting for a small business",
+      "description": "Cash-basis books generally show the income in February. Accrual-basis books generally show it in December, when it was earned. ... Does tax law permit the method ...Read more",
+      "breadcrumb": "https://www.ponderosataxbookkeeping.com › blog › cas...",
+      "highlighted_terms": [
+        "Cash-basis books generally show the income in February"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 42,
+      "rank_group": 36,
+      "position": "center",
+      "serp_features": [],
+      "domain": "aftax.us",
+      "url": "https://aftax.us/blog/cash-vs-accrual-accounting-small-business",
+      "title": "Cash vs Accrual Accounting for Small Businesses",
+      "description": "3 days ago — Cash basis: you record income when you get paid and expenses when you pay them. Accrual basis: you record income when you earn it (like when you ...Read more",
+      "breadcrumb": "https://aftax.us › blog › cash-vs-accrual-accounting-sma...",
+      "highlighted_terms": [
+        "Cash basis: you record income when you get paid and expenses when you pay them"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 43,
+      "rank_group": 37,
+      "position": "center",
+      "serp_features": [],
+      "domain": "davidramseybookkeeping.com",
+      "url": "https://davidramseybookkeeping.com/cash-vs-accrual-accounting-which-method-is-right-for-your-small-business/",
+      "title": "Cash vs. Accrual Accounting: Which Method Is Right for Your ...",
+      "description": "Cash basis: You record money when it actually moves — income when the cash lands in your account, expenses when you actually pay them. Accrual basis: You record ...Read more",
+      "breadcrumb": "https://davidramseybookkeeping.com › cash-vs-accrual...",
+      "highlighted_terms": [
+        "Cash basis: You record money when it actually moves"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 44,
+      "rank_group": 38,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.wilsoncpallc.com",
+      "url": "https://www.wilsoncpallc.com/resources/blog/accrual-accounting-vs-cash-basis-accounting-whats-the-difference",
+      "title": "Accrual Accounting vs. Cash Basis Accounting: What's the ...",
+      "description": "The cash method is a more immediate recognition of revenue and expenses, while the accrual method focuses on anticipated revenue and expenses. Cash accounting ...Read more",
+      "breadcrumb": "https://www.wilsoncpallc.com › resources › blog › accru...",
+      "highlighted_terms": [
+        "The cash method is a more immediate recognition of revenue and expenses"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 45,
+      "rank_group": 4,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "Difference between cash and accrual accounting with examples"
+        },
+        {
+          "url": "",
+          "title": "Cash vs accrual accounting for small business"
+        },
+        {
+          "url": "",
+          "title": "Cash basis vs accrual basis simple explanation"
+        },
+        {
+          "url": "",
+          "title": "Cash basis vs accrual basis accounting PDF"
+        },
+        {
+          "url": "",
+          "title": "Difference between cash basis and accrual basis of accounting Class 11"
+        },
+        {
+          "url": "",
+          "title": "Accrual vs cash accounting which is better"
+        },
+        {
+          "url": "",
+          "title": "When to use cash vs accrual accounting"
+        },
+        {
+          "url": "",
+          "title": "Should I use cash or accrual accounting for taxes"
+        }
+      ],
+      "searches": [
+        "Difference between cash and accrual accounting with examples",
+        "Cash vs accrual accounting for small business",
+        "Cash basis vs accrual basis simple explanation",
+        "Cash basis vs accrual basis accounting PDF",
+        "Difference between cash basis and accrual basis of accounting Class 11",
+        "Accrual vs cash accounting which is better",
+        "When to use cash vs accrual accounting",
+        "Should I use cash or accrual accounting for taxes"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 46,
+      "rank_group": 39,
+      "position": "center",
+      "serp_features": [],
+      "domain": "blog.belaysolutions.com",
+      "url": "https://blog.belaysolutions.com/accrual-vs.-cash-based-accounting-what-every-small-business-owner-should-know",
+      "title": "Accrual vs. Cash-Based Accounting: What Every Small ...",
+      "description": "May 9, 2025 — It allows you to gain better insight into your business without overcomplicating your tax filings. Final Takeaway. If you're running a business— ...Read more",
+      "breadcrumb": "https://blog.belaysolutions.com › accrual-vs.-cash-based...",
+      "highlighted_terms": [
+        "business"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 47,
+      "rank_group": 40,
+      "position": "center",
+      "serp_features": [],
+      "domain": "entreflow.com",
+      "url": "https://entreflow.com/cash-accounting-vs-accrual-accounting-small-business-guide/",
+      "title": "Cash Accounting vs Accrual Accounting – A Small ...",
+      "description": "The fundamental difference between cash accounting and accrual accounting is timing. Cash-based accounting records transactions when cash moves. Accrual ...Read more",
+      "breadcrumb": "https://entreflow.com › cash-accounting-vs-accrual-acc...",
+      "highlighted_terms": [
+        "accrual accounting"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 48,
+      "rank_group": 41,
+      "position": "center",
+      "serp_features": [],
+      "domain": "ambrook.com",
+      "url": "https://ambrook.com/education/accounting-basics/accounting-methods-cash-vs-accrual-basis",
+      "title": "Understanding Accounting Methods: Cash vs Accrual Basis",
+      "description": "Sep 24, 2026 — Cash accounting suits smaller-scale businesses that need straightforward financial tracking and prefer simplicity over comprehensive financial ...Read more",
+      "breadcrumb": "https://ambrook.com › education › accounting-basics",
+      "highlighted_terms": [
+        "Cash accounting"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 49,
+      "rank_group": 42,
+      "position": "center",
+      "serp_features": [],
+      "domain": "taxwisect.com",
+      "url": "https://taxwisect.com/post/cash-vs-accrual-accounting-explained-for-small-businesses-find-the-best-fit-for-you",
+      "title": "Cash vs Accrual Accounting Explained for Small Businesses",
+      "description": "May 27, 2026 — Cash basis accounting records income and expenses only when money changes hands. For example, you record a sale when you receive payment, and an ...Read more",
+      "breadcrumb": "https://taxwisect.com › Blog",
+      "highlighted_terms": [
+        "Cash basis accounting"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 50,
+      "rank_group": 43,
+      "position": "center",
+      "serp_features": [],
+      "domain": "jbscorp.net",
+      "url": "https://jbscorp.net/cash-vs-accrual-accounting/",
+      "title": "Cash vs Accrual Accounting: Which Method Fits Your Small ...",
+      "description": "Oct 9, 2026 — What Is Cash Basis Accounting? ... With this approach, a business records revenue on the day payment is received and records expenses on the day ...Read more",
+      "breadcrumb": "https://jbscorp.net › Articles",
+      "highlighted_terms": [
+        "Cash Basis Accounting"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 51,
+      "rank_group": 44,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.accountedge.com",
+      "url": "https://www.accountedge.com/cash-vs-accrual-accounting/",
+      "title": "Cash vs. Accrual Accounting: Which Method Is Right for ...",
+      "description": "Aug 13, 2025 — If you're a solo entrepreneur or running a small service-based business with straightforward finances, cash accounting might be your best bet.Read more",
+      "breadcrumb": "https://www.accountedge.com › cash-vs-accrual-accoun...",
+      "highlighted_terms": [
+        "or"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 52,
+      "rank_group": 45,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.sage.com",
+      "url": "https://www.sage.com/en-us/blog/cash-versus-accrual-accounting-what-is-the-difference/",
+      "title": "Cash vs. accrual accounting: What's the difference? - Sage",
+      "description": "Sep 19, 2024 — Cash basis is straightforward, requiring minimal bookkeeping, and is ideal for small businesses without complex transactions. Tax benefits. With ...Read more",
+      "breadcrumb": "https://www.sage.com › Blog › Money Matters",
+      "highlighted_terms": [
+        "Cash basis"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 53,
+      "rank_group": 46,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.insightful.tax",
+      "url": "https://www.insightful.tax/cash-vs-accrual-basis-accounting-whats-best-for-your-small-business",
+      "title": "Cash vs. Accrual Basis Accounting: What's Best for Your ...",
+      "description": "In most cases, small businesses with less than $10M in sales will benefit on their taxes from cash basis accounting. By not having to report uncollected sales ( ...Read more",
+      "breadcrumb": "https://www.insightful.tax › cash-vs-accrual-basis-accou...",
+      "highlighted_terms": [
+        "small businesses"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 54,
+      "rank_group": 47,
+      "position": "center",
+      "serp_features": [],
+      "domain": "joshkatzcpa.com",
+      "url": "https://joshkatzcpa.com/cash-vs-accrual-accounting-small-business/",
+      "title": "Cash vs Accrual for Small Business | Josh Katz CPA",
+      "description": "Oct 9, 2026 — Cash basis accounting fits most freelancers, sole proprietors, and small LLCs with simple operations. · Accrual accounting tends to make sense ...Read more",
+      "breadcrumb": "https://joshkatzcpa.com › Blog",
+      "highlighted_terms": [
+        "Cash basis"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 55,
+      "rank_group": 5,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "Difference between cash and accrual accounting with examples"
+        },
+        {
+          "url": "",
+          "title": "Cash vs accrual accounting for small business"
+        },
+        {
+          "url": "",
+          "title": "Cash basis vs accrual basis simple explanation"
+        },
+        {
+          "url": "",
+          "title": "Cash basis vs accrual basis accounting PDF"
+        },
+        {
+          "url": "",
+          "title": "Difference between cash basis and accrual basis of accounting Class 11"
+        },
+        {
+          "url": "",
+          "title": "Accrual vs cash accounting which is better"
+        },
+        {
+          "url": "",
+          "title": "When to use cash vs accrual accounting"
+        },
+        {
+          "url": "",
+          "title": "Should I use cash or accrual accounting for taxes"
+        }
+      ],
+      "searches": [
+        "Difference between cash and accrual accounting with examples",
+        "Cash vs accrual accounting for small business",
+        "Cash basis vs accrual basis simple explanation",
+        "Cash basis vs accrual basis accounting PDF",
+        "Difference between cash basis and accrual basis of accounting Class 11",
+        "Accrual vs cash accounting which is better",
+        "When to use cash vs accrual accounting",
+        "Should I use cash or accrual accounting for taxes"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 56,
+      "rank_group": 48,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.brex.com",
+      "url": "https://www.brex.com/journal/cash-vs-accrual",
+      "title": "Cash vs. accrual accounting: Which is best for startups?",
+      "description": "The difference between cash-basis accounting and accrual-basis accounting comes down to timing. Each method has different rules about when businesses have to ...Read more",
+      "breadcrumb": "https://www.brex.com › journal › cash-vs-accrual",
+      "highlighted_terms": [
+        "cash"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 57,
+      "rank_group": 49,
+      "position": "center",
+      "serp_features": [],
+      "domain": "bay-biz.com",
+      "url": "https://bay-biz.com/cash-vs-accrual-accounting-for-small-business/",
+      "title": "Cash vs. Accrual Accounting: Choosing the Right Method ...",
+      "description": "Choosing between a cash vs. accrual accounting method might seem like a technical detail, but for a small business owner, it's one of the most fundamental ...Read more",
+      "breadcrumb": "https://bay-biz.com › cash-vs-accrual-accounting-for-sm...",
+      "highlighted_terms": [
+        "cash vs"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 58,
+      "rank_group": 50,
+      "position": "center",
+      "serp_features": [],
+      "domain": "founderscpa.com",
+      "url": "https://founderscpa.com/blog/cash-vs-accrual-basis-accounting",
+      "title": "Cash vs. Accrual Accounting: Which Should You Use?",
+      "description": "Cash and accrual accounting answer the same question — how is the business doing? — on two different clocks. Cash basis records money when it moves; accrual ...Read more",
+      "breadcrumb": "https://founderscpa.com › blog › cash-vs-accrual-basis-...",
+      "highlighted_terms": [
+        "accrual accounting"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 59,
+      "rank_group": 51,
+      "position": "center",
+      "serp_features": [],
+      "domain": "counto.accountant",
+      "url": "https://counto.accountant/choosing-the-right-accounting-method-for-your-us-small-business-cash-vs-accrual/",
+      "title": "Choosing the Right Accounting Method for Your US Small ...",
+      "description": "Accrual accounting is ideal for businesses that have more complex transactions, such as those with inventory or those that extend credit to customers. It gives ...Read more",
+      "breadcrumb": "https://counto.accountant › choosing-the-right-accounti...",
+      "highlighted_terms": [
+        "Accrual accounting"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 60,
+      "rank_group": 52,
+      "position": "center",
+      "serp_features": [],
+      "domain": "digits.com",
+      "url": "https://digits.com/blog/cash-vs-accrual-accounting-startups/",
+      "title": "Cash vs. Accrual Accounting: Make the Right Choice for ...",
+      "description": "Jan 31, 2024 — The majority of companies use accrual-basis accounting instead of cash. It makes it easier to scale your operations and is preferred by banks ...Read more",
+      "breadcrumb": "https://digits.com › Digits Blog › Accounting",
+      "highlighted_terms": [
+        "companies"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 61,
+      "rank_group": 53,
+      "position": "center",
+      "serp_features": [],
+      "domain": "berk-solutions.com",
+      "url": "https://berk-solutions.com/cash-vs-accrual-accounting-small-business/",
+      "title": "Cash vs. Accrual Accounting: Small Business Guide",
+      "description": "Cash basis accounting generally records income when money is received and expenses when money is paid. For example, imagine your business completes a $3,000 ...Read more",
+      "breadcrumb": "https://berk-solutions.com › cash-vs-accrual-accounting...",
+      "highlighted_terms": [
+        "Cash basis accounting"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 62,
+      "rank_group": 54,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.shopify.com",
+      "url": "https://www.shopify.com/blog/cash-basis-vs-accrual-basis",
+      "title": "Cash Basis vs. Accrual Basis Accounting: Which to Use",
+      "description": "Nov 19, 2025 — Cash basis accounting, as the name implies, records transactions only when a business receives or makes cash or comparable payments. It's also ...Read more",
+      "breadcrumb": "https://www.shopify.com › blog › cash-basis-vs-accrual...",
+      "highlighted_terms": [
+        "Cash basis accounting"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 63,
+      "rank_group": 55,
+      "position": "center",
+      "serp_features": [],
+      "domain": "ceterus.com",
+      "url": "https://ceterus.com/4-things-to-know-about-cash-vs-accrual-accounting-for-small-business-owners/",
+      "title": "4 Things To Know About Cash vs. Accrual Accounting",
+      "description": "Oct 24, 2024 — 4 Things To Know About Cash vs. Accrual Accounting For Small Business Owners · Cash-Basis Accounting Benefits: Opting for cash-basis accounting ...Read more",
+      "breadcrumb": "https://ceterus.com › Uncategorized",
+      "highlighted_terms": [
+        "vs"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 64,
+      "rank_group": 56,
+      "position": "center",
+      "serp_features": [],
+      "domain": "patrickaccounting.com",
+      "url": "https://patrickaccounting.com/blog/cash-vs-accrual-accounting",
+      "title": "Cash vs. Accrual Accounting: Which Method Is Best for ...",
+      "description": "Dec 11, 2025 — Accrual accounting requires more work, but gives you something cash basis can't: an accurate picture of business performance. Reason 1: More ...Read more",
+      "breadcrumb": "https://patrickaccounting.com › blog › cash-vs-accrual-...",
+      "highlighted_terms": [
+        "Accrual accounting"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 65,
+      "rank_group": 57,
+      "position": "center",
+      "serp_features": [],
+      "domain": "acuity.co",
+      "url": "https://acuity.co/cash-vs-accrual/",
+      "title": "Cash vs. Accrual Accounting: Which Is Right for You? (2026)",
+      "description": "Accrual for Investors, Cash for Taxes? · Your business qualifies for cash basis taxation but needs GAAP financials for investor reporting · You want to use tax- ...Read more",
+      "breadcrumb": "https://acuity.co › cash-vs-accrual",
+      "highlighted_terms": [
+        "Accrual"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 66,
+      "rank_group": 6,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "Difference between cash and accrual accounting with examples"
+        },
+        {
+          "url": "",
+          "title": "Cash vs accrual accounting for small business"
+        },
+        {
+          "url": "",
+          "title": "Cash basis vs accrual basis simple explanation"
+        },
+        {
+          "url": "",
+          "title": "Cash basis vs accrual basis accounting PDF"
+        },
+        {
+          "url": "",
+          "title": "Difference between cash basis and accrual basis of accounting Class 11"
+        },
+        {
+          "url": "",
+          "title": "Accrual vs cash accounting which is better"
+        },
+        {
+          "url": "",
+          "title": "When to use cash vs accrual accounting"
+        },
+        {
+          "url": "",
+          "title": "Should I use cash or accrual accounting for taxes"
+        }
+      ],
+      "searches": [
+        "Difference between cash and accrual accounting with examples",
+        "Cash vs accrual accounting for small business",
+        "Cash basis vs accrual basis simple explanation",
+        "Cash basis vs accrual basis accounting PDF",
+        "Difference between cash basis and accrual basis of accounting Class 11",
+        "Accrual vs cash accounting which is better",
+        "When to use cash vs accrual accounting",
+        "Should I use cash or accrual accounting for taxes"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 67,
+      "rank_group": 58,
+      "position": "center",
+      "serp_features": [],
+      "domain": "focuscpa.com",
+      "url": "https://focuscpa.com/cash-vs-accrual-accounting-small-business/",
+      "title": "Cash vs Accrual Accounting for Small Business (2026 Guide)",
+      "description": "Mar 26, 2026 — Cash basis accounting records income and expenses based on actual cash movement. You count revenue only when a client pays you. You count an ...Read more",
+      "breadcrumb": "https://focuscpa.com › Small Business Accounting",
+      "highlighted_terms": [
+        "Cash basis accounting"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 68,
+      "rank_group": 59,
+      "position": "center",
+      "serp_features": [],
+      "domain": "1800accountant.com",
+      "url": "https://1800accountant.com/blog/small-business-accounting-cash-vs-accrual",
+      "title": "Cash vs. Accrual Accounting",
+      "description": "Jul 21, 2025 — If you're a home-based business with no employees, a cash basis accounting system is the best approach. If you're a large, multinational ...Read more",
+      "breadcrumb": "https://1800accountant.com › blog › small-business-acco...",
+      "highlighted_terms": [
+        "business"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 69,
+      "rank_group": 60,
+      "position": "center",
+      "serp_features": [],
+      "domain": "nowcfo.com",
+      "url": "https://nowcfo.com/cash-basis-accounting-vs-accrual-basis-accounting/",
+      "title": "Cash Basis Accounting vs Accrual ...",
+      "description": "Nov 28, 2022 — Generally, small businesses, sole proprietors, and individuals use cash-based accounting, whereas larger companies operate on an accrual basis.Read more",
+      "breadcrumb": "https://nowcfo.com › cash-basis-accounting-vs-accrual-...",
+      "highlighted_terms": [
+        "small businesses"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 70,
+      "rank_group": 61,
+      "position": "center",
+      "serp_features": [],
+      "domain": "accountstop.com",
+      "url": "https://accountstop.com/blog/accrual-vs-cash-basis-accounting",
+      "title": "Accrual vs Cash Basis Accounting: Which Is Right for You ...",
+      "description": "Jun 23, 2026 — Under the Tax Cuts and Jobs Act, most businesses with average annual gross receipts under roughly $30 million (the IRS adjusts the threshold for ...Read more",
+      "breadcrumb": "https://accountstop.com › blog › accrual-vs-cash-basis-ac...",
+      "highlighted_terms": [
+        "businesses"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 71,
+      "rank_group": 62,
+      "position": "center",
+      "serp_features": [
+        "reviews"
+      ],
+      "domain": "www.legalzoom.com",
+      "url": "https://www.legalzoom.com/articles/cash-vs-accrual-accounting-whats-best",
+      "title": "Cash vs. Accrual Accounting: What's Best?",
+      "description": "Jun 29, 2026 — With cash basis accounting, a small business owner will only record revenue when the cash is received for a product or service. Is cash basis ...Read more",
+      "breadcrumb": "https://www.legalzoom.com › articles › cash-vs-accrual-...",
+      "highlighted_terms": [
+        "cash basis accounting"
+      ],
+      "review": {
+        "rating_value": 4.6,
+        "review_count": 34424
+      }
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 72,
+      "rank_group": 63,
+      "position": "center",
+      "serp_features": [],
+      "domain": "dwcadvisors.com",
+      "url": "https://dwcadvisors.com/whats-the-difference-between-cash-and-accrual-basis-accounting/",
+      "title": "What's the difference between cash and accrual basis ...",
+      "description": "Mar 12, 2024 — This method is used mainly by small businesses and sole proprietors because it's easy to understand. It also may provide tax-planning ...Read more",
+      "breadcrumb": "https://dwcadvisors.com › whats-the-difference-between...",
+      "highlighted_terms": [
+        "method"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 73,
+      "rank_group": 64,
+      "position": "center",
+      "serp_features": [],
+      "domain": "littleowlcpa.com",
+      "url": "https://littleowlcpa.com/cash-vs-accrual/",
+      "title": "Cash vs. Accrual: An Accounting Guide",
+      "description": "Jul 22, 2025 — What is cash basis accounting? · You only pay taxes on the income received. · Business income and expenses are only recorded when paid. · This ...Read more",
+      "breadcrumb": "https://littleowlcpa.com › cash-vs-accrual",
+      "highlighted_terms": [
+        "cash basis accounting"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 74,
+      "rank_group": 65,
+      "position": "center",
+      "serp_features": [],
+      "domain": "theledgerlabs.com",
+      "url": "https://theledgerlabs.com/cash-vs-accrual-best-accounting-method-for-your-business/",
+      "title": "Cash vs Accrual- Best Accounting Method for Your Business",
+      "description": "Sep 18, 2023 — Businesses with revenue of more than 5 Million USD should opt for the Accrual accounting method. Cash Versus Accrual Accounting Explained. When ...Read more",
+      "breadcrumb": "https://theledgerlabs.com › Bookkeeping",
+      "highlighted_terms": [
+        "Businesses"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 75,
+      "rank_group": 66,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.clio.com",
+      "url": "https://www.clio.com/blog/cash-vs-accrual-accounting/",
+      "title": "Cash Vs. Accrual Accounting | Clio",
+      "description": "Mar 7, 2024 — While many law firms prefer cash accounting because it aligns with their cash flow, accrual accounting might be better for larger firms that ...Read more",
+      "breadcrumb": "https://www.clio.com › Firm Performance",
+      "highlighted_terms": [
+        "firms"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 76,
+      "rank_group": 67,
+      "position": "center",
+      "serp_features": [],
+      "domain": "quickbooks.intuit.com",
+      "url": "https://quickbooks.intuit.com/global/resources/accounting-and-bookkeeping/cash-vs-accrual-accounting-whats-best-for-your-small-business/",
+      "title": "Cash vs. Accrual Accounting | QuickBooks Global - Intuit",
+      "description": "The cash basis gives you an immediate look at your financial picture, while the accrual basis is more of a long-term view. Some small businesses can choose the ...Read more",
+      "breadcrumb": "https://quickbooks.intuit.com › global › resources › cas...",
+      "highlighted_terms": [
+        "cash basis"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 77,
+      "rank_group": 7,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "Difference between cash and accrual accounting with examples"
+        },
+        {
+          "url": "",
+          "title": "Cash vs accrual accounting for small business"
+        },
+        {
+          "url": "",
+          "title": "Cash basis vs accrual basis simple explanation"
+        },
+        {
+          "url": "",
+          "title": "Cash basis vs accrual basis accounting PDF"
+        },
+        {
+          "url": "",
+          "title": "Difference between cash basis and accrual basis of accounting Class 11"
+        },
+        {
+          "url": "",
+          "title": "Accrual vs cash accounting which is better"
+        },
+        {
+          "url": "",
+          "title": "When to use cash vs accrual accounting"
+        },
+        {
+          "url": "",
+          "title": "Should I use cash or accrual accounting for taxes"
+        }
+      ],
+      "searches": [
+        "Difference between cash and accrual accounting with examples",
+        "Cash vs accrual accounting for small business",
+        "Cash basis vs accrual basis simple explanation",
+        "Cash basis vs accrual basis accounting PDF",
+        "Difference between cash basis and accrual basis of accounting Class 11",
+        "Accrual vs cash accounting which is better",
+        "When to use cash vs accrual accounting",
+        "Should I use cash or accrual accounting for taxes"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 78,
+      "rank_group": 68,
+      "position": "center",
+      "serp_features": [],
+      "domain": "confiancebizsol.com",
+      "url": "https://confiancebizsol.com/cash-basis-accounting-vs-accrual-accounting/",
+      "title": "Cash Basis Accounting vs. Accrual Accounting: Differences",
+      "description": "May 5, 2026 — Accrual accounting is better for businesses that need detailed reports and track inventory. Can I switch from cash basis method to accrual ...Read more",
+      "breadcrumb": "https://confiancebizsol.com › cash-basis-accounting-vs-...",
+      "highlighted_terms": [
+        "Accrual accounting"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 79,
+      "rank_group": 69,
+      "position": "center",
+      "serp_features": [],
+      "domain": "pwawco.com",
+      "url": "https://pwawco.com/cash-basis-vs-accrual-accounting-which-method-is-right-for-your-business/",
+      "title": "Cash Basis vs. Accrual Accounting: Which Method Is Right ...",
+      "description": "Jun 5, 2025 — The IRS allows most small businesses with less than $27 million in average gross receipts (as of 2025) to use cash basis accounting. However, ...Read more",
+      "breadcrumb": "https://pwawco.com › cash-basis-vs-accrual-accounting-...",
+      "highlighted_terms": [
+        "small businesses"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 80,
+      "rank_group": 70,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.basis365.com",
+      "url": "https://www.basis365.com/blog/cash-basis-accounting-and-accrual-accounting",
+      "title": "What Is the Difference Between Cash-Basis Accounting ...",
+      "description": "May 22, 2020 — Accrual accounting is a standard part of GAAP. Although most small businesses are able to use cash-basis accounting for tax purposes, banks, ...Read more",
+      "breadcrumb": "https://www.basis365.com › blog › cash-basis-accountin...",
+      "highlighted_terms": [
+        "Accrual accounting"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 81,
+      "rank_group": 71,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.kpmcpa.com",
+      "url": "https://www.kpmcpa.com/understanding-the-difference-accounting-methods/",
+      "title": "Understanding Accounting Methods: Cash Vs. Accural",
+      "description": "Mar 1, 2024 — So most mid-sized and large organizations in the United States use accrual accounting. Under this method, organizations record revenue when it's ...Read more",
+      "breadcrumb": "https://www.kpmcpa.com › understanding-the-difference...",
+      "highlighted_terms": [
+        "accrual accounting"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 82,
+      "rank_group": 72,
+      "position": "center",
+      "serp_features": [],
+      "domain": "blog.storebounty.com",
+      "url": "https://blog.storebounty.com/cash-accounting-vs-accrual-accounting-which-is-better-for-small-businesses",
+      "title": "Cash vs Accrual Accounting for Small Businesses",
+      "description": "7 days ago — Under cash basis accounting, you record revenue when cash is actually received and record an expense when cash is actually paid. The timing of ...Read more",
+      "breadcrumb": "https://blog.storebounty.com › cash-accounting-vs-accru...",
+      "highlighted_terms": [
+        "cash basis accounting"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 83,
+      "rank_group": 73,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.rapidfinance.com",
+      "url": "https://www.rapidfinance.com/blog/cash-vs-accrual-accounting-for-your-small-business/",
+      "title": "Cash vs. Accrual Accounting For Small Businesses",
+      "description": "Most people also use it to manage personal income. Pros. Easy record keeping: This is a straightforward accounting method where you might not even need a ...Read more",
+      "breadcrumb": "https://www.rapidfinance.com › Blog",
+      "highlighted_terms": [
+        "accounting method"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 84,
+      "rank_group": 74,
+      "position": "center",
+      "serp_features": [],
+      "domain": "cashflowfs.com",
+      "url": "https://cashflowfs.com/resources-center/articles/cash-vs-accrual-accounting/",
+      "title": "Cash Basis vs. Accrual Basis Accounting: Key Differences",
+      "description": "Cash basis may suit eligible small service businesses with straightforward transactions. Accrual basis often provides better visibility for growing companies ...Read more",
+      "breadcrumb": "https://cashflowfs.com › Resources Center › Articles",
+      "highlighted_terms": [
+        "Cash basis"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 85,
+      "rank_group": 75,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.businessinsightservices.com",
+      "url": "https://www.businessinsightservices.com/blog/accrual-vs-cash-basis-accounting-switch/",
+      "title": "Accrual vs. Cash Basis Accounting for Small Business | BIS",
+      "description": "Jul 13, 2026 — Accrual vs. Cash Basis: When Switching Your Accounting Method Is Worth the Work · Cash basis records revenue when cash is received and expenses ...Read more",
+      "breadcrumb": "https://www.businessinsightservices.com › blog › accru...",
+      "highlighted_terms": [
+        "Accrual vs"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 86,
+      "rank_group": 76,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.khanacademy.org",
+      "url": "https://www.khanacademy.org/economics-finance-domain/core-finance/accounting-and-financial-stateme/cash-accrual-accounting/v/comparing-accrual-and-cash-accounting",
+      "title": "Comparing accrual and cash accounting (video)",
+      "description": "So both cash and accounts receivables are assets. And so in month two, I think it's fair that accrual method is giving us a better indication of what actually ...",
+      "breadcrumb": "https://www.khanacademy.org › core-finance › compar...",
+      "highlighted_terms": [
+        "cash"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 87,
+      "rank_group": 8,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "Difference between cash and accrual accounting with examples"
+        },
+        {
+          "url": "",
+          "title": "Cash vs accrual accounting for small business"
+        },
+        {
+          "url": "",
+          "title": "Cash basis vs accrual basis simple explanation"
+        },
+        {
+          "url": "",
+          "title": "Cash basis vs accrual basis accounting PDF"
+        },
+        {
+          "url": "",
+          "title": "Difference between cash basis and accrual basis of accounting Class 11"
+        },
+        {
+          "url": "",
+          "title": "Accrual vs cash accounting which is better"
+        },
+        {
+          "url": "",
+          "title": "When to use cash vs accrual accounting"
+        },
+        {
+          "url": "",
+          "title": "Should I use cash or accrual accounting for taxes"
+        }
+      ],
+      "searches": [
+        "Difference between cash and accrual accounting with examples",
+        "Cash vs accrual accounting for small business",
+        "Cash basis vs accrual basis simple explanation",
+        "Cash basis vs accrual basis accounting PDF",
+        "Difference between cash basis and accrual basis of accounting Class 11",
+        "Accrual vs cash accounting which is better",
+        "When to use cash vs accrual accounting",
+        "Should I use cash or accrual accounting for taxes"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 88,
+      "rank_group": 77,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.37thandmoss.com",
+      "url": "https://www.37thandmoss.com/post/cash-vs-accrual-accounting-which-is-best-for-your-business",
+      "title": "Cash Vs Accrual Accounting - Which is Best For Your ...",
+      "description": "Sep 7, 2023 — However, cash accounting is not an accepted accounting method under Generally Accepted Accounting Principles. If you have lenders, investors, ...Read more",
+      "breadcrumb": "https://www.37thandmoss.com › post › cash-vs-accrual-...",
+      "highlighted_terms": [
+        "cash accounting"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 89,
+      "rank_group": 78,
+      "position": "center",
+      "serp_features": [],
+      "domain": "lanceaccounting.com",
+      "url": "https://lanceaccounting.com/blog/cash-basis-vs-accrual-small-business",
+      "title": "Cash Basis vs Accrual for a Small Business - Lance Accounting",
+      "description": "Dec 1, 2026 — The Same Invoice Lands in Different Months. · Cash Basis Is Fine for Many Small Businesses. · Accrual Matters When Customers Pay Slowly. · Some ...Read more",
+      "breadcrumb": "https://lanceaccounting.com › blog › cash-basis-vs-accr...",
+      "highlighted_terms": [
+        "Cash Basis"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 90,
+      "rank_group": 79,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.probooksny.com",
+      "url": "https://www.probooksny.com/comparing-accounting-methods-cash-basis-accounting-vs-accrual-accounting/",
+      "title": "Accounting Methods: Cash Basis Accounting vs. Accrual ...",
+      "description": "Jul 12, 2017 — But neither are businesses. In the long run, most businesses should or will be required to be on accrual, specifically for tax filing purposes.Read more",
+      "breadcrumb": "https://www.probooksny.com › Blog",
+      "highlighted_terms": [
+        "businesses"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 91,
+      "rank_group": 80,
+      "position": "center",
+      "serp_features": [],
+      "domain": "quickaccuratebooks.com",
+      "url": "https://quickaccuratebooks.com/cash-basis-vs-accrual-accounting",
+      "title": "Cash Basis vs. Accrual Accounting: What's Best for You?",
+      "description": "Cash basis is incredibly simple, making it the default choice for new sole proprietors. You record income only when it hits your bank account, and you record ...Read more",
+      "breadcrumb": "https://quickaccuratebooks.com › cash-basis-vs-accrual-...",
+      "highlighted_terms": [
+        "Cash basis"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 92,
+      "rank_group": 81,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.patriotsoftware.com",
+      "url": "https://www.patriotsoftware.com/blog/accounting/cash-basis-vs-accrual-comparing-accounting-methods/",
+      "title": "Accrual vs. Cash-basis Accounting: A Comparison",
+      "description": "Feb 24, 2025 — Of all three accounting methods, cash-basis accounting is the easiest. Because of its ease of use, many small businesses prefer this method for ...Read more",
+      "breadcrumb": "https://www.patriotsoftware.com › blog › cash-basis-vs-...",
+      "highlighted_terms": [
+        "accounting"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 93,
+      "rank_group": 82,
+      "position": "center",
+      "serp_features": [],
+      "domain": "pilot.com",
+      "url": "https://pilot.com/blog/cash-basis-accounting-vs-accrual-basis-accounting",
+      "title": "Understanding Cash-Basis Accounting vs. Accrual ...",
+      "description": "Aug 20, 2021 — As we touched on earlier, using the accrual accounting method generates significantly more detail about your business activities than using the ...Read more",
+      "breadcrumb": "https://pilot.com › blog › cash-basis-accounting-vs-accr...",
+      "highlighted_terms": [
+        "accrual accounting method"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 94,
+      "rank_group": 83,
+      "position": "center",
+      "serp_features": [
+        "reviews"
+      ],
+      "domain": "www.a2xaccounting.com",
+      "url": "https://www.a2xaccounting.com/ecommerce-accounting-hub/cash-accounting-vs-accrual-accounting",
+      "title": "Cash Accounting vs. Accrual Accounting for Ecommerce",
+      "description": "The accrual method of bookkeeping gives businesses a clearer understanding of the relationship between their revenues and expenses. This, in turn, helps provide ...Read more",
+      "breadcrumb": "https://www.a2xaccounting.com › ... › The Fundamentals",
+      "highlighted_terms": [
+        "accrual method"
+      ],
+      "review": {
+        "rating_value": 5,
+        "review_count": 2559
+      }
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 95,
+      "rank_group": 84,
+      "position": "center",
+      "serp_features": [],
+      "domain": "nvsradvisory.com",
+      "url": "https://nvsradvisory.com/insights/cash-vs-accrual-accounting-small-business/",
+      "title": "Cash vs. Accrual Accounting: What Small Businesses Should ...",
+      "description": "4 days ago — Cash accounting records income and expenses when money moves; accrual records them when earned or incurred. Learn the difference, an example ...",
+      "breadcrumb": "https://nvsradvisory.com › Insights",
+      "highlighted_terms": [
+        "Cash accounting"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 96,
+      "rank_group": 85,
+      "position": "center",
+      "serp_features": [],
+      "domain": "vencru.com",
+      "url": "https://vencru.com/blog/cash-basis-accounting-vs-accrual-basis-accounting/",
+      "title": "Cash Basis Accounting vs. Accrual Basis Accounting",
+      "description": "Oct 17, 2024 — As mentioned earlier, if your business is a corporation with gross receipts exceeding $25 million, the IRS requires you to use the accrual ...Read more",
+      "breadcrumb": "https://vencru.com › blog › cash-basis-accounting-vs-ac...",
+      "highlighted_terms": [
+        "business"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 97,
+      "rank_group": 86,
+      "position": "center",
+      "serp_features": [],
+      "domain": "tmdaccounting.com",
+      "url": "https://tmdaccounting.com/cash-vs-accrual-basis-of-accounting-whats-best-for-small-business/",
+      "title": "Cash vs. Accrual Basis of Accounting - What's Best For ...",
+      "description": "Jul 20, 2022 — Since cash basis accounting is a simple way to track your financial records, many small businesses and sole proprietors use this method. If you ...Read more",
+      "breadcrumb": "https://tmdaccounting.com › cash-vs-accrual-basis-of-ac...",
+      "highlighted_terms": [
+        "cash basis accounting"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 98,
+      "rank_group": 9,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "Difference between cash and accrual accounting with examples"
+        },
+        {
+          "url": "",
+          "title": "Cash vs accrual accounting for small business"
+        },
+        {
+          "url": "",
+          "title": "Cash basis vs accrual basis simple explanation"
+        },
+        {
+          "url": "",
+          "title": "Cash basis vs accrual basis accounting PDF"
+        },
+        {
+          "url": "",
+          "title": "Difference between cash basis and accrual basis of accounting Class 11"
+        },
+        {
+          "url": "",
+          "title": "Accrual vs cash accounting which is better"
+        },
+        {
+          "url": "",
+          "title": "When to use cash vs accrual accounting"
+        },
+        {
+          "url": "",
+          "title": "Should I use cash or accrual accounting for taxes"
+        }
+      ],
+      "searches": [
+        "Difference between cash and accrual accounting with examples",
+        "Cash vs accrual accounting for small business",
+        "Cash basis vs accrual basis simple explanation",
+        "Cash basis vs accrual basis accounting PDF",
+        "Difference between cash basis and accrual basis of accounting Class 11",
+        "Accrual vs cash accounting which is better",
+        "When to use cash vs accrual accounting",
+        "Should I use cash or accrual accounting for taxes"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 99,
+      "rank_group": 87,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.lendio.com",
+      "url": "https://www.lendio.com/guides/cash-basis-accrual-accounting",
+      "title": "Cash Basis vs. Accrual Accounting Explained",
+      "description": "Accrual accounting, on the other hand, records revenue when it is earned, not necessarily when your company is paid. Similarly, it records expenses when they ...Read more",
+      "breadcrumb": "https://www.lendio.com › Lending Library",
+      "highlighted_terms": [
+        "Accrual accounting"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 100,
+      "rank_group": 88,
+      "position": "center",
+      "serp_features": [],
+      "domain": "summl.com",
+      "url": "https://summl.com/guides/cash-vs-accrual-accounting/",
+      "title": "Cash vs accrual accounting for small businesses",
+      "description": "Most small businesses use cash basis: it matches the bank account and is simpler. In the US it's generally available to businesses under the IRS gross receipts ...Read more",
+      "breadcrumb": "https://summl.com › guides › cash-vs-accrual-accounting",
+      "highlighted_terms": [
+        "small businesses"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 101,
+      "rank_group": 89,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.tmasmallbusinessaccounting.com",
+      "url": "https://www.tmasmallbusinessaccounting.com/blog/cash-vs.-accrual-basis-accounting",
+      "title": "Cash vs. Accrual Basis Accounting: What's the Difference?",
+      "description": "Dec 12, 2025 — One of the main reasons for this confusion is the way your business tracks income and expenses. Most small businesses record their numbers using ...Read more",
+      "breadcrumb": "https://www.tmasmallbusinessaccounting.com › blog",
+      "highlighted_terms": [
+        "small businesses"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 102,
+      "rank_group": 90,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.skynova.com",
+      "url": "https://www.skynova.com/learn/accounting/accrual-cash-accounting",
+      "title": "Accrual Accounting vs. Cash Basis Accounting",
+      "description": "Accrual accounting meets GAAP standards - cash basis doesn't. Businesses can use both accounting methods at the same time to track all expenses and income; ...Read more",
+      "breadcrumb": "https://www.skynova.com › learn › accrual-cash-accou...",
+      "highlighted_terms": [
+        "Accrual accounting"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 103,
+      "rank_group": 91,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=GEZZftO_VrE",
+      "title": "Cash vs Accrual Accounting Explained With A Story",
+      "description": "Cash vs accrual accounting explained with a simple story: when revenue and expenses are recorded. New to accounting?",
+      "breadcrumb": "533.7K+ views  ·  6 years ago",
+      "highlighted_terms": [
+        "Cash vs accrual accounting"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 104,
+      "rank_group": 92,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.freshbooks.com",
+      "url": "https://www.freshbooks.com/hub/taxes/cash-vs-accrual-accounting-whats-the-difference",
+      "title": "Cash vs. Accrual Accounting: Difference Explained",
+      "description": "Oct 29, 2025 — There are two common systems for small business accounting: the cash basis accounting method and accrual accounting. Cash basis accounting is a ...Read more",
+      "breadcrumb": "https://www.freshbooks.com › hub › taxes › cash-vs-accr...",
+      "highlighted_terms": [
+        "small business"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 105,
+      "rank_group": 93,
+      "position": "center",
+      "serp_features": [],
+      "domain": "blogs.wbnbookkeeping.com",
+      "url": "https://blogs.wbnbookkeeping.com/cash-basis-vs-accrual-accounting-which-should-your-business-use/",
+      "title": "Cash Basis vs Accrual Accounting: Which Should Your ...",
+      "description": "9 hours ago — Every small business keeps its books on one of two methods — cash basis or accrual — and the choice changes when your income and expenses ...Read more",
+      "breadcrumb": "https://blogs.wbnbookkeeping.com › cash-basis-vs-accr...",
+      "highlighted_terms": [
+        "small business"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 106,
+      "rank_group": 94,
+      "position": "center",
+      "serp_features": [],
+      "domain": "vyde.io",
+      "url": "https://vyde.io/blog/small-business-cash-vs-accrual-accounting-understanding-the-key-differences/",
+      "title": "Small Business Cash vs Accrual Accounting",
+      "description": "May 24, 2024 — Cash basis accounting may be suitable for small businesses with straightforward financial transactions and limited accounting expertise, while ...Read more",
+      "breadcrumb": "https://vyde.io › blog › small-business-cash-vs-accrual-...",
+      "highlighted_terms": [
+        "Cash basis accounting"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 107,
+      "rank_group": 95,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.theaspteam.com",
+      "url": "https://www.theaspteam.com/blog/cash-versus-accrual-accounting-which-is-better-for-small-businesses",
+      "title": "Cash versus Accrual Accounting – Which is Better for Small ...",
+      "description": "Sep 22, 2020 — Small businesses with less than $25M in annual revenue can choose whether they prefer to use cash or accrual accounting.Read more",
+      "breadcrumb": "https://www.theaspteam.com › blog › cash-versus-accrua...",
+      "highlighted_terms": [
+        "Small businesses"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 108,
+      "rank_group": 96,
+      "position": "center",
+      "serp_features": [],
+      "domain": "tipalti.com",
+      "url": "https://tipalti.com/resources/learn/cash-vs-accrual-accounting/",
+      "title": "What is Cash Basis Accounting vs. Accrual Accounting?",
+      "description": "Nov 29, 2024 — In this method, you record income when it is physically received and expenses when you physically pay them. A business only uses cash accounts, ...Read more",
+      "breadcrumb": "https://tipalti.com › Learn",
+      "highlighted_terms": [
+        "method"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 109,
+      "rank_group": 10,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "Difference between cash and accrual accounting with examples"
+        },
+        {
+          "url": "",
+          "title": "Cash vs accrual accounting for small business"
+        },
+        {
+          "url": "",
+          "title": "Cash basis vs accrual basis simple explanation"
+        },
+        {
+          "url": "",
+          "title": "Cash basis vs accrual basis accounting PDF"
+        },
+        {
+          "url": "",
+          "title": "Difference between cash basis and accrual basis of accounting Class 11"
+        },
+        {
+          "url": "",
+          "title": "Accrual vs cash accounting which is better"
+        },
+        {
+          "url": "",
+          "title": "When to use cash vs accrual accounting"
+        },
+        {
+          "url": "",
+          "title": "Should I use cash or accrual accounting for taxes"
+        }
+      ],
+      "searches": [
+        "Difference between cash and accrual accounting with examples",
+        "Cash vs accrual accounting for small business",
+        "Cash basis vs accrual basis simple explanation",
+        "Cash basis vs accrual basis accounting PDF",
+        "Difference between cash basis and accrual basis of accounting Class 11",
+        "Accrual vs cash accounting which is better",
+        "When to use cash vs accrual accounting",
+        "Should I use cash or accrual accounting for taxes"
+      ]
+    }
+  ]
+}

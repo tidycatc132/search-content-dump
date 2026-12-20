@@ -1,0 +1,2105 @@
+{
+  "request_metadata": {
+    "keyword": "how to calculate quarterly estimated taxes for self-employed",
+    "device": "desktop",
+    "location_id": null,
+    "language_code": "en",
+    "tag": "pilot-acctfin-2026-12-20",
+    "crawled_at": "2026-12-20 17:03:28",
+    "serp_url": "https://www.google.com/search?q=how+to+calculate+quarterly+estimated+taxes+for+self-employed&hl=en&gl=us&sourceid=chrome&ie=UTF-8&uule=w+CAIQICINVW5pdGVkIFN0YXRlcw==&pws=0"
+  },
+  "summary": {
+    "total_results": 119,
+    "organic_items_count": 97,
+    "status": "success",
+    "SERP_features": [
+      "ai_overview",
+      "people_also_ask",
+      "videos_block",
+      "related_searches",
+      "video"
+    ]
+  },
+  "items": [
+    {
+      "type": "ai_overview",
+      "rank_absolute": 1,
+      "rank_group": 1,
+      "position": "top",
+      "overview": "To calculate U.S. federal quarterly estimated taxes as a self-employed person, estimate your self-employment (SE) tax plus your regular income tax for the year, subtract any withholding or credits, and divide the remaining balance by four—or use a safe-harbor baseline from last year's return.\n1. Project your net self-employment profit\nStart with expected gross business income for the year and subtract deductible business expenses (supplies, software, mileage, home office, marketing, etc.). Generally, quarterly estimated taxes apply if you expect to owe $1,000 or more for the year.\n2. Estimate self-employment tax (Social Security & Medicare)\nSE tax is 15.3% total (12.4% Social Security + 2.9% Medicare), generally figured on 92.35% of net earnings (if net earnings are $400+).\nFor 2026, the Social Security wage cap is \n$184,500; an additional 0.9% Medicare tax applies above filing thresholds ($200,000 single/head of household, $250,000 married filing jointly, $125,000 married filing separately).\n3. Estimate federal income tax\nDeduct the employer-equivalent half of your SE tax when figuring adjusted gross income (AGI).\nFactor in other deductions (standard or itemized deduction, health insurance/retirement deductions where eligible, and potential QBI deduction rules) and your expected tax bracket.\nAdd any non-wage income, then subtract W-2 tax withholding (if you also have a day job) and refundable credits.\n4. Pick a quarterly payment method (and avoid underpayment penalties)\nCurrent-year estimate: Add SE tax + income tax, subtract withholding/credits, and divide by 4 (or re-estimate each quarter with IRS Form 1040-ES if income swings).\nSafe harbor rule: Pay at least 90% of your current-year tax or 100% of prior-year total tax (110% if prior-year AGI exceeded $150,000, or $75,000 married filing separately) across the quarters.\n5. Track deadlines & don't forget state taxes\nStandard federal due dates are April 15, June 15/16, September 15, and January 15 of the following year (shifting to the next business day if on a weekend/holiday). If you live or work in California (or another state with income tax), calculate and pay state estimates separately on its own schedule.\nFor official worksheets and payment vouchers, see the IRS Self-Employed Individuals Tax Center.\nPlug in your revenue, expenses, and filing status to test your quarterly numbers:\nLoading AI-generated content…\nShare a few quick details to walk through a concrete quarterly number:\nExpected annual net profit (and any W-2 income/withholding)\nFiling status (single, married filing jointly, etc.)\nWhether you want California state estimates factored in\n",
+      "sources": [
+        {
+          "title": "Self-employed individuals tax center | Internal Revenue Service",
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employed-individuals-tax-center",
+          "domain": "www.irs.gov",
+          "source_name": "IRS (.gov)",
+          "snippet": "- As a self-employed individual, estimated tax is the method used to pay Social Security, Medicare, and income taxes; this is beca..."
+        },
+        {
+          "title": "How Do I Pay Quarterly Taxes? A Comprehensive Guide - TurboTax Tax Tips & Videos",
+          "url": "https://turbotax.intuit.com/tax-tips/self-employment-taxes/a-guide-to-paying-quarterly-taxes/L6p8C53xQ",
+          "domain": "turbotax.intuit.com",
+          "source_name": "TurboTax",
+          "snippet": "# TABLE OF CONTENTS When a significant natural disaster hits – such as a hurricane, earthquake, tornado, flood, wildfire, blizzard..."
+        },
+        {
+          "title": "Self-employment tax (Social Security and Medicare taxes) | Internal Revenue Service",
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes",
+          "domain": "www.irs.gov",
+          "source_name": "IRS (.gov)",
+          "snippet": "Self-employment tax: Social Security (12.4%) and Medicare (2.9%) taxes totaling 15.3% for self-employed individuals, calculated vi..."
+        }
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 2,
+      "rank_group": 1,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.irs.gov",
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employed-individuals-tax-center",
+      "title": "Self-employed individuals tax center",
+      "description": "Sep 27, 2026 — Form 1040-ES, Estimated Tax for Individuals PDF, is used to figure these taxes. Use the worksheet found in Form 1040-ES PDFto find out if you ...",
+      "breadcrumb": "https://www.irs.gov › small-businesses-self-employed › s...",
+      "highlighted_terms": [
+        "Form 1040-ES, Estimated Tax for Individuals PDF"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 3,
+      "rank_group": 2,
+      "position": "center",
+      "serp_features": [],
+      "domain": "turbotax.intuit.com",
+      "url": "https://turbotax.intuit.com/tax-tips/self-employment-taxes/a-guide-to-paying-quarterly-taxes/L6p8C53xQ",
+      "title": "A Guide to Paying Quarterly Taxes - TurboTax",
+      "description": "Nov 20, 2026 — IRS Form 1040-ES is a worksheet. Once you have an estimate for your yearly taxes, divide that number by four. Pay your quarterly taxes by their ...",
+      "breadcrumb": "https://turbotax.intuit.com › ... › Self Employment Taxes",
+      "highlighted_terms": [
+        "IRS Form 1040-ES is a worksheet"
+      ]
+    },
+    {
+      "type": "people_also_ask",
+      "rank_absolute": 4,
+      "rank_group": 1,
+      "serp_features": [
+        "people_also_ask"
+      ],
+      "position": "center",
+      "title": "People also ask",
+      "links": [],
+      "searches": [
+        "How do I figure out my quarterly estimated taxes?",
+        "How to calculate your quarterly tax?",
+        "How do I calculate my estimated self-employment taxes for 2026?",
+        "Do self-employed people have to pay quarterly taxes?"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 5,
+      "rank_group": 3,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.paychex.com",
+      "url": "https://www.paychex.com/articles/payroll-taxes/quarterly-taxes",
+      "title": "Quarterly & Estimated Tax Payments 2026",
+      "description": "Jan 22, 2026 — To calculate self-employment tax: Multiply your estimated total income by 92.35%; Then multiply that result by 15.3% (the self-employment tax ...Read more",
+      "breadcrumb": "https://www.paychex.com › Paychex WORX",
+      "highlighted_terms": [
+        "Multiply your estimated total income by 92.35%; Then multiply that result by 15.3"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 6,
+      "rank_group": 4,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.taxact.com",
+      "url": "https://www.taxact.com/tax-resources/tax-calculators/self-employment-calculator",
+      "title": "Self-Employment Tax Calculator",
+      "description": "Free 2026 self-employment tax calculator. Estimate your 15.3% SE tax on 1099 income — Social Security, Medicare, and quarterly estimated tax with TaxAct.",
+      "breadcrumb": "https://www.taxact.com › tax-resources › self-employme...",
+      "highlighted_terms": [
+        "Free 2026 self-employment tax calculator"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 7,
+      "rank_group": 5,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.cbpp.org",
+      "url": "https://www.cbpp.org/blog/new-tool-helps-self-employed-calculate-estimated-tax-payments",
+      "title": "New Tool Helps Self-Employed Calculate Estimated Tax ...",
+      "description": "Apr 8, 2019 — Our calculator asks eight questions about a user's household, income, tax withholdings, and expenses. With this information, it calculates the ...Read more",
+      "breadcrumb": "https://www.cbpp.org › blog › new-tool-helps-self-empl...",
+      "highlighted_terms": [
+        "calculator"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 8,
+      "rank_group": 6,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.irs.gov",
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes",
+      "title": "Self-employment tax (Social Security and Medicare taxes)",
+      "description": "The self-employment tax rate is 15.3%. The rate consists of two parts: 12.4% for social security (old-age, survivors, and disability insurance) and 2.9% for ...Read more",
+      "breadcrumb": "https://www.irs.gov › small-businesses-self-employed › s...",
+      "highlighted_terms": [
+        "15.3"
+      ]
+    },
+    {
+      "type": "videos_block",
+      "rank_absolute": 9,
+      "rank_group": 1,
+      "serp_features": [
+        "videos_block"
+      ],
+      "position": "center",
+      "title": "Videos",
+      "links": [
+        {
+          "url": "https://www.youtube.com/watch?v=j_4pjebnjYo",
+          "title": "Estimated Tax Payments: How Much to Pay When You're Self- ...YouTube · Xero Accounting Software2 days ago"
+        },
+        {
+          "url": "https://www.youtube.com/shorts/h8mPcymYiW4",
+          "title": "Self-employed guide: How to pay estimated quarterly taxesYouTube · Intuit QuickBooksFeb 17, 2026"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=xMoEQDFjevY",
+          "title": "How to Calculate Quarterly Estimated Taxes (Fast & Easy)YouTube · Keeper - For Self-Employed TaxesSep 7, 2026"
+        }
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 10,
+      "rank_group": 7,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.keepertax.com",
+      "url": "https://www.keepertax.com/quarterly-tax-calculator",
+      "title": "Free Quarterly Tax Calculator 2026 for 1099 & Self-Employed",
+      "description": "Quarterly Tax Calculator. Estimate your federal and state quarterly tax payments based on your income, filing status, and business expenses.Read more",
+      "breadcrumb": "https://www.keepertax.com › quarterly-tax-calculator",
+      "highlighted_terms": [
+        "Estimate your federal and state quarterly tax payments"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 11,
+      "rank_group": 8,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.justia.com",
+      "url": "https://www.justia.com/tax/corporate-tax/paying-estimated-taxes/",
+      "title": "Estimated Tax Obligations for Self-Employed People & ...",
+      "description": "Oct 18, 2026 — Taxpayers can use Form 1040-ES to estimate and pay quarterly taxes on self-employment income. For income received between January 1 and March 31 ...Read more",
+      "breadcrumb": "https://www.justia.com › ... › Business Tax Law",
+      "highlighted_terms": [
+        "quarterly taxes"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 12,
+      "rank_group": 1,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "Self-employment tax calculator"
+        },
+        {
+          "url": "",
+          "title": "Quarterly tax calculator"
+        },
+        {
+          "url": "",
+          "title": "Self-employment tax calculator free"
+        },
+        {
+          "url": "",
+          "title": "IRS self-employment tax calculator"
+        },
+        {
+          "url": "",
+          "title": "1099 self-employment tax calculator"
+        },
+        {
+          "url": "",
+          "title": "Quarterly self-employment tax"
+        },
+        {
+          "url": "",
+          "title": "Self-employment tax deduction calculator"
+        },
+        {
+          "url": "",
+          "title": "Self-employed tax deductions worksheet"
+        }
+      ],
+      "searches": [
+        "Self-employment tax calculator",
+        "Quarterly tax calculator",
+        "Self-employment tax calculator free",
+        "IRS self-employment tax calculator",
+        "1099 self-employment tax calculator",
+        "Quarterly self-employment tax",
+        "Self-employment tax deduction calculator",
+        "Self-employed tax deductions worksheet"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 13,
+      "rank_group": 9,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.fidelity.com",
+      "url": "https://www.fidelity.com/learning-center/life-events/self-employment-tax",
+      "title": "Self-employment tax: What it is and how to calculate it",
+      "description": "The “self-employment tax” means you'll pay up to 15.3% for Social Security and Medicare taxes, since you're considered as both employer and employee.Read more",
+      "breadcrumb": "https://www.fidelity.com › learning-center › life-events",
+      "highlighted_terms": [
+        "self"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 14,
+      "rank_group": 10,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.hrblock.com",
+      "url": "https://www.hrblock.com/tax-center/filing/personal-tax-planning/calculating-quarterly-estimated-taxes/",
+      "title": "Calculating Quarterly Estimated Taxes",
+      "description": "Use Form 1040-ES to file your quarterly estimated taxes. This form also includes a worksheet for you to calculate your estimated tax payments for the year. The ...Read more",
+      "breadcrumb": "https://www.hrblock.com › filing › personal-tax-planning",
+      "highlighted_terms": [
+        "Use Form 1040-ES to file your quarterly estimated taxes"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 15,
+      "rank_group": 11,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.everlance.com",
+      "url": "https://www.everlance.com/self-employed-tax-glossary/estimated-tax-self-employed-taxes-explained-definition",
+      "title": "Estimated Tax: Self-employed Taxes Explained + Definition",
+      "description": "Once you have determined your net earnings, you can calculate your self-employment tax by multiplying your net earnings by the self-employment tax rate. It's ...Read more",
+      "breadcrumb": "https://www.everlance.com › self-employed-tax-glossary",
+      "highlighted_terms": [
+        "multiplying your net earnings by the self-employment tax rate"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 16,
+      "rank_group": 12,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.bench.co",
+      "url": "https://www.bench.co/tools/quarterly-tax-calculator",
+      "title": "Estimated Quarterly Tax Calculator for Self-Employed",
+      "description": "What percentage should I take out for quarterly taxes? ‍As a general rule, set aside 25 to 30% of your net income for taxes. This percentage may vary based on ...Read more",
+      "breadcrumb": "https://www.bench.co › tools › quarterly-tax-calculator",
+      "highlighted_terms": [
+        "set aside 25 to 30% of your net income for taxes"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 17,
+      "rank_group": 13,
+      "position": "center",
+      "serp_features": [],
+      "domain": "smartasset.com",
+      "url": "https://smartasset.com/taxes/how-to-pay-quarterly-taxes",
+      "title": "How to Pay Quarterly Taxes",
+      "description": "Aug 20, 2026 — The IRS allows self-employed individuals and small business owners to deduct up to 20% on their pass-through income. For example, you can deduct ...Read more",
+      "breadcrumb": "https://smartasset.com › SmartReads › Taxes",
+      "highlighted_terms": [
+        "IRS"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 18,
+      "rank_group": 14,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=TiQvVl7BCuU",
+      "title": "2020 Estimated Tax Payments [Self Employed]",
+      "description": "In this video I'm talking about how to fill out the 2020 estimated tax payments worksheet and 2020 estimated tax calculation.",
+      "breadcrumb": "29.5K+ views  ·  6 years ago",
+      "highlighted_terms": [
+        "estimated tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 19,
+      "rank_group": 15,
+      "position": "center",
+      "serp_features": [],
+      "domain": "marcfair.com",
+      "url": "https://marcfair.com/how-do-estimated-quarterly-taxes-work-for-self-employed-individuals/",
+      "title": "How Do Estimated Quarterly Taxes Work for Self-Employed ...",
+      "description": "Then you'll subtract your business deductions and other allowable expenses to determine your estimated taxable income. From there, you'll calculate: Federal ...Read more",
+      "breadcrumb": "https://marcfair.com › how-do-estimated-quarterly-taxes-...",
+      "highlighted_terms": [
+        "estimated"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 20,
+      "rank_group": 16,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.justanswer.com",
+      "url": "https://www.justanswer.com/tax/v3r4y-self-employment-tax-filing-guide.html",
+      "title": "Self-Employment Tax Help: How to Start Estimated Payments",
+      "description": "Apr 20, 2026 — - Calculate self-employment tax: Multiply your net earnings by 15.3% (or 12.4% for Social Security up to the wage base of $168,600 for 2024, ...Read more",
+      "breadcrumb": "https://www.justanswer.com › Tax Questions",
+      "highlighted_terms": [
+        "Multiply your net earnings by 15.3"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 21,
+      "rank_group": 17,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.xero.com",
+      "url": "https://www.xero.com/us/guides/quarterly-estimated-taxes/",
+      "title": "Quarterly estimated taxes: a guide for small business owners",
+      "description": "A common rule of thumb is to set aside 25–30% of your net self-employment income for federal taxes. This percentage covers both income tax and the 15.3% self- ...Read more",
+      "breadcrumb": "https://www.xero.com › guides › quarterly-estimated-ta...",
+      "highlighted_terms": [
+        "set aside 25–30% of your net self-employment income for federal taxes"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 22,
+      "rank_group": 18,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.ramseysolutions.com",
+      "url": "https://www.ramseysolutions.com/taxes/quarterly-taxes",
+      "title": "What Are Quarterly Taxes?",
+      "description": "Nov 16, 2023 — Quarterly taxes are calculated by figuring out how much you'll owe in income tax and self-employment tax for the year and then dividing that ...Read more",
+      "breadcrumb": "https://www.ramseysolutions.com › ... › Money › Taxes",
+      "highlighted_terms": [
+        "Quarterly taxes"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 23,
+      "rank_group": 2,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "Self-employment tax calculator"
+        },
+        {
+          "url": "",
+          "title": "Quarterly tax calculator"
+        },
+        {
+          "url": "",
+          "title": "Self-employment tax calculator free"
+        },
+        {
+          "url": "",
+          "title": "1099 self-employment tax calculator"
+        },
+        {
+          "url": "",
+          "title": "Quarterly self-employment tax"
+        },
+        {
+          "url": "",
+          "title": "Self-employment tax deduction calculator"
+        },
+        {
+          "url": "",
+          "title": "Self-employment tax deductions"
+        },
+        {
+          "url": "",
+          "title": "IRS self-employment tax Form"
+        }
+      ],
+      "searches": [
+        "Self-employment tax calculator",
+        "Quarterly tax calculator",
+        "Self-employment tax calculator free",
+        "1099 self-employment tax calculator",
+        "Quarterly self-employment tax",
+        "Self-employment tax deduction calculator",
+        "Self-employment tax deductions",
+        "IRS self-employment tax Form"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 24,
+      "rank_group": 19,
+      "position": "center",
+      "serp_features": [],
+      "domain": "kiwibooks.ai",
+      "url": "https://kiwibooks.ai/blog/quarterly-estimated-taxes-self-employed",
+      "title": "How to File Quarterly Estimated Taxes as a Self-Employed ...",
+      "description": "May 7, 2026 — Option 1: The 90% rule. Estimate your total tax for this year, then pay at least 90% of it across the four quarters. This works if your income ...Read more",
+      "breadcrumb": "https://kiwibooks.ai › Blog",
+      "highlighted_terms": [
+        "tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 25,
+      "rank_group": 20,
+      "position": "center",
+      "serp_features": [],
+      "domain": "ssmithcpa.com",
+      "url": "https://ssmithcpa.com/blog-quarterly-estimated-taxes-guide",
+      "title": "Quarterly Estimated Taxes: A Practical Guide for the Self ...",
+      "description": "Oct 14, 2026 — Your estimated payments need to cover more than income tax. Self-employed people also pay self-employment tax of 15.3% on 92.35% of net earnings ...Read more",
+      "breadcrumb": "https://ssmithcpa.com › Blog",
+      "highlighted_terms": [
+        "self-employment tax of 15.3% on 92.35% of net earnings"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 26,
+      "rank_group": 21,
+      "position": "center",
+      "serp_features": [],
+      "domain": "stephsbooks.com",
+      "url": "https://stephsbooks.com/blog/freelancer-quarterly-taxes",
+      "title": "Freelancer Quarterly Taxes | Deadlines & Calculator Guide",
+      "description": "Apr 9, 2026 — How to Calculate Your Quarterly Estimated Tax · Step 1: Calculate Net Self-Employment Income · Step 2: Calculate Self-Employment Tax · Step 3: ...Read more",
+      "breadcrumb": "https://stephsbooks.com › Blog",
+      "highlighted_terms": [
+        "How to Calculate Your Quarterly Estimated Tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 27,
+      "rank_group": 22,
+      "position": "center",
+      "serp_features": [],
+      "domain": "formationscorp.com",
+      "url": "https://formationscorp.com/blog/how-to-estimate-quarterly-tax-payments",
+      "title": "How to Estimate Quarterly Tax Payments When You're Self ...",
+      "description": "To estimate quarterly tax payments, figure the smaller of 90% of your projected 2026 tax or 100% of the total tax on your 2025 return (110% if your 2025 AGI ...Read more",
+      "breadcrumb": "https://formationscorp.com › Blog",
+      "highlighted_terms": [
+        "figure the smaller of 90% of your projected 2026 tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 28,
+      "rank_group": 23,
+      "position": "center",
+      "serp_features": [],
+      "domain": "turbotax.intuit.com",
+      "url": "https://turbotax.intuit.com/tax-tools/calculators/self-employed/",
+      "title": "Self-Employed Tax Calculator 2026-2027 - TurboTax - Intuit",
+      "description": "Find common deductions, write-offs, and business expenses for 1099 filers with the updated 2026-2027 Self-Employed tax calculator and estimator.",
+      "breadcrumb": "https://turbotax.intuit.com › tax-tools › calculators › self-...",
+      "highlighted_terms": [
+        "Self"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 29,
+      "rank_group": 24,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.nerdwallet.com",
+      "url": "https://www.nerdwallet.com/taxes/learn/self-employment-tax",
+      "title": "Self-Employment Tax: 2026-2027 Rates and Calculator",
+      "description": "Oct 14, 2026 — The self-employment tax rate is 15.3%, which is a combination of a 12.4% Social Security tax and a 2.9% Medicare tax on net earnings. Self- ...Read more",
+      "breadcrumb": "https://www.nerdwallet.com › Taxes › Learn",
+      "highlighted_terms": [
+        "15"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 30,
+      "rank_group": 25,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.aitaxaccountant.com",
+      "url": "https://www.aitaxaccountant.com/blog/quarterly-estimated-taxes-self-employed-guide",
+      "title": "Quarterly Estimated Taxes Self-Employed | Guide",
+      "description": "Mar 18, 2026 — You need to estimate your total tax liability for the year, then divide it into four equal payments. Use IRS Form 1040-ES and its worksheet, or ...Read more",
+      "breadcrumb": "https://www.aitaxaccountant.com › Blog",
+      "highlighted_terms": [
+        "estimate your total tax liability for the year, then divide it into four equal payments"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 31,
+      "rank_group": 26,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.score.org",
+      "url": "https://www.score.org/articles/self-employed-quarterly-taxes-what-you-need-know/",
+      "title": "Self-Employed Quarterly Taxes: What You Need to Know",
+      "description": "Aug 12, 2025 — To calculate how much to pay quarterly, you'll need a reasonable estimate of the income and deductions you'll report on your federal tax return.Read more",
+      "breadcrumb": "https://www.score.org › Resources",
+      "highlighted_terms": [
+        "calculate"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 32,
+      "rank_group": 27,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.edelmanfinancialengines.com",
+      "url": "https://www.edelmanfinancialengines.com/education/tax/filing-quarterly-taxes/",
+      "title": "How to Pay Estimated Quarterly Taxes",
+      "description": "Dec 4, 2025 — Calculate your self-employment tax by applying 15.3% (up to the wage base of $176,100; and 2.9% for self-employment income above that ...Read more",
+      "breadcrumb": "https://www.edelmanfinancialengines.com › Learn › Tax",
+      "highlighted_terms": [
+        "Calculate"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 33,
+      "rank_group": 3,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "Self-employment tax calculator"
+        },
+        {
+          "url": "",
+          "title": "Quarterly tax calculator"
+        },
+        {
+          "url": "",
+          "title": "Self-employment tax calculator free"
+        },
+        {
+          "url": "",
+          "title": "1099 self-employment tax calculator"
+        },
+        {
+          "url": "",
+          "title": "Quarterly self-employment tax"
+        },
+        {
+          "url": "",
+          "title": "Self-employment tax deduction calculator"
+        },
+        {
+          "url": "",
+          "title": "Self-employment tax deductions"
+        },
+        {
+          "url": "",
+          "title": "IRS self-employment tax Form"
+        }
+      ],
+      "searches": [
+        "Self-employment tax calculator",
+        "Quarterly tax calculator",
+        "Self-employment tax calculator free",
+        "1099 self-employment tax calculator",
+        "Quarterly self-employment tax",
+        "Self-employment tax deduction calculator",
+        "Self-employment tax deductions",
+        "IRS self-employment tax Form"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 34,
+      "rank_group": 28,
+      "position": "center",
+      "serp_features": [],
+      "domain": "swatadvisors.com",
+      "url": "https://swatadvisors.com/quarterly-tax-calculator-for-self-employed/",
+      "title": "Quarterly Tax Calculator for Self-Employed: 2026 Guide",
+      "description": "6 days ago — To compute self-employment tax and income tax, use the IRS estimated tax worksheet of Form 1040-ES. For self-employed individuals, there are ...Read more",
+      "breadcrumb": "https://swatadvisors.com › quarterly-tax-calculator-for-s...",
+      "highlighted_terms": [
+        "use the IRS estimated tax worksheet of Form 1040-ES"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 35,
+      "rank_group": 29,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.xero.com",
+      "url": "https://www.xero.com/us/guides/self-employment-tax-rate/",
+      "title": "Self-employment tax rate: Calculate and pay it",
+      "description": "Nov 6, 2026 — The self-employment tax rate is 15.3%, and it covers Social Security and Medicare taxes. However, it's calculated on 92.35% of net earnings, ...Read more",
+      "breadcrumb": "https://www.xero.com › Home › Guides",
+      "highlighted_terms": [
+        "self"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 36,
+      "rank_group": 30,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.bill.com",
+      "url": "https://www.bill.com/blog/self-employed-taxes",
+      "title": "How to calculate and file taxes when self-employed",
+      "description": "Next, you'll calculate your self-employment taxes. You'll simply multiply your taxable income by the self-employment tax rate of 15.3%. Continuing our above ...Read more",
+      "breadcrumb": "https://www.bill.com › blog › self-employed-taxes",
+      "highlighted_terms": [
+        "calculate"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 37,
+      "rank_group": 31,
+      "position": "center",
+      "serp_features": [],
+      "domain": "framewealthmanagement.com",
+      "url": "https://framewealthmanagement.com/how-to-calculate-your-self-employed-quarterly-tax-obligations/",
+      "title": "How to Calculate Your Self-Employed Quarterly Tax ...",
+      "description": "To calculate your taxable income for self-employment taxes, multiply your AGI by 92.35%. Next, multiply this number by 15.3%. It is the combination of Social ...Read more",
+      "breadcrumb": "https://framewealthmanagement.com › Blog",
+      "highlighted_terms": [
+        "multiply your AGI by 92.35"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 38,
+      "rank_group": 32,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.numerisledger.com",
+      "url": "https://www.numerisledger.com/blog/quarterly-estimated-taxes",
+      "title": "How to Pay Quarterly Estimated Taxes as a Freelancer",
+      "description": "Apr 15, 2026 — Estimate total self-employment income for the year; Subtract estimated business deductions; Subtract half of your estimated self-employment tax ...Read more",
+      "breadcrumb": "https://www.numerisledger.com › Blog",
+      "highlighted_terms": [
+        "Estimate total self-employment income for the year"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 39,
+      "rank_group": 33,
+      "position": "center",
+      "serp_features": [],
+      "domain": "ttlc.intuit.com",
+      "url": "https://ttlc.intuit.com/community/business-farm-10/first-time-filing-quarterly-taxes-as-self-employed-830877",
+      "title": "First Time Filing Quarterly Taxes As Self-Employed | Community",
+      "description": "Aug 28, 2024 — Hi, I am preparing my quarterly taxes for the first time. I am a freelance Virtual Assistant under my LLC (my DBA/assumed name is the name of my business) ...",
+      "breadcrumb": "https://ttlc.intuit.com › ... › Taxes › Business & farm"
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 40,
+      "rank_group": 34,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=7iW6IyEbcww",
+      "title": "How to Calculate Quarterly Estimated Taxes",
+      "description": "Do you owe at least $10000 in back taxes, or have multiple years of unfiled tax returns? Book your FREE consultation with Choice Tax Relief ...",
+      "breadcrumb": "7.5K+ views  ·  1 year ago",
+      "highlighted_terms": [
+        "taxes"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 41,
+      "rank_group": 35,
+      "position": "center",
+      "serp_features": [],
+      "domain": "rocket-tax.com",
+      "url": "https://rocket-tax.com/blog-quarterly-estimated-taxes-self-employed",
+      "title": "Quarterly Estimated Taxes for the Self-Employed | Rocket Tax",
+      "description": "Jul 1, 2026 — 100% of last year's total tax — or 110% if your prior-year adjusted gross income was over $150,000 ($75,000 if married filing separately). The ...Read more",
+      "breadcrumb": "https://rocket-tax.com › Blog",
+      "highlighted_terms": [
+        "100% of last year's total tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 42,
+      "rank_group": 36,
+      "position": "center",
+      "serp_features": [],
+      "domain": "opolis.co",
+      "url": "https://opolis.co/resources/blog/taxes/how-to-calculate-and-make-quarterly-self-employment-tax-payments",
+      "title": "How to Make Quarterly Self-Employment Tax Payments - Opolis",
+      "description": "Jan 20, 2023 — 1. Determine your net self-employment income · 2. Calculate your self-employment tax · 3. Calculate your estimated income tax · 4. Determine your ...Read more",
+      "breadcrumb": "https://opolis.co › Blog",
+      "highlighted_terms": [
+        "Determine your net self-employment income"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 43,
+      "rank_group": 37,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.taxgpt.com",
+      "url": "https://www.taxgpt.com/blog/self-employment-taxes-and-estimated-quarterly-payments",
+      "title": "Self-Employment Taxes & Estimated Quarterly Payments",
+      "description": "Feb 7, 2025 — Multiply your net profit by 92.35% – The IRS allows you to exclude 7.65% of your net earnings to account for the employer portion of payroll ...Read more",
+      "breadcrumb": "https://www.taxgpt.com › blog › self-employment-taxes...",
+      "highlighted_terms": [
+        "Multiply your net profit by 92.35"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 44,
+      "rank_group": 4,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "Self-employment tax calculator"
+        },
+        {
+          "url": "",
+          "title": "Quarterly tax calculator"
+        },
+        {
+          "url": "",
+          "title": "Self-employment tax calculator free"
+        },
+        {
+          "url": "",
+          "title": "1099 self-employment tax calculator"
+        },
+        {
+          "url": "",
+          "title": "Quarterly self-employment tax"
+        },
+        {
+          "url": "",
+          "title": "Self-employment tax deduction calculator"
+        },
+        {
+          "url": "",
+          "title": "Self-employment tax deductions"
+        },
+        {
+          "url": "",
+          "title": "IRS self-employment tax Form"
+        }
+      ],
+      "searches": [
+        "Self-employment tax calculator",
+        "Quarterly tax calculator",
+        "Self-employment tax calculator free",
+        "1099 self-employment tax calculator",
+        "Quarterly self-employment tax",
+        "Self-employment tax deduction calculator",
+        "Self-employment tax deductions",
+        "IRS self-employment tax Form"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 45,
+      "rank_group": 38,
+      "position": "center",
+      "serp_features": [],
+      "domain": "mileiq.com",
+      "url": "https://mileiq.com/blog/the-self-employed-persons-guide-to-paying-quarterly-taxes",
+      "title": "Pay Quarterly Taxes When Self-Employed",
+      "description": "Jan 30, 2020 — You have to pay the taxes due plus a percentage penalty for each day estimated tax payments were unpaid. The percentage is set by the IRS each ...Read more",
+      "breadcrumb": "https://mileiq.com › blog › the-self-employed-persons-...",
+      "highlighted_terms": [
+        "estimated tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 46,
+      "rank_group": 39,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.waveapps.com",
+      "url": "https://www.waveapps.com/blog/how-to-file-self-employment-taxes",
+      "title": "How to file self-employment taxes",
+      "description": "Oct 31, 2023 — Filing self-employment taxes: 6 easy steps · Step 1) Calculate your net earnings · Step 2) Tally up your business expenses · Step 3) Estimate how ...Read more",
+      "breadcrumb": "https://www.waveapps.com › blog › how-to-file-self-e...",
+      "highlighted_terms": [
+        "self"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 47,
+      "rank_group": 40,
+      "position": "center",
+      "serp_features": [],
+      "domain": "alliedtax.com",
+      "url": "https://alliedtax.com/how-to-calculate-quarterly-estimated-taxes/",
+      "title": "How to calculate quarterly estimated taxes for freelancers",
+      "description": "Learn how to calculate quarterly estimated taxes for freelancers with simple steps, key due dates, and tips to stay compliant.",
+      "breadcrumb": "https://alliedtax.com › Blog",
+      "highlighted_terms": [
+        "how to calculate quarterly estimated taxes for freelancers"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 48,
+      "rank_group": 41,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=TjaoS5T9dvc",
+      "title": "How to Calculate Self-Employment Tax (15.3% & 92.35% Rule)",
+      "description": "explain the exact 15.3% self-employment tax formula and the 92.35% rule step by step so you never get caught short when quarterly estimated ...",
+      "breadcrumb": "10+ views  ·  2 weeks ago",
+      "highlighted_terms": [
+        "self"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 49,
+      "rank_group": 42,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.skfinancial.com",
+      "url": "https://www.skfinancial.com/blog/self-employment-tax",
+      "title": "Self Employment Tax 2026–2027: Rate, Calculator Steps & ...",
+      "description": "12.4% for Social Security, up to the yearly wage base; 2.9% for Medicare, on all net earnings. Self employment tax is separate from income tax. Most self- ...Read more",
+      "breadcrumb": "https://www.skfinancial.com › Blog",
+      "highlighted_terms": [
+        "Self employment tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 50,
+      "rank_group": 43,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.taxslayer.com",
+      "url": "https://www.taxslayer.com/blog/estimated-taxes-self-employed/",
+      "title": "Estimated Self-Employment Tax: Should You Pay Quarterly?",
+      "description": "Jan 7, 2025 — Next, calculate your net earnings by deducting allowable business expenses (like business mileage) from your gross income. To determine the ...Read more",
+      "breadcrumb": "https://www.taxslayer.com › blog › estimated-taxes-self...",
+      "highlighted_terms": [
+        "calculate"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 51,
+      "rank_group": 44,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.royalamethystconsulting.com",
+      "url": "https://www.royalamethystconsulting.com/blog/quarterly-estimated-tax-payments",
+      "title": "Quarterly Estimated Taxes: Guide for Self-Employed",
+      "description": "Aug 1, 2026 — Quarterly Estimated Taxes: A Guide for the Self-Employed · What Are Estimated Tax Payments? · The 2026 Quarterly Due Dates · How to Calculate What ...Read more",
+      "breadcrumb": "https://www.royalamethystconsulting.com › blog › quar...",
+      "highlighted_terms": [
+        "Quarterly Estimated Taxes"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 52,
+      "rank_group": 45,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.healthyfp.com",
+      "url": "https://www.healthyfp.com/our-blog-post/a-step-by-step-guide-to-calculating-estimated-taxes-for-the-self-employed",
+      "title": "A Step-by-Step Guide to Calculating Estimated Taxes for ...",
+      "description": "Sep 23, 2025 — Step 2, Calculate Self-Employment Tax ... Self-employed individuals are responsible for both the employee and employer portions of Social Security ...Read more",
+      "breadcrumb": "https://www.healthyfp.com › our-blog-post › a-step-by-...",
+      "highlighted_terms": [
+        "Calculate Self"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 53,
+      "rank_group": 46,
+      "position": "center",
+      "serp_features": [],
+      "domain": "1800accountant.com",
+      "url": "https://1800accountant.com/blog/quarterly-estimated-taxes",
+      "title": "How to Calculate Quarterly Estimated Taxes in 2026",
+      "description": "Jul 3, 2024 — Calculate Your Estimate · Income Taxes Owed + Self-Employment Taxes Owed = Total Estimated Taxes · Total Estimated Taxes/4 = Quarterly Tax Payment.Read more",
+      "breadcrumb": "https://1800accountant.com › blog › quarterly-estimated-...",
+      "highlighted_terms": [
+        "Calculate"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 54,
+      "rank_group": 47,
+      "position": "center",
+      "serp_features": [],
+      "domain": "sharonmgumcpa.com",
+      "url": "https://sharonmgumcpa.com/understanding-estimated-taxes-a-guide-for-self-employed-individuals/",
+      "title": "Understanding Estimated Taxes: A Guide for Self ...",
+      "description": "May 12, 2025 — Divide by Four: Generally, you'll divide your total estimated tax by four to determine your quarterly payments. Important Note: This is a ...Read more",
+      "breadcrumb": "https://sharonmgumcpa.com › understanding-estimated-t...",
+      "highlighted_terms": [
+        "estimated tax"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 55,
+      "rank_group": 5,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "Self-employment tax calculator"
+        },
+        {
+          "url": "",
+          "title": "Quarterly tax calculator"
+        },
+        {
+          "url": "",
+          "title": "Self-employment tax calculator free"
+        },
+        {
+          "url": "",
+          "title": "1099 self-employment tax calculator"
+        },
+        {
+          "url": "",
+          "title": "Quarterly self-employment tax"
+        },
+        {
+          "url": "",
+          "title": "Self-employment tax deduction calculator"
+        },
+        {
+          "url": "",
+          "title": "Self-employment tax deductions"
+        },
+        {
+          "url": "",
+          "title": "IRS self-employment tax Form"
+        }
+      ],
+      "searches": [
+        "Self-employment tax calculator",
+        "Quarterly tax calculator",
+        "Self-employment tax calculator free",
+        "1099 self-employment tax calculator",
+        "Quarterly self-employment tax",
+        "Self-employment tax deduction calculator",
+        "Self-employment tax deductions",
+        "IRS self-employment tax Form"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 56,
+      "rank_group": 48,
+      "position": "center",
+      "serp_features": [],
+      "domain": "receiptsync.net",
+      "url": "https://receiptsync.net/blog/quarterly-estimated-taxes-self-employed-guide",
+      "title": "Quarterly Estimated Taxes: A Complete Guide for the Self ...",
+      "description": "May 30, 2026 — Quarterly estimated taxes are payments the IRS expects from the self-employed ... Calculate self-employment tax — This is 15.3% (12.4% Social ...Read more",
+      "breadcrumb": "https://receiptsync.net › blog › quarterly-estimated-taxe...",
+      "highlighted_terms": [
+        "Quarterly estimated taxes"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 57,
+      "rank_group": 49,
+      "position": "center",
+      "serp_features": [],
+      "domain": "millennial-tax.com",
+      "url": "https://millennial-tax.com/quarterly-estimated-taxes-self-employed/",
+      "title": "Quarterly Estimated Taxes for Self-Employed Business Owners",
+      "description": "Oct 6, 2026 — Estimated tax is a method of paying tax during the year. · Self-employed taxpayers may need to account for both income tax and self-employment ...Read more",
+      "breadcrumb": "https://millennial-tax.com › Home › Blog",
+      "highlighted_terms": [
+        "Estimated tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 58,
+      "rank_group": 50,
+      "position": "center",
+      "serp_features": [],
+      "domain": "found.com",
+      "url": "https://found.com/resources/guide-to-quarterly-taxes",
+      "title": "A Small Business Owner's Guide to Quarterly Taxes",
+      "description": "Jun 4, 2025 — Estimate your total business income for the year · Subtract your business expenses · Calculate your income tax on what's left · Add 15.3% for self- ...Read more",
+      "breadcrumb": "https://found.com › Resources › Accounting and Taxes",
+      "highlighted_terms": [
+        "Calculate"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 59,
+      "rank_group": 51,
+      "position": "center",
+      "serp_features": [],
+      "domain": "delrealtax.com",
+      "url": "https://delrealtax.com/blog/quarterly-taxes-freelancer-self-employed/",
+      "title": "Quarterly Tax Tips for Freelancers & Self-Employed",
+      "description": "Nov 18, 2025 — For a simpler method, you can download Form 1040-ES directly from the IRS. This is a worksheet that helps you calculate your quarterly payments.Read more",
+      "breadcrumb": "https://delrealtax.com › blog › quarterly-taxes-freelance...",
+      "highlighted_terms": [
+        "IRS"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 60,
+      "rank_group": 52,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.justanswer.com",
+      "url": "https://www.justanswer.com/tax/v97u6-self-employed-estimated-tax-payment-guide.html",
+      "title": "Self-Employed Tax Help: Make Estimated Payments to ...",
+      "description": "May 9, 2026 — Self-employed taxpayers should calculate estimated taxes based on net income (sales minus expenses). Use IRS Form 1040-ES to submit ...Read more",
+      "breadcrumb": "https://www.justanswer.com › Tax Questions",
+      "highlighted_terms": [
+        "Self"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 61,
+      "rank_group": 53,
+      "position": "center",
+      "serp_features": [],
+      "domain": "thrivesolo.co",
+      "url": "https://thrivesolo.co/estimated-taxes-self-employed",
+      "title": "Estimated Taxes for Self-Employed Owners | ThriveSolo",
+      "description": "Dec 9, 2026 — Estimated payments are how you pay taxes during the year when your paycheck withholding doesn't cover everything that's due. For a solo business ...Read more",
+      "breadcrumb": "https://thrivesolo.co › estimated-taxes-self-employed",
+      "highlighted_terms": [
+        "Estimated"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 62,
+      "rank_group": 54,
+      "position": "center",
+      "serp_features": [],
+      "domain": "zipbooks.com",
+      "url": "https://zipbooks.com/blog/estimated-quarterly-taxes-calculate-file/",
+      "title": "Estimated Quarterly Taxes: How to Calculate and File",
+      "description": "If you're self employed and expect to owe at least $1000 in taxes, then you must file quarterly. Not sure if you count as “self-employed?” According to the IRS, ...Read more",
+      "breadcrumb": "https://zipbooks.com › blog › estimated-quarterly-taxes...",
+      "highlighted_terms": [
+        "self employed"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 63,
+      "rank_group": 55,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=TgBNXp5IKEQ",
+      "title": "Quarterly Taxes: for beginners (how much to pay, when ...",
+      "description": "How to calculate estimated taxes - 1040-ES Explained! {Calculator ... Self-Employed Taxes: What Freelancers NEED to Know. carrieblogger ...",
+      "breadcrumb": "191.1K+ views  ·  3 years ago",
+      "highlighted_terms": [
+        "How to calculate estimated taxes"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 64,
+      "rank_group": 56,
+      "position": "center",
+      "serp_features": [],
+      "domain": "onpay.com",
+      "url": "https://onpay.com/insights/estimated-taxes-quarterly-payments/",
+      "title": "Form 1040-ES: How to calculate and pay estimated taxes",
+      "description": "Sep 24, 2026 — Estimated tax payments are quarterly payments made on income that is not subject to withholding, such as self-employment or business income.Read more",
+      "breadcrumb": "https://onpay.com › Insights › Payroll",
+      "highlighted_terms": [
+        "Estimated tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 65,
+      "rank_group": 57,
+      "position": "center",
+      "serp_features": [],
+      "domain": "veroprofit.com",
+      "url": "https://veroprofit.com/quarterly-tax-calculator",
+      "title": "Quarterly Tax Calculator for Self-Employed - VeroProfit",
+      "description": "Estimate how much to pay in quarterly estimated taxes based on your self-employment income and expenses. Estimated Annual Gross Income ($). Estimated Annual ...Read more",
+      "breadcrumb": "https://veroprofit.com › quarterly-tax-calculator",
+      "highlighted_terms": [
+        "quarterly estimated taxes"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 66,
+      "rank_group": 6,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "Self-employment tax calculator"
+        },
+        {
+          "url": "",
+          "title": "Quarterly tax calculator"
+        },
+        {
+          "url": "",
+          "title": "Self-employment tax calculator free"
+        },
+        {
+          "url": "",
+          "title": "1099 self-employment tax calculator"
+        },
+        {
+          "url": "",
+          "title": "Quarterly self-employment tax"
+        },
+        {
+          "url": "",
+          "title": "Self-employment tax deduction calculator"
+        },
+        {
+          "url": "",
+          "title": "Self-employment tax deductions"
+        },
+        {
+          "url": "",
+          "title": "IRS self-employment tax Form"
+        }
+      ],
+      "searches": [
+        "Self-employment tax calculator",
+        "Quarterly tax calculator",
+        "Self-employment tax calculator free",
+        "1099 self-employment tax calculator",
+        "Quarterly self-employment tax",
+        "Self-employment tax deduction calculator",
+        "Self-employment tax deductions",
+        "IRS self-employment tax Form"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 67,
+      "rank_group": 58,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.goldenappleagencyinc.com",
+      "url": "https://www.goldenappleagencyinc.com/blog/how-to-calculate-self-employed-quarterly-tax",
+      "title": "How to Calculate Your Self-Employed Quarterly Tax ...",
+      "description": "Jul 25, 2023 — Multiply your estimated total income by 92.35% to calculate your taxable income in relation to the self-employment tax. Then, multiply this ...Read more",
+      "breadcrumb": "https://www.goldenappleagencyinc.com › blog › how-t...",
+      "highlighted_terms": [
+        "estimated"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 68,
+      "rank_group": 59,
+      "position": "center",
+      "serp_features": [],
+      "domain": "selfpaytools.com",
+      "url": "https://selfpaytools.com/learn/quarterly-taxes/",
+      "title": "Quarterly Estimated Taxes: A Plain-English Guide for Self ...",
+      "description": "Option 1: 90% of this year's projected tax. Estimate your income for the year, calculate the full tax liability, pay 90% of it across the four quarters. If your ...Read more",
+      "breadcrumb": "https://selfpaytools.com › learn › quarterly-taxes",
+      "highlighted_terms": [
+        "tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 69,
+      "rank_group": 60,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.mygappro.com",
+      "url": "https://www.mygappro.com/articles/quarterly-estimated-taxes-guide",
+      "title": "Quarterly Estimated Taxes Guide for Self-Employed Owners",
+      "description": "Self-employed? You must pay taxes 4 times a year. Learn the deadlines, how to calculate what you owe, and how to avoid penalties — The Gap ProAdvisors.",
+      "breadcrumb": "https://www.mygappro.com › Articles",
+      "highlighted_terms": [
+        "Self"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 70,
+      "rank_group": 61,
+      "position": "center",
+      "serp_features": [],
+      "domain": "en.as.com",
+      "url": "https://en.as.com/latest_news/quarterly-self-employment-taxes-how-they-work-and-how-to-calculate-estimated-payments-n/",
+      "title": "Quarterly self-employment taxes: How they work and how to ...",
+      "description": "Apr 13, 2023 — The IRS instructs self-employed workers to subtract their expenses from the income generated by the business. In cases where your income is less ...Read more",
+      "breadcrumb": "https://en.as.com › Latest news",
+      "highlighted_terms": [
+        "IRS"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 71,
+      "rank_group": 62,
+      "position": "center",
+      "serp_features": [],
+      "domain": "quickbooks.intuit.com",
+      "url": "https://quickbooks.intuit.com/r/free-self-employment-tax-calculator/",
+      "title": "Self-employment tax calculator: Estimate how much you owe",
+      "description": "Use our free self-employment tax calculator to estimate your net tax liability and quarterly ... Estimated self-employment taxes are due quarterly on the ...Read more",
+      "breadcrumb": "https://quickbooks.intuit.com › free-self-employment-ta...",
+      "highlighted_terms": [
+        "self"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 72,
+      "rank_group": 63,
+      "position": "center",
+      "serp_features": [],
+      "domain": "tax-queen.com",
+      "url": "https://tax-queen.com/definitive-guide-to-self-employment-taxes/",
+      "title": "Your Easy Guide to Self-Employment Taxes",
+      "description": "Mar 21, 2022 — How do you calculate what you'll owe? ... You need to calculate your net profit or net loss from your business. ... The $50,000 is the amount you ...Read more",
+      "breadcrumb": "https://tax-queen.com › definitive-guide-to-self-employ...",
+      "highlighted_terms": [
+        "calculate"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 73,
+      "rank_group": 64,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.postaffiliatepro.com",
+      "url": "https://www.postaffiliatepro.com/faq/calculate-estimated-quarterly-taxes/",
+      "title": "How to Calculate Your Estimated Quarterly Taxes",
+      "description": "Nov 28, 2025 — Calculate your quarterly taxable income by subtracting eligible business expenses from gross income, then apply self-employment tax (15.3%) and ...Read more",
+      "breadcrumb": "https://www.postaffiliatepro.com › faq › calculate-estimat...",
+      "highlighted_terms": [
+        "Calculate"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 74,
+      "rank_group": 65,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.precisiontax.com",
+      "url": "https://www.precisiontax.com/how-to-make-estimated-tax-payments-for-self-employed",
+      "title": "How to Make Estimated Tax Payments for Self-Employed",
+      "description": "Your quarterly payment covers two separate taxes: regular income tax and self-employment tax. You estimate both, add them together, and split the total into ...Read more",
+      "breadcrumb": "https://www.precisiontax.com › Insights",
+      "highlighted_terms": [
+        "quarterly"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 75,
+      "rank_group": 66,
+      "position": "center",
+      "serp_features": [],
+      "domain": "getratecalc.com",
+      "url": "https://getratecalc.com/guides/quarterly-estimated-taxes-self-employed/",
+      "title": "Quarterly Estimated Taxes for Self-Employed People (2026)",
+      "description": "Dec 31, 2026 — Your estimated payments cover both your federal income tax and your self-employment tax, the 15.3% Social Security and Medicare tax on 92.35% of ...Read more",
+      "breadcrumb": "https://getratecalc.com › Guides",
+      "highlighted_terms": [
+        "estimated"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 76,
+      "rank_group": 67,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=xfwbwnL1AWk",
+      "title": "Quarterly Estimated Taxes Explained",
+      "description": "Pay quarterly estimated taxes if you earn income without withholding, owe $1K+, and don't meet IRS Safe Harbor rules.",
+      "breadcrumb": "2.8K+ views  ·  8 months ago",
+      "highlighted_terms": [
+        "quarterly estimated taxes"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 77,
+      "rank_group": 7,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "Self-employment tax calculator"
+        },
+        {
+          "url": "",
+          "title": "Quarterly tax calculator"
+        },
+        {
+          "url": "",
+          "title": "Self-employment tax calculator free"
+        },
+        {
+          "url": "",
+          "title": "1099 self-employment tax calculator"
+        },
+        {
+          "url": "",
+          "title": "Quarterly self-employment tax"
+        },
+        {
+          "url": "",
+          "title": "Self-employment tax deduction calculator"
+        },
+        {
+          "url": "",
+          "title": "Self-employment tax deductions"
+        },
+        {
+          "url": "",
+          "title": "IRS self-employment tax Form"
+        }
+      ],
+      "searches": [
+        "Self-employment tax calculator",
+        "Quarterly tax calculator",
+        "Self-employment tax calculator free",
+        "1099 self-employment tax calculator",
+        "Quarterly self-employment tax",
+        "Self-employment tax deduction calculator",
+        "Self-employment tax deductions",
+        "IRS self-employment tax Form"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 78,
+      "rank_group": 68,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.everlance.com",
+      "url": "https://www.everlance.com/business-mileage-hub/quarterly-tax-calculator",
+      "title": "Free Quarterly Tax Calculator: Know What You Owe",
+      "description": "How to calculate quarterly taxes using quarterly tax calculator · Estimate your total income for the year. · Determine your expected deductions. · Calculate your ...Read more",
+      "breadcrumb": "https://www.everlance.com › business-mileage-hub › q...",
+      "highlighted_terms": [
+        "How to calculate quarterly taxes"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 79,
+      "rank_group": 69,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.tax2efile.com",
+      "url": "https://www.tax2efile.com/blog/easy-steps-for-self-employed-how-to-deal-with-quarterly-taxes/",
+      "title": "Self-Employment Quarterly Taxes",
+      "description": "Feb 8, 2024 — The quarterly taxes will include the self-employment taxes and the income tax on the profits that the business has made, apart from their ...Read more",
+      "breadcrumb": "https://www.tax2efile.com › blog › easy-steps-for-self-e...",
+      "highlighted_terms": [
+        "quarterly taxes"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 80,
+      "rank_group": 70,
+      "position": "center",
+      "serp_features": [],
+      "domain": "quickbiztaxtool.com",
+      "url": "https://quickbiztaxtool.com/guides/quarterly-taxes.html",
+      "title": "Quarterly Estimated Taxes for Freelancers: Complete 2025 ...",
+      "description": "Mar 31, 2026 — Step 1: Estimate Your Net Self-Employment Income ... This is what you'd report on Schedule C. Don't forget common deductions like home office, ...Read more",
+      "breadcrumb": "https://quickbiztaxtool.com › guides › quarterly-taxes",
+      "highlighted_terms": [
+        "Self"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 81,
+      "rank_group": 71,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.taxalliance.com",
+      "url": "https://www.taxalliance.com/blog/understanding-quarterly-estimated-tax-payments-a-guide-for-self-employed-individuals",
+      "title": "Understanding Quarterly Estimated Tax Payments: A Guide for ...",
+      "description": "Determine Net Profit: Start by calculating your net profit from self-employment activities for the quarter. This is typically your total business income minus ...Read more",
+      "breadcrumb": "https://www.taxalliance.com › blog › understanding-qu...",
+      "highlighted_terms": [
+        "self"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 82,
+      "rank_group": 72,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.fusiontaxes.com",
+      "url": "https://www.fusiontaxes.com/thought-leadership/blog/quarterly-tax-payments-for-the-self-employed-how-to-calculate-and-pay/",
+      "title": "Quarterly Tax Payments for the Self-Employed",
+      "description": "Apr 1, 2024 — Determining your projected income and submitting accurate self-employment taxes is key. Some of the factors to consider include the amount of ...Read more",
+      "breadcrumb": "https://www.fusiontaxes.com › thought-leadership › blog",
+      "highlighted_terms": [
+        "Determining"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 83,
+      "rank_group": 73,
+      "position": "center",
+      "serp_features": [],
+      "domain": "nowtoolkit.com",
+      "url": "https://nowtoolkit.com/finance/quarterly-estimated-tax-calculator/",
+      "title": "Quarterly Estimated Tax Calculator | 1099 and Self-Employed ...",
+      "description": "Use net self-employment income after business expenses. Annual net self-employment income ($) Net profit after ordinary business expenses, before personal tax ...Read more",
+      "breadcrumb": "https://nowtoolkit.com › finance › quarterly-estimated-ta...",
+      "highlighted_terms": [
+        "self"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 84,
+      "rank_group": 74,
+      "position": "center",
+      "serp_features": [],
+      "domain": "mileiq.com",
+      "url": "https://mileiq.com/blog/calculate-estimated-taxes-self-employed",
+      "title": "Calculate Estimated Taxes if You're Self-Employed",
+      "description": "May 6, 2019 — Base It On Taxable Income for Current Year Estimate what your net income will be for the year, divide it into 4 equal payments. No penalty if ...Read more",
+      "breadcrumb": "https://mileiq.com › blog › calculate-estimated-taxes-sel..."
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 85,
+      "rank_group": 75,
+      "position": "center",
+      "serp_features": [],
+      "domain": "xendoo.com",
+      "url": "https://xendoo.com/blog/self-employed-calculate-your-quarterly-estimated-income-tax/",
+      "title": "Calculate Your Quarterly Estimated Income Tax",
+      "description": "Nov 10, 2021 — The self-employment tax rate is 15.3% of your net income (12.4% Social Security tax; 2.9% Medicare tax). You might also be subject to an ...Read more",
+      "breadcrumb": "https://xendoo.com › blog › self-employed-calculate-yo...",
+      "highlighted_terms": [
+        "self"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 86,
+      "rank_group": 76,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=dmxwb20vSLo",
+      "title": "How to calculate self employment tax",
+      "description": "In this video I'm talking about how to calculate self employment taxes. If you're wondering how FICA, social security and medicare taxes ...",
+      "breadcrumb": "94.1K+ views  ·  6 years ago",
+      "highlighted_terms": [
+        "how to calculate self employment taxes"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 87,
+      "rank_group": 77,
+      "position": "center",
+      "serp_features": [],
+      "domain": "sterlynfinancialpartners.com",
+      "url": "https://sterlynfinancialpartners.com/blog/quarterly-estimated-taxes-self-employed/",
+      "title": "Quarterly Estimated Taxes for the Self-Employed | Sterlyn",
+      "description": "Dec 8, 2026 — There are two practical ways. Pick the one that fits how predictable your income is. 1. The safe harbor method (based on last year). Take the ...Read more",
+      "breadcrumb": "https://sterlynfinancialpartners.com › Insights"
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 88,
+      "rank_group": 8,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "Self-employment tax calculator"
+        },
+        {
+          "url": "",
+          "title": "Quarterly tax calculator"
+        },
+        {
+          "url": "",
+          "title": "Self-employment tax calculator free"
+        },
+        {
+          "url": "",
+          "title": "1099 self-employment tax calculator"
+        },
+        {
+          "url": "",
+          "title": "Quarterly self-employment tax"
+        },
+        {
+          "url": "",
+          "title": "Self-employment tax deduction calculator"
+        },
+        {
+          "url": "",
+          "title": "Self-employment tax deductions"
+        },
+        {
+          "url": "",
+          "title": "IRS self-employment tax Form"
+        }
+      ],
+      "searches": [
+        "Self-employment tax calculator",
+        "Quarterly tax calculator",
+        "Self-employment tax calculator free",
+        "1099 self-employment tax calculator",
+        "Quarterly self-employment tax",
+        "Self-employment tax deduction calculator",
+        "Self-employment tax deductions",
+        "IRS self-employment tax Form"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 89,
+      "rank_group": 78,
+      "position": "center",
+      "serp_features": [],
+      "domain": "selfemployedsuite.com",
+      "url": "https://selfemployedsuite.com/blogs/guides/quarterly-estimated-taxes-self-employed-guide",
+      "title": "Quarterly Estimated Tax Due Dates & How to Pay (Guide)",
+      "description": "Dec 8, 2026 — Start with the portion of profit that self-employment tax applies to: $12,000 × 0.9235 = $11,082. · Multiply by 15.3 percent: $11,082 × 0.153 = ...Read more",
+      "breadcrumb": "https://selfemployedsuite.com › blogs › guides › quarterl...",
+      "highlighted_terms": [
+        "self"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 90,
+      "rank_group": 79,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=izLqf6B7e3M",
+      "title": "Estimated Tax Payments for Self-Employed: Step-by-Step Guide",
+      "description": "Tax Setup Guide Are you self-employed or a freelancer? Discover how to set up estimated tax payments, calculate what you owe, avoid IRS ...",
+      "breadcrumb": "160+ views  ·  1 year ago",
+      "highlighted_terms": [
+        "self"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 91,
+      "rank_group": 80,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=gO8OFb-YqeU",
+      "title": "Best Practices for Small Business Estimated Taxes",
+      "description": "Get your copy of the estimated tax calculator here that is updated for 2024-2025 year: ...",
+      "breadcrumb": "3K+ views  ·  3 years ago",
+      "highlighted_terms": [
+        "estimated tax calculator"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 92,
+      "rank_group": 81,
+      "position": "center",
+      "serp_features": [],
+      "domain": "bookkeepingscope.com",
+      "url": "https://bookkeepingscope.com/quarterly-estimated-tax-calculator",
+      "title": "Self-Employed Quarterly Tax Calculator - Bookkeeping Scope",
+      "description": "Start with total federal tax after credits from Form 1040-ES, line 11c. If you need the self-employment tax component for line 9, use the self employment tax ...Read more",
+      "breadcrumb": "https://bookkeepingscope.com › quarterly-estimated-tax-...",
+      "highlighted_terms": [
+        "tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 93,
+      "rank_group": 82,
+      "position": "center",
+      "serp_features": [],
+      "domain": "invoicemint.app",
+      "url": "https://invoicemint.app/blog/quarterly-estimated-taxes-self-employed/",
+      "title": "Quarterly Estimated Taxes for Self-Employed (US Guide)",
+      "description": "Nov 15, 2026 — If you are self-employed in the US and expect to owe $1,000 or more in federal tax for the year, you generally need to pay estimated tax in four ...Read more",
+      "breadcrumb": "https://invoicemint.app › Blog",
+      "highlighted_terms": [
+        "self"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 94,
+      "rank_group": 83,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=j6yBpphM4Fk",
+      "title": "Quarterly Estimated Taxes for Beginners (When to Pay, How ...",
+      "description": "If you're self-employed, freelancing, or running a small business ... how to calculate what you owe, the exact 2026 deadlines, and how ...",
+      "breadcrumb": "5.7K+ views  ·  4 months ago",
+      "highlighted_terms": [
+        "self"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 95,
+      "rank_group": 84,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.everlance.com",
+      "url": "https://www.everlance.com/blog/the-best-guide-to-quarterly-taxes",
+      "title": "Quarterly Tax Payments for 2025: Dates + How to Pay",
+      "description": "Mar 10, 2025 — For self-employed workers, the process is similar: four times per year, you pay a quarter of your expected tax bill, rather than just a single ...Read more",
+      "breadcrumb": "https://www.everlance.com › blog › the-best-guide-to-q...",
+      "highlighted_terms": [
+        "self"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 96,
+      "rank_group": 85,
+      "position": "center",
+      "serp_features": [],
+      "domain": "selfemployedplaybook.com",
+      "url": "https://selfemployedplaybook.com/quarterly-estimated-taxes/",
+      "title": "Quarterly Estimated Taxes for Self-Employed: 2026 Dates ...",
+      "description": "Dec 11, 2026 — When you work for yourself, nobody withholds tax from your pay. The IRS expects you to pay as you go instead, through quarterly estimated ...Read more",
+      "breadcrumb": "https://selfemployedplaybook.com › Guides",
+      "highlighted_terms": [
+        "yourself"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 97,
+      "rank_group": 86,
+      "position": "center",
+      "serp_features": [],
+      "domain": "mileiq.com",
+      "url": "https://mileiq.com/blog/how-to-estimate-quarterly-taxes",
+      "title": "How to Estimate Quarterly Taxes Before End of Year",
+      "description": "Oct 15, 2024 — ... freelancers or those changing services. No matter how you calculate your estimated taxes, updating your income (and payments) throughout the ...Read more",
+      "breadcrumb": "https://mileiq.com › blog › how-to-estimate-quarterly-ta...",
+      "highlighted_terms": [
+        "freelancers"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 98,
+      "rank_group": 87,
+      "position": "center",
+      "serp_features": [],
+      "domain": "md5to.com",
+      "url": "https://md5to.com/blog/quarterly-estimated-taxes-self-employed/",
+      "title": "Quarterly Estimated Taxes for the Self-Employed",
+      "description": "Dec 12, 2026 — If you expect to owe at least $1,000 in federal tax for the year after withholding, you generally must pay estimated taxes four times a year ...Read more",
+      "breadcrumb": "https://md5to.com › Blog › Ledger Desk",
+      "highlighted_terms": [
+        "estimated taxes"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 99,
+      "rank_group": 9,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "Self-employment tax calculator"
+        },
+        {
+          "url": "",
+          "title": "Quarterly tax calculator"
+        },
+        {
+          "url": "",
+          "title": "Self-employment tax calculator free"
+        },
+        {
+          "url": "",
+          "title": "1099 self-employment tax calculator"
+        },
+        {
+          "url": "",
+          "title": "Quarterly self-employment tax"
+        },
+        {
+          "url": "",
+          "title": "Self-employment tax deduction calculator"
+        },
+        {
+          "url": "",
+          "title": "Self-employment tax deductions"
+        },
+        {
+          "url": "",
+          "title": "IRS self-employment tax Form"
+        }
+      ],
+      "searches": [
+        "Self-employment tax calculator",
+        "Quarterly tax calculator",
+        "Self-employment tax calculator free",
+        "1099 self-employment tax calculator",
+        "Quarterly self-employment tax",
+        "Self-employment tax deduction calculator",
+        "Self-employment tax deductions",
+        "IRS self-employment tax Form"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 100,
+      "rank_group": 88,
+      "position": "center",
+      "serp_features": [],
+      "domain": "dovetally.com",
+      "url": "https://dovetally.com/calculators/quarterly-estimated-tax-calculator/",
+      "title": "Quarterly Estimated Tax Calculator for the Self-Employed",
+      "description": "The calculator adds two taxes. Self-employment tax is 15.3% on 92.35% of your profit (see theself-employment tax calculator). Income tax is your profit, less ...Read more",
+      "breadcrumb": "https://dovetally.com › calculators › quarterly-estimated...",
+      "highlighted_terms": [
+        "calculator"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 101,
+      "rank_group": 89,
+      "position": "center",
+      "serp_features": [],
+      "domain": "deductionsbytrade.com",
+      "url": "https://deductionsbytrade.com/guides/quarterly-estimated-taxes/",
+      "title": "Quarterly Estimated Taxes for the Self-Employed",
+      "description": "If you expect to owe $1,000 or more in total federal tax for the year after any withholding and credits, the IRS expects estimated payments (Form 1040-ES; see ...Read more",
+      "breadcrumb": "https://deductionsbytrade.com › guides › quarterly-estim...",
+      "highlighted_terms": [
+        "tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 102,
+      "rank_group": 90,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=4jvDJhKFf-M",
+      "title": "How to Calculate Quarterly Estimated Taxes When You're ...",
+      "description": "To calculate quarterly estimated taxes when you're self-employed, start with your projected annual business profit, estimate both federal ...",
+      "breadcrumb": "2 views  ·  1 month ago",
+      "highlighted_terms": [
+        "calculate quarterly estimated taxes"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 103,
+      "rank_group": 91,
+      "position": "center",
+      "serp_features": [],
+      "domain": "nserc.org",
+      "url": "https://nserc.org/plan-and-pay-estimated-taxes/",
+      "title": "Plan and pay estimated taxes",
+      "description": "Oct 20, 2026 — Self-employment tax is 15.3 percent on top of income tax. That is why the set-aside is high. · Dates and thresholds change every year. The ...Read more",
+      "breadcrumb": "https://nserc.org › plan-and-pay-estimated-taxes",
+      "highlighted_terms": [
+        "Self"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 104,
+      "rank_group": 92,
+      "position": "center",
+      "serp_features": [],
+      "domain": "netpaycheckpro.com",
+      "url": "https://netpaycheckpro.com/estimated-tax-calculator/",
+      "title": "2026 1099 Quarterly Estimated Tax Calculator",
+      "description": "How 1099 Quarterly Tax Calculations Work · 1. Net Self-Employment Income: Net Self-Employment Income = Gross 1099 Income - Deductible Schedule C Expenses · 2.Read more",
+      "breadcrumb": "https://netpaycheckpro.com › estimated-tax-calculator",
+      "highlighted_terms": [
+        "Quarterly Tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 105,
+      "rank_group": 93,
+      "position": "center",
+      "serp_features": [],
+      "domain": "everydaynumbertools.com",
+      "url": "https://everydaynumbertools.com/calculators/self-employed-quarterly-tax/",
+      "title": "Self-Employed Quarterly Estimated Tax Calculator 2026 & 2027",
+      "description": "Nov 15, 2026 — IRS: Self-Employment Tax (Social Security and Medicare Taxes) The 15.3% rate, the 92.35% net earnings factor and the deduction for half of SE ...Read more",
+      "breadcrumb": "https://everydaynumbertools.com › Taxes",
+      "highlighted_terms": [
+        "IRS"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 106,
+      "rank_group": 94,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=_pJIzMSG00o",
+      "title": "How to Pay Quarterly Estimated Taxes as a Freelancer ...",
+      "description": "... quarterly estimated tax payments for freelancers and small business ... IRS Cracking Down on Self-Employment Income (Avoid These Mistakes!)",
+      "breadcrumb": "570+ views  ·  2 years ago",
+      "highlighted_terms": [
+        "quarterly estimated tax"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 107,
+      "rank_group": 95,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=ZTk2LLJtX4I",
+      "title": "How to Pay Quarterly Estimated Taxes",
+      "description": "Wondering how to pay your estimated taxes as a small business owner? This video is a full, step-by-step tutorial on how to pay your ...",
+      "breadcrumb": "5K+ views  ·  4 years ago",
+      "highlighted_terms": [
+        "estimated taxes"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 108,
+      "rank_group": 96,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=d1TfLIfrrtQ",
+      "title": "Pay-As-You-Earn Guide for Self-Employed & Freelancers",
+      "description": "Master Estimated Quarterly Taxes for Self-Employed Workers! Learn everything about the quarterly ... How to calculate your estimated tax ...",
+      "breadcrumb": "70+ views  ·  1 year ago",
+      "highlighted_terms": [
+        "Quarterly Taxes for Self"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 109,
+      "rank_group": 97,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=yTpA3Zio7nc",
+      "title": "Understanding Estimated Tax Payments",
+      "description": "Share your videos with friends, family, and the world.",
+      "breadcrumb": "50+ views  ·  1 year ago"
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 110,
+      "rank_group": 10,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "Self-employment tax calculator"
+        },
+        {
+          "url": "",
+          "title": "Quarterly tax calculator"
+        },
+        {
+          "url": "",
+          "title": "Self-employment tax calculator free"
+        },
+        {
+          "url": "",
+          "title": "1099 self-employment tax calculator"
+        },
+        {
+          "url": "",
+          "title": "Quarterly self-employment tax"
+        },
+        {
+          "url": "",
+          "title": "Self-employment tax deduction calculator"
+        },
+        {
+          "url": "",
+          "title": "Self-employment tax deductions"
+        },
+        {
+          "url": "",
+          "title": "IRS self-employment tax Form"
+        }
+      ],
+      "searches": [
+        "Self-employment tax calculator",
+        "Quarterly tax calculator",
+        "Self-employment tax calculator free",
+        "1099 self-employment tax calculator",
+        "Quarterly self-employment tax",
+        "Self-employment tax deduction calculator",
+        "Self-employment tax deductions",
+        "IRS self-employment tax Form"
+      ]
+    }
+  ]
+}

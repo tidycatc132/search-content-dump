@@ -4,7 +4,7 @@ Prompt set: `prompts/accounting-finance.csv` (af-001 to af-010), 1 repeat each.
 
 | Platform | Method | Settings | Status |
 |---|---|---|---|
-| Google AI Overviews | SE Ranking SERP API, advanced result type | US (Google Ads geo 2840), English, desktop, logged out | queued 2026-12-20 17:00 UTC, task ids 360498970 to 360498997 |
-| ChatGPT | to be decided (signed-in browser or API) | | pending |
-| Gemini | to be decided | | pending |
-| Google AI Mode | to be decided | | pending |
+| Google AI Overviews | SE Ranking SERP API, advanced result type | US (Google Ads geo 2840), English, desktop, logged out | done: 10/10 captured 17:03-17:04 UTC, SE Ranking task ids 360498970 to 360498997 |
+| ChatGPT | OpenAI Responses API + web_search (`scripts/capture_openai.py`) | | waiting on API key and allowed host |
+| Gemini | Gemini API + Google Search grounding (`scripts/capture_gemini.py`) | | waiting on API key |
+| Google AI Mode | no official API; a SERP service such as SerpApi would be needed | | not started |

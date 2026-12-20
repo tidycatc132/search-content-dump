@@ -1,0 +1,2146 @@
+{
+  "request_metadata": {
+    "keyword": "what is ebitda and how is it calculated",
+    "device": "desktop",
+    "location_id": null,
+    "language_code": "en",
+    "tag": "pilot-acctfin-2026-12-20",
+    "crawled_at": "2026-12-20 17:04:11",
+    "serp_url": "https://www.google.com/search?q=what+is+ebitda+and+how+is+it+calculated&hl=en&gl=us&sourceid=chrome&ie=UTF-8&uule=w+CAIQICINVW5pdGVkIFN0YXRlcw==&pws=0"
+  },
+  "summary": {
+    "total_results": 126,
+    "organic_items_count": 97,
+    "status": "success",
+    "SERP_features": [
+      "ai_overview",
+      "people_also_ask",
+      "places_sites_products",
+      "video",
+      "related_searches",
+      "reviews"
+    ]
+  },
+  "items": [
+    {
+      "type": "ai_overview",
+      "rank_absolute": 1,
+      "rank_group": 1,
+      "position": "top",
+      "overview": "EBITDA stands for earnings before interest, taxes, depreciation, and amortization, and it’s a non-GAAP metric used to measure a company’s core operating performance before financing costs, tax rates, and non-cash accounting charges. Analysts and investors use it to compare businesses on a more level playing field—for example, when two companies have different debt loads or operate in different tax jurisdictions.\nHow to Calculate EBITDA\nThere are two equivalent ways to calculate it, depending on where you start on a company’s financial statements:\nFrom Net Income (bottom-up): \nEBITDA=Net Income+Interest Expense+Income Taxes+Depreciation+AmortizationEBITDA equals Net Income plus Interest Expense plus Income Taxes plus Depreciation plus Amortization\nExample: If a company has $500,000 in net income, $75,000 in interest expense, $125,000 in taxes, $60,000 in depreciation, and $40,000 in amortization, EBITDA is \n$800,000.\nFrom Operating Income / EBIT (top-down): \nEBITDA=Operating Income (EBIT)+Depreciation+AmortizationEBITDA equals Operating Income (EBIT) plus Depreciation plus Amortization\nExample: If operating income is $500,000, depreciation is $60,000, and amortization is $40,000, EBITDA is $600,000.\nA few practical details to watch when pulling the numbers:\nUse debt interest (not unrelated interest items) and income taxes (not property, payroll, or sales taxes).\nNet income, interest, taxes, and operating income typically come from the income statement; depreciation and amortization are often listed on the cash flow statement or in the footnotes.\nCommon Related Metrics & Variations\nEBITDA Margin: EBITDA ÷ Total Revenue (shows how much operating profit is left per dollar of sales before those items).\nEBIT / EBT: Earnings before interest and taxes (EBIT) or before taxes (EBT).\nAdjusted EBITDA & EBITDAR: Variations that strip out one-time/non-recurring items or add back restructuring/rent costs.\nLimitations to Keep in Mind\nBecause EBITDA isn’t a GAAP standard, companies can define adjustments inconsistently—and in the U.S., SEC rules require public companies to reconcile non-GAAP EBITDA back to net income. It also ignores capital expenditures (CapEx) and working capital changes, so a strong EBITDA doesn’t automatically mean strong free cash flow.\nFor a deeper walkthrough of reconciliation rules and valuation multiples, see the Investopedia EBITDA guide or the Wall Street Prep EBITDA Primer.\nIf you have a specific company's numbers or a use case in mind (like valuation multiples, loan covenants, or adjusted EBITDA), share them and I can run the math or explain which ratio fits best.\n",
+      "sources": [
+        {
+          "title": "EBITDA: Definition, Calculation Formulas, History, and Criticisms",
+          "url": "https://www.investopedia.com/terms/e/ebitda.asp",
+          "domain": "www.investopedia.com",
+          "source_name": "Investopedia",
+          "snippet": "## What Is EBITDA? * EBITDA, short for earnings before interest, taxes, depreciation, and amortization, measures a company's opera..."
+        },
+        {
+          "title": "What is EBITDA? - BDC",
+          "url": "https://www.bdc.ca/en/articles-tools/entrepreneur-toolkit/templates-business-guides/glossary/ebitda",
+          "domain": "www.bdc.ca",
+          "source_name": "BDC.ca",
+          "snippet": "### EBITDA formula ##### Net profit + Interest + Taxes + Depreciation and Amortization Note that only interest on short- and long-"
+        },
+        {
+          "title": "What Is EBITDA? Meaning, Calculation & Business Insights",
+          "url": "https://www.pnc.com/insights/small-business/manage-business-finances/what-is-ebitda.html",
+          "domain": "www.pnc.com",
+          "source_name": "PNC Bank",
+          "snippet": "## How To Calculate EBITDA There are multiple ways a financial institution or business might calculate EBITDA. ### Formula 1: Net ..."
+        }
+      ]
+    },
+    {
+      "type": "people_also_ask",
+      "rank_absolute": 2,
+      "rank_group": 1,
+      "serp_features": [
+        "people_also_ask"
+      ],
+      "position": "center",
+      "title": "People also ask",
+      "links": [],
+      "searches": [
+        "Is 20% EBITDA good?",
+        "How do I calculate EBITDA in a simple way?",
+        "What does 20% EBITDA mean?",
+        "Is 30% EBITDA good?"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 3,
+      "rank_group": 1,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.investopedia.com",
+      "url": "https://www.investopedia.com/terms/e/ebitda.asp",
+      "title": "EBITDA: Definition, Calculation Formulas, History, and ...",
+      "description": "The formula for calculating EBITDA is: EBITDA = Operating Income + Depreciation + Amortization. You can find this figure on a company's income statement, cash ...Read more",
+      "breadcrumb": "https://www.investopedia.com › ... › Accounting",
+      "highlighted_terms": [
+        "EBITDA = Operating Income + Depreciation + Amortization"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 4,
+      "rank_group": 2,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.british-business-bank.co.uk",
+      "url": "https://www.british-business-bank.co.uk/business-guidance/guidance-articles/finance/what-is-ebitda",
+      "title": "What is EBITDA? A brief guide for small businesses",
+      "description": "How to calculate EBITDA. You can calculate EBITDA in two ways: By adding depreciation and amortisation expenses to operating profit (EBIT); By adding interest, ...Read more",
+      "breadcrumb": "https://www.british-business-bank.co.uk › finance › what...",
+      "highlighted_terms": [
+        "How to calculate EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 5,
+      "rank_group": 3,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.bdc.ca",
+      "url": "https://www.bdc.ca/en/articles-tools/entrepreneur-toolkit/templates-business-guides/glossary/ebitda",
+      "title": "What is EBITDA?",
+      "description": "EBITDA is calculated by adding interest, taxes, depreciation and amortization back to net profit. EBITDA is short for earnings before interest, taxes, ...Read more",
+      "breadcrumb": "https://www.bdc.ca › ... › Glossary",
+      "highlighted_terms": [
+        "adding interest, taxes, depreciation and amortization back to net profit"
+      ]
+    },
+    {
+      "type": "places_sites_products",
+      "rank_absolute": 6,
+      "rank_group": 1,
+      "serp_features": [
+        "places_sites_products"
+      ],
+      "position": "center",
+      "title": "EBITDA Explained What is EBITDA, and what is your take ...",
+      "links": [
+        {
+          "url": "https://www.linkedin.com/posts/bouchernicolas_ebitda-explained-what-is-ebitda-and-what-activity-7227274285097066496-qU65",
+          "title": "0:58"
+        },
+        {
+          "url": "https://www.linkedin.com/posts/bouchernicolas_ebitda-explained-what-is-ebitda-and-what-activity-7227274285097066496-qU65",
+          "title": "EBITDA Explained What is EBITDA, and what is your take ...LinkedIn · Nicolas Boucher"
+        },
+        {
+          "url": "https://www.youtube.com/shorts/hjoNoGG0nII",
+          "title": "What Is EBITDA Meaning, Formula & Calculation Explained ...YouTube · WallStreetMojo"
+        },
+        {
+          "url": "https://www.youtube.com/shorts/hjoNoGG0nII",
+          "title": "What Is EBITDA Meaning, Formula & Calculation Explained ...YouTube·WallStreetMojo·Dec 11, 2026"
+        },
+        {
+          "url": "https://www.youtube.com/shorts/hjoNoGG0nII",
+          "title": "YouTube"
+        },
+        {
+          "url": "https://www.instagram.com/reel/DgdpkWSNiOj/",
+          "title": "0:04"
+        },
+        {
+          "url": "https://www.instagram.com/reel/DgdpkWSNiOj/",
+          "title": "Must know Investment Banking technical! What is EBITDA ...Instagram · 𝗠𝗶𝗸𝗲 - Finance|able CEO | 10k+ Trained"
+        },
+        {
+          "url": "https://www.youtube.com/shorts/Uma4lqzmi58",
+          "title": "What is EBITDA?YouTube · Financeable Training"
+        },
+        {
+          "url": "https://www.youtube.com/shorts/Uma4lqzmi58",
+          "title": "What is EBITDA?YouTube·Financeable Training·Dec 2, 2026"
+        },
+        {
+          "url": "https://www.youtube.com/shorts/Uma4lqzmi58",
+          "title": "YouTube"
+        }
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 7,
+      "rank_group": 4,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=cVefxUDPWys",
+      "title": "EBITDA, Explained | Quick Lesson",
+      "description": "EBITDA depreciation can be succinctly calcified as the value of Resy assets that depreciate. The amortization has to consider intangible ...",
+      "breadcrumb": "49.9K+ views  ·  3 years ago",
+      "highlighted_terms": [
+        "EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 8,
+      "rank_group": 5,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.pnc.com",
+      "url": "https://www.pnc.com/insights/small-business/manage-business-finances/what-is-ebitda.html",
+      "title": "What Is EBITDA? Meaning, Calculation & Business Insights",
+      "description": "Nov 3, 2026 — How is EBITDA calculated? You can calculate EBITDA by adding net income + interest + taxes + depreciation + amortization. You can also start ...Read more",
+      "breadcrumb": "https://www.pnc.com › manage-business-finances › wh...",
+      "highlighted_terms": [
+        "net income + interest + taxes + depreciation + amortization"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 9,
+      "rank_group": 6,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.coursera.org",
+      "url": "https://www.coursera.org/articles/what-is-ebitda",
+      "title": "What Is EBITDA?",
+      "description": "Nov 26, 2026 — Using the formula, your EBITDA is $70,000, calculated as: $43,000 + $5,000 + $15,000 + $7,000 = $70,000. Compared to net income, this provides a ...Read more",
+      "breadcrumb": "https://www.coursera.org › ... › Business › Finance",
+      "highlighted_terms": [
+        "Using the formula, your EBITDA is $70,000"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 10,
+      "rank_group": 7,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.chase.com",
+      "url": "https://www.chase.com/business/knowledge-center/start/what-is-ebitda",
+      "title": "What is EBITDA? | Chase for Business",
+      "description": "EBITDA stands for earnings before interest, taxes, depreciation and amortization. Learn why it's a useful metric for evaluating your business's performance.",
+      "breadcrumb": "https://www.chase.com › knowledge-center › start › wh...",
+      "highlighted_terms": [
+        "earnings before interest, taxes, depreciation and amortization"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 11,
+      "rank_group": 1,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "What is ebitda and how is it calculated reddit"
+        },
+        {
+          "url": "",
+          "title": "What is ebitda and how is it calculated in excel"
+        },
+        {
+          "url": "",
+          "title": "How to calculate EBITDA percentage"
+        },
+        {
+          "url": "",
+          "title": "How to calculate EBITDA from income statement"
+        },
+        {
+          "url": "",
+          "title": "What is amortization in EBITDA"
+        },
+        {
+          "url": "",
+          "title": "What is a good EBITDA"
+        },
+        {
+          "url": "",
+          "title": "Is EBITDA profit"
+        },
+        {
+          "url": "",
+          "title": "How to calculate EBITDA from gross profit"
+        }
+      ],
+      "searches": [
+        "What is ebitda and how is it calculated reddit",
+        "What is ebitda and how is it calculated in excel",
+        "How to calculate EBITDA percentage",
+        "How to calculate EBITDA from income statement",
+        "What is amortization in EBITDA",
+        "What is a good EBITDA",
+        "Is EBITDA profit",
+        "How to calculate EBITDA from gross profit"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 12,
+      "rank_group": 8,
+      "position": "center",
+      "serp_features": [],
+      "domain": "corporatefinanceinstitute.com",
+      "url": "https://corporatefinanceinstitute.com/resources/valuation/what-is-ebitda/",
+      "title": "What Is EBITDA? Definition, Formula & Examples",
+      "description": "Feb 29, 2020 — EBITDA stands for Earnings Before Interest, Taxes, Depreciation, and Amortization and is a financial metric used to evaluate a company's ...Read more",
+      "breadcrumb": "https://corporatefinanceinstitute.com › Resources",
+      "highlighted_terms": [
+        "Earnings Before Interest, Taxes, Depreciation, and Amortization"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 13,
+      "rank_group": 9,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.linkedin.com",
+      "url": "https://www.linkedin.com/posts/bouchernicolas_ebitda-explained-what-is-ebitda-and-what-activity-7227274285097066496-qU65",
+      "title": "EBITDA Explained What is EBITDA, and what is your take ...",
+      "description": "To calculate EBITDA, you need to start with a company's revenue and subtract its cost of goods sold. Then, you subtract its operating expenses ( ...",
+      "breadcrumb": "10.3K+ reactions  ·  2 years ago",
+      "highlighted_terms": [
+        "start with a company's revenue and subtract its cost of goods sold"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 14,
+      "rank_group": 10,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.indeed.com",
+      "url": "https://www.indeed.com/career-advice/career-development/how-to-calculate-ebitda",
+      "title": "How To Calculate EBITDA in 3 Steps (With Examples)",
+      "description": "Jun 15, 2026 — You can calculate EBITDA by either adding net income, interest expenses, taxes, depreciation and amortization or by adding operating income, ...Read more",
+      "breadcrumb": "https://www.indeed.com › ... › Career development",
+      "highlighted_terms": [
+        "calculate EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 15,
+      "rank_group": 11,
+      "position": "center",
+      "serp_features": [],
+      "domain": "tax.thomsonreuters.com",
+      "url": "https://tax.thomsonreuters.com/en/glossary/ebitda",
+      "title": "EBITDA: Overview & FAQs",
+      "description": "Oct 29, 2024 — How do you calculate EBITDA? · Net income + interest + taxes + depreciation + amortization = EBITDA · Operating income + depreciation + ...Read more",
+      "breadcrumb": "https://tax.thomsonreuters.com › glossary › ebitda",
+      "highlighted_terms": [
+        "Net income + interest + taxes + depreciation + amortization = EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 16,
+      "rank_group": 12,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.wallstreetprep.com",
+      "url": "https://www.wallstreetprep.com/knowledge/ebitda/",
+      "title": "EBITDA Primer | Formula + Calculator",
+      "description": "From net income, EBITDA can be calculated by adding back interest, taxes, depreciation, and amortization. EBITDA = Net Income + Interest + Taxes + Depreciation ...Read more",
+      "breadcrumb": "https://www.wallstreetprep.com › Resources › Accounting",
+      "highlighted_terms": [
+        "EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 17,
+      "rank_group": 13,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.phoenix.edu",
+      "url": "https://www.phoenix.edu/articles/finance/what-is-an-ebitda-calculation-in-finance.html",
+      "title": "What is an EBITDA calculation in finance?",
+      "description": "Dec 3, 2026 — EBITDA stands for earnings before interest, taxes, depreciation and amortization. An EBITDA calculation is a way to review a company's operating ...Read more",
+      "breadcrumb": "https://www.phoenix.edu › articles › what-is-an-ebitda-...",
+      "highlighted_terms": [
+        "earnings before interest, taxes, depreciation and amortization"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 18,
+      "rank_group": 14,
+      "position": "center",
+      "serp_features": [],
+      "domain": "breakingintowallstreet.com",
+      "url": "https://breakingintowallstreet.com/kb/accounting/ebitda/",
+      "title": "EBITDA: Meaning and Example Calculations",
+      "description": "To calculate EBITDA, start with Operating Income or EBIT on the Income Statement and then add the Depreciation & Amortization (D&A) from the Cash Flow Statement ...Read more",
+      "breadcrumb": "https://breakingintowallstreet.com › accounting › ebitda",
+      "highlighted_terms": [
+        "start with Operating Income or EBIT on the Income Statement"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 19,
+      "rank_group": 15,
+      "position": "center",
+      "serp_features": [],
+      "domain": "en.wikipedia.org",
+      "url": "https://en.wikipedia.org/wiki/Earnings_before_interest,_taxes,_depreciation_and_amortization",
+      "title": "Earnings before interest, taxes, depreciation and amortization",
+      "description": "Earnings before interest, taxes, depreciation, and amortization, commonly known as EBITDA is a measure of a company's profitability of the operating ...Read more",
+      "breadcrumb": "https://en.wikipedia.org › wiki › Earnings_before_inter...",
+      "highlighted_terms": [
+        "Earnings before interest, taxes, depreciation, and amortization"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 20,
+      "rank_group": 16,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=I7ND6z5eXmo",
+      "title": "What is EBITDA?",
+      "description": "EBITDA stands for Earnings Before Interest, Taxes, Depreciation, and Amortization and is a metric used to evaluate a company's operating ...",
+      "breadcrumb": "142.7K+ views  ·  8 years ago",
+      "highlighted_terms": [
+        "Earnings Before Interest, Taxes, Depreciation, and Amortization"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 21,
+      "rank_group": 17,
+      "position": "center",
+      "serp_features": [],
+      "domain": "1800accountant.com",
+      "url": "https://1800accountant.com/blog/ebitda-definition-formulas-examples",
+      "title": "EBITDA: Definition, Formulas, and Examples",
+      "description": "Nov 12, 2025 — EBITDA = Net Income + Interest + Taxes + Depreciation + Amortization · EBITDA = Operating Income (EBIT) + Depreciation + Amortization.Read more",
+      "breadcrumb": "https://1800accountant.com › blog › ebitda-definition-fo...",
+      "highlighted_terms": [
+        "EBITDA = Net Income + Interest + Taxes + Depreciation + Amortization"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 22,
+      "rank_group": 2,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "What is ebitda and how is it calculated reddit"
+        },
+        {
+          "url": "",
+          "title": "What is ebitda and how is it calculated in excel"
+        },
+        {
+          "url": "",
+          "title": "How to calculate EBITDA percentage"
+        },
+        {
+          "url": "",
+          "title": "How to calculate EBITDA from income statement"
+        },
+        {
+          "url": "",
+          "title": "What is amortization in EBITDA"
+        },
+        {
+          "url": "",
+          "title": "What is a good EBITDA"
+        },
+        {
+          "url": "",
+          "title": "Is EBITDA profit"
+        },
+        {
+          "url": "",
+          "title": "How to calculate EBITDA from gross profit"
+        }
+      ],
+      "searches": [
+        "What is ebitda and how is it calculated reddit",
+        "What is ebitda and how is it calculated in excel",
+        "How to calculate EBITDA percentage",
+        "How to calculate EBITDA from income statement",
+        "What is amortization in EBITDA",
+        "What is a good EBITDA",
+        "Is EBITDA profit",
+        "How to calculate EBITDA from gross profit"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 23,
+      "rank_group": 18,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "study.com",
+      "url": "https://study.com/academy/lesson/video/what-is-ebitda-definition-formula.html",
+      "title": "Video: EBITDA | Definition, Formula & Importance",
+      "description": "Video Summary for EBITDA · Operating income = Revenue - Cost of goods sold - Operating expenses · EBITDA = Operating income + Depreciation + Amortization. For ...",
+      "breadcrumb": "https://study.com › academy › lesson › what-is-ebitda-d...",
+      "highlighted_terms": [
+        "Operating income = Revenue - Cost of goods sold - Operating expenses"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 24,
+      "rank_group": 19,
+      "position": "center",
+      "serp_features": [],
+      "domain": "wise.com",
+      "url": "https://wise.com/us/blog/ebitda-meaning",
+      "title": "What is EBITDA? Why It's Important",
+      "description": "Mar 19, 2025 — Two equations are used to calculate EBITDA. The first starts with a company's net income, while the second is based off of operating income. It ...Read more",
+      "breadcrumb": "https://wise.com › blog › ebitda-meaning",
+      "highlighted_terms": [
+        "Two equations are used to calculate EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 25,
+      "rank_group": 20,
+      "position": "center",
+      "serp_features": [],
+      "domain": "mbe.cpa",
+      "url": "https://mbe.cpa/what-is-ebitda-what-it-means-and-how-to-calculate-it/",
+      "title": "What Is EBITDA? What It Means and How to Calculate It",
+      "description": "Nov 23, 2026 — EBITDA stands for Earnings Before Interest, Taxes, Depreciation, and Amortization. Essentially, EBITDA takes your company's earnings and adds ...Read more",
+      "breadcrumb": "https://mbe.cpa › Insights",
+      "highlighted_terms": [
+        "Earnings Before Interest, Taxes, Depreciation, and Amortization"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 26,
+      "rank_group": 21,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.venasolutions.com",
+      "url": "https://www.venasolutions.com/finance-glossary/ebitda",
+      "title": "EBITDA: What It Is, Why It Matters, Formula + Calculator",
+      "description": "EBITDA (Earnings Before Interest, Taxes, Depreciation, and Amortization) measures a company's core profitability by excluding non-operational costs.",
+      "breadcrumb": "https://www.venasolutions.com › finance-glossary › ebitda",
+      "highlighted_terms": [
+        "measures a company's core profitability"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 27,
+      "rank_group": 22,
+      "position": "center",
+      "serp_features": [],
+      "domain": "quickbooks.intuit.com",
+      "url": "https://quickbooks.intuit.com/r/revenue/what-is-ebitda-and-how-can-your-company-use-it/",
+      "title": "EBITDA: Definition, formula, and how to use it - QuickBooks",
+      "description": "May 5, 2025 — How to calculate EBITDA. EBITDA measures a company's profitability that focuses on its core operating performance, excluding the impact of ...Read more",
+      "breadcrumb": "https://quickbooks.intuit.com › revenue › what-is-ebitd...",
+      "highlighted_terms": [
+        "EBITDA measures a company's profitability"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 28,
+      "rank_group": 23,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.usequanta.com",
+      "url": "https://www.usequanta.com/glossary/ebitda",
+      "title": "What is EBITDA? Formula and example | Quanta Finbrary",
+      "description": "Two ways to calculate it · From the bottom: EBITDA = net income + interest expense − interest income + income tax expense + depreciation + amortization · From ...Read more",
+      "breadcrumb": "https://www.usequanta.com › glossary › ebitda",
+      "highlighted_terms": [
+        "calculate"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 29,
+      "rank_group": 24,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.citizensbank.com",
+      "url": "https://www.citizensbank.com/learning/ebitda-meaning.aspx",
+      "title": "EBITDA Meaning: What It Is and When It's Used",
+      "description": "A company's earnings before interest, taxes, depreciation and amortization (EBITDA) can help you evaluate its financial health and performance.",
+      "breadcrumb": "https://www.citizensbank.com › learning › ebitda-meaning",
+      "highlighted_terms": [
+        "earnings before interest, taxes, depreciation and amortization"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 30,
+      "rank_group": 25,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=DfbNG4BfYJM",
+      "title": "EBITDA Explained: Master the Basics in Minutes! (By Ex- ...",
+      "description": "00:00 Introduction ; 00:31 What is EBITDA? ; 02:33 EBITDA Calculation ; 02:58 EBITDA Formula 1 - Bottom Up ; 05:32 EBITDA Formula 2 - Top Down ...",
+      "breadcrumb": "15.5K+ views  ·  2 years ago",
+      "highlighted_terms": [
+        "EBITDA Calculation"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 31,
+      "rank_group": 26,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.capitalone.com",
+      "url": "https://www.capitalone.com/learn-grow/business-resources/what-is-ebitda/",
+      "title": "What Is EBITDA? Meaning, Formulas and Examples",
+      "description": "Apr 14, 2026 — How to calculate EBITDA. To calculate EBITDA, two formulas are generally used: one based on net income and the other based on operating profit.Read more",
+      "breadcrumb": "https://www.capitalone.com › ... › Business Resources",
+      "highlighted_terms": [
+        "one based on net income and the other based on operating profit"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 32,
+      "rank_group": 27,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.xero.com",
+      "url": "https://www.xero.com/us/glossary/ebitda/",
+      "title": "What is EBITDA? Definition, formula and examples",
+      "description": "Earnings before interest, taxes, depreciation, and amortization (EBITDA) is a measure of your business's core operating profitability.Read more",
+      "breadcrumb": "https://www.xero.com › glossary › ebitda",
+      "highlighted_terms": [
+        "Earnings before interest, taxes, depreciation, and amortization (EBITDA"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 33,
+      "rank_group": 3,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "What is ebitda and how is it calculated reddit"
+        },
+        {
+          "url": "",
+          "title": "What is ebitda and how is it calculated in excel"
+        },
+        {
+          "url": "",
+          "title": "How to calculate EBITDA percentage"
+        },
+        {
+          "url": "",
+          "title": "How to calculate EBITDA from income statement"
+        },
+        {
+          "url": "",
+          "title": "What is amortization in EBITDA"
+        },
+        {
+          "url": "",
+          "title": "What is a good EBITDA"
+        },
+        {
+          "url": "",
+          "title": "Is EBITDA profit"
+        },
+        {
+          "url": "",
+          "title": "How to calculate EBITDA from gross profit"
+        }
+      ],
+      "searches": [
+        "What is ebitda and how is it calculated reddit",
+        "What is ebitda and how is it calculated in excel",
+        "How to calculate EBITDA percentage",
+        "How to calculate EBITDA from income statement",
+        "What is amortization in EBITDA",
+        "What is a good EBITDA",
+        "Is EBITDA profit",
+        "How to calculate EBITDA from gross profit"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 34,
+      "rank_group": 28,
+      "position": "center",
+      "serp_features": [],
+      "domain": "smartasset.com",
+      "url": "https://smartasset.com/investing/ebitda",
+      "title": "What Is EBITDA, and How Do You Calculate It?",
+      "description": "Aug 31, 2023 — It measures a company's earnings minus certain expenses, including taxes, interest, depreciation and amortization. As a result, EBITDA can give ...Read more",
+      "breadcrumb": "https://smartasset.com › ... › Investing for Beginners",
+      "highlighted_terms": [
+        "earnings minus certain expenses"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 35,
+      "rank_group": 29,
+      "position": "center",
+      "serp_features": [],
+      "domain": "equipmentfinance.amerisbank.com",
+      "url": "https://equipmentfinance.amerisbank.com/blog/what-is-ebitda/",
+      "title": "What is EBITDA?",
+      "description": "When calculating EBITDA, the interest your company earns and any costs related to interest (i.e., paying debt) are not subtracted from your earnings. T = Taxes.Read more",
+      "breadcrumb": "https://equipmentfinance.amerisbank.com › blog › what...",
+      "highlighted_terms": [
+        "calculating EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 36,
+      "rank_group": 30,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.cabledatasheet.com",
+      "url": "https://www.cabledatasheet.com/financial-department/ebitda-explained-with-formulas-and-examples/",
+      "title": "EBITDA: Explained with Formulas and Examples",
+      "description": "Feb 5, 2025 — Below is the step-by-step formula: EBITDA Formula: Code Select Expand. EBITDA = Net Income + Interest + Taxes + Depreciation + AmortizationRead more",
+      "breadcrumb": "https://www.cabledatasheet.com › financial-department",
+      "highlighted_terms": [
+        "EBITDA Formula"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 37,
+      "rank_group": 31,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.shopify.com",
+      "url": "https://www.shopify.com/blog/ebitda",
+      "title": "What Is EBITDA? Meaning, Formula, and How To Calculate",
+      "description": "Dec 3, 2026 — EBITDA is a financial metric that shows how much earnings a company makes before interest, taxes, depreciation, and amortization.Read more",
+      "breadcrumb": "https://www.shopify.com › blog › ebitda",
+      "highlighted_terms": [
+        "how much earnings a company makes"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 38,
+      "rank_group": 32,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.lucentive.com",
+      "url": "https://www.lucentive.com/ebitda",
+      "title": "EBITDA Explained: How to Calculate It and What It Hides",
+      "description": "Nov 12, 2026 — EBITDA is earnings before interest, taxes, depreciation, and amortization, a measure used to compare operating performance. Think of it as a ...Read more",
+      "breadcrumb": "https://www.lucentive.com › ebitda",
+      "highlighted_terms": [
+        "earnings before interest, taxes, depreciation, and amortization"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 39,
+      "rank_group": 33,
+      "position": "center",
+      "serp_features": [],
+      "domain": "finance.yahoo.com",
+      "url": "https://finance.yahoo.com/news/ebitda-calculated-210414892.html",
+      "title": "What is EBITDA and How Is It Calculated?",
+      "description": "Feb 28, 2019 — EBITDA stands for earnings before interest, tax, depreciation and amortization. Investors and analysts use EBITDA as one way to evaluate a ...Read more",
+      "breadcrumb": "https://finance.yahoo.com › news › ebitda-calculated-2...",
+      "highlighted_terms": [
+        "earnings before interest, tax, depreciation and amortization"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 40,
+      "rank_group": 34,
+      "position": "center",
+      "serp_features": [],
+      "domain": "money.usnews.com",
+      "url": "https://money.usnews.com/investing/investing-101/articles/everything-you-need-to-know-about-ebitda",
+      "title": "What Is EBITDA in Finance? Meaning and Formula",
+      "description": "Aug 14, 2026 — EBITDA is a snapshot of a company's performance that's focused on earnings from operations without external factors like tax rates or loan ...Read more",
+      "breadcrumb": "https://money.usnews.com › Money › Investing",
+      "highlighted_terms": [
+        "EBITDA is a snapshot of a company's performance"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 41,
+      "rank_group": 35,
+      "position": "center",
+      "serp_features": [],
+      "domain": "zebrabi.com",
+      "url": "https://zebrabi.com/ebitda/",
+      "title": "What is EBITDA, how to calculate EBITDA, and how ...",
+      "description": "Aug 20, 2026 — This comprehensive guide unravels the concept of EBITDA, an acronym for Earnings Before Interest, Taxes, Depreciation, and Amortization. You'll ...Read more",
+      "breadcrumb": "https://zebrabi.com › Resources › Guides",
+      "highlighted_terms": [
+        "Earnings Before Interest, Taxes, Depreciation, and Amortization"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 42,
+      "rank_group": 36,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.finrofca.com",
+      "url": "https://www.finrofca.com/startup-qa/what-is-ebitda",
+      "title": "What Is EBITDA? Definition, Calculation, and Applications",
+      "description": "Dec 24, 2023 — Standard EBITDA calculates earnings before interest, taxes, depreciation, and amortization, while Adjusted EBITDA goes a step further to exclude ...Read more",
+      "breadcrumb": "https://www.finrofca.com › startup-qa › what-is-ebitda",
+      "highlighted_terms": [
+        "earnings before interest, taxes, depreciation, and amortization"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 43,
+      "rank_group": 37,
+      "position": "center",
+      "serp_features": [],
+      "domain": "niblin.com",
+      "url": "https://niblin.com/glossary/ebitda",
+      "title": "EBITDA: Definition, Formula and Example",
+      "description": "Nov 16, 2026 — EBITDA is earnings before interest, taxes, depreciation and amortization. See both formulas, a consumer brand example, and why EBITDA is not ...",
+      "breadcrumb": "https://niblin.com › Glossary",
+      "highlighted_terms": [
+        "earnings before interest, taxes, depreciation and amortization"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 44,
+      "rank_group": 4,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "What is ebitda and how is it calculated reddit"
+        },
+        {
+          "url": "",
+          "title": "What is ebitda and how is it calculated in excel"
+        },
+        {
+          "url": "",
+          "title": "How to calculate EBITDA percentage"
+        },
+        {
+          "url": "",
+          "title": "How to calculate EBITDA from income statement"
+        },
+        {
+          "url": "",
+          "title": "What is amortization in EBITDA"
+        },
+        {
+          "url": "",
+          "title": "What is a good EBITDA"
+        },
+        {
+          "url": "",
+          "title": "Is EBITDA profit"
+        },
+        {
+          "url": "",
+          "title": "How to calculate EBITDA from gross profit"
+        }
+      ],
+      "searches": [
+        "What is ebitda and how is it calculated reddit",
+        "What is ebitda and how is it calculated in excel",
+        "How to calculate EBITDA percentage",
+        "How to calculate EBITDA from income statement",
+        "What is amortization in EBITDA",
+        "What is a good EBITDA",
+        "Is EBITDA profit",
+        "How to calculate EBITDA from gross profit"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 45,
+      "rank_group": 38,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.growthlabfinancial.com",
+      "url": "https://www.growthlabfinancial.com/how-to-calculate-ebitda",
+      "title": "How to Properly Calculate EBITDA",
+      "description": "EBITDA is calculated by adding interest, taxes, depreciation, and amortization back to your net income. The formula is: Net Income + Interest + Taxes + ...Read more",
+      "breadcrumb": "https://www.growthlabfinancial.com › how-to-calculate...",
+      "highlighted_terms": [
+        "adding interest, taxes, depreciation, and amortization back to your net income"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 46,
+      "rank_group": 39,
+      "position": "center",
+      "serp_features": [],
+      "domain": "equipmentfinance.amerisbank.com",
+      "url": "https://equipmentfinance.amerisbank.com/blog/what-is-ebitda/",
+      "title": "What is EBITDA?",
+      "description": "When calculating EBITDA, the interest your company earns and any costs related to interest (i.e., paying debt) are not subtracted from your earnings. T = Taxes.Read more",
+      "breadcrumb": "https://equipmentfinance.amerisbank.com › blog › what...",
+      "highlighted_terms": [
+        "calculating EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 47,
+      "rank_group": 40,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.xtb.com",
+      "url": "https://www.xtb.com/int/education/what-is-ebitda-meaning-formula-how-to-calculate",
+      "title": "EBITDA: meaning, formula and how to calculate it",
+      "description": "Sep 29, 2026 — EBITDA is calculated in two primary ways: the bottom-up approach starting from net income, or the top-down approach starting from operating ...Read more",
+      "breadcrumb": "https://www.xtb.com › int › education › what-is-ebitda-...",
+      "highlighted_terms": [
+        "EBITDA is calculated in two primary ways"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 48,
+      "rank_group": 41,
+      "position": "center",
+      "serp_features": [],
+      "domain": "hackceleration.com",
+      "url": "https://hackceleration.com/labs/glossary/ebitda",
+      "title": "What Is EBITDA? Formula, Example, Margin and Best Tools",
+      "description": "EBITDA is profit before interest, taxes, depreciation and amortization. The formula, a worked example, margin, adjusted EBITDA and 6 tools that track it.",
+      "breadcrumb": "https://hackceleration.com › Labs › Glossary",
+      "highlighted_terms": [
+        "EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 49,
+      "rank_group": 42,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.fool.com",
+      "url": "https://www.fool.com/terms/e/ebitda/",
+      "title": "What Is EBITDA and Why Does It Matter?",
+      "description": "Jun 2, 2025 — To calculate EBITDA, add expenses and subtract gains from net income. Relying only on EBITDA can mislead due to differences in capital structure ...Read more",
+      "breadcrumb": "https://www.fool.com › terms › ebitda",
+      "highlighted_terms": [
+        "calculate EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 50,
+      "rank_group": 43,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.allianz-trade.com",
+      "url": "https://www.allianz-trade.com/en_US/insights/ebitda.html",
+      "title": "EBITDA: Meaning, Formula and Uses",
+      "description": "EBITDA means Earnings before Interest, Taxes, Depreciation and Amortization. It helps you measure your company's operating performance before financing costs, ...Read more",
+      "breadcrumb": "https://www.allianz-trade.com › ... › Insights",
+      "highlighted_terms": [
+        "EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 51,
+      "rank_group": 44,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.khanacademy.org",
+      "url": "https://www.khanacademy.org/economics-finance-domain/core-finance/stock-and-bonds/valuation-and-investing/v/ebitda",
+      "title": "EBITDA (video) | Stocks and bonds",
+      "description": "It means EBITDA is 20% of the market value of the total assets. And it's not earnings, it's EBITDA, which is earnings before interest, taxes, depreciation and ...",
+      "breadcrumb": "https://www.khanacademy.org › valuation-and-investing",
+      "highlighted_terms": [
+        "EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 52,
+      "rank_group": 45,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.trezy.io",
+      "url": "https://www.trezy.io/blog/what-is-ebitda",
+      "title": "What is EBITDA? - The Meaning & How to Calculate",
+      "description": "Oct 18, 2024 — What is EBITDA? - The Meaning & How to Calculate · EBITDA = Net Income + Interest + Taxes + Depreciation + Amortization · EBITDA = Operating ...Read more",
+      "breadcrumb": "https://www.trezy.io › Blog",
+      "highlighted_terms": [
+        "What is EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 53,
+      "rank_group": 46,
+      "position": "center",
+      "serp_features": [],
+      "domain": "acquisitions.com",
+      "url": "https://acquisitions.com/blog/what-is-ebitda/",
+      "title": "What is EBITDA? Definition, formula and example",
+      "description": "Oct 22, 2026 — EBITDA is earnings before interest, taxes, depreciation and amortization. The formula, a worked example, how it differs from SDE, and where ...",
+      "breadcrumb": "https://acquisitions.com › Blog",
+      "highlighted_terms": [
+        "EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 54,
+      "rank_group": 47,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.surfcapadvisors.com",
+      "url": "https://www.surfcapadvisors.com/insights/what-is-ebitda",
+      "title": "What is EBITDA? Formula, example, and good margins",
+      "description": "Nov 17, 2026 — What is EBITDA? It is net income before interest, taxes, depreciation, and amortization. The formula, an example, add-backs, and what a good ...",
+      "breadcrumb": "https://www.surfcapadvisors.com › Insights",
+      "highlighted_terms": [
+        "What is EBITDA"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 55,
+      "rank_group": 5,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "What is ebitda and how is it calculated reddit"
+        },
+        {
+          "url": "",
+          "title": "What is ebitda and how is it calculated in excel"
+        },
+        {
+          "url": "",
+          "title": "How to calculate EBITDA percentage"
+        },
+        {
+          "url": "",
+          "title": "How to calculate EBITDA from income statement"
+        },
+        {
+          "url": "",
+          "title": "What is amortization in EBITDA"
+        },
+        {
+          "url": "",
+          "title": "What is a good EBITDA"
+        },
+        {
+          "url": "",
+          "title": "Is EBITDA profit"
+        },
+        {
+          "url": "",
+          "title": "How to calculate EBITDA from gross profit"
+        }
+      ],
+      "searches": [
+        "What is ebitda and how is it calculated reddit",
+        "What is ebitda and how is it calculated in excel",
+        "How to calculate EBITDA percentage",
+        "How to calculate EBITDA from income statement",
+        "What is amortization in EBITDA",
+        "What is a good EBITDA",
+        "Is EBITDA profit",
+        "How to calculate EBITDA from gross profit"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 56,
+      "rank_group": 48,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.bench.co",
+      "url": "https://www.bench.co/blog/accounting/ebitda-definition-and-formula",
+      "title": "EBITDA: What it Is and How to Calculate",
+      "description": "Apr 4, 2025 — The EBITDA formula · EBITDA = Net Income + Interest Expense + Taxes Paid + Depreciation Expense + Amortization Expense · Interest expense: the ...Read more",
+      "breadcrumb": "https://www.bench.co › ebitda-definition-and-formula",
+      "highlighted_terms": [
+        "EBITDA formula"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 57,
+      "rank_group": 49,
+      "position": "center",
+      "serp_features": [],
+      "domain": "finimize.com",
+      "url": "https://finimize.com/glossary/ebitda",
+      "title": "EBITDA",
+      "description": "This formula begins with operating income, which excludes interest and taxes but includes the effects of depreciation and amortization. Simply add back the ...Read more",
+      "breadcrumb": "https://finimize.com › glossary › ebitda",
+      "highlighted_terms": [
+        "formula"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 58,
+      "rank_group": 50,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.midstreet.com",
+      "url": "https://www.midstreet.com/blog/what-is-ebitda",
+      "title": "What is EBITDA? (with Formula)",
+      "description": "Jan 18, 2021 — To find it, take your EBITDA and divide it by total revenue. This is a popular measure of financial performance for private equity groups.Read more",
+      "breadcrumb": "https://www.midstreet.com › blog › what-is-ebitda",
+      "highlighted_terms": [
+        "EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 59,
+      "rank_group": 51,
+      "position": "center",
+      "serp_features": [
+        "reviews"
+      ],
+      "domain": "www.freefinance.com",
+      "url": "https://www.freefinance.com/key-figures/ebitda.html",
+      "title": "EBITDA ⇒ simple as that - FreeFinance",
+      "description": "EBITDA formula (from net income): EBITDA = company's net income + interest expenses + income taxes + depreciation and amortization · Alternative EBITDA ...Read more",
+      "breadcrumb": "https://www.freefinance.com › key-figures › ebitda",
+      "highlighted_terms": [
+        "EBITDA formula"
+      ],
+      "review": {
+        "rating_value": 4.7,
+        "review_count": 126
+      }
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 60,
+      "rank_group": 52,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.patriotsoftware.com",
+      "url": "https://www.patriotsoftware.com/blog/accounting/how-calculate-ebitda-formula-example/",
+      "title": "What Is EBITDA? The Answer You Need to Know",
+      "description": "Aug 18, 2026 — Calculating EBITDA · Use your financial statements. Use your financial statements to find your earnings, interest, taxes, depreciation, and ...Read more",
+      "breadcrumb": "https://www.patriotsoftware.com › blog › accounting",
+      "highlighted_terms": [
+        "Calculating EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 61,
+      "rank_group": 53,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.smallcase.com",
+      "url": "https://www.smallcase.com/learn/what-is-ebitda/",
+      "title": "What is EBITDA: Meaning, Formula, and Calculation",
+      "description": "Jun 13, 2024 — It is calculated by taking a company's earnings before interest and taxes (EBIT) and adding back any depreciation and amortization expenses.Read more",
+      "breadcrumb": "https://www.smallcase.com › Learn",
+      "highlighted_terms": [
+        "calculated"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 62,
+      "rank_group": 54,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.masterclass.com",
+      "url": "https://www.masterclass.com/articles/what-is-ebitda",
+      "title": "What Is EBITDA? Learn How to Calculate EBITDA",
+      "description": "Nov 2, 2021 — EBITDA is a metric used to measure a company's profitability based on its current operating performance. What Is EBITDA?Read more",
+      "breadcrumb": "https://www.masterclass.com › Articles › Business",
+      "highlighted_terms": [
+        "EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 63,
+      "rank_group": 55,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.sofi.com",
+      "url": "https://www.sofi.com/learn/content/what-is-the-ebitda-formula/",
+      "title": "How to Calculate EBITDA: Formula & Equations",
+      "description": "The standard EBITDA formula starts with net income and adds back interest, taxes, depreciation, and amortization. • Investors will want to use EBITDA cautiously ...Read more",
+      "breadcrumb": "https://www.sofi.com › learn › what-is-the-ebitda-formula",
+      "highlighted_terms": [
+        "EBITDA formula"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 64,
+      "rank_group": 56,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=aj1QedOUHvA",
+      "title": "What is EBITDA? Explained Simply With Examples",
+      "description": "... calculation with real numbers — starting at one billion dollars in revenue and working down a simplified income statement to a four hundred ...",
+      "breadcrumb": "3K+ views  ·  4 months ago",
+      "highlighted_terms": [
+        "calculation"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 65,
+      "rank_group": 57,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.bizquest.com",
+      "url": "https://www.bizquest.com/learn/article/what-is-ebitda/",
+      "title": "What Is EBITDA? A Guide to This Essential ...",
+      "description": "An acronym for Earnings Before Interest, Taxes, Depreciation, and Amortization, EBITDA provides a comprehensive view of a company's profitability. By stripping ...Read more",
+      "breadcrumb": "https://www.bizquest.com › learn › article › what-is-ebitda",
+      "highlighted_terms": [
+        "EBITDA"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 66,
+      "rank_group": 6,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "What is ebitda and how is it calculated reddit"
+        },
+        {
+          "url": "",
+          "title": "What is ebitda and how is it calculated in excel"
+        },
+        {
+          "url": "",
+          "title": "How to calculate EBITDA percentage"
+        },
+        {
+          "url": "",
+          "title": "How to calculate EBITDA from income statement"
+        },
+        {
+          "url": "",
+          "title": "What is amortization in EBITDA"
+        },
+        {
+          "url": "",
+          "title": "What is a good EBITDA"
+        },
+        {
+          "url": "",
+          "title": "Is EBITDA profit"
+        },
+        {
+          "url": "",
+          "title": "How to calculate EBITDA from gross profit"
+        }
+      ],
+      "searches": [
+        "What is ebitda and how is it calculated reddit",
+        "What is ebitda and how is it calculated in excel",
+        "How to calculate EBITDA percentage",
+        "How to calculate EBITDA from income statement",
+        "What is amortization in EBITDA",
+        "What is a good EBITDA",
+        "Is EBITDA profit",
+        "How to calculate EBITDA from gross profit"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 67,
+      "rank_group": 58,
+      "position": "center",
+      "serp_features": [],
+      "domain": "exitpromise.com",
+      "url": "https://exitpromise.com/definition-of-ebitda/",
+      "title": "Definition of EBITDA | How to Calculate",
+      "description": "To calculate EBITDA, start with the Net Profit shown on the bottom of the business's Profit and Loss Statement, or alternatively the Taxable Income shown on the ...Read more",
+      "breadcrumb": "https://exitpromise.com › Business Valuation",
+      "highlighted_terms": [
+        "calculate EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 68,
+      "rank_group": 59,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.bill.com",
+      "url": "https://www.bill.com/learning/ebitda",
+      "title": "EBITDA: Definition, Formula and Best Practices",
+      "description": "To calculate EBITDA, most finance professionals start with net income and then work backward from there, adding back interest, taxes, depreciation, and ...Read more",
+      "breadcrumb": "https://www.bill.com › Learning Center",
+      "highlighted_terms": [
+        "calculate EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 69,
+      "rank_group": 60,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.thebalancemoney.com",
+      "url": "https://www.thebalancemoney.com/how-to-calculate-ebitda-5208417",
+      "title": "How To Calculate EBITDA",
+      "description": "Nov 4, 2021 — EBITDA = Net Income + Interest Expense + Taxes + Depreciation + Amortization = Net Income from Operations. The table below outlines an example ...Read more",
+      "breadcrumb": "https://www.thebalancemoney.com › how-to-calculate-e...",
+      "highlighted_terms": [
+        "EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 70,
+      "rank_group": 61,
+      "position": "center",
+      "serp_features": [],
+      "domain": "robinhood.com",
+      "url": "https://robinhood.com/us/en/learn/articles/52pskmpn39o7Y5RhE4APiH/what-is-ebitda/",
+      "title": "What is EBITDA? - 2020",
+      "description": "Jul 3, 2020 — What is the EBITDA formula? · An even simpler method is as follows: EBITDA = Net Profit + Interest + Taxes + Depreciation + Amortization · The ...Read more",
+      "breadcrumb": "https://robinhood.com › learn › articles › what-is-ebitda",
+      "highlighted_terms": [
+        "EBITDA formula"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 71,
+      "rank_group": 62,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.trading212.com",
+      "url": "https://www.trading212.com/learn/investing-101/ebitda",
+      "title": "EBITDA: Definition, Components, Formula, Calculate EV ...",
+      "description": "Sep 19, 2024 — How to calculate EBITDA? · EBITDA = Net Income + Taxes + Interest Expense + D&A · EBITDA = £2,000,000 + £1,000,000 + £500,000 + £200,000 + £ ...Read more",
+      "breadcrumb": "https://www.trading212.com › learn › investing-101 › e...",
+      "highlighted_terms": [
+        "calculate EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 72,
+      "rank_group": 63,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.financealliance.io",
+      "url": "https://www.financealliance.io/ebitda-calculator-guide/",
+      "title": "EBITDA calculator & guide to what it really tells you",
+      "description": "Jun 9, 2025 — EBITDA is just revenue minus operating costs = $1.5 million. It skips the rest because it focuses on how well the core business runs. Bottom ...Read more",
+      "breadcrumb": "https://www.financealliance.io › ebitda-calculator-guide",
+      "highlighted_terms": [
+        "EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 73,
+      "rank_group": 64,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.supermoney.com",
+      "url": "https://www.supermoney.com/encyclopedia/ebitda",
+      "title": "What Is EBITDA? Definition, Formula, and How It's Used",
+      "description": "Nov 23, 2026 — How to Calculate EBITDA ; From net income, Net Income + Interest + Taxes + Depreciation + Amortization ; From operating income (EBIT), Operating ...Read more",
+      "breadcrumb": "https://www.supermoney.com › Encyclopedia",
+      "highlighted_terms": [
+        "Calculate EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 74,
+      "rank_group": 65,
+      "position": "center",
+      "serp_features": [],
+      "domain": "1719partners.com",
+      "url": "https://1719partners.com/ebitda-explained/",
+      "title": "EBITDA: Formula, Function, and Purpose",
+      "description": "Jun 1, 2024 — To find EBITDA, you calculate it. EBITDA is calculated as follows. EBITDA= Net income + Interest + Taxes + Depreciation + Amortization. What is ...Read more",
+      "breadcrumb": "https://1719partners.com › ebitda-explained",
+      "highlighted_terms": [
+        "EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 75,
+      "rank_group": 66,
+      "position": "center",
+      "serp_features": [],
+      "domain": "valzura.com",
+      "url": "https://valzura.com/glossary/ebitda",
+      "title": "What Is EBITDA? Definition & Formula",
+      "description": "EBITDA stands for Earnings Before Interest, Taxes, Depreciation, and Amortization. It. Use our free calculator to apply EBITDA to your business financials.",
+      "breadcrumb": "https://valzura.com › Glossary",
+      "highlighted_terms": [
+        "EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 76,
+      "rank_group": 67,
+      "position": "center",
+      "serp_features": [],
+      "domain": "gosuperscript.com",
+      "url": "https://gosuperscript.com/news-and-resources/what-is-ebitda/",
+      "title": "What is EBITDA and how is it calculated?",
+      "description": "Jul 6, 2022 — Typically, banks will look for a EBITDA cash flow of 1.25 times the loan payments for businesses with real estate and 1.5 times the value of the ...Read more",
+      "breadcrumb": "https://gosuperscript.com › news-and-resources › what-i...",
+      "highlighted_terms": [
+        "EBITDA"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 77,
+      "rank_group": 7,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "What is ebitda and how is it calculated reddit"
+        },
+        {
+          "url": "",
+          "title": "What is ebitda and how is it calculated in excel"
+        },
+        {
+          "url": "",
+          "title": "How to calculate EBITDA percentage"
+        },
+        {
+          "url": "",
+          "title": "How to calculate EBITDA from income statement"
+        },
+        {
+          "url": "",
+          "title": "What is amortization in EBITDA"
+        },
+        {
+          "url": "",
+          "title": "What is a good EBITDA"
+        },
+        {
+          "url": "",
+          "title": "Is EBITDA profit"
+        },
+        {
+          "url": "",
+          "title": "How to calculate EBITDA from gross profit"
+        }
+      ],
+      "searches": [
+        "What is ebitda and how is it calculated reddit",
+        "What is ebitda and how is it calculated in excel",
+        "How to calculate EBITDA percentage",
+        "How to calculate EBITDA from income statement",
+        "What is amortization in EBITDA",
+        "What is a good EBITDA",
+        "Is EBITDA profit",
+        "How to calculate EBITDA from gross profit"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 78,
+      "rank_group": 68,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.fremontbank.com",
+      "url": "https://www.fremontbank.com/powerhouse/managing-your-finances/ebitda-depreciation-and-amortization",
+      "title": "What's EBITDA and what does it tell me about my business?",
+      "description": "Jun 4, 2024 — If you choose the second option, you can calculate operating income by subtracting operating expenses from gross income. What are depreciation ...Read more",
+      "breadcrumb": "https://www.fremontbank.com › managing-your-finances",
+      "highlighted_terms": [
+        "calculate"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 79,
+      "rank_group": 69,
+      "position": "center",
+      "serp_features": [],
+      "domain": "morganandwestfield.com",
+      "url": "https://morganandwestfield.com/knowledge/ebitda/",
+      "title": "EBITDA | Definition, Formula & Example - A Complete Guide",
+      "description": "EBITDA is used to measure mid-sized business earnings. Calculate your EBITDA here, use a multiple to find your company value, and begin selling your ...",
+      "breadcrumb": "https://morganandwestfield.com › knowledge › ebitda",
+      "highlighted_terms": [
+        "EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 80,
+      "rank_group": 70,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=eH4ex5q_j1w",
+      "title": "How to calculate EBITDA?",
+      "description": "You can calculate EBITDA in two ways, if depreciation and amortization is split out as a separate line item in the income statement.",
+      "breadcrumb": "18.4K+ views  ·  9 years ago",
+      "highlighted_terms": [
+        "calculate EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 81,
+      "rank_group": 71,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.consolidatedfunding.net",
+      "url": "https://www.consolidatedfunding.net/ebitda",
+      "title": "How to Calculate EBITDA",
+      "description": "EBITDA · Earnings Before Interest, Tax, Depreciation and Amortization · What is EBITDA? · ​ · The EBITDA metric is a variation of operating income (EBIT) that ...Read more",
+      "breadcrumb": "https://www.consolidatedfunding.net › ebitda",
+      "highlighted_terms": [
+        "EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 82,
+      "rank_group": 72,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.ionos.com",
+      "url": "https://www.ionos.com/digitalguide/startup/grow-your-business/what-is-ebitda/",
+      "title": "What is EBITDA and how to calculate? - IONOS",
+      "description": "Apr 30, 2025 — EBITDA is an acronym that stands for “earnings before interest, tax, depreciation, and amortization.” As an economic key figure, EBITDA ...Read more",
+      "breadcrumb": "https://www.ionos.com › ... › Grow Your Business",
+      "highlighted_terms": [
+        "EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 83,
+      "rank_group": 73,
+      "position": "center",
+      "serp_features": [],
+      "domain": "foundr.com",
+      "url": "https://foundr.com/articles/building-a-business/finance/what-is-ebitda",
+      "title": "What Is EBITDA? A Clear and Simple Guide",
+      "description": "Aug 26, 2021 — The second is to start with net income. Your EBITDA margin may vary depending on which EBITDA formula you use. How to Calculate EBITDA Using ...Read more",
+      "breadcrumb": "https://foundr.com › Articles",
+      "highlighted_terms": [
+        "EBITDA formula"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 84,
+      "rank_group": 74,
+      "position": "center",
+      "serp_features": [],
+      "domain": "quickbooks.intuit.com",
+      "url": "https://quickbooks.intuit.com/global/resources/accounting/ebitda-and-ebitda-formula/",
+      "title": "EBITDA: Definition, Formula, and How to Use It - QuickBooks",
+      "description": "Jul 29, 2022 — EBITDA uses a multi-step income statement formula: revenue minus the cost of sales and operating expenses plus non-operating income. The income ...Read more",
+      "breadcrumb": "https://quickbooks.intuit.com › ... › Accounting",
+      "highlighted_terms": [
+        "EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 85,
+      "rank_group": 75,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.mysmartrend.com",
+      "url": "https://www.mysmartrend.com/articles/ebitda-explained",
+      "title": "EBITDA Explained: Formula, Example, and Limits",
+      "description": "Nov 22, 2026 — EBITDA is earnings before interest, taxes, depreciation, and amortization. Here's how to calculate it, what it's used for, and the real costs it ...Read more",
+      "breadcrumb": "https://www.mysmartrend.com › Articles",
+      "highlighted_terms": [
+        "EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 86,
+      "rank_group": 76,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.revenued.com",
+      "url": "https://www.revenued.com/articles/business-cash-flow/what-is-ebitda-a-key-financial-metric/",
+      "title": "What Is EBITDA? Meaning, Formula & How to Calculate It",
+      "description": "Nov 19, 2026 — EBITDA is earnings before interest, taxes, depreciation and amortization. See the formula, a worked example, and what counts as a good ...",
+      "breadcrumb": "https://www.revenued.com › ... › Business Cash Flow",
+      "highlighted_terms": [
+        "EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 87,
+      "rank_group": 77,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.affluentcpa.com",
+      "url": "https://www.affluentcpa.com/ebitda/",
+      "title": "Understanding EBITDA: Definition, Formula, And ...",
+      "description": "Sep 13, 2024 — EBITDA stands for Earnings Before Interest, Taxes, Depreciation, and Amortization. It is a financial metric that measures a company's ...Read more",
+      "breadcrumb": "https://www.affluentcpa.com › ebitda",
+      "highlighted_terms": [
+        "EBITDA"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 88,
+      "rank_group": 8,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "What is ebitda and how is it calculated reddit"
+        },
+        {
+          "url": "",
+          "title": "What is ebitda and how is it calculated in excel"
+        },
+        {
+          "url": "",
+          "title": "How to calculate EBITDA percentage"
+        },
+        {
+          "url": "",
+          "title": "How to calculate EBITDA from income statement"
+        },
+        {
+          "url": "",
+          "title": "What is amortization in EBITDA"
+        },
+        {
+          "url": "",
+          "title": "What is a good EBITDA"
+        },
+        {
+          "url": "",
+          "title": "Is EBITDA profit"
+        },
+        {
+          "url": "",
+          "title": "How to calculate EBITDA from gross profit"
+        }
+      ],
+      "searches": [
+        "What is ebitda and how is it calculated reddit",
+        "What is ebitda and how is it calculated in excel",
+        "How to calculate EBITDA percentage",
+        "How to calculate EBITDA from income statement",
+        "What is amortization in EBITDA",
+        "What is a good EBITDA",
+        "Is EBITDA profit",
+        "How to calculate EBITDA from gross profit"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 89,
+      "rank_group": 78,
+      "position": "center",
+      "serp_features": [],
+      "domain": "smemultiples.com",
+      "url": "https://smemultiples.com/what-is-ebitda",
+      "title": "What Is EBITDA? Formula, Calculator & Examples",
+      "description": "EBITDA stands for Earnings Before Interest, Taxes, Depreciation and Amortisation. It is a measure of a company's earnings before these expenses, helping ...Read more",
+      "breadcrumb": "https://smemultiples.com › what-is-ebitda",
+      "highlighted_terms": [
+        "EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 90,
+      "rank_group": 79,
+      "position": "center",
+      "serp_features": [],
+      "domain": "investinganswers.com",
+      "url": "https://investinganswers.com/dictionary/e/ebitda",
+      "title": "What is EBITDA - How Do You Calculate EBITDA?",
+      "description": "May 27, 2021 — The EBITDA formula is easy to calculate. Just start with a company's net income, then add back interest, taxes, depreciation, and amortization.Read more",
+      "breadcrumb": "https://investinganswers.com › dictionary › ebitda",
+      "highlighted_terms": [
+        "EBITDA formula"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 91,
+      "rank_group": 80,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.futrli.com",
+      "url": "https://www.futrli.com/post/ebitda-definition-how-to-calculate-it-and-pros-and-cons",
+      "title": "EBITDA - definition, how to calculate it, and pros and cons",
+      "description": "Oct 13, 2021 — The term 'EBITDA' is short for earnings before interest, taxes, depreciation, and amortization. It is a formula for a business's financial ...Read more",
+      "breadcrumb": "https://www.futrli.com › post › ebitda-definition-how-t...",
+      "highlighted_terms": [
+        "EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 92,
+      "rank_group": 81,
+      "position": "center",
+      "serp_features": [],
+      "domain": "thecorporateinstitute.com",
+      "url": "https://thecorporateinstitute.com/what-is-ebitda-how-do-you-calculate-it/",
+      "title": "What is EBITDA? How do you calculate it.",
+      "description": "EBITDA stands for Earnings Before Interest, Taxes, Depreciation, and Amortization. It is a financial metric used to measure a company's profitability…",
+      "breadcrumb": "https://thecorporateinstitute.com › what-is-ebitda-how-d...",
+      "highlighted_terms": [
+        "EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 93,
+      "rank_group": 82,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.fe.training",
+      "url": "https://www.fe.training/free-resources/accounting/earnings-before-interest-taxes-amortization-and-depreciation-ebitda/",
+      "title": "What is EBITDA - Formula, Definition and Explanation",
+      "description": "Aug 15, 2019 — EBITDA, or earnings before interest, taxes, depreciation, and amortization represents the recurring cleaned operating profit of a company before ...Read more",
+      "breadcrumb": "https://www.fe.training › Free Resources › Accounting",
+      "highlighted_terms": [
+        "EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 94,
+      "rank_group": 83,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=_qs7ivwZSIo",
+      "title": "How to Calculate EBITDA",
+      "description": "How to calculate EBITDA from your own P&L. Banks, bonding companies and buyers all look at it. Steve walks contractors through the EBITDA ...",
+      "breadcrumb": "420+ views  ·  2 years ago",
+      "highlighted_terms": [
+        "calculate EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 95,
+      "rank_group": 84,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.intelectium.com",
+      "url": "https://www.intelectium.com/en/post/que-es-el-ebitda",
+      "title": "What is EBITDA: formula, calculation, and example",
+      "description": "Dec 1, 2026 — What is the EBITDA formula? EBITDA = Operating profit + Amortization. If starting from net profit: EBITDA = Net profit + Income tax + Interest + ...Read more",
+      "breadcrumb": "https://www.intelectium.com › post › que-es-el-ebitda",
+      "highlighted_terms": [
+        "EBITDA formula"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 96,
+      "rank_group": 85,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.bsbcon.com",
+      "url": "https://www.bsbcon.com/us/financial-forecast-services/ebitda-meaning/",
+      "title": "EBITDA Meaning | Bsbcon",
+      "description": "How to Calculate EBITDA ... Example of EBITDA Calculation: for a company with the following values: ... Solution: Add these figures together: $34,000 + $1,200 + ...Read more",
+      "breadcrumb": "https://www.bsbcon.com › financial-forecast-services",
+      "highlighted_terms": [
+        "EBITDA Calculation"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 97,
+      "rank_group": 86,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.thestreet.com",
+      "url": "https://www.thestreet.com/dictionary/ebitda",
+      "title": "What Is EBITDA? Definition, Calculation & Example - TheStreet",
+      "description": "Oct 4, 2022 — EBITDA is the acronym for earnings before interest, taxes, depreciation, and amortization. As its name implies, it is income before interest ...Read more",
+      "breadcrumb": "https://www.thestreet.com › dictionary › ebitda",
+      "highlighted_terms": [
+        "EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 98,
+      "rank_group": 87,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.mpeslearning.com",
+      "url": "https://www.mpeslearning.com/blog/what-is-ebitda",
+      "title": "What is EBITDA? Formula, Calculation, and Example ...",
+      "description": "EBITDA is a financial metric that measures a company's operating performance by excluding interest, taxes, depreciation and amortisation from earnings. It helps ...Read more",
+      "breadcrumb": "https://www.mpeslearning.com › blog › what-is-ebitda",
+      "highlighted_terms": [
+        "EBITDA"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 99,
+      "rank_group": 9,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "What is ebitda and how is it calculated reddit"
+        },
+        {
+          "url": "",
+          "title": "What is ebitda and how is it calculated in excel"
+        },
+        {
+          "url": "",
+          "title": "How to calculate EBITDA percentage"
+        },
+        {
+          "url": "",
+          "title": "How to calculate EBITDA from income statement"
+        },
+        {
+          "url": "",
+          "title": "What is amortization in EBITDA"
+        },
+        {
+          "url": "",
+          "title": "What is a good EBITDA"
+        },
+        {
+          "url": "",
+          "title": "Is EBITDA profit"
+        },
+        {
+          "url": "",
+          "title": "How to calculate EBITDA from gross profit"
+        }
+      ],
+      "searches": [
+        "What is ebitda and how is it calculated reddit",
+        "What is ebitda and how is it calculated in excel",
+        "How to calculate EBITDA percentage",
+        "How to calculate EBITDA from income statement",
+        "What is amortization in EBITDA",
+        "What is a good EBITDA",
+        "Is EBITDA profit",
+        "How to calculate EBITDA from gross profit"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 100,
+      "rank_group": 88,
+      "position": "center",
+      "serp_features": [],
+      "domain": "bfccapital.com",
+      "url": "https://bfccapital.com/blog/what-is-ebitda-meaning-formula-and-calculations/",
+      "title": "What is EBITDA? Meaning, Formula, and Calculations",
+      "description": "EBITDA is overall calculated by adjusting the operating income, i.e., EBIT, for non-cash expenses – add-back depreciation and amortization. Let's assume that ...Read more",
+      "breadcrumb": "https://bfccapital.com › blog › what-is-ebitda-meaning-...",
+      "highlighted_terms": [
+        "EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 101,
+      "rank_group": 89,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.wafeq.com",
+      "url": "https://www.wafeq.com/en/learn-accounting/accounting-principles-and-concepts/ebitda:-calculation-meaning-and-traits",
+      "title": "EBITDA: Calculation, Meaning, And Traits",
+      "description": "Nov 19, 2024 — EBITDA = Net Income + Interest Expense + Depreciation & Amortization + Taxes. These formulas utilize data from an organization's income ...Read more",
+      "breadcrumb": "https://www.wafeq.com › learn-accounting › ebitda:-cal...",
+      "highlighted_terms": [
+        "EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 102,
+      "rank_group": 90,
+      "position": "center",
+      "serp_features": [],
+      "domain": "pilot.com",
+      "url": "https://pilot.com/glossary/ebitda",
+      "title": "What is EBITDA? | Pilot Glossary",
+      "description": "EBITDA, or Earnings Before Interest, Taxes, Depreciation, and Amortization, is a financial metric commonly used to evaluate a company's operational ...",
+      "breadcrumb": "https://pilot.com › glossary › ebitda",
+      "highlighted_terms": [
+        "EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 103,
+      "rank_group": 91,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.awesomefintech.com",
+      "url": "https://www.awesomefintech.com/term/ebitda/",
+      "title": "What is EBITDA - Formula, Calculation, and Use Cases",
+      "description": "EBITDA, or earnings before interest, taxes, depreciation, and amortization, is a measure of a company's overall financial performance and is used as an ...Read more",
+      "breadcrumb": "https://www.awesomefintech.com › ... › Accounting",
+      "highlighted_terms": [
+        "EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 104,
+      "rank_group": 92,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.sofi.com",
+      "url": "https://www.sofi.com/learn/content/how-to-calculate-ebitda/",
+      "title": "How to Calculate EBITDA + EBITDA Formula",
+      "description": "There are two formulas for calculating EBITDA — one starts with net income and the other uses operating profit. Learn how to calculate EBITDA step by step.",
+      "breadcrumb": "https://www.sofi.com › learn › content › how-to-calcula...",
+      "highlighted_terms": [
+        "calculating EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 105,
+      "rank_group": 93,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.myaccountingcourse.com",
+      "url": "https://www.myaccountingcourse.com/financial-ratios/ebitda",
+      "title": "What is EBITDA? - Formula | Example | Margin Calculation ...",
+      "description": "The EBITDA formula is calculated by subtracting all expenses except interest, taxes, depreciation, and amortization from net income. EBITDA Formula.Read more",
+      "breadcrumb": "https://www.myaccountingcourse.com › financial-ratios",
+      "highlighted_terms": [
+        "EBITDA formula"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 106,
+      "rank_group": 94,
+      "position": "center",
+      "serp_features": [],
+      "domain": "invopilot.com",
+      "url": "https://invopilot.com/blog/ebitda/",
+      "title": "What Is EBITDA? Formula, Example and Free Calculator",
+      "description": "EBITDA = net income + interest + taxes + depreciation + amortisation. See a worked example, then calculate yours with our free EBITDA calculator.",
+      "breadcrumb": "https://invopilot.com › blog › ebitda",
+      "highlighted_terms": [
+        "EBITDA calculator"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 107,
+      "rank_group": 95,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.indinero.com",
+      "url": "https://www.indinero.com/blog/what-is-ebitda-how-to-calculate/",
+      "title": "What is EBITDA?",
+      "description": "Dec 12, 2023 — What Is EBITDA? How to Calculate and Why It Matters to Business Owners ... EBITDA, short for earnings before interest, taxes, depreciation, and ...Read more",
+      "breadcrumb": "https://www.indinero.com › Accounting",
+      "highlighted_terms": [
+        "What Is EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 108,
+      "rank_group": 96,
+      "position": "center",
+      "serp_features": [
+        "video"
+      ],
+      "domain": "www.youtube.com",
+      "url": "https://www.youtube.com/watch?v=9oHbN90h_HU",
+      "title": "How to Compute EBITDA in 2 Minutes",
+      "description": "How to calculate EBITDA in 2 minutes, straight from your own P&L. Banks, bonding companies and buyers look at EBITDA first, ...",
+      "breadcrumb": "31.5K+ views  ·  3 years ago",
+      "highlighted_terms": [
+        "calculate EBITDA"
+      ]
+    },
+    {
+      "type": "organic",
+      "rank_absolute": 109,
+      "rank_group": 97,
+      "position": "center",
+      "serp_features": [],
+      "domain": "www.mysa.io",
+      "url": "https://www.mysa.io/glossary/ebitda",
+      "title": "EBITDA : Definition, Formula and Calculation",
+      "description": "An acronym for Earnings Before Interest, Taxes, Depreciation, and Amortization, EBITDA provides insight into a company's profitability from core business ...Read more",
+      "breadcrumb": "https://www.mysa.io › glossary › ebitda",
+      "highlighted_terms": [
+        "EBITDA"
+      ]
+    },
+    {
+      "type": "related_searches",
+      "rank_absolute": 110,
+      "rank_group": 10,
+      "serp_features": [
+        "related_searches"
+      ],
+      "position": "center",
+      "title": "People also search for",
+      "links": [
+        {
+          "url": "",
+          "title": "What is ebitda and how is it calculated reddit"
+        },
+        {
+          "url": "",
+          "title": "What is ebitda and how is it calculated in excel"
+        },
+        {
+          "url": "",
+          "title": "How to calculate EBITDA percentage"
+        },
+        {
+          "url": "",
+          "title": "How to calculate EBITDA from income statement"
+        },
+        {
+          "url": "",
+          "title": "What is amortization in EBITDA"
+        },
+        {
+          "url": "",
+          "title": "What is a good EBITDA"
+        },
+        {
+          "url": "",
+          "title": "Is EBITDA profit"
+        },
+        {
+          "url": "",
+          "title": "How to calculate EBITDA from gross profit"
+        }
+      ],
+      "searches": [
+        "What is ebitda and how is it calculated reddit",
+        "What is ebitda and how is it calculated in excel",
+        "How to calculate EBITDA percentage",
+        "How to calculate EBITDA from income statement",
+        "What is amortization in EBITDA",
+        "What is a good EBITDA",
+        "Is EBITDA profit",
+        "How to calculate EBITDA from gross profit"
+      ]
+    }
+  ]
+}
