@@ -1,0 +1,148 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "what is ebitda and how is it calculated",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_0a671913a78b5b83006b2810d6d00c87d1a29ddc03580223a3",
+    "object": "response",
+    "created_at": 1797787862,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1797787868,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "rs_0a671913a78b5b83006b2810d7c2b487d1a6fea67752c8813f",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKBDcnvbh5LqswMtyoKn3xLfD3uf-ua0rJqOd4bHEnLV56d6Z4G3ejB-fzEyJonaI1QwGjPhMjvrgzWI1NuKwhodH7loZXVbUmD0SWHR4C0e9SpP1Oyij9P1W9maPrQU_drvbtS-SNzUpZPhpiP5SInxEOzETICwcFrqfdPXHBOmN89h2yYkTLHntiL98aMaoEcHP7kUJCmv1f-v-Y6PjqDEJpY_ohZ9RuIfDzDLaEmBMWeyOZfj0jsvWA67fd5ADUqEEg0mxzRpXUX0WALmDs4vjGxCyWCKyX5togdyFTRQ8tB8JQmOLunjgHiOjEVklqL-LnJg0irJp2-vg3mJ5Zk5URYrugvlhW5HHZoKmxTg5kuxZNTgCIwhq2omvmljgZpQ8SStfTayTitTjYowwG8ZA_7tKpBSZ5_96EmE7RA7CGsxdVAZhVhwVy8MLXdDeWXXGn696li0BRYVeeUmsIQuT0yykHJYse36mYyqnlU0rzceKUpls--d2FSFUvKzBzRmN59Wyydxh4nM167vvRdMlDfBJqdPdiNqQY6K0BEVx14DZ52ND5vNXLknjILHVpmrCY5RUlb9IrAAKpdjtGndxkxGwLlUO3nlJ8cczpOtgZdhOZb_aXeF71ib010NN1HALiaEC9bffOXyTit_Idr4E1bHW_yv-iBTpt1digVHmaWngs2QtwnkmoCcjjvh4_XrE9VWjDXkXMAjCf6U95jlkYY8Tex6hpnhM_R9JERHtmgEqBz6gLzhOjOu9RaVdcekISQSm8Hg_7WkyCkeyZLYOPvJuPA6XnO9X5iC3QGEWN2DFGsyGE8ms_2IzCRlBTJ3rFHb_AAiYQ_eivGuuv12_Q90unf2gcVJso8atCvuUeZ2gd2l9MhkiaZv8XgKy89OmShE9g2aLH0eUsPAVUvzf_pcKQc6ubPPfhFIOuP5WXza3_km1H_f6GCuA894k4LpxOaIv2gnKytPn2-dLFSfkRnlkknTX6HIj5OySiTSTkn9X13XYOSVP00r8DRyRmMPNCi8KpaALWjtbolvjZa7z4HU6yeCXz_xi5HNEXPlRB0uikjHwkxiHsJveUWP578PL0ZCkrx1DAq_N73EjjvEH8CGw1Wnna_rt4wvOeWwral2pKsFF8eWP0giIqZ5y8mR_PVQBVsVVmeiwHSJp66I5Mrviu2Tini7ckHokqarlO-tp01lZ91qX3_CnTVPgDk4ncIAEZjyyBwsgpcma2mB1ZK526Ifn73_CkkRv3r_9HLJDvxTJxxIuQ7wom5aHabOjzqOy7GZ1Of_b-vOpXXsR8g6BqTrOFp8h-bn0DwtQgtzFooCOZAdNhKk3XfPc2cMWxE3mjcvyLCSV7-AYFi3wmgWvTxctbUZfIP0D6E5UqM_xT_nTdz-ajQcqlKY3R4yVsQl1AYiDVnKwAxXZIMAuK7n-OA7d1sMpuZbS4AznrkIrsFwayXn9682h-wcjNoKtXhr9t-Ra5tElLx42_mdeJwdCHHvIxROyXaooK5YeCM1D-aj4sE5HaXJsUkkx1eLqgx2jebLdiz7esAJAGT-aId2X2NvgW0i5L9OTYBY7K9_Uo8e2diM4-6iL3TqoDwjCJHk23EsEPjIFla7vZt-u_xi4Hy1-f2bSCRZxL-TmePvCP9mc2l5cRkF_6zPQ6SqH3WPPVl8EJUYksmyb9-dcMHOOfIQaMx-l-E-d-1Sw2yq2sxNP8NNPwlh3G0tVdujCa_Qs9vCK0BHEFn6aNGQHsXdxl85N9c3gQKksgztR4JHWqNl-tvO3yjvDaSotV3UjOzr53Ae2hcireTmUHz2g1pLZpfLsj-FVC0exZPGMT6M31td77oYfwlFDDkIJlnu7Er9FdagxF0SD4ZCibnKNM54oUnHTZH8NNYW9SR8USLCP2UwZ_umo0eFndQMS-wxOWLPVlNKVJ8padYbNophq4ReVri693CJvn1mL97ZC6QfMJ5anAS11noTnGxW6yOjseM23PbyMyURRJFYgpcLBYLPZOBAVrVfrRLZuTypwEY8sP9DwtlrRibgLgM-l8EcKk4KqfleaRCSR_bLcJkZlMPwRRcS9fmLl2-nTH8W8qG17jfHpiOkqybLC8J8WqvSl1lOtx5x7unl4BLRXj1F0BQRsUXacWISlFr_SBVslYrpX1p6W5HbT-oKJ3cxu3DbtRxZpFBSwM6J6OF6MX0AhrSEg7HQ5QWD6KdB8DmnBUsByebY_zHyZDZY1JnkssrDnsuFTbz-2jooEJ46kpNQFQbfEjUKBwV2fDzWmiDiwAdIEfwIOVNBKtGZ2vZC2yOlVAr6iBvjQnwumLZ2FaN4ElhBbUaDktOSy2sKf6OUNDJ6RJurb8PH-8GYmvvUplF_U_syOy7BrFBEfPcVbKkBvYVSYBOhv0rKuCEwjbgbzXMTd9R3O9Pk8OPQ_vzhvvYKWc9fvReRKUIgHwRUo-6-uzX4Xh6dw9Ec_AfoAex_7vzexiFlJQJHVOypWv62cYOZt9TcgCB5SOD1MEwRhFwSOXYJXzp_wbCRj7cspJyrl-51t83hXvuUAu74kClCBBhHZ9_ZpbKn_evlUWYItYUHjXYSy_uauag17CvMrOsPqIkgbxznM1oNKW97t5Imm42Zk2-q9xiaR6a7qeJPrPJZ_4aN18r9JCq2Iy8l-VcYz61CPh8XuchOnvYhpQjd2T2IWPJwt7MbIVlcvKeAM1U0dyQ==",
+        "summary": []
+      },
+      {
+        "id": "msg_0a671913a78b5b83006b2810d8146887d1adca614a96dc8122",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "**EBITDA** stands for **Earnings Before Interest, Taxes, Depreciation, and Amortization**.\n\nIt is a profitability measure that estimates how much a company earns from its core operations **before** the effects of financing decisions, taxes, and certain non-cash accounting expenses.\n\n## How EBITDA is calculated\n\nThere are two common formulas:\n\n### Formula 1: Starting from net income\n\n\\[\n\\text{EBITDA} = \\text{Net Income} + \\text{Interest} + \\text{Taxes} + \\text{Depreciation} + \\text{Amortization}\n\\]\n\n### Formula 2: Starting from operating income\n\n\\[\n\\text{EBITDA} = \\text{Operating Income / EBIT} + \\text{Depreciation} + \\text{Amortization}\n\\]\n\nWhere:\n\n- **Interest** = cost of debt financing\n- **Taxes** = income taxes\n- **Depreciation** = expense for physical assets losing value over time, such as equipment or buildings\n- **Amortization** = expense for intangible assets losing value over time, such as patents or software\n\n## Simple example\n\nSuppose a company has:\n\n- Net income: **$100 million**\n- Interest expense: **$20 million**\n- Taxes: **$30 million**\n- Depreciation: **$15 million**\n- Amortization: **$5 million**\n\nThen:\n\n\\[\n\\text{EBITDA} = 100 + 20 + 30 + 15 + 5 = 170\n\\]\n\nSo the company’s EBITDA is **$170 million**.\n\n## Why EBITDA is used\n\nEBITDA is often used to compare companies because it removes differences caused by:\n\n- Capital structure — how much debt a company uses\n- Tax rates\n- Depreciation policies\n- Amortization of intangible assets\n\nIt is especially common in valuation, using metrics like:\n\n\\[\n\\text{EV/EBITDA}\n\\]\n\nwhere **EV** means enterprise value.\n\n## Important caveat\n\nEBITDA is **not the same as cash flow**. It excludes depreciation and amortization, but it also ignores things like:\n\n- Capital expenditures\n- Changes in working capital\n- Debt repayments\n- Actual taxes paid\n\nSo EBITDA can make a company look more profitable or financially healthy than it really is if used alone."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 4452,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3712
+      },
+      "output_tokens": 520,
+      "output_tokens_details": {
+        "reasoning_tokens": 22
+      },
+      "total_tokens": 4972
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

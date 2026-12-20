@@ -1,0 +1,292 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "roth ira vs traditional ira which is better",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_0d5cf85ee9499b5d006b2810e7662c87d198bf631f20f1a854",
+    "object": "response",
+    "created_at": 1797787879,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1797787892,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "ws_0d5cf85ee9499b5d006b2810e8258887d1b6a3c3f4f5464042",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "IRS traditional and Roth IRAs contribution limits 2026 Roth IRA income limits traditional IRA deduction limits"
+          ],
+          "query": "IRS traditional and Roth IRAs contribution limits 2026 Roth IRA income limits traditional IRA deduction limits",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/roth-iras/backdoor-roth-iras-help-your-kids-keep-more-of-their-inheritance"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/iras/the-average-ira-balance-by-age"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/happy-retirement/you-may-want-to-think-twice-before-selling-these-assets-in-retirement"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-planning/year-end-tax-strategies-for-high-earners"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/retirement-planning/smart-tax-retirement-and-estate-planning-moves"
+            },
+            {
+              "type": "url",
+              "url": "https://theweek.com/personal-finance/dont-overlook-the-charitable-tax-deduction-this-holiday-season"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/newsroom/saving-for-retirement-iras-are-an-option"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits?ref=finco-services.ghost.io"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits?os=f&ref=app"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i8606?utm_campaign=roth-ira-five-year-rule-explained-2026&utm_medium=referral&utm_source=dailybaonews"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i8606"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i8606?utm_source=chatgpt.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/irm/part21/irm_21-006-005r"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p590a?ref=blog.savvynomad.io"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-dft/p590a--dft.pdf#page=6"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-prior/i8606--2026.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.fidelity.com/learning-center/smart-money/ira-contribution-limits"
+            },
+            {
+              "type": "url",
+              "url": "https://www.fidelity.com/retirement-ira/contributing-to-ira/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-prior/i8606--2026.pdf#page=4"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p4491.pdf#page=14"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-dft/p590a--dft.pdf#page=42"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-prior/i8606--2026.pdf#page=3"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p590a"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0d5cf85ee9499b5d006b2810e9f1d887d1b82cbf2342ac16c5",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKBD0tLCsli5fMZxKGkEWhnvZdmuMiyeQMtoF4hO8WoSArrJj_KJX6RYSnQZOtV5ecorDc_1mfXsc1_5T3tKbUra8loFXn1ZPkpCi3q3UoIM-gQch_k558MGVYDdym1u53_gMAUHimQ0YbN82fEP50I-x8BTXeHkzl3dhLBCf40aCosfft3y8-oos_YH3SYyKDh0ib-amyx36ns5VvBLiCuUEFd8yLRuheVA5aaAOsfqKazu6nEiG6yizL9AOQmd6IcvlpTa0FBI7cLqoDzADviP0WtBaz5IfP0M11Zr_Zjkej9dOGac7Ad_GA2QNvG6JFU7O3u7FLNlV5oG9cZEk4o05Dv6HVII9AxnObQVdc49DA01HpFSUaQC4Mus_Gy9JQaEv4XdYNL0HslaqT-j21GLn83950btotSnXPRVGDpb8Slq94hnLa1xS85gRV0DQkiZxjd3-H-KUL5lOvgjOtieP6eF8jDXLpYWxTgFoQCIA6boaimtTizVw5VaFCve7-h0I-00z9f0gzBDxp7_nxlRQyrcRf2lirq8AMG987JNwZoh3knloKueFugenf-nZriTzCMCYdtqUgk9gc-u8lnnLzHsXnJzT_9QypfAOKmZqm7_ji_9KJOLRydVgwIgd2e35dK5nKnhdVcOWV9OYriLBTzwbwRy_si0sns-0qxjmd6qC_t_roiD3NBuG44Z2i2VU_WRU_OYq0A9AjrUBr7Cd3RrA0dq-DV4w6fRFB1nK1nfZaB_fv73eeERRMXK7a-00ouuvmkuuDjrG5-L7teNXVsADGjK5oYgsEehaZlr82y4I3jy2TMP9XFe43e8AggOcX7MI5yWG74Jk5-7ly6iwbDgR5h3DKrivCpAyqwYE8wVqwfV6nJDOgyRVwIwbFWKtVfxGCBrHyWEtbLbOWDlsqD8raXf6nOQZxck-RVn5J-6JCtECJXfZ2zl3gR7lLNXtMZyKMK_rf1lzZnD6OMlcp-dn49nedhKupRd5PlVx8uAlx7t1IVizUL4DkvHUyTbNG7vsRKleWyN2MXfoXIZYFAPWSsOB2Yqp3uMvYkOpu4kM4p4uKQ49V06lg8qAlwdU5BRDXMDGjXKerAWIV8XMuo_-coPxIo1O8ggMcTDqGvhwK-mpQTAtUjI58YkjglXUo9Q6D9nXOjx_mo4V65-gpgXVp7Z7ggRQ9DSgdNZ1-C49YwenX0VzF0aRbDhbnTctbHkoCGmov-Vmt2D1IBq3L2LZzj08Ut295WVVSIfU89fmCNpXgFwDoM12baGKub9L0oihhYILe93X39fDvGsKQh4r7ZAzMW63jhPR0k_j_-cTbUnNeqBG_oiFvW4JQQN9fgrjN8adG7Q338uEcbxVbxuYPDrb0P0lw83UdRZwvj2beDT43LFUEdowSAoSAt0oRCgrrtXDJZpR4w_lnBXSN_pc0yTH9Wichyg_xTHyMAD3kzd48ADaNYdP5xOwa-9bV4PkHVbjdv3rBk_wi7CGVdGzbYr4dSCFT7Tepj017i3TVzOCxDm7KfUt-n7OTuQI9hQuOAQqIgjimGXMAuaUyetPqeW0a4znIRBf_V7dkYT43q6et9AOGxzZTT_oL6-R5ZpxeUgpQkGBZGg8x3HC4-GJrDP_ii-XCcYzTDALnTVtfPd7H8YKzJc9kT2VD2k9boraRK-HcwUzTyHrpE6RKLWtgupdheXCkFcECRJilqHIDLmuEMLdkwWC2vd5Gsj9AEni28S2qSB3ChfvYa-Q3TroQfM8EaqQvHdj2gZ5V9dTCwxEHEYFbW0D7V2wVkyE914YqmUAGroB07r9TsEnXBkG-T0vLAlwBCiP9guGX95RIodtdZwT1w_PNGqRsfbNEeW_qwniPsFRzLfK4R4uxBjZKoUfhZ72n5O2-TJwXv8ieNNS_GRlIWqZBhRW-t6w3vx4Exwj8Jr1lH_r3Jz96c7FSL1ABzH3j_s4u2VSKWYvm0u9pSMVy37cvSYR0UdspJkALZWrvzDyC9awDOqgw7QGAAkYoshzZeOfqOFjmGgPHyQDaBJDW_uXyT8vVdr0ex4OgVCT22XzO9RaJHCmaqyK4wAKk87Cxo1pdNZJSUcjbhRDlxz3llroalWKcpBCr6KuzLkP6Rfur6pnUta7cD0yVEavItRJOXTDwZCBeDNKn68Z8M8FrYxeboW0gU3iwvpthMC2F_tizSDuU7g_rtYTSkfH4GyvolW1XOrkelei350oVRnk06RSY2UIOEljJ0f3lituI2zhwXkFnyS74bRVRizyaLqgRky9mKGDgE5URGLTghxcnLqKbvBaVbfh7Yo1izPa9HZcEWxoML2ILkoRnspQ9iZ5IE0i7MS3a2qR3gMImcxLcRRZsvrXtdhWz6I7ofOwSdfN97auBQ-ogTrOz26KsZKBWfJkJ8oPmGU7eQ1Gdjm1QBtVOs0uw9Bemc9MK1fQSBHLlDnpT975kLlbNdJBQ_axoTt8o0kNj-GaxYWlFiO4gEOvPlwDfpMDwyNFsggGaWnz38KEhwtrcdDiA2Gw15K4dIauNNQm-CLpPCtaUt1fRAZJCtMlaCkM97s9GpWntJxYXlukfEY8P6nhWi1TxCiMzSvmbxf_7jmkgZkxCPpaGLXPT5ArsuqTSrHz4Aydzsb8mS0E1lHvUw0Ep0U9Vv34IIf0ScZVJ2uOrkKPMmQtT2-_kMg17mTLCNJN7AXHPC6Wc2UAnAJqboWGsA4OHP6HwHypSBoh-cfgXGpTxVdPjW6HbGpZl7QgpQvfQ37pF-T1V3_7GTowAg==",
+        "summary": []
+      },
+      {
+        "id": "ws_0d5cf85ee9499b5d006b2810ea4bec87d18f2c064a2e6b20bf",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "open_page",
+          "url": "https://www.irs.gov/newsroom/saving-for-retirement-iras-are-an-option"
+        }
+      },
+      {
+        "id": "rs_0d5cf85ee9499b5d006b2810eb31c887d1a3dc6ee9a7878b71",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKBD0z8rpgw-Ybsq4VGEC4c003NoZj6HTOFah_2U9Nq2xcvBgRdSfFMof7PfypTct7S0anTgUo20ONutM39EnrLLdAogDQgrwiq4efKOHyQjFx-GHcCsXcTip1go_RM5I8DFZJaEw3q6bAqQw0d1IUR5dWkXRIG6Gk4_a93Jt527q89XYBC7d6SNdkeEUGMyzFSxzsxd7EO0UGjgCZ3pco7AmBFGPsmQPnu9tfqXm0R_v2TbZ0fdTRBw-GK_j5U_b3Yb4oHcn3yK1QSWpRv5kSL5UjX3xhAFBnsA_Q0-6EHRZXiW28L_Zzjk2sAaSe0hUsvCh1yXF-ON6pv52H58G09v7oj_YjFmXpMAUxz6kH12W1IqsbqB7AcEIN4LoAxEx5l1NTgEfyPFYQqDbCoXX6aRvVY01zK2m_lT5BcqfmBhJKNcIkMPcXoTCEIrV2TALpw_gbdFv7D0GLkjtnnIXR0qX4B_AYTjH_nRFrOC9kfAGpzstgkaUSK1LF6SojfjFZu_dcSQm9hIkBick2p9pBHNbtby0LmgHgUt2r3PWMKSQlmagNfcLZXzGDQbwUYRjfFKBEqy8t75qEUnqF3Krbif5Uavf9pGamPLulQMAJMyjJNBevos7UFrihnE4S3M_GiK-HlDdpIaRJvpvd7_iF_f-iHpXYK3nWrwGxAnvBUVpwxPD7ho-QCM5hEOh63mlR_WAU46ET7gt9-uU8n1m3Xl8FYWwEaniZsF59M--F9SytK-P5xo7FwxQRhYX4q4g48TkMmjmtjEuDL2VjaFt0ZpUt6fm37mjGqFiM4IpDWX2eYkXb6Oid5C2PD27cU9GeqekFLjSQk5goHISndnvpbyQwUlWXOcoPdE8yjJC4RTqRmq2ERq83kx5MNBP-oSH7aYsIAIwv_MwU1T0RSX0jKOHECIGyNVl3ki47b8zJM8us3TwZrKd5mkoqOUL4Hops5d8KLWC-WreOmv41Zbs3NwstqgipOSt1pQrHgJRU6DLD-DrIhOpcoSMS6mWLrYKMNHT_065z8kEKi7KNHMsd8jqRvrtnoq-FAo3h40kSjAysEI1GWmtEO5riEJiWfhSJB5yloHZPotNoZchVSLvTFqY8U9TT1XO2WmuVJmzXGMLv2y76VuuscCpc8C19cS-JUrC5591ZpWgM8pHUHgcbGAQNZLF1cgz6XAD7I7kwkkuligQel3CWErRJBPxCQLWIgQdeNgQgnyMExjtuioRHvPtvlRYVYejdd3P9FGZWb8T0SLHfHXWIJfXWar8FCf2Ir0MO97MFGPnoPCV1wfYEVEFV9DhUESnOzuHPwtYqqS8KvEoaKET0aIh2x1DPxnLeTMX4Rf685OzagFRpVIpRL0B8J8dBJSBrG_M0-gt10jyHe47wByf9HFI2j7yKYenhL7Ye-hoO1BAtOkKx3X28bX8ybDSGE9JbEiRmQhZ0_z_hJBwVe4Kak_9MPSsRu7LY99BxR6iEL6Qb8G7tjoBTvQulrnfos39omVvNfgJrETaQnxwK1B0Lw6LANT31oVHKY0PdBsyNjUMHrEsAEqeOB0d3YSH6BvCLW8ooCLcJ7Bc_13thlsjrFTR8bHLt22WwWsKK8WbEdD6jR8eveOO1prQMuwjhvM6vZwPvMrlnIojB2remkMp-XbSPHZ11rQS7hjGQOTrA1lyno0AbJPqZ0y7oTm_F_P5tIsUrtC30fsBm8SPi8xGC0T3VKK9dXv083neIU7ylhHlT6lsbKNyzjdeOZop2-YuEAns3mGi2TUgHA1eDDtbhmOPSOusEgyx96BUwkvFJFwdwFgE8drHPg18ra37LExKZBB5IOrzR5jtIs1xgkSgUK0Gc1WHB64mmHOSEGjv2eqO9-_HnnIU-1lyymJmIMW-dbWlskA6nU2oKdZrIRfPjFnMKzAgfY-j4u7aVx3np5GyqObUiaCQZWW5dPhgqnp0MBph3Lcy9Gs4NELUFBx7iMxTbN9AO2tGo-mRVgz1RmPeX9gCNFleA59zvcNfdh-jLPPYpOzTfl7oPnJNzpNBzKhfhymKQKBrcZkTqp1bonTSqAoemWmuvTe25mw5jQp9Jbxf0ggg0TxhuA0d6tK2i3fepPW5m19tWe0rlP3vLC53FnQjV2gHYPBtzfbGyDA2KTVkFRxyedjIKKkJ3KdrgDpivIf0MvayLhYGDcPYxXtV0rrriamzv-azU-2CBLQfV22yjsMZ35bOm3m1dXU3wPXetnK7k0NrrtE5qK1eft2LMLqurQ37H0OPJ0MNQ9zMAp6xc_dvcBOY_4ALgu8lwtFARSSW49G6YWVPYxlKWVGWdq3w-PRdke0P0iPF8yV7-ndhK9O9BFE7DkCWioWHWplR0ZeSISqmhrq7MWLaaEr6bhkhMtnoPuhgfAEEyE_xHxZc3eO6GAtQ2R2ClbNx9Kza7jvqmbZ-XamrC0tImu023ChfPjYe5-7MTCCux8cqB5NS6HumCMLLxCUOJO3H7Mzx9E_eqAoF2aOfZYns2d2nfL5gUnP2oQfWUvD-kQwLJXqA_UD5BiUzbWpPYjHUF8y7jCN4TjsK7D2IUID1E_lVAyqFfYg_rKkhppnclqq1Z51w9kkj4gGmjmXYpP9cT7XUQrThT6iETff7CHEHsesSXsAnAxRIclgLGvXvJZp17lUe5iLGWds9hRD6L38sMgDhi0MLYeC8-B0zxuehGU4vFRJm7VW7PRZA7yQz9mjMdrYRW5OfYRoRJswklOs6CjgryTPGz8pJmK1KNdzxIPKX25Kp2G8bXkWXRGDnFmoB1ZLVJS8R4FE03TB3n1kJHf87GN5kFGwFu9KuJ9CJCbyds__UwliWFZVWjY-TLYHwjyENs5IPF1NaK3Y_ocDMsx6KoWYnj8m8fOlkhGNFDBcCFj102mMdRTmj3wBwsmT8VvIK1sWxNyWCUD6d5vLUcUG_7acswxaKn_Zif-xL63qzOcf062iSnGAb8sehgUJqzPFyFA7Q9wt_9nMb5p9eR8iTh5GdpqVxivSPf626IWLXTmOPKtskglHtg0lXX6cCM06NBw-CgYkPns02d5FdmURzVj8cxAmvVggCU6lfp91rON5KM0gM6bxruOh73adie-DHdeaT45NxjoopZwhD-eykavwG4WqdsR6sIpo5nRFRNknoi_ANTyJNt5iV8NVrcjHG5phIg18rbdxwAG_Ou1tfnApPwhWwZQmiY5L7AfoTbDOfOxyFNxtA97emhlXkppAM0DyZUAWtEw-bfRMr0IrN1xf3ysLGVpMpNhLUKBSLWx0OLR8W0IZlj6gFy8ttJuo5eUwENIeLJQM=",
+        "summary": []
+      },
+      {
+        "id": "msg_0d5cf85ee9499b5d006b2810eba70c87d18af4dff0f5a54aa1",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 1256,
+                "start_index": 1111,
+                "title": "Retirement topics - IRA contribution limits | Internal Revenue Service",
+                "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits?ref=finco-services.ghost.io"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1740,
+                "start_index": 1658,
+                "title": "Saving for retirement? IRAs are an option | Internal Revenue Service",
+                "url": "https://www.irs.gov/newsroom/saving-for-retirement-iras-are-an-option"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2525,
+                "start_index": 2380,
+                "title": "Retirement topics - IRA contribution limits | Internal Revenue Service",
+                "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits?ref=finco-services.ghost.io"
+              }
+            ],
+            "logprobs": [],
+            "text": "**Short answer:** For most younger or lower/mid-income savers, a **Roth IRA** is often better. For people in a **high tax bracket now** who expect a lower tax bracket in retirement, a **Traditional IRA** can be better.\n\n## Main difference\n\n| Feature | Roth IRA | Traditional IRA |\n|---|---|---|\n| Taxes now | No deduction; you contribute after-tax money | Possible tax deduction now |\n| Taxes later | Qualified withdrawals are tax-free | Withdrawals are taxed as ordinary income |\n| Income limits | Income can limit or prevent direct contributions | No income limit to contribute, but deduction may be limited |\n| Required minimum distributions | No lifetime RMDs | RMDs generally apply |\n| Flexibility | Contributions can generally be withdrawn tax- and penalty-free | Early withdrawals are generally more restrictive |\n\nFor 2026, the combined annual IRA contribution limit is **$7,500**, or **$8,600 if age 50+**, across all Roth and Traditional IRAs. Roth eligibility and Traditional IRA deductibility can depend on your income, filing status, and whether you or your spouse has a workplace retirement plan. ([irs.gov](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits?ref=finco-services.ghost.io))\n\n## Choose **Roth IRA** if…\n\n- You expect your tax rate to be **higher in retirement** than it is now.\n- You’re young or early in your career.\n- You value **tax-free retirement withdrawals**.\n- You want more flexibility: Roth IRA contributions are after-tax, and qualified distributions are tax-free. The IRS also notes Roth IRAs have **no required minimum distribution** during the owner’s lifetime. ([irs.gov](https://www.irs.gov/newsroom/saving-for-retirement-iras-are-an-option))\n- You may not get much benefit from a Traditional IRA deduction anyway.\n\n## Choose **Traditional IRA** if…\n\n- You expect your tax rate to be **lower in retirement**.\n- You want a tax deduction **today**.\n- You’re in a high federal/state tax bracket now.\n- You need to reduce taxable income this year.\n- You don’t qualify for a Roth IRA due to income limits, and a backdoor Roth is not appropriate or is complicated by existing pre-tax IRA balances.\n\nTraditional IRA contributions **may be deductible**, but the deduction can be limited if you or your spouse is covered by a retirement plan at work and your income is above certain levels. ([irs.gov](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits?ref=finco-services.ghost.io))\n\n## My rule of thumb\n\n- **Tax bracket low now?** Pick **Roth**.\n- **Tax bracket high now?** Consider **Traditional**.\n- **Not sure?** Roth is often a good default because tax-free growth and no lifetime RMDs are valuable.\n- **Can’t deduct a Traditional IRA contribution?** Roth is usually better if you’re eligible.\n\n## Example\n\nIf you’re 25, earning $55k, and expect your income to rise, a **Roth IRA** is probably better.\n\nIf you’re 55, earning $250k, in a high tax bracket, and expect to retire with lower income, a **Traditional IRA** deduction may be more valuable.\n\n**Bottom line:** If you’re eligible and not in a very high tax bracket, I’d usually lean **Roth IRA**. If you’re in a high tax bracket and can deduct the contribution, **Traditional IRA** may be better."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 14746,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 883,
+      "output_tokens_details": {
+        "reasoning_tokens": 159
+      },
+      "total_tokens": 15629
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

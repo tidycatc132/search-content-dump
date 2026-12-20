@@ -1,0 +1,141 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "cpa vs bookkeeper difference",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_01ccd5e254a87354006b2810cfbe6c87d18abfbb92ff0e2e89",
+    "object": "response",
+    "created_at": 1797787855,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1797787862,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "msg_01ccd5e254a87354006b2810d0928487d1b31edd81410c8519",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "A **CPA** and a **bookkeeper** both deal with financial records, but they usually operate at different levels.\n\n| Role | Main focus | Typical tasks |\n|---|---|---|\n| **Bookkeeper** | Recording day-to-day financial activity | Entering transactions, categorizing expenses, reconciling bank accounts, managing invoices, tracking bills, preparing basic financial reports |\n| **CPA** | Higher-level accounting, tax, compliance, and advisory work | Preparing/reviewing tax returns, financial statement analysis, audits, tax planning, business advisory, representing clients before the IRS |\n\n**Bookkeeper = records what happened.**  \n**CPA = interprets, verifies, plans, and advises.**\n\nA **bookkeeper** may help keep your books clean in QuickBooks, Xero, or another accounting system. They generally do not need a state license, though some have certifications.\n\nA **CPA**, or Certified Public Accountant, is a licensed professional who has met state education, exam, and experience requirements. CPAs can provide more advanced services, especially around taxes, audits, and financial compliance.\n\n### When you need a bookkeeper\nYou may want a bookkeeper if you need help with:\n\n- Monthly transaction categorization\n- Bank and credit card reconciliations\n- Accounts receivable or payable\n- Payroll coordination\n- Basic reports like profit and loss statements\n\n### When you need a CPA\nYou may want a CPA if you need help with:\n\n- Tax filing or tax planning\n- Business entity selection\n- IRS notices or audits\n- Financial statement review or audit\n- Complex deductions, depreciation, or multi-state tax issues\n- Strategic advice on profitability, cash flow, or growth\n\n### Common setup for small businesses\nMany small businesses use **both**:\n\n- **Bookkeeper:** keeps records accurate throughout the year\n- **CPA:** uses those records for tax planning, filing, and higher-level advice\n\nIf your books are messy, start with a **bookkeeper**. If you have tax, legal-compliance, or strategic financial questions, talk to a **CPA**."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 0
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 4448,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3712
+      },
+      "output_tokens": 430,
+      "output_tokens_details": {
+        "reasoning_tokens": 0
+      },
+      "total_tokens": 4878
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

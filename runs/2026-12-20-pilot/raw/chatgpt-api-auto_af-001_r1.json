@@ -1,0 +1,686 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "best accounting software for small business",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_0d995c35d0ef5919006b28108949d487d1b57221deec71ad82",
+    "object": "response",
+    "created_at": 1797787785,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1797787817,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "rs_0d995c35d0ef5919006b281089e57087d18f685a51d7e6310f",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKBCpMxqpe63aiWMOdqgtThVhktsGn26KW_kYyGJQJjaGjTNllT7fIwd-Mbxli9XM1bVrd9D0867x_gqgc0n_96RfntJuCiq5sXXoQAHWvRFBTvhkDtTT9R-ro442Tu_cZ7l5X9RLWlRbOr7C9-aQp_uPJ7DIa3C3JF4bOs84ZjlzQhyBXb_76L3mILolOqI58W9w15WyEbPP-7ueGu0iGbMizGMBPPedL_mVNtje0oXYPPALDhZ1p5rQCt0zSJJ2IEIXXqolgiI3Bg-xv7bvxF49jchE3JPcmQMqK-jKNxlZr9Pryrg2-TnejyfhQdk2DN1GqHqdZZPyHlXk3A5ByNZD8o4RyICVcWvQ4HMV5tWbKYLyHu40n0BJHAyzKbx5Bn-bxMiY7gJg63xhHuguWmf2YmFUKD9nlRA0sS332QqELC_cvaG78ecE5LFG7j_8_XVcbJ3FISTnQ7DdHYIwhtiC3Gi7--9czJ3LUw8GRGK4MH7pC3gHZCkP0yqLrk2eutRQL7CkGX6y-W5nErdjhqe_DMWpToiK5ILDDzstN-xqOBeCj4ll_fXg-ZacRb5NeZM_MB2uuaejGkhT038wB-RbmEHlik5Hacevklm29IvN0CivoDLSrYt6osiE9ykHKQgkz3gxlP7GbD31W__T4KmgjKGyOwvzYiG6uqOMY3d8TsLMvciujRB-02Yoitt-nICD8_ulVKis-Goo7TEgbuzW4KN0DM9yi7LlhCyWMBfnoXNU63WlYmUQadIumQmMZASYUGcLFYZ6W6T9EjpOsBvF8c5AuxfPI4pz8vIhoWKtmYcCx-h1HRz6LmSWwSlEQHvmzEikl2p1uhFrAtYK0D35faqLySSVyLjDrqyZEVlMD-f39jlSVhsMGCCHxsZsbbaef66PYlSAzHBUXzCtdKJQodfaXCb4PONWAW-NdDHNc2Ea-XRFEsmnkWTVg41cNkCajvskB6ve08wdloGKPubIfZz69rd8WbUVIXdLzyPz-dnP1CvUtPbpjBV6Mow8MNw4MlZAMmYHNO8uebcl9Klja2zDMlGq9yFSWGDkghgzbs5dg0C_UqzwF76NkkN3TqiZ6V4DDsw6avrc5H-Qz_aihzunR_Gb897_YR8LuVOmGg776x4wczo_efoyRaigXneaXji6QYhgWKguIalj3OwRUPEwm9_YjeamKJWTMKB2JRBfq4aWPJFrVermRKnxEE_eZOa_gXkbLgUPfQFlzEDkd2b_B83mMWuW9scnfAn8K7WaHFjsu2MySCWqPgBZE0Y5MVupvjR9RAaQnbWdXtilfE2-Rr5t6R5wbBN_Z49G5NY0k27XCvlHZCjqHL66GW9dPmVQ1dMarmXIyNx4Wo0g5xVnWjar6v7Q8G4nmGNTmdWtR_P8zpYEMj9s9Kaz1_yX3bzSeWFi6jDx3HtfTAo5aYCha5ZWlonSIBvYw5iuJXyhxLJV4J57-DKM9W2Um5aZL1j84Z5tydP70TaMwaBZSCQmg36Lpl-LN6QvTX7pTKIFKRq1ssFy5LNZ5C5vO4sODenvjvJG4Ltaot4f8UzYYfXYWBSK7mHF9hPpofJy6vzUTJK9atZQovv9PzpcG1TVciEKi51JkssNumwLRNeXQp2eZ2pNP9PEkPz0PdU_nF4VYESbHqz_rljXJ-V3z8T2IJcaHkj3AL63gpwSdXRpvz2TfFc9kZ4YkqBdiCJMplBJ8z6vItCnFPOl_5KiXibT58sFqH2FXst2A7ow12y2BJwkUDu7xDCcGIMfrEy6OlD7fjioo0hU3zgjJh7uWvaJNPSUw3RxLteL-C36GsEia3_cdnw6TXI-W-8yiDkgBelNISbMeHJoLI5zCRDO2LEf_7z4os6-Zx96OSUxic-5rCi5uKZiOJa8RQZCdVyO7TZFnXediQ3Jm8vR_KzClCybu1yvoB5pifrj4Y9K9bx5Mpl_JiO_cl05xQePsyt7TLlDQP5aiWAnzbYQt-s8yJegesFrvB_iBUOvLFrMAmBRU-L8iIdBdvktHQmxiH7YnLAUjnKLR_NKhdi5KU9krb8nGrSD_oODjPnewIKvb0utg_aDNEv2VeTwSLD4_PGK99g1fLxUePFveiGaEzPeoSD1KejvKUn8hILjGtQF5iZjilDmzB7azY-iEK-lSxwOiBwg0MIf75PYvqJ1loPGdYCu2AeMOui7HKnxBU1bWAQkzGLXE_sk--cyvg977lfhz_ZsjrchmH101_9Gin9MKhxAedsY5IIPG_hEnp3q5E5AQQCTig4sZ_pDiC5_P3CfOUmq03z5khz0ilwHKgWxGdq-cscgPUta5GcqNKwr-cCOf9NzK_y2DtWnSxcwAqO9C5WjtOGTrCWa-9P1HteVNeF083n6ORxl1nJk-7hBNE1NUQLKnxZF-VfQzyBj6PLqWakjksayyNKkiZVpIf-675CeXjMX7kvRZqw0XptFj2fqBmBeaii2H8K_PCe1di5P99Z6l9eil7Lu-3OxSPTcfPt6zV5rjbnzLFpeBtCNm1N190qo0Ue4SapD_VcJXgjeICvCVVKT_Dx09r5L5kz2lGvK5gTmK6WkOtayH5GyzJOAkrfdS7X4sOQ9A01sL6fWZEV8v-U8b5HBDXe66a3BNCwABrBgXfAY-VnOYt-Lj3wQUTOsPOCL8f-einhDsq-x6dzjJ06krbaRpdNUGWYpv40Gqvu-oB-DtA3KBHmwN8yqh26xW1nDXXme6xT_78c8oKw3GJPu2szx79o2GX7aVNF4YiJ3DiEfOu7bPDhZQDM7BOaEDH6BrIyMyNwJkHPPlWyycWnX7amk4hMkBO_0YGPXJlfpksy0xOKLGw4XF9fo5PZn1R4FeqF39vYyejhZO-MDE5WPrB6pCxyE87CWicXN7fhjaxDwT1fQjpzH6lT8aHVrMRQcK6YowNW2Cwpmqu0lBl93BSvZoN-6liJh6qUYQ2oetawM7s02wnjT0lQNfJsfFJrCzquhUNv2zijpWk0GVHNwud8WlCeULi3BOrzoSpwXEXZjUvAg2G6zHWFSB0Fc27e0UihOQF2HjFrFrF0=",
+        "summary": []
+      },
+      {
+        "id": "ws_0d995c35d0ef5919006b28108a988087d18637fbb85c44c4f6",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "best small business accounting software 2026 QuickBooks Xero FreshBooks Wave Zoho Books reviews",
+            "QuickBooks Online plans pricing small business accounting software official",
+            "Xero pricing plans official small business accounting software",
+            "FreshBooks pricing plans official small business accounting software"
+          ],
+          "query": "best small business accounting software 2026 QuickBooks Xero FreshBooks Wave Zoho Books reviews",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.nerdwallet.com/business/software/learn/accounting-software"
+            },
+            {
+              "type": "url",
+              "url": "https://2.zoppoz.workers.dev/https/www.pcmag.com/picks/the-best-small-business-accounting-software"
+            },
+            {
+              "type": "url",
+              "url": "https://fitsmallbusiness.com/print-reports-in-xero/"
+            },
+            {
+              "type": "url",
+              "url": "https://fitsmallbusiness.com/using-quickbooks-online-fixed-asset-manager/"
+            },
+            {
+              "type": "url",
+              "url": "https://fitsmallbusiness.com/zoho-books-vs-xero/"
+            },
+            {
+              "type": "url",
+              "url": "https://unmasked.goodfriends.workers.dev/megan-https-www.pcmag.com/picks/the-best-small-business-accounting-software"
+            },
+            {
+              "type": "url",
+              "url": "https://fitsmallbusiness.com/cash-controls-small-business-best-practices/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.freshbooks.com/pricing"
+            },
+            {
+              "type": "url",
+              "url": "https://fitsmallbusiness.com/mileiq-review/"
+            },
+            {
+              "type": "url",
+              "url": "https://fitsmallbusiness.com/reconcile-business-credit-card-accounts/"
+            },
+            {
+              "type": "url",
+              "url": "https://fitsmallbusiness.com/quickbooks-online-vs-solopreneur/"
+            },
+            {
+              "type": "url",
+              "url": "https://fitsmallbusiness.com/wave-review/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/smallbusiness/comments/1xxscl1/what_accounting_software_do_you_use_and_is_it/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/smallbusiness/comments/1u30s91/quickbooks_or_wave_for_bookeeping/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/smallbusiness/comments/1r09n5a/accounting_software_for_small_businesses/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/smallbusiness/comments/1scjtl2/alternative_to_quickbooks/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/smallbusiness/comments/1yocyze/favorite_alternative_to_quickbooks/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/lowvoltage/comments/1vr6hvf/accounting_software/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/smallbusiness/comments/1t3istq/accounting_help_is_quickbooks_good/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/smallbusiness/comments/1sr6dlg/lost_in_the_sea_of_qbwavezohoetc_opinions_need_a/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/smallbusiness/comments/1q2tlrp/bookkeeping_recommendations/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/smallbusiness/comments/1xupwr4/what_are_your_favorite_quickbooks_alternatives_i/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/smallbusiness/comments/1qupm14/quickbooks_solopreneur_vs_wave_vs_anything_else/"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0d995c35d0ef5919006b28108cb49087d1905ec5613ae39128",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKBCp07oN6Yw8JM4ZTUYl8eB2HSYUJjolPw9s803qFwknQeG3l6zl_pspYNsyjphkdjbNzBQIP71uEyJeN6NCh3SXmoSViL83fG2ehc7EXZgaFv0VG8bUBwTHuZhHXXdPs6BsEBTkB32fFKp5pXPvJ3vz6WcYU2VJOTNjVzedmYO8tsfOCz8iQktrhxo99M9TxFx8H5gg-q6qnqvBnxpmluk43ZSmX1gZkYw09A3MjF4hg6ir43HcWYd9ApthBji9f6zwbdT6U49ainhz9XQS-7D6S8inrkDCmfxmnYbumrqiuv06X0JO5-DI_igSLax6s2Pgzv_-xp646So3lXBA7zHVR0Asjso65neYfk6Tssgd1Sf0NWoH4kBq265VlRcUAgZ4nzaPwDzMN2tRUv-WxRfSjFl8QlECMXYILghz8poVuGHRYCSr0EUjgGjvxNZfQKDJiDIp8JeovxKSil8pvhIgA5h9aS1vmn1NcBELf5vVMYoxuDL4n2aGMxassnBYnmlKmLXJRz0qSfF3YNqdNxvzgFe7Pkg27HyiMdRHOwHxLPlzDkAWlOI8QvCXuveRPMtLsA2liLlN1Cc9SIBE7nPpTmTZtlI9F8sZvFf8QvRjkBW4R5JYbqABw7_tUKc2-9NAz-WmlYRy5oD5SdNzwIcGB4C0Qcb9BmmbF3SkbF6cF2pIRkda2HEMBkDElWyCq5WpFd4rwe5ywnXZtCkHpL5zvIJnA300fcQlSHEM65Y9e4fv3clsdY5V40E49-R_3BLaVXzZLQBt1jimPktnupJKLdNqQDSyTBUjcb624qqWk9X0DAlfiQqt97xlS9lxxcjUMGjkiNFtT8GpFif0QpM_8QiL8VkKe1x7JKN-5OBTnElyMWL2Zh8WQ_lUraGa7so7dEnPwmPn7bxSdh62vp3VuhxmPeO9wu3SWGG_muJekANtPAfcsUVe3Q4c2g41KurvKmqh8IVZ33AoMUxIOOS8gf8Kl_4GHd15TT8dnYUdmP3BZalUD61r7csO4v6eA-8tGZU6Tnz7TLJZBEf3HVzp-aIwMBz7t4nnRFNguCQCZrTmrv-e4qqW9DDvh3PN18wfo1VYcFVj3e2D4TnFSoIDl4GWCZBVbU4CCJhzrlHkY5vJGBxLhVWRPjhwCN66HcOnL9A9WvSCFtyuUhGPX_ENwSqP9OP7ykHK-draUmQ-2DAtacPWnT5zZpBzT3MoOFZqu4_tmSOXy07uhcQtNsH8R2vmNZ2XVAcAGYRU2Qh1glPWusITQY2sg0CgqbNrbnyER7Ywc7haR4g5YSSTS9TFvAKo_5Iz7LZqANPK6bRrNlNyc4IMHmaER6NHdBhR2GPngAULeFKksqpyqvI1SkDpkKTXlDTaX7OjrK6aK23_VWoRtMv1nIz5KjT5g42itpHWdJyplkXqI1j7NlMOttlBZmow6S6Efc_hwRhsBnrBEySnTQsDyU8Wyl7gLtyNC3Kn0ANpl_Y-bt7nYFNktxcll5Dp7SLfffH0K6tlOyPGfsWBTVDAa9dXe1yLb8LolM578fsNPC3eldqCXW2AYRLQKPHUmALlQpWgHo99wruU8AfXXQ3E_ZayIKcjXf07E1q7MBvJApDCZwBPVUr7qUiOvSQJml9BoWgq4il0mZSSmx2YgmouxaqevJWzo5iB62adwj8k6lAjqYuhuuog9mg_ErhB4U8toVj05XPx2A000_21HichBSlEljQVsJgBWT8a0TiNeVuuHsxMPfz753JPy4s0T2_6S6L-gArVhSTcfTsaX_wwtYi67GaS153ppBfPt1VgLndNpe1--77Ezk7V50-9X2d1KWz0cK9RipqaoY-HI34vXlEomyuAv8xHuOwNg6snA84FaL0IesJA5oyplTxreqUrNOm4sPtAVR2pM-5qbWOTf8wxvxdXVzpm0babRKmQ4PLA6IkmqGVaX92zD5tRkLcVVY8hQ5CQVHl_VfSyaxtLpEoS3UGhjQODyINml9xrZcc0GMsoQEiqp6x-2U8bQq9nfY75k0tC-Z_k7WQKXc-oOpBIrNRX2KbYJfuRbOtXQV9KGNTOHL_VGAYCZgtV96ZS1eNrvc5K7_YuHe1aWfMabF3VVzzaUPT04blDNsih8RGkNy5YDelTZgwE6-BI2mBnWdFY9k2WrWPMrmt8HqjAGZ5TlHtkzY-3mYcmNjsN4JKlEgfxF9WTkJopmxsB_hqNwKmAICXGdFnOkpUb06C_Y8kt1AXCUPBhFzDX_Xdmfk9vLu4PFJ44QMbqvJZAccJjMId5P-LLkTufvE7lCle501j1REjjwPbTC8s4xvCVGkVFZYxpc_vJdk3jG2NmfWwO6CW0_ad09HY5cRH0tOsCZ88lScm0ISiH6Nodl3W4qs12Rs0HtIe-WbS79IPFGP3088bJGtWuZOrfOBdrTXfIucHVSfzPMCG2eqxfmmU3fIhUkGYPirYHfksW6lpNvTPRsnnsuvdyqGhx8PawIuy21fZs0QvJ6VjqCyIEIEujyGi79bl2L7a1c4072us-lkNtk7U3mr40-T5X51S4QYUdK3g5adQF0U8vDe0JP1YAlAV26yepKCaY_-s3zilLck67ItqvtYDqG2d5vrZ3d0PWkRJ9V_gOCLvxbleEctVcBhKRK07irw7mNOUtEXn8aPOabQZggmHtUhwFl_wCKlErniWkLoCBEhCOW1hshz74ibdnw8mihTY_fhgPcmCOS_LW7rfCvwEBFBB7WQsHt_SVxSEZI0vOEbxhRJOzsdzEyB4pfAdGbOjEx4L0_NL6AmuaqSWhratXVBC5yZQmKxRky9qWPsyDh4jC--Dt3j3fqv056bBC8U9wYdvVzzUTNMAIrTQaFy6-K6QCoWwYMf6WatoplpyB0LeTzLrKUB8EN39fzaueV1e5_Z7VPQ==",
+        "summary": []
+      },
+      {
+        "id": "ws_0d995c35d0ef5919006b28108cdbc087d1930f04a3a0e59721",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "site:quickbooks.intuit.com online pricing plans Simple Start Essentials Plus Advanced 2026",
+            "site:xero.com/us/pricing Xero pricing plans US 2026",
+            "site:zoho.com/books/pricing Zoho Books pricing US plans 2026",
+            "site:waveapps.com/pricing Wave accounting pricing 2026"
+          ],
+          "query": "site:quickbooks.intuit.com online pricing plans Simple Start Essentials Plus Advanced 2026",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.waveapps.com/pricing"
+            },
+            {
+              "type": "url",
+              "url": "https://www.zoho.com/us/books/?src=zGlobalAllProducts&src1=zGlobalAllProductsFilter"
+            },
+            {
+              "type": "url",
+              "url": "https://www.waveapps.com/accounting-p/accounting-software"
+            },
+            {
+              "type": "url",
+              "url": "https://www.zoho.com/us/books/help/plan/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.zoho.com/qa/books/pricing/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.zoho.com/us/books/pricing/?src=functions"
+            },
+            {
+              "type": "url",
+              "url": "https://www.waveapps.com/accounting?pp=env"
+            },
+            {
+              "type": "url",
+              "url": "https://www.zoho.com/qa/books/pricing/pricing-comparison.html"
+            },
+            {
+              "type": "url",
+              "url": "https://www.zoho.com/us/books/?ireft=ohome&src=zoho-home&zredirect=f"
+            },
+            {
+              "type": "url",
+              "url": "https://www.zoho.com/us/books/pricing/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.waveapps.com/pricing?r=ecm-eas"
+            },
+            {
+              "type": "url",
+              "url": "https://www.zoho.com/us/books/?src=signup-index"
+            },
+            {
+              "type": "url",
+              "url": "https://quickbooks.intuit.com/cas/dam/DOCUMENT/A8jtipfU4/QuickBooks-Online-ecoystem-overview.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.zoho.com/books/pdf/zohobooks-vs-quickbooks.pdf#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://www.xero.com/content/dam/xero/pdfs/online-payments-guide.pdf?sfmc_key=9cdfde79124ca5569d1d8a4fa37988968e3b6715-QVBBQyAzMzkwIFQgU01CIFBSTyAtIFBheW1lbnRzIE9mZmVyIC0gWGVyb2NvbiBMZWFkcw%3D%3D#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.zoho.com/books/pdf/zohobooks-vs-quickbooks.pdf#page=3"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0d995c35d0ef5919006b28108f105487d1988859420e631e1f",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKBCpFVVfGwZGkmoz-wefneqpCvYXCXToZbuGl9Qo9WJ-I-dV8ZvaHFay1ZeULdH57AvsGbt813fRvLKty1BeVWP6ALMnESc4yj-mfmUJWQjU-tTgo7Fn1Tk3EnksD2MhNt8J5_bdJOHPLoM7dxqJR1aQ18ulenLK9PbiBrJ9Su3yvjnKKW0vYf7xeNkbUwGkdzZkchMuoTQ8UOQt50mDgkoneICC_d2rluJp3gUWlhl0RzrS5bdNuIlIfaVlVEdbVfEIBT4G9MN9EPGxH2fV9cbgKC0qi1uxHqk6OgSRBvWYLNnu3pxF1If5RZFHRKzB1yxRnGc5w85GQwHHUNJMZZ3qqh3MuoK7uCTE8sgO5oZSim8ADH2SxG88v7spTgnCkjOksvAVvfr1v2EHpIig9fdg-NtClQ5TNBBNRaFO5mHas2xiNzf-RbirFa5OcZ_IyGxYJDKFc15nfzkR0ZOixKP3PxPcoKR6fM_6TGMLhMBx00GPNEtqFElVAGRKhf6gasNqx5vMp_ghHazyFbWn0Ek7Rwp_oQlMxnkcwWpYmD-OA_ThxqQLWu38rQQLRRZCxRBYV7iTD1A9YQK4d8l1vN43AyimxYqYtyrgBdrjLTyOW-80b5_2F2nIekfB2nNqLcdhxstOarQiUs3lYLtXgybe6YOQ4-W9wAnSU_BvvqFa0OEYEpBIBcILfJ-RczKd4uzlVrZg1sP0b6QcncFEgDjSwixW4AS2awCLzBdYqLSzGWkr6k10UFaIIHgTgcsZf6zkjqILECiwdphIgppxet82Wll-grjeGDu3y29I-P7GeoZP2NESsIRbYGyYYcF35P5ri9I46P15Q7soESlREz7n7e4nw5N_WYXpwJUy5YSz_71ZASAN8uBKPxnHbbWrDt9D7UJWYYVy48mqHas4Syg9lAyIv5zmCAVlVkVRbFgynjc8dHcJjwss5XbJJJ_K3oh09m4Z0BKRYeKaBQIDJteQDbCGmkbU82GEW6EfmuMOGyVeCtMSYoxDMp0MWOow6tPvEB1Wv5EGa25l7fjSp5HNf_Dro8SD13C8y5mzJ-dgbtpO8sD3HsM5LgLm3sKtmq9BslpYfHBo6TcOniwMAZZ1A3bohgsC4wFjIToCHSWIGGKsuCqo0fXyubhWb1g5KrRDkA1jLLpB3x62qiZbDRtN5IJAjY6jF9b9mB4P2RgG0IE7O7rlNHUbLbS0x_VTcRspiMD6W8vQXz3SmBPGhIIRqeV2w2r7tiOyiYOWVvG_jylRqe2uOljAZ2d6lWBHVswYutgoP4r-vkrVZiA3REIRIkcTX5gmZue8CiDhHA0nch0qVVl0oMEUU9lYMSMkSqPjJDw6ja2VD2L6nLx7kauzaNjxjFYUGgGk5ltSl82rTgMBtVij4RTLS1SCZD4ohLJhe71b4ghBeL-TjuWVIoztC1oXl0re-36GjJ0NTWieq-xlpAKw4hWKFaJ_iv9ZARWSm7dq2K6AzNtEC4jh6OAvEGbXikpd7-26oKeAqwQ8a-zvipNSI75VX9cCcihH-PDBLNnqTvzRCnR39iqMEGDh0xFRtZAagQZ4sgCIyMTyL2iTiWGVpKZAri2n2HbydWjhSNCi_h065__cilwOHtWWdSPGHJ39T3-uGSkKnM7CwKYhfKDCNRz9_nPaEXxQZQVepD-01Ib8M55zEP4T51JlFWvwxhd3_ehfNds6klqg4fboCqevGLX6W8-wKDcRsmNV4Ax5A4YxJZqT-yGuLE1z5CPg9VemgxaLebPS8dNX5sKomoFYkbZSFtSmhjW0l2cJD4MdaCXgbp7_kp0mVscPPHRntTMBAmIzBy_R_dpE2Nk4lr5zUq2sDfwcVxvxDt6KNt6L2sOAwqcmj49yKtM24Dj7HB_B_wkuWIQvcpiI0WShzRGGb-tcGVeCBBqt8bzhzHOCSjsI2Tusucdi_wNC_kPW98-80dOz5tGjxbPh-c_HdOTBrb2ze5RXoEstqWiWlgEHiw4C13Yi4Ate4y-te9FtoIM5ZsW8farSO7AViv_Xqd2RyzaOj2izzzieGilVfn4sc_-T0xH8k-B5fRCePL24MZxeQKz8x8mbahfwC7KY96VFyGX-r6uDzccl4tVND7WuvJxDyRrx8bauuLAuNKKEFuphHZHlR2IlS6MEzd42vKc8l8kntNaFKCGzOpj4a_kQkye-yaBVLf8svtAfdF_De2iLBthOYo2M6FTPX6_Ji1c5uSheA0zvNlUQl9J5CyxKCrE6FGAlqAN7owCmPZ2G2VC9fsNKVX-0Vdd8lvgQkC9JSytqdsndidl6ODXMUx_CzmILSsuriUk9z-aw6Qhccd9G-lmn7GWevDNcFUfpGjV6r28leCgpDAa1vcfWv0p0e5Xz1gv2dLeWostYHngLpb7b-1CBOfxJRuWCYsjG2xlHyl7Dgwu7ADrG_55hUx8UY07SAOxPatdU0X4Qq2GfNfjXNeK4ig1DFbYZwVvspvL84sgbI_x9aKephxTXsBY2Rju6zQP0eN8LlorseJtmY9PMOo12LnDOVOCL1xr-ncbOKqoSZk35grC8h1nMDKWH8rBC2IuczWWipElT8NMUwA289IntmUUwdPAbP0QsA_XtxNu02Bz0s_X2643OvAjvxwwr6RgBqEOOvs7AKaySWJGFWQvN4SFuFstWxo4bjAYvGyhW5vtIPle3ZyZIfmEPn5T64GLu7TcH6IqlMmYFHtoBoIuG3JudEAIYQE4g9FplFvuIpHOZGFbQgvRZhUlFv0I0nA-a_HydT7OT32X6fU_UHLQyT3iRudqyuJNb_L1kpL_4M6kGDwvL5cndMqhuJCWoD6PAvIeswRFfNnLbkyZDCRMgBLT4QHNP221EzOdKlqwfrFb074ZF28Z-WOmyZlT5FD11YoNEmPBn7V7nfQUGCFMcqQyi9uUtwWezTig8O7435J_rCX-YsMSg",
+        "summary": []
+      },
+      {
+        "id": "ws_0d995c35d0ef5919006b28108f32f487d18e1a76c81fb80f25",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "open_page",
+          "url": "https://www.xero.com/us/pricing-plans/"
+        }
+      },
+      {
+        "id": "rs_0d995c35d0ef5919006b281090c0f087d181e9daafc520f969",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKBCp_pjWjhWam87K-JstDIF3llm8RYny2hYxoKQ3mCi4hdTu5-jL6hjcXjFRjy7sP-U5I4mapkOXMgq19XNlwBE0fah4vseV0M5EPNyd-nD7WcTAqFsEtXk_Odm8prpGW89-fji94XMmiJU2rBB0SYBkEGU1Lwnn-h7QbENCF5vv_L34lKt6bpVDvXy-IAK1mRgBZYHmwMtMnIOk6wI2aBOn41Deu7aKB44JPwT1MqLscqYMihnGN-MY19dTHOvRaLeX_oxnxaYiTG4Z8HPCi7vS0HfnUeMv5lRryEodBVvBWtB1U0m3TJPHenkOVo6YGhnWjvLA4-Rjb7FR0BaZy0tOVTVRCwRtpdmRY9Cbq0u3ILU3DQpo0Z1jCE0ZRXhqw10jIay3gCnZpypviYpjPhuhPhuEv0RbK1sqLYen5s2elU5RAekYghyZqQAiISJxHCR7Rv_IB1le09r4Xu6hLzMVj5cC6yEbp_-no6_LK-0WDd1rZlUPJBFoEN6l7aMd_ZlD0Vzj8wwFD0XAerXuG-mD-7kS6DCFysSn_Wk5W9urmBUfNifUf6-uetep8nM8QGqrAFLsMptADaqxj0sRuUe9jHTaFREnNFwCHMU-G3BYCjC2MknxuEvfnJvlHVsA7OLEOvVGU4uCIzecBmUcCtzAxEJJuy2-uSyyduABfaVsGzBjFyJvnoNXj5sZsrT2rnqhJOjq2IToTjgktmfa9SbbYNoMbZMdS0uqtwY9aiZjGKTKhmHehXs59XMeA4uaBUrcP8UpvjUY0Y_5UEveak7l1JhCJqSKczuJK7Dfe5vC_3AKLyh3lLSaPaaeKmi-Jq2ap2nD6JKIodtqGIXvaPyjgwTaGF6Cqb9VN44nl99HJRiT1q__yhd8YnaTEEc_I6TU3x9PGrkzOwZ0-DW8Oypb84tKHDRB2HLFgCEJNtaskefI6zHdt80ZNapEaUCuEODOimjJw-IqGtP2dh8KURsoaoyT_lYgQ7ST5pJpBFhmRL4SUfE0A4LTbUCiUJKCMyYs7pBB07jDDXcqn_csHXVPVL6tbfdwNOgbwhYjhTm0g98LAJHKGXDf28y9sJX-kLMajIdi4GY8FfUppZ6UXUzrRlvQ0r5GTXbUmzlF_V6Sv5L3DAd8-G55dmC_IWb1oeqe_xQJxZP_w4HcE2_F_kVcpf2oJlQCks5J3ZRLFyBQRQGGrFUuWRWNQYfli64ZAoAd7do5ZYiyydb1r-xkVihj_FKZncI63rqc7NC1RXXPIteLY_ZFnZ4DdSkfk6LGkuwHyMfsoCBykoIU8dD4eFCXSR19PVQW9uz7AjTEhuyOLidwrqlSsCAxIMZxXsP73dysaBTUBFZ3wd3zjoOtqjj6j4S097VuJuyoURQ39iXAqvF8CPnzSLw8K6A-uDgrnTsjY9mz6SQijJwQFdPGQvOgRagPFh8uXm1lMv-YknBmbnXSF_fWtj2PHVcS_I7DpgINXPmbZcDBFoGOcfvsrpRLc23MyRv5VJvNzS5TTUjwwu6MHGgsbc6_aGs9C4MFrnMYtjaCvpOa-pGiC-UWWCaSXrk17YbTWmPeofOg4B0IgaA_Xpbr5kfjEn3yqoao4qwR_uaOJBwe4z2ViLf25l-gWubNz9wG5oo0UiUjypXfkgbE0Kv5WEF436XSZgPCOtx4mZuub7Sk-nVFSzRvIkUSOHaZSgpeEWZX8skggRLVkozkdup9z21tE9IK5dw3safSIiQYwpL4QDr4-4bH1nSjP5TJymTCoTWfTb58eMxJUnEuf8uJMuS972uc9mV2rEoqzHEG5tBrk6Q24pUp4FADLTYSarH-ZXUZ4wEenymKyiZeJmyAFurJkWPyTut_yRs7jtKsKkSA7nkW80U7-Zr5sMTnfsgYDtb9SGfVvLnmBQbG6DnRIW1wZeIgjiXnnu71R8z_VXLPeoKZC6hu8kn4tgsuunuFbbgNgcn6MocKWRUyK_Afi1j5QxMCI7Am6gAsI3h5sP0zFwuKH7LH-zVMYj4or700001Vw6dc9VFfkE5Kn4hWtydEEh77-Ticsix2FE-BHq1wl0NOKWyIiIZdWaZVanGo2fBfpPSu1shOskG29SNXf1o5ymTDDruexxHrJh3soZP8XrvLCZZnjlMWifavo1nlHK3raVVAFJUy_Rj0lAsLBfpu_Y4r8ufY0dGaqPkdUQvni3p4JUCWxXxitovwcojY6kRP5LCdz0obQQaqU6gji_itZa1L2loyZIwlMp0vXOJDTgr_Gc42x-uUdHDMp2_-3nJfOjqpskk99iUrzq5LRf_RlVGG66f_mcmJ7F-6kkTms3zguDwVAq2RjLscc7_zDB8VRlIFpBzIgA_csabGelgx3xQlcUg1SiEzyVP0f6w_wyKVKYBPfufeteeuFwjTwWuRPgLcwpE5Dz5pPV2A0iFVPRNfIoXg1iBfiAk1yZDAWFwLJwPiDbOAEGki3Eq0gnqkb0HK6bduAa3So5bJvmewbB69xNGSX-A8qnKA1z58HnXn7ap3jv6UW2nA7F7-elvX5S2f1kCq4pa2ChMt5-7e7Sv2tjyd3t7x_IB4OeyPNZrV80JM5cvpUaAt5rfbTZIUSPZW_hg5IjCkITJhfHLIunBTL4gXBpQNKFgniUVJhx2ne8b_7rR3ICA2ptd6Txe2ok0oWGwRSsq33-AJ7nIY9_0DkTDeaLb-eBkX9dga8XuGzok-0h5CRfrJ8HJKzz5xMlDzAUWKIJBRlUR-cex0PfBQl2D8mFqWLQ7f_DGZezUMLelpeBVtGIm_q6_MzsxvNhQSUbG2Q8X_zqsW_pevgPLaHXuCHHnl5N4F9SJa3FGAodZV5FMYsBfY7Rxu8cDq_t_PD7GnT7bHE55WswPEmHRijZ3PYmnP3kuysBWOWeoQwmC2oxZwwM91ZrmjtOJB58LVJ5czutbulL9CTZPt8Vpb84vv89JnDylHfSaxYtoGuToryRLMFDdYcA_LHy85gVnfnjtQ8mxx_cIzByjIVvIJO4Q9WLnF",
+        "summary": []
+      },
+      {
+        "id": "ws_0d995c35d0ef5919006b281090fac487d1971a6191973c08aa",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "QuickBooks Online pricing Simple Start Essentials Plus Advanced official Intuit 2026"
+          ],
+          "query": "QuickBooks Online pricing Simple Start Essentials Plus Advanced official Intuit 2026",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://quickbooks.intuit.com/products/"
+            },
+            {
+              "type": "url",
+              "url": "https://quickbooks.intuit.com/products/?msockid=185dd06279ac658a3d96c6b878f06473"
+            },
+            {
+              "type": "url",
+              "url": "https://quickbooks.intuit.com/pricing/?msockid=175fe32cd9b166ba1626f5b5d8116740"
+            },
+            {
+              "type": "url",
+              "url": "https://quickbooks.intuit.com/pricing/?msockid=0463bf71010f6dda223ba90c00686cb2"
+            },
+            {
+              "type": "url",
+              "url": "https://quickbooks.intuit.com/pricing/?sid=f76d6f5c-a350-4dcf-81e0-0e69d28b71e9"
+            },
+            {
+              "type": "url",
+              "url": "https://quickbooks.intuit.com/pricing/?sc=seq_intuit_qb_click_giants"
+            },
+            {
+              "type": "url",
+              "url": "https://quickbooks.intuit.com/pricing/?cid=CSSDR275-SUP-US-QBO-GEN-NA-GNS-REC-NA-FY27-PRMBAN-UKN-CyberMonday-70off3mo"
+            },
+            {
+              "type": "url",
+              "url": "https://quickbooks.intuit.com/pricing/?msockid=15c6c5f4ee0f6c153e42d33aefe96d98"
+            },
+            {
+              "type": "url",
+              "url": "https://quickbooks.intuit.com/pricing/?m=1"
+            },
+            {
+              "type": "url",
+              "url": "https://quickbooks.intuit.com/pricing/?msockid=1d79d3a6127f62a72e0ec5cf13c06334"
+            },
+            {
+              "type": "url",
+              "url": "https://quickbooks.intuit.com/pricing/?msockid=07577b6c469f6d0610d66d8c47026ccc"
+            },
+            {
+              "type": "url",
+              "url": "https://quickbooks.intuit.com/pricing/?msockid=1f74a8f9fedf6c082f92be7eff596dc8"
+            },
+            {
+              "type": "url",
+              "url": "https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-26-000037/0000896878-26-000037.pdf#page=8"
+            },
+            {
+              "type": "url",
+              "url": "https://investors.intuit.com/sec-filings/all-sec-filings/content/0000896878-26-000047/0000896878-26-000047.pdf#page=10"
+            },
+            {
+              "type": "url",
+              "url": "https://digitalasset.intuit.com/render/content/dam/intuit/sbsegcs/en_us/quickbooks-online-accountant/documents/Accountants-Toolkit-FY25.pdf/?p_prioritycode=ELM8429_GetBizzyConsolidatedQ1FY26AugAcct_OICMS_ForYourClients#page=9"
+            },
+            {
+              "type": "url",
+              "url": "https://digitalasset.intuit.com/render/content/dam/intuit/accountant-channel/en_ca/proadvisor-training-handouts/QBOCertification1.pdf#page=7"
+            },
+            {
+              "type": "url",
+              "url": "https://quickbooks.intuit.com/cas/dam/DOCUMENT/A8jtipfU4/QuickBooks-Online-ecoystem-overview.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/quickbooksonline/comments/1u7n0yh/here_we_go_again_20_price_increase/"
+            },
+            {
+              "type": "url",
+              "url": "https://intuitglobal.intuit.com/delivery/cms/prod/sites/default/www.intuit.ph/proadvisor/pdf/qbo_introduction_for_your_clients.pdf#page=8"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/u_Intuit_QuickBooks/comments/1yh5i7y/join_our_ama_with_intuit_leader_keela_robison_and/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.techradar.com/best/accounting-software-small-business"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/smallbusiness/comments/1qn558o/quickbooks_comparisons/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/Bookkeeping/comments/1xmipq5/who_pays_for_qbo/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/smallbusiness/comments/1sc6ui7/intuit_quickbooks_online_worth_the_cost/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/AccountingDepartment/comments/1s0apgf/finally_breaking_down_and_getting_quickbooks/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/QuickBooks/comments/1wx70rz/is_there_a_possibility_for_a_more_basic_version/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/Bookkeeping/comments/1xynw7x/moving_50_clients_from_qbd_to_qbo_worth_the_cost/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.techradar.com/pro/software-services/subscription-vs-one-time-purchase-software-we-analyzed-the-true-cost-for-smbs"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=mKj6z3sWdlw"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0d995c35d0ef5919006b28109326f887d1b8c04bd347a2b21b",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKBCpagXQsF_Pz42bRLwUZLs2co-eFleEIJPVN9zFNp3U2XurOHPcC3ncxdEKfC-foAkULVTjoNfy7fAfFkY8VaxGD2GG1hPEHg3pQz9M8PzDy7oF7IFUWPlEnttuxXXn67FMljQBfma7LrDTec8nFp6YdBuR027DkqSqIhP-S5ZAUlZ54PgkSkhJMSJq6pt4jPuVTDTJyn_A5K71NuxotOoPDxVEPTsJSDtGgmFwXeHgyrwg0lOddCMzSL0pAErusi2e1l1N6iJPhnB9A5Okv-j4__0Gi08hx7qIcgD2FABmpLiOAg0Or_O0pjgwfAMPh55sa0i9Pep97NOIRt_sQ5rHPEnRZW4A2tvmH_4zF15dUjpQwFlTgNe0W6vfS_iC4ILa5bUxiiSa0P-Jr3jKX7SnJ9QcwTiuyqxxFsuVVWiRFswkRJ9g5jjkGQI2h5PEbWGzVM1i-4TGgFTBvcFgGvrRnMPuG8x4Drkeh9l8ZIGoPUpR0lzuIN4TfyQD83OUThTfybQXj1scJ4AteijV8_iEYNm_NVzbzOGDraUuo1kOvgNY8Pbi9v-xC5newl7SKTW2vafgnPGNtOwekRe-2JA5b4m91K6DytVMv-GXRKWJnTAwt1QGtfMylN28zUzIXFQFsRP_StssMu_L2u9lxs_UDd3JrSWmQTrKi5vuDl2SnUTJ6nzqzOXIeJutb00n7QdKAGUUHj-lkm7OU4U19e12WeOag3xpmhICvxzEpP6UaFf2VrZxE4PziVjPLpDG4BmzRt3bOWLpbKGWGMb_ve-5luNWLQHYCnw2BnNfWwfin6omjoVkq3-AfOWcIav_6lVqFu8hpcnToGLQ8tFgsOznR3aAhae3s_IZ_wh-p65AIaf255ZyVECiVK_ddaeFOtnfWyZ2YiNnS6z5_AlKB4zUOk1lWN8LAPYEp-TIQcXghHwcWpD6F67O6Z36_BlPmjUC3ZAEVGX4pwNYd9iLXAkBxGX-PU_Rp1JEPJ3oZ22CkVMPo_efqHcpF918Hs8YQjrdBEfMR3ZtclF5Kg63FkbSXZMjdZL_9qMPp1SGcgnjcd6oW1zx81AaXzJqeCLFK_YsKsZD0wiIb5qz2AzXnMN0wsCF4cl9Sd_QosglPGJ7bbGupDEUUEjAeM1QXz5HaEeDVbG7p0fkSNx-F2UJLsTt1tqnUXhc13ggtrLICOblKhbtG2uBqGp3_WyzYjmRfwNkKFt1p3d-PYAWiRhOBhsUVht0TM0yOorBhmZwxjfXN6x8m1MJFl6-y7LqFeyGyK5kzRKhKfuGCwLUR22MMbaKTOhGMtdu2tn6RS2dVqPc_p_I9i1WK3Fa6-Vskaz3W2Djr7Q7cCGimf0OTrJWpowaBlqhg6VaggBbA_1zW7LJSQH2PWWO3je32yFJ83AoEWjNqFVYRvM6Mqb53tcVGTVM-k08msxVjaOSvgFVFkSbI-Nxeh-M5WMYI8QQMqFQWBYTsyWBQOI4re2QvfLp126eU0kexTlFrkfIRU2jrWYzAay9On-M7NWMDvq6bw_4HKpFwkm04uezI5mMVvJxqUjLjWw_YqeDj1C1WQsaPsMw2fQvPUTJvqCSt114njsEzHSBv4nox8bZD1DuHusnkhwvUn8OjwwRqkFMYFFAnnGdDhUHncI-UZbPZRPXzU5DXH9MQOJUzMHGg5vTK6n73-LM38SOnN-odvi1aGeeGgpGSB-ORsisVdvVy-D7cXgmhcwlxgVdG_Et1FK2EKH5-y_EXyjTVRO5eSG7o5vvY4AuRJQxo7Bhjc-b6bKA1z1V__G6vAWyZ3qIEkgh5I8iYUbFvqwRLEgyrSwDqTvEtWQRD1mEM4lxw05IMT9-OaWyMzaWaTA-mNeD_XZpKUyu8tlo3vlbg5pbihRGH-PkiIvsY9Wx13tTz5z6BsK4ydlOQYtsULg88bHu_0XEqH3NgI0P-U61ljj-DkvyJ-J-ext2o3WQ6hbrtyDxc2J7zAx3qGxV5cUDi5Ukj0x5Wkg2AiPl82FVYBrjyB47-Ro_RCsWk4UxBvcQyINdDIagQfRqZrrME2JPY_YVHBVSJPdc8GOL_YWb-VGOWuJHqwJfAO4Qo5ogop9jNvsI43MA1Nn-sTkt0-WvIkkH0aI2k1DshlIu4e9dnjxjd9_XVce5JBvxYephlGs3LL-r11LZwoNrlcsTBtTt5LSyM6v4IwXVjyPWa1Iu5-T8p8lUZh81TBJ6h55N79KiYCpcFI0lU2e4-021IA18S6I7kPPllzTKf022eBluzt4YHqEC7cERDxFs7mePSf6wvMGoiDPJY65OR76q1UVEuh1FWJiSZL3BXkX3P_fGHEUBOSWPEldcqBuB3XVGBLh2wJERsK61T4zRCIKtsCM1al1pS0--CJhNxXVUuEBn6AlyGZZ8ea9swpR45Q1vEP7lgYdJSkMIQK54MBPoX9xeUcAcGTxt2-MZAvN-p8A2FBiLd9DbTbAd2TRyYug6RxYzNsyd7gT5ADAawdlIQ9aCSWateMdE4VE4VWJpmVBDYzx2zbn03MGoMrogY6gfTOdnRRKRDdX3_8mB1X4ZW2RmA4NYDbur2i5RtoJNT8cyUteFQ-rWkWkm0aMeoor7IcjtfnYv8PbvRSgQu2FhypJJwzRHgXX2oXQU6eAqKmi_ksvvIAqXEwGOswyPCT9ClXWAIjLDptsxeDX4BjdapGuUmigKYqKJ-rRfN8IBP8qdhQV1XgxTaz3r8Ek3y_eeOqMQlC2omvLMHV3-5HjgAGKBSTL0j_rr2KAHIsxoMThVOqBb-Tz6_yLxBUsl3SCUd2cdpbRST_xqXXWdY_bIUmEF9Z0FqqoqBuV1_4FZ7m2nFaNIV6IXII-xFwrMWemy-pMJTJvBaI_6u9rRhT2-J25Vfcgaqv3OwNdLtU_o---3KOIcCl2LEEtu3rwSxthTyWHXD6g34Xm0iLRt08pSjzYaBFu37n_BWw5GXVqyx4K6Q4FAfsjuYLQQcnZ78APQl59nFf4bNNLuXXDCyNvxwBbgTPPH4qaQQBgbJQHV1zwsXjQNhQ7bsUxkYNZy9B3kOX0WRQ4YY87Kqc_9g_uVZ__Kbo8Vbu7QEvH3qhwOt-gTy1B1Sk80ZWF8OJefr5dGMzrqX6dgaDjyMOxNrgdNKWfx2CfenNhvpTji4ycTx2Cm3Hlb3zX74334hhW2aBYdUbbfn21BnN9uBZRskQoWBPOvmP_DldFoeECx8MBNYDpW9zz-VplbdSSNlS8-85siffZp7nwAr66HiC1rnwrGhBtSnu2ryb_wpWXnKuGqG2loxF0Pgz549-DcQj3H4B1vlIPGQC5pALY_t4H25kQ0QmnFBdRhnUyZebpnOrZ8-hqY6QaN0hIXzz1Tf07lvI9uyR1BUwKZCrjeebwzbgzv13BJdzoxhzECSPsNN0kBBovLI039eIKI-Eh_7WfEtZE_hERgPpY1ofMcnzGR-CfUoSeYuHQxR191YpOaMCBucGezcqloOk1JczsnPf9WQusFs87Xo6fO0thhsum-Q3yL6BKJxdgqS3nWL5G3jr7Yh7FZccH5tw9Yv5LgiKWap_fV4bFy_hwRjGUzbL9azK4Vxxtf-sPtNrUbojsQqcLUSTaE8BPpMfeHNtRjxqYnHn-l3BSXcHBQfEJCnMKJHwKBUZaAvkx8lzIq4xaF35rG66m-O6A_htW4fBpF_OEfVykZgMyUOyD6GGjOY-8OvzPtLBJBVrOqHhR_BQw4Q11Pw6rfaf6smKyPdI1vf_UHlXP2-kJikCS3IGJNYXM70nppfCk8DcLC0m3I6TfqI2sNEIZ9okQmc1HnQzbfMRDk8knGrjfhmnvA2V2Fb54sOBmnoJWXy1CEBCEvfBuuzFTnn8juqOqwvDKjYJzKLI-t3JH63l-HqUcDs2rbv1K6NFC-F5k9cavQ8-_2O8Kzyc0kdc7Afjc7P9HDi3g1_JtO17QnIGCbocafpRmuiyQEXNt_A2LV1UCAc2GmDEjpCInRjsKLJIHyAFZZU4FdorLaACm6EFV_UuOhaFV4lPMToSJtRKAyeEosMIvEU6AEImDa1NH-HliJUuJ1FdsaGjwDRr7n6flJRnvbQZz2PXMtbgD1R_iXU1inJprfQkiqgnTuxb7itIAR9iWBABGVNKPYd5B7vv8JgOHdILxOSDV0hgSTOAx9p4zpppDEZiuc-pLo-7dlSWpUn-ntnwvwweJ7yyfFJu1NWGdZMsmM5TOR_qyjyVh4n__la_yduO5aqMEXC7lYJFs-aYlmx2RsPOIA2mO5CyGy5T9OSLVX4nW6Shg3PPCQ3Bx44wKs8V8w4i2RmbdHOkb5he9hr5-bUir6-3wRJFe2rOrlBSyq2ahZ0agNq1hlyYFqMzz12_5xT_MZj5Cg2cr3SC0vd5Qpa6BHjYi9PrxPNxf1WudZYak4Prxa4CATtY56QUdlsMOIcE4keD1vGYanr4DcZh3polPNFYs7gjizJY5rlFSYI8yTrWWlcTl9vzaGDdXX2sdQoHhzzTU_jG-FLiUXluFPWBjcLUpZtH_d-PvyWUbyjEp7Sm4O5bAtOahJ1KmoVA7SycDVwqle-DUwY230bA6jCc0Jrt_yMC4RddbwZ9ZBPMpcEXIYDp5_0EkM_UGmN9IQvIrocazZLcvSFDoviyjrKlDTZ7dy9ftGmYETiWqSs5vSvyu3fNeFPoWY8KDxbhgZh20fS21zFsNrBGUlD1ra0FyPlfOOORMNcmncVZ7t53MOR7fCnem-docb4pRllGoYtFm5QA==",
+        "summary": []
+      },
+      {
+        "id": "ws_0d995c35d0ef5919006b2810944f8887d18bb642bf2518655b",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "best small business accounting software 2026 Forbes Advisor QuickBooks Xero Zoho Wave FreshBooks",
+            "best accounting software small business 2026 US News QuickBooks Xero Wave FreshBooks Zoho",
+            "best accounting software for small business 2026 Investopedia QuickBooks Xero Wave Zoho FreshBooks"
+          ],
+          "query": "best small business accounting software 2026 Forbes Advisor QuickBooks Xero Zoho Wave FreshBooks",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.nerdwallet.com/business/software/learn/accounting-software"
+            },
+            {
+              "type": "url",
+              "url": "https://2.zoppoz.workers.dev/https/www.pcmag.com/picks/the-best-small-business-accounting-software"
+            },
+            {
+              "type": "url",
+              "url": "https://fitsmallbusiness.com/easyfarm-review/"
+            },
+            {
+              "type": "url",
+              "url": "https://fitsmallbusiness.com/quickbooks-statistics/"
+            },
+            {
+              "type": "url",
+              "url": "https://fitsmallbusiness.com/cash-controls-small-business-best-practices/"
+            },
+            {
+              "type": "url",
+              "url": "https://fitsmallbusiness.com/realized-gain-vs-unrealized-gain/"
+            },
+            {
+              "type": "url",
+              "url": "https://unmasked.goodfriends.workers.dev/megan-https-www.pcmag.com/picks/the-best-small-business-accounting-software"
+            },
+            {
+              "type": "url",
+              "url": "https://fitsmallbusiness.com/basics-accounting-and-bookkeeping/"
+            },
+            {
+              "type": "url",
+              "url": "https://fitsmallbusiness.com/credit-card-sales-intuit-merchant-services/"
+            },
+            {
+              "type": "url",
+              "url": "https://fitsmallbusiness.com/merritt-bookkeeping-review/"
+            },
+            {
+              "type": "url",
+              "url": "https://fitsmallbusiness.com/mileiq-review/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/smallbusiness/comments/1xxscl1/what_accounting_software_do_you_use_and_is_it/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/smallbusiness/comments/1r09n5a/accounting_software_for_small_businesses/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/smallbusiness/comments/1scjtl2/alternative_to_quickbooks/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/smallbusiness/comments/1xupwr4/what_are_your_favorite_quickbooks_alternatives_i/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/smallbusiness/comments/1q2tlrp/bookkeeping_recommendations/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/smallbusiness/comments/1u30s91/quickbooks_or_wave_for_bookeeping/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/smallbusiness/comments/1t3istq/accounting_help_is_quickbooks_good/"
+            },
+            {
+              "type": "url",
+              "url": "https://micpa.org/docs/site/advocacy-2/selecting-an-accounting-system-for-your-marijuana-business.pdf#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/lowvoltage/comments/1vr6hvf/accounting_software/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/smallbusiness/comments/1sr6dlg/lost_in_the_sea_of_qbwavezohoetc_opinions_need_a/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/smallbusiness/comments/1rl14x8/accounting_software_suggestions/"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0d995c35d0ef5919006b281096de7087d1b12ff5798bffec74",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKBCpY6N9PylJSFJuvzuJdVNxx0di9afHO9e-YJRWM0RzaInopmvr3_jiYU4nwyfRe7-Zj3_nAON5_uWvUZWGJjtZQ5Z-TZfuV_IKyarlgFvfkhF_rdZb71xg3BQfFUvlJkJZZzVpha48pCxkphBCJ2Ynjf6LYBn-QPnCf-GlUt8nismTT7USZD9LzrUwTdKoC4OkSTZnsK3kXRsfcjE8-p6qVJOtMnUlQpJ_phzQrBP8hZlhu94TvWSgM1jEzYCHCRw77dlEpfWL18fsXzslAJxoKLKWvRfDXXnv_KqOXYYSDwFFwz3NRenelrpGnSPbzsBjJ3sHcesgscuyrsACBWzYRpn5AasraX-KoMwqFGd0s5SrY5Wrg3DxUelo9Pl6UOwQ4NYv2KYEnHlg2vfY2zn7vq8HWkDeEQGCycizOsZXH2HPzGWnyu_feyuX1gTjt4xElxBybWDYujSfEgY-MDSX4P3BNJlZphNNtgGzRE4ljP6EvA1WwH6bS21E6rLYUH6k18LadT3CzU6QWiG1g8syBt8Gn2VvX7jAklzYokYg2Juh1ocSTN8kvhPLUNZeUzYYXPKF3eOQYEW9SRJ_X2cc93ajMN88OxJcmd2nPt7EbWzwo5pMRQkI-kmuct197-ddCKAd7ajScyD7F9J_Ysu-Ch2FAxm7eVayX62pTtKGmY63mk94vcWNSqvL7GIzamb8yOarmFdNo-gnSfz75vkHmC8P7OQSl-3ebejYuEYfLyG223UyADzX4bi0tAGMrwqfnnrBXgrlvWDAEvIFNHY0TLo2EhqFxAcCbzeIaRF5ARuRv38eRpfgjIWgPFkJDJW0MOuE11MIy4G8PCzclu06hqS1lU7zOZjFnV3t3S3wvnDMJ2sKrKqbcBJMahMBxGNp3vMxAdnRFSwfmLKm4s1L2CDLDcUjzTz3O69JUdXciIXkFPEnIuH3HF5_7NO4Zgg_X-148bqDjWKzP9UsNz-jKpRMylx5ZWHD_qiggStUELbu5OCe2Xl3oM5_gSNU-sL5EK55I279q4njhaQGun0lI2HCvHy-sPqhtCeWGjYMMaKxKcTDvhgLu1uyUP-DwSQ4jnKu7Yt83x11hE8YPNstWUU4sVTgvkFCN-wbu2lnYhf9E5aEjGXYvENj75Bxj59hEXnhkwgLew4IWXdW41tco8SslBrD19BbIDj3XHkUyrb9_TOKvHvkzXRgVOgcHgqBPry5D3_o_p2oDDb658WN88snKY5OzqvcQJaAPy12E1um4hmEeehHvzsYknRb45eDnJBomlHE-KtfxXm2Lu7hRFdLkZDD5IYdW3aNhtPGk5W3Lp_hyqPwYjUtBSebc7Yhmf_y0NdUfa0mA6S7q0bPXrwHHXj8ZNdAoUL73uC3yDH5aPepCwLCsoOsLx-5VbNIvbfHsaVTa9UgpRBYqbUlWlEKhsBHLod_Sod3MYDT-4lMpSyVSqwdTPdhFOQQQWUZ7KP11lOI3L4qA-sUcHiKbp7aArmeul3JPDkPnOOnxsRvMNVNWDh2TjfeYbMThFYxI-DMk8CfZ1-JNKminOAsJXALt_O_utu6I95HzQN8teKR7t4x5GomtgiGXVbCGTCO-Rce51vmR1BmQ8V-AbURkZOegiPXOlOp9sBbIjjL5ezHuPLTE8pIdbmdEKzmFYlP9FXD2Gu8N15bn_jzE5TAIarLsbf6i4RzCIcz9ldDKIYHdZVvYksBp1s_Ft_xUDvGranuHT04-1QXhquEZju9mPx1m6fAvdiqsijnYkUPAXEMgbprZ-eJEKWnj-n7VPg77hyqDv3Fkc-8LcE_qSOQt7c_ANcGNrSdAlb1ijplWWqiHB0wZLIj6UcgbfmhReAryo34Rx08NBeYxF359aGevJi1eTTmn5zJP_4b0kVOPOlW8P_AgltWxjaz-Gc4jCACKbZX7hyz0ljUj6MEyJV2QqscClAwAW4nLuxBMPy1iBKIyjdxJrpujf8F-ZERKjULpCnLRsgw_oNsaREl1Pid65azdoTsUuOi-yNx8QGygA3fP8jMtOYSltYXPSg1_Y4LXM_vcpFIekw2r_aqe_wsYIq2_jvRiRmxUcaA-l6UcAfobnPb9ZxMhNmlbev3F3j6kVtTgz_leEuNseFBFnwNeI3RH5oTDwGBpSGXOOutwy-sKKZMSW9UUxxK6TYMjU9PmmTVFW2G5Rzf4LB6mrlT1ZB_7kqH-CQyxATaY93bjMmNu8jQjtG1K3Ij7UI4peXfkD4h406j9-kRCQwfjHriDluKSZ7o_s27Qibj1yIteVCvZ93SeCbduWXZ3VGoldwTiEpmIsAy96QP0iOq12cqyItDXpr_RQAOK1efaOvK-ZfAjLa8WxUoJ9PSouvNx2kPemxFzdvcPZsY3Ii8SKunCO6HE8yJ4tC_l_vWiHST3HfaecG1kqUXGvk73OD-088uyLU0MYfKWe4xcZQZmDXVj6h7tNaw0NZfqddl5ghFsNvpZZhhFIBAQ1Z2p1w8_j3OleHNQFN4ZbbdkdHyWTLIMzGTT_e-Hx3ovwpCSkasjSQJHGHnWcjq1PO7Hne4Ig9IczOHH55rAWjdYeglsCIpjkz4Di90MRywYdw4kQWle4w_bSw_Pme8RiTxcyhKg0yUl6a_bKpDJ2h3T9Br8XdSb8nv1se2zb8619kBsaB-OR-u_btHtqbh1AkD_wu05Vb21mHHU8v-stwQID-JHIm8Qr3FvuVb_47L-RccWZsnKu-_8wGcknU3UsGDEk970CiF7rXYXp8wcuqvNEQnYJdELTktdzPdDuAuJpmPYHZ2dZ-UH3TDCCWp6FcXkHB-7d1clZLOPtNNJkh-p3HSzkmprmzVXNSpuNpP5DdA02c_MkH4caGod4BIz9m26ep6aWpL4eoGZbYSVv3881SqrmdTyGi-WEqb6WYH_4Y9pWpehCAHioo-_KDZYXhHCFhBg2sZ736GlcaPt_oy839Xi_9WFafFW_XgACrZZxyJuA2fj-tRLYxyMHqns09eBZ30LVa7HODcW7pmkR8M8K2vhqqS1JcrRgMTaqvOqJQXmufjGHnuYZ3snMci9eiOORq1cHblNNVTiGZc7txSe0ck1NwFFgFQyYLoAYe_7_pCeixoF-tosozF8vM1I80E-gUJRVUSbFA755uJEkWpG2DVgw081orsrWNk5q1qRGe2KqTVH_lF3ahLnqxJgKQ0dI7DmYqNhacwvUT_K-TJp48Us0HGWF3E-Aih6JvB9vLSTS7C6Bf8yofuAGHtfYdDgZsrW5JyG4tjDgNW3Y_RUglRle5c2D25M3cAu4hyQllQrQVmKPHjo6PYtIDfyP2b_CuYdE4TUa-nz-t7A4r4QsPwRA3g6CGd6Qyl88dvQ6km4fmin0rTZX0ZKdAPfPR1c2xGP6HetpUcWYqOL5fLp4_yUFeJZoKcCWaAKhpicN2o6vQ9nUnGUsiHip_QU5ezBLRszYMKHEvIOEOB4lfRbp7xjT9e4t4zy5e-Ynn5cHrROqz04_sFVj2AuEo3gYA3Z603WdzsiC7DikZ4VnyoPtckqCmu2m4hZ32HPQtVS5jmWCNPcNdipV9L7GxJ1JFZ3ey6HwOPD-mKZP645Pn4XwaY15LMrb1vy7gpw0igx0iUjz5QBS7ovOkHeWP1wXSht1pF-4phrfc7OEi2WPkLIeyS9v6ZAeygGEoXF9OFE8OGNxawbdpUquIGbE-RMX1RPu8otNlW2-LsM9vJo_dv4eFmNi5Vq3mN4MPtO7eC_DFMl2b0CpdjWXTI_3-rwDexGjIRcqIqYN6bkFeqOw1-EYxn8kW4g2ok-90fVQHW68rza0oA64afIunDKo3E-4lnyudrGMHcLSqd5Zw9nKzgxOyLkVmcZ5VH0rmwKpAJJnRpNkpRcgglFYZmXZRqVuYJ9E6TsHce9NOa-a7gVACwkRj3tEUGg6bdTm4dqsGX_yGZMzIPcqd1kSsZPOt0puqaJm_64pdpOUBK_FXIHHpWTu_seXPSEY28C7W-YrFx5m1u6tbUjyw=",
+        "summary": []
+      },
+      {
+        "id": "ws_0d995c35d0ef5919006b281098226087d198078141600472c4",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "find_in_page",
+          "pattern": "Early",
+          "url": "https://www.xero.com/us/pricing-plans/"
+        }
+      },
+      {
+        "id": "rs_0d995c35d0ef5919006b28109975a087d1a98e42ad623b2f28",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKBCp3BLbuQwtzlrFGz_OWc5E7WL8VfvVg02y2Y6Z4Kk1D7M37ebtVPYBKdd0o-TkoAXQppX6w8UB0vydZUYM75NcJG-w9HiBPm91Gy6idjjNTTJuevTmVxg2dhXaUEB_NK6qXUUZR6DJHhQastjExtzUt6_ip-xJeqDOOX06oTjL3HjkjgyjSz0eRoVjkDPcRe23_OH6ku8zXoYRHsTZmDkvvJzedzi9NsUd12clTucP2xV9Hg2ylTKVJPWRxrVm3S5SeXWjMF8C94FQhqpC9TWvyPzvjF_2fmkP_9V2b3TGhA_txEaHPV5xvIGRWwuOtjSHZHeyeJ2tIv-RDT2BIXPjsdHONwRRZry5Dvwa9RfYnBcLiA030drov5w0SmEvIuH-Xc_h3jsgf6g0L1rivV7ai-mm26zDW4uxPkyjUQ8H2nAM46-ariaLjKhfkAYthmzMFzOzdwGauAiVTNeZj1Oly3kUbJEVgK0FA8Md3P_9P3oV2NKyb8OnqWLLx-3TYPHwcFD_hH3hqRGXbRaxZ87BUaP7TtUckFvtRT5QNvHQYS2uV3jwAc4qY6BFbDBgPmfIghu08cees9V0nb047u7cQCkSd7C-JNjUWm-eUyrtWeq_l5cKVAlWSZkSaWxUDIT2L-1bHFlI0v0JUfhICO3EVUEmYWHrnInmo7crfjbAKzdDnHeCJjc6nMwyLqhM8JqJCYj4C1VPj3coZQTBYJ5Q9oXQqnLyibWWdvgso3acSLHUkIz7f9G4-L02QrDYxSte0YaxKxMp_bPbE-zUZi1NTvQ6pr82rgXqASeSzZ90wBvgXuGo69gWW-FhwWdVUI4f6r9yxeuGnG7oo8K2amz69eErzXQEDOMEWFZpvRu2OOnbUKscDMRdqimEsJY9Xkc4fNVnFmGdMLoS-7z6P6kAgp-7JjIM04gVMhXaOKi5UkRJyKch-rSuwYn0OyV3wasnQv5gJUmCWa7Scm_-Q4fiFkTGHQefTz63lFNwo_PZIfWVKRNxnuMD9_dtmet_vQrmo7sHjPPwgsxSeu41ZdOeh_3wIltddKtpt2lvoJ1rmSRgxOLMn2fzoNGPgZoI_LaJ8QVJcn4mfzRxBiG1HnM7z5raoBrVyP2Q6EDGzGjoxQgWn5IEgTfcaMscFmMRzwqIHCLL5FQYYLNTSEuaYuIw0_14UiVzf1Oa5gwPPsGhFueUwyRN07HF7XOWBdA416mfL-NF65c-EcWrqnlWb6pnIi081H3_J2Fahaiol1zO9UxQUF367OP7237gCEL-Y9wcqAbgQrsAtv4vRpiQbAP5bO_cq2n_6hw-EvFFPqt8Cqs5ktRauLjlm0ovEk9aU1-nZVyC9k2sL2uKPZ2Pf6OoUS_WEGQnqd7uqgFHSzZdqmoE7snA5-nNa0hPnr50kDkUmDm5xtDaqDN6m8jU5YmgU9FUr-B3427GonjfIvA-aLzRKieoR0H-tXl1soiMhKLb5VC9ib5snPTz8EZD7WJFOcc7gulqxaSHfnVRCk4C4iHL7WOsqhqGGa0aPjqB0pWYILOEaXSGKLlYQjIQyODfZu220k5Tlcbr4JuIIQDxBzyk4y9xntfYBqaZMp4Il7mboTAE5laVYR-FeVMil_WSmhWgxQ69OwkCh-SA8BnrFaQ7fp9WzGeEX8DmPBeTplzP-kFR0qVG4Q158Wqtem8S677rQxxDoHsukV2faftCi9kRvgEd0CxHOY55oWlsHTPS9OhTl_c4sLRzJ8vZnJkdHmwVmF8sEWE4eevrEZ7gScfNMRzgsG9ok9MRSq0si58XaCdkVZqKTUabxaH72fUuqJe3ZcuX5RnQgNoiCLV1fUN0j3AWEQ5pdVPju0kbdlCcu_InJminLROwMYyazxsVmElpvrNjRydbfkhzHCMiBkeUHguIkkYMh1oRetK5iVEhMp3ijo-XVKvz31sRnJcRff4lQzv9ewxyCXIP7J1xtroyMoimeimOaUYdob4CFV2Kr36tEh_ex1kaA-y0ezNn99fQHuaDoxdPqLqM66SgznXMSAcokZeO-0PclDt_UUuR7FD9Bm5rJZAxs-TqRVS-bGbGRL---6Othzho4tcOjs8wu2RckktFcb5Vh_JPsJLSmkB87b0t8v3RFEzqh8WfHo2n3Ops1wW1ebgkLZJlQayZT_DmGf4S0BnXnZKNAZCMKIbZ8AiBlmFMB-U_zHDPfwRXkp1HOXOJwKbfg6ZFCmXT_Fh4IGqum1yTkVuVfSRQPHTaQXLkDjGAeCdaypiUUENn-yro9IXd8ySTmDJKaX5V1c-gP2OeBCtOrekJHmjwcuddBpbEVY9rkI3LrAOV56R3LExYsT6oij5s_XzhzZIUjflY8muYMys6hzoKf-4Bkf5E_6y397syXdezdxl4HwY7XdJhK2oFexbaT6-lc_BaN-jbkWrev3gr8Njvh59MBJaJma39HeMLve997sffii8dNb84MsVq9XkOOM_8qWlVjxJ_ToBHRX4J389IAsypQb44qHjF-9hIcJWgJfulj7UGqWlymYErN9Z9IRGxzOYPllOafTgziu0qKAN80HjA_fRLmkF_MWz0ihgDs_1HX4Fpsz7RL7F4kuiVE_FArVJJMnhSvjzueSNxVE4vexirOMG0ZFxukX1ra-LYdFmWs8mtaDQ9PfltfVWBzlWGYxHJpKrdGnR7D-sMf8ZReHdeYw8A0hYXFs3-pJbn58FqsgUSPrur0ko48MQZ2uIu9Ps_AjP5RiZegwCpcCvNQVZK-Go_83yQnY5aKFFmIRgxLyA9fJK4YqMwKFTiKWxylu4Dp1wAndM6F7if89Y-qWOA9HzyWMramFIBu2aM_Df676a_skDEfSyl9udaQo0PgBXG28v0rBri1yGDi2W6eUEy3SrOHpIAsV5avZzUeazX0h4I1gNVYX-QqQ9lCjGjvHoZdxtjTyR2IGqkIIKREI7jR6qPbnUFE496o_mHNUpLfPe4qKaqZFVFPdt25-Hzjn-lQkrG4BN6i4ZokzScqX0RXqTke_Hu6UPdWI1TppSF9jFaIhx3fPfEueri9xl8g1iHmAmhiYJhvn9h8hFxzH4WlQNZ6gm0sIg9FMS-2FJemT2M8Fww9PwscCfMG2iM_OJmhC3tGGevWUYHlAbCXwQjKplPmo-8fJumLmFBpERgadLEot7YmsedeNAJfxOBZxTDSfCzCGlIS4HGy2y2fwwWcs0y3e6N1Z0gqBs6_1N-E0C_HBDVPGvrztXzg-OWhcohkYEBcYt2wi0VJFqjjmAKowCP5zpmI91_O9CnUGqxDnPLOhztYKiThaWHhdWLUnf0v2NSdrIG7j7U2Dy_BNoOdbOUYwUi0fNPAFy22pe__mJFY0RW71xYRDS0dD2Hm3Ww6Xa9gpMfBvgW_NP2QdFxPRX3iGM85Ms1T26g2EaSzBQymA6mQKIpUfs5K4TuM8YSCBSGBlsRjwk5zI8SijQFKviboLY2oUUl2MTFqiZ7574CBkmjeAXA0Jj_GStfjz_5OrOlOl94mlUw2AcbdUcql1QWXaizPCitf0aAFISxE0FUN-75-F_nd1kQ1322B4JxdNqTvNhLa0Jp9xO_p60rOmAyZp1eOBajfFVkl88t4hs95o6VPDd_qyMi6j0bBvfUTJdIf3AMVlTSuD82OyJRxnucyuFw61Ze_9mnXhn7cwSPEvdc8X6owm0_6WM1_SH6w9hqYH6DUhXUO9DTSk_Y7J84TUcCWIgqzZfwXPmnlI143e-LAWqMnxQDi3C0k8UJAU37iGOnrAZw9xhw-cofRCLul-LzNqgG0iD6rWbr2HGN4BBoQ0CvpE3A4BfPaFg=",
+        "summary": []
+      },
+      {
+        "id": "ws_0d995c35d0ef5919006b28109a0e6487d18142db6ac133064d",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "find_in_page",
+          "pattern": "Premium",
+          "url": "https://www.freshbooks.com/pricing"
+        }
+      },
+      {
+        "id": "rs_0d995c35d0ef5919006b28109b76e887d19cea924bc49e0f8a",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKBCpWCSGieEbONBKY-4PxVA8G-IaAGJ5OVqKya3cwQ0khELcDyrtFZLGDsXIHFjQ5CMfbrK0zH1h6auejXX1oPUAVf0FCsB6Qk85GOfT6cF0tDusNQCRZUFM6VwRgvgFh4vlgsz1W3is9Myj7ldaY8g1lMAP2xkHTRAIDNEgxOARaqhcH9t9NkkDTfYvLNxja3loNBejimJz1Rc0lbRTRHqQDupObNYYyWTFSMatLCaIwAmfRSp7_NnF04GF-I9WpmO3r4GUfdrtgMWAsMfKY_tJIEJPBgyOFzOR8hIYtuj8P6F-2YJh4Ejs1t1kWbxTy9mWsil6gcSOPwHLgqbQ5ghN9RmMe-Po_rQG-LpXgtOsYi8urKiH3QGBjgh3lR5Rg9FNkdIaunQtl9meSSYOvYZpFEuOOIGZtbONdIrVcNbM1b6-EPKw85TdOnHGhEE7o8cenNPKPGPBOhFM0LnlM48Rx3aa3pB4xABfNfcdVsSyyC6LGW7uZYXDVu7RfakuRU7dEH9fLaii73SbGci52rRKPL0HPQfhzi1EjQGQs2NfGhyW3ufApYrRBtTO0qVhqD16f2Z9QUw2Wa2iW-1ebFBIsow1N31jrmIGRdUOUljzeunQi3H6sj6EsTK6_uMOTsNQ4qWurcVa7YhbUN5U1pk7Im_85DT4l-5VLjOdfpc0BPkIr7j-Zs9Zeav0wF_HNhzjz6S9YnxQlo0YudDFSbNrYo3fyV2NI285xqz-0-24SxOa1C1c4id84eBgQRiWerW3DMNmCeTvBKGkmhW8pFyXtNX-k4vmVXH9IkTdliYNVGkLOEqblYf9pba8q8zkGdkq0UXWsrAfttqwGliAOBjXJ3WbIdiBn8vNsXbyZ66oKlDo8dTxI4cs7iLO-gW4zaoPolCs0UH7lDkgHbXR8PbI2KRVDNXjXh2h1vDTCbvwSmrI0WX-HTSaPOQiVCMR-TljSKNjWKjneK9QeGzQP_hu3ddnMv_M9n61432bqF9XToznbB2sTcuh2Nx5kp1GvQQLsAm9IdE78vJUSeMUFgptT1JFHq2N3Lz9pu46qn3WJ0Idv9bQaw0wPG2I44tkP0jfGHncTeQPphefJPmCbiFzkfXNxB5dSFA16oSmfo5ORDGj1K-JdWdWNhl9ILvaoemAldakaxNOr_V7cXDpGwTResn0iwAk9jWGB8nAp_m6zD_qpIGHv0sCZhSxNAvkEak-66cE6uPmhtcUgGqQYRRt8sBChecDz0IEMJkCMIKq68mP9sDewh812BAPra4JBfaKk5vh-90aM8KllHTPCSb6OMXRYo00Z6-v12TkKHpU8gku1CsThEKROQBm1lfG3qB6saAlg9Sx5hEkGrOd_wA-rjoKACtR6Z4FZlonJH0H2eW0yMblbPJYdhIyZA1U_DVfialO1HWW1OqsRkwjVUc7PQfSPgQcYnf4eNA3yOcaEcjKWsPUVi3uzDAqdUN-IrWpPvCAbSI7qce2TmCHPWRJDVllkKv4ZmoA3RGd62Rcj-JvVegSEMfRW3on69tGeAzy2a3haSvJm9_TJwlIYqBmvX1HaoocCOU_QKnyZ4vvXhMT7yvIVjdaRHD8yFYd6l_az6Ut1aeGAhAdjWTi_FRu29QmA41JfX8jBv38k46AOP_jjHJkRv1kVvS-En_aa2F6-dgv9BkwglzjQ8lgE8c_h-b4iQ0_H4lnj4PJbZS-PXxHG3-NnDS8cRe8jTG4SqG8clU96PS3xjTIfguOi6O0OjpTKreHqMIAVD_C4XTqeD9v9V0pQifcrUlZlgjUQQU2ZBAWX_T5JkvIRND4XBDmQ6iXA3e2KVh2pkmTOjJvfX09KoWYn3EdoIzbUI5AONx4lPGsa1a5hBsNLezMyRfpgCv9N5a-rz9xCOnHEPRDZZZR9u1-cH034_tzpJsHBoZo2h9y48Uk1itBOpTnqEafMtAz5VA2VrHt3ZtgdEtjJY_J6Cfo3oV24w5JI-Wi0xzi2lgZMWI3EOYVz1nVtI0Xh32oZV-X84X6nfxtboLtBfaOLxyYlCpA_ok4lBQAvcbfgokvt4Yl1dhCAob1GT9TBbUJZH5qBy6Nzg_cvyLpiwanDZDGza2LMcbUdLTZ0ZdVgROX7gtXfFdhWYQVa3ZsCFm81G0qenDfVp6k7yz9MZoM9N8UBPWlHJ7JsTyZPbzIdipkhMCAayPi3QO3rqQZUbq1s9aqHlDmwHt-HV1cggLCZk-3P5RmKMNv2EhkwPPdPyTToaXWR4SYZghfBP6JBxavdrjHpb6yyqN0ulvKAI_WJlsHOJdoQat9fv2ZcjiCUapx_bcdXP2KnU5GE7LW9BEhiUKWYE5GPhntVmJS85gsJiTL5S4aTNxXy50aOvUCKi_bIozZC3FOx70qA1JSg_E1RXWnFBmWrqMAR6M0CjdCPa82Ca5r_7gXql2BS563D0jg97_FtTkBNVHRBING5MDwcEBmZLhwSLIpKetf3OGxWR5hhekbFw-Nky3GSaIeAuaVhdkZnKlcp-nUJdlP5l_Lyd9QKZqPgsqkc13GPHdpiJfQnBr9EBZQ00D77ueaPnd9dsF1p_Pec57W4caMq-kDvnp22ios1y3JHUler1QUj8-qNw5AIfl5mF5muTYli7GJyLQtsdDRlkrgCkP5Ty6RY2fk3ZdaLLl9np96FZ-VDqZdc7mrka54hwUO3XN8Wa1IKRiIbP1uw738QIwnw6wqXHA7en6HzimFpw7HY_s7daZpB-3PafMvNh2fgmyRWZOvm8CGhLm_bE248KAs5pLeE7sRqsT5s2Xwpw0AYtywkbjczjs7VgceQZ6ixBh64HEmiURFZPVgcI8smkbjXRu3IXVG9E0WABvp9rfiMZKfunTmyN15EiZ2rG_Wrg1hFvmMqBXAaQu4pBqADodvT00enL6iXiyxQBSEsSXkIbw6gFclLPFOow1usC98ofHxdX5H9oO1XYJaHCKA_95vXH64oITq08JQefKWSu6OJiL_z_z7sQphHAbV0HDKBCA1UWAnO9hhqE-ehNoGeSUG8TJt7jrUKn-nz08uJ_yF1QtLpQQQeAeJTCaq0K4XsDgT_iHYK11bQisnkAIgHOyq9eD8ro6gz9l0wJMUF24ySBHd9JIlAo70LlRDGs2YDj3wVF03b-CTplBXi8Uy7X-a2FGgogvr_M-KX0E_Wn89yvvRfGf2I6T1zgV-iYXyrrMIpZSfX899zJQwYVtQoGZn4aCKY6zZR7O82jHihgTaJp7NiY-Qrx3OMexEPkZorojZOz4qCHeiE49HTo63iqbFrURB1Q4f0qHr--hA0cu95ZIqB0hCAPA_eGtgX9Cy34nFjuYJOzNqwoBMKMwouPlZJRwxGLwDGClNeqGhLEkoEk7C8jMtZVPEbd0gyUchJ0EchlK62rTWYNmht0WVI2eMvgwX9TAy348MO_fZwGPH8_vwwAgh9GhS_C3wVKqtxoA4luF_kj5bXoVvZGaEQ0Nolsvr2bUdlfN5cXwtrTAoJDSrVkyv02yDHzTHLYwCIDt0IbFL64vN2sodH7SxY1-OpeYh_SFYDC2nWd9USL7mMVLXs-0SDXdf1Y9PaWj2TtOO_urfMFR2iyw45ZqCxu1Wsy6FHbJQVPAJExo5uzANJxQljqxziEqoUT4qrpfzx656kBatNINGNe_XYr6CFU0KZ0UMCcwTK0UcVK0diQKL_WQjfh8Fui-FbwA2YTsgUE_iBopFalIm7ZjXqCb7Yd0FgDt8owxdz3YZLTx9f86Xj_KG716mJs5jwsGk3bIz-jhRDoGlUVa6ieK1_nhRdm5zpWPbf_8BRPidruYsZJxbeHu8vSCr3AuaZY_ubHItmuRegIShV_o1wTMQeeG37OnbQt0eUDQ5yG3cU8Eml-VvoK96HKS0LgQRmKE-rbs6P6jOJY32AeDp9j5EW7-B6a6ToM-Rb4MZDFSVzwWMUsQsxwTEIOkRHOylAQoYW01789ly2LuM3haaPQy83l5W_0-kdeMpwXUjmAEiWES4EIZbQ2tqgydvn70dB1fkf5lCZY-eUAvLTttRPoNuazPZCshB_9eYEU5Qx0eIfIwDt8BRNQ1pgBXtURKo__Gsb2TycNZohpZ-LvAgDA32YYkiPUsj4lZ7Qdl4SazL07_zCOBoENByaTKqhEWuSS_J-Gnd6SfxtkgygJm_1KbNb3TeJRLc1jCo5aoXiKAL3H6iR3SqJ3B3LfvdywUqdDOIsFWztc4LKgc-_3uBrBCr3hwU0A2BOKMOQxy4wzIlYE5wYspYV4iRGk91tn7q0lhAcDBtNZUeinOw0-rUGMCjAzMJjiwJkuiBUdwNCm8Ngs5JcnNBoU-j1Y1i3LN0l1A2-Rj0d2ByeWjVtqKRfhnPNWfR3vbXmDlN7pTfNHuZhcivkLTwexZUG_1ExlI3chP62PtcfzOgtpha1mHfeg4qzumig4YYlhk0ieOzp-0Iz3tHDKoHaozYrsRr4ildxTEvYtBRrOFpbq_Dx2GAXR3ydVyYLEOrLQnTvE0UjkVBPG4CJM7n4kUMXXlUJFwptcN_68c_JO8rmkSjrDsO_BkxYGd1Li3x43jD1VuCSirRj3Xggb1cBuZoWvtyDVuBKIlZT_5fDOJW3SqmiEo4NyJ4Vrx6iONnor15CK_OCEXwLKL4oipzi7fXJr0sHi70NPDFcO4pgJ5vqP5b68fPBsGJJC2A4WuPPi8syk9NrN3FEgP7zgpUNYzQ5vPgotgyNjjdh2bqYRuKz7FbGVJXxCDphejPBrw7iuWWwyqx8o7X4qwU-3NHy_yIjQzxcuh5q90cg59pDpMUsi_Dnkg6MJ36eBNnHUJYZ_0jCopsAs1AXiMIUTeRJvl66ivUFkGTTGjM-BSrc15YOWZYU0XWIODHudxdbkWf5C1ZTpN628gJRwmVFOvHfDmtCE11TYj2PHNf6sLZNzZEWWtto2UKZfQkLWzo7YB4DjikUPAv8oyeIztu5CYMt9_MpTNMTjA6qRGxHO_kSu5u89CY_juiweWNotv16XVvqKHLCGHVRE44SOLfWGoBsE8qnIc6fP8Zp4vEP_mlEBCtBz04jiJF82Xws3XGMm3vDAs6gudIVEZvLc64Lcks4bXMwtacIVqEsN6n19iJPOgHMEZx7Tl8GonumXxsqd3XZI1OnEFT4doRX6ERghDUzDDA8i_617z9N0tRuQdF-6Gj3pH-qF10mExEt0xNg0sElVSB3vhDSJAeawRJIYnLm5_YnPv9Ob8QT7da0qYwlmf2REODfSjkpMj5PorLQqWxXiTeBb7mXcfttpMLRvpMAybnez9RNz9V4Pgvww6NHEvx7GL9a9fE8Fp8IytHf_zxucUscCdCgVeQu_DwpbEZhy83sWsfzE8YlV3j5UzzD_7gRE3SKClTTAMKaWcA_LHKjwHW-F9F7uP8lFWo_yh0c9Bk5S3-v-45pm1CMGz4eK6exiZVSuNtobc6uKH9JJN39vgmDkcgEZqGAHI-OlF43OOIi1PGDjImkp2Aig-EWFfC8JKxoWu-lwIfe6iwVjYrwT_-sQf_Se8b_zQmALloD7EG8KtUSFsS_K1nh0nSHUHIRCDaagPKXGt6WzX0G7-DIPBmjHVG28mGoKjl1SHWmbjZcd9zn3Nj9e6sOM1_GwmJbNIvrwUo2ulDLR_ozUXTe3QDxveQ7B_1cMTwQ5hVZF3q6-x4QhkhcHcgidRCkJjWyhb2C-UQ8IT8l6IZAh6gvGJ7kDmxeVw49KG-wmMfU7HSZHNUAOw6qEVQBNzciAEqdRVrF2m19XyeCnR_cNQSqDUu3_dBhVvSPlDsABr-O7vZdPrjShAZsO0waAzVnuXig8JPQeEs81Jrj3NfBdyfGLYrUL699NLH_3u4g9GQbhXDi8U1c-_pZGd6REynYnYGR1aP5GPFrT3EAFZ85N5RiEJCqvUYBT3v6PbZ-7OBUnjw5AVtonmpUy6hUHJcy17qKy7_myju58qP99GqF1NswY2n2w2DEp4PZfFiXJz70oqD6fPv6LHiGZ24AvwqphhkGAPyI5YPT3uvRNOdj5zLPCH8u7Vq8ChGbgJ6SMbFnhnvehS9alUOEfwfIKvIekk8Y3eO6Xn7HLuue6rrzpuvaWJKlGcYpkXJ6cC8UnmmpFRk1xuFa27l88Z1-oipcGXclyLhg5FEFYiVaZ3BmF8vfIOhXEQ2JkGqenfxVEaeSRtqCVKKQf-H9-Zub7QEZFUxFSMY1DNTSvT8weuexviAoOWNKVN16gCz4jaMGD9QGzHhrqWamwHHTiOI3weWGknwLwRdlh4b1FDdpOFfgQolNo_RMaV7RlrFXRoOfoDUcuHrGbduOTNxDaNwvNWOqpriE7A73a0lPRilxKv2S4z2MJ2SmOz6p5jDl3Cf8DYDU-_EoYJ4bWZ6fa54sf5UV5xvH3UmRX7pvCWmrROyPCh3wcV4MEvcnBPPKH6fq49hRV_ScLRtvlgE1roqEFfpQlCvTWZIYfkpAvs_PkXV4bRe6kpPeG1ZGuUpYLyJLhF_0hX1W_bQ60gK1VxbtmraniCCN_dISdBw6pcPe6pYe8BlMGLHwAg9kBnV2YWknUQ5rRU8JmybHu6oL5aY8bYncqYMIJ2UTN_WH9Glrg4vXBS2pL4K-IZxLtUpecyrXJgEXiEV_WpJQ4D3b3bDWM9yXP8RGp-nEedoc422lnuSFpdBE-VhCaIZ967L0OIXj_aaRHF2cXj7QMtErNmt7N-cB0A_v0GLhPg1qLNrMeKBD2gf2YKeCJFyDyTxzneFgOWKE_FPQxLHyllhCguF4an3p5s-kD2DAmfrYyDsiSKXgFopcTtkoW0NoRmHETciF9zwIsKwo589mTcGGnNINKPn9zJ-FZSemAzB4JFQjju2BJ0jtrMGyKdNXnTQ2shdaIbazu5IPTScIgakJQ_dqfyzhcwZnqCHJG0FvMJMElpsCiRY82QP1EMQHKodAqO33WtZYj_G8osnEqgXXH1VpslA7bx7hvRD5IvU7bRYdrngJQBQt-kRQS_DHHKcV0uzr_Rf-i6Kr5PtI0D1ObHEFTnchGDc_6ZJn4E3ygH0dTRSbzk0C_mA3hL2SMb1Shyukd5sOzd_3McCPtK8Hxx9koUO_akdbm6loNV6TRuqQV5YfSApxfQdVbhhdjBhdwslbcsuHLoK26jXgTwmf_wYcq7MKMQ2tbSzHPj8Ghhi1sPCBzN71zRnq0izMCxwYSzO_5llymfqPSwVHSTVYt-aBa526sKkvujR31acWfBce7mLvKxRm1s6H8zB1LPUwmR3wXqp-rlklhzU9p8j8XESB9dPZ5lxKbuOAiv_NULVymQ9VSZMhXWNYWz06XSnZRw3AeuuoGRgmiV57CmlBIrI-CVZmJdgQ_uvqgdeDj-rHBf_bP_p59KoZ0IwsBoIPb3X2tl7ZNl5kNdozorhdbgIXsIVmZR8DvgGBnsKh1Bi0vX4G2Jbo88W7jKXll_A2K0B3vDaPV12Epc5o0fr_UYYRxB3PpSqOdAW2f_rA1oWLdZe3g3oecntR2Z0Tl1j0dx3akDk79SvP7c_g4x2v1NBj_TW7MDmyF4uJTFGLCiypyi8GjjIc-I5W_EofIWFHBkFPTvQMrLoM6PmHaoYCL1k1Yn18ICpvcAbP_AsmADYdGLYyRgDc7SUBJdFbQF7yy8Hfx11CDad38XTi9468nTGmQOjHZxUSQY0nOQV7W9L4Yd_gwlb2g36zzhPgbb6h_7gy_ihj5SiM6OwV1ZGvDtIOCCjmQfeiNxjfa-k2WQ5U-bR6APp4L4JkZzsrHEjTrpA0U9t3UIdan4dKqOjtGq6CW2c5wBNgLXUYi6M1yJqxN09vFHbrsfp3fHnMKODwGiydb3YnqG6sVZWMaNltidAVnVt2O2Z8TgfJJVKBHgiVwaq21Z99fs2CnphU9aZCqA6vB4tKyTKa0flQwBUnnBPxZZ-kC2-ImcZmFmoNhm7Sa-wVCjN-UrhbUH5gdtmoLzSFkeq1VTRSIP8I9uUtzUOKeJ9-KjANBQBReyqs1tF7ObKjGaMORzYX4IC-Qo3YMZtzShwTk7HcySnprsJHSsBSEkttdwz16mOsFF7YfEgXlwbNKF6K1j159K-sHFh0xrKYHQu0v9uuzshgCZdcF6ePuAa2p_zJLh6yhOP74cWZh6djAi54zUeZrziivK9PUi10VuHB_-0lWFrss-tfDT-dN_aIgJH9u3K1fNib7uheMObDcCmlZcbUiX2KEmhp9QypI_W7xEmSBSL2embibGmM5IsV6aYx0cchVozhh2NjmMHl-xLaPKGPtE_y8AA5sRIXr-WVKF2Ki6TdRFVdK0mOXdv54WkOVdwRgRUm2hUhwecmAJhjyIroslkQJLV2RjvVBVzivkNcYxrb_tPVaL4_9k6OaC6ZmyakHhDLf6m3zdNtDBDahZwkU1Lm2_zw_Icd_hChU2rj8ebGeoURCj0MBBxuc0U8vr73JUoaSx4-otVWSreUL_OE3lML9XjetxqGwtEQdwkTCTTpGEzFqbnHK6Be-zIKNiY1t02td0pIdmVoIk58fOfJECXi9P3TXql50stXmdRthce8X6BPm_huFt-OxT5foRkO104N65-FMP4TjVS7KprB0DoLoZEWvuGKAudLU36V1RRq3XhrwtYG6ue5P1zayQ6z-1Fko5-duyhYUcK04hIJJNZ_XvHHiNdY8mwSXNPc1jeGdSWS2euYA5JzcWO2ywL8PcUFGRWfSovpB6qrO1VTHrJTsPSp28UIFRwzu0l2BZ24-V5n8sPPFwAXu6RBEsA492_hgOl2KERYoduKvM2l9EJeVPLmxoJAFTQmAAdZrdt8nc07JO5lI6yuDKMCk8fA832lx7wkPwHmhuy_ts93nNh18k1DG67zmVbFkC6P3VPXt9CbaiBSGna9kpbDQ0Yf9s9VPedLct_zmVuP9eA_63k_9S--GNj4wvv7lv9BzXtZS0YvhE9zqxfzff_3l8_zP02_KLfYcH433wI4qaXt4k1DsSag0flX-5X4I7ezYBYPZP510bKJZwiyA5WMcPPicbAWZiyZUEd4wbKsnVvmMk6EtTvAhVLR6cTtOs=",
+        "summary": []
+      },
+      {
+        "id": "msg_0d995c35d0ef5919006b2810a132e887d18f214ae14719fbd9",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 815,
+                "start_index": 731,
+                "title": "Compare QuickBooks Products & Pricing | QuickBooks",
+                "url": "https://quickbooks.intuit.com/products/?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1177,
+                "start_index": 1084,
+                "title": "Accounting Software for Small Businesses - Wave",
+                "url": "https://www.waveapps.com/accounting-p/accounting-software?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1544,
+                "start_index": 1492,
+                "title": "Pricing | Zoho Books",
+                "url": "https://www.zoho.com/us/books/pricing/"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1882,
+                "start_index": 1828,
+                "title": "FreshBooks Pricing, Lite, Plus and Premium Packages - FreshBooks",
+                "url": "https://www.freshbooks.com/pricing"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2312,
+                "start_index": 2260,
+                "title": "Pricing Plans | Xero US",
+                "url": "https://www.xero.com/us/pricing-plans/"
+              }
+            ],
+            "logprobs": [],
+            "text": "**Short answer:** For most U.S. small businesses, I’d start with **QuickBooks Online** because it’s widely supported by bookkeepers/CPAs and scales well. If you want cheaper/free, choose **Wave** or **Zoho Books**. If you’re a service-based freelancer/agency, consider **FreshBooks**. If you want a strong QuickBooks alternative with collaboration, choose **Xero**.\n\n| Best for | Pick | Why |\n|---|---|---|\n| **Best overall / growing business** | **QuickBooks Online** | Strong ecosystem, common with accountants, good for invoicing, bills, payroll add-ons, inventory/project needs on higher tiers. Current U.S. pricing shows Free, Lite $20/mo, Simple Start $38/mo, Essentials $85/mo, Plus $140/mo, Advanced $340/mo before promos. ([quickbooks.intuit.com](https://quickbooks.intuit.com/products/?utm_source=openai)) |\n| **Best free/simple option** | **Wave** | Good for very small businesses needing invoicing, income/expense tracking, and basic reports. Wave’s Starter plan is $0; Pro is $19/mo or $190/year and adds bank imports, auto-categorization, receipts, and unlimited users. ([waveapps.com](https://www.waveapps.com/accounting-p/accounting-software?utm_source=openai)) |\n| **Best value / low-cost growth** | **Zoho Books** | Feature-rich for the price, especially if you use other Zoho apps. U.S. plans include Free, Standard $20/mo, Professional $50/mo, Premium $70/mo, Elite $150/mo, and Ultimate $275/mo; the Free plan is limited to businesses under the stated revenue threshold. ([zoho.com](https://www.zoho.com/us/books/pricing/)) |\n| **Best for freelancers/service businesses** | **FreshBooks** | Very easy invoicing, time tracking, proposals, retainers, expense tracking, client payments, and project billing. Regular U.S. prices shown are Lite $23/mo, Plus $43/mo, Premium $70/mo, with discounts often offered. ([freshbooks.com](https://www.freshbooks.com/pricing)) |\n| **Best QuickBooks alternative for teams** | **Xero** | Clean interface, good collaboration, no per-user license fees, and strong bookkeeping features. U.S. pricing shows Early $27/mo, Growing $59/mo, Established $97/mo before current intro discounts; Early has invoice/bill limits, while higher plans add more automation, dashboards, projects, expenses, and multicurrency. ([xero.com](https://www.xero.com/us/pricing-plans/)) |\n\n### My recommendation by business type\n\n- **Solo consultant, contractor, or freelancer:** FreshBooks if invoicing/time tracking matters; Wave if you want free/basic bookkeeping.\n- **Retail, ecommerce, inventory, or multiple employees:** QuickBooks Online Plus or Zoho Books Professional/Elite.\n- **You already have a CPA/bookkeeper:** Ask what they prefer first — switching to save $20–$50/month can cost more at tax time if your accountant has to clean up unfamiliar books.\n- **Budget-conscious but growing:** Zoho Books is probably the best value.\n- **Want the safest default:** QuickBooks Online Simple Start or Plus, depending on whether you need inventory/projects.\n\nIf you tell me your business type, number of users, whether you need payroll/inventory, and your monthly budget, I can narrow this to the best 1–2 choices."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 4
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 44132,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3712
+      },
+      "output_tokens": 2141,
+      "output_tokens_details": {
+        "reasoning_tokens": 1371
+      },
+      "total_tokens": 46273
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

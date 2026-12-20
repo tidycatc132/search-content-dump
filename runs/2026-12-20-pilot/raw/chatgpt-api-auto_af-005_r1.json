@@ -1,0 +1,405 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "how much does a cpa charge for small business taxes",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_0772b6d8cadf4c75006b2810dd1ba487d18ef4443e55831301",
+    "object": "response",
+    "created_at": 1797787869,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1797787880,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "rs_0772b6d8cadf4c75006b2810ddfe7c87d192b6e40dafae4603",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKBDoOedspi6SOS8C1_Rb17CrPiG1yAVwFRQsW4XRT23ZKHrDepF5Hf8beIeCtuH0H1b9R3fFwn0dTGz0fBRpadUCE1XdRTzTOvB2Y0GC4X86u6jWh4o8lc__mvW54lJS7TroALOVZi18lOKVV4Q_NY9kAeZ4eKpvhBFrSbZfhQvRGSbRWGtfn3NIzLfE9Zotm_StfIUHAU52Kum-WAUthNbLWnqvRnW8VUJ7oC67fT9Yvb2R9IsAtF_jhFZjCIi1-3po6jEQFvzdBiec3LAETzbBylsdoP1omoZII6fGzGo-JePfks-c4ZbUbUbQ9Aa4WB3olg0ZXuZHvbS_zkNapHZYFVEwEQxB63e4kR6KxHwq9i9RsYcFm0BV6OHuAZ-LykgeJxOkO3NJaop-Ht9ZOyTHa4OJVYEuJLjsT7x9lKiXK2QTwkq3iNrg-Tf0zo5cX4_5CP_gSSZ1bvi6_3EIiEZSydfRyTkakBTxj9Qcrdt3ULpez-ZifncJfaHV07YV6SgXInZQG4ukOXMqv7VnCMN4qtyF6JOoJv4uUAiHG8Wv0Sg5sF8IvMRhwuQQU6BTKfemNcoocaiknvswwXLI2IKqsZBzWcdkubLGWb5tGhBEanmnG1hDxFdHAafKzPOMbSy6SQDmoVSILJr67DFXLd-r_B4L3CjRf8zI94z7Nv2nNi_WJoyhHvSf_FPnCriki3HPomE82U_fAc1WvVbLNywzOWIuISQCrXUdM-09YzGTm28XEKHTH3yE60R5-HHg1iIlYAhrPY4iBkXJXw9BW00inq-2P7wPybLiKcQk1PGm7auMo4DoOUeen7EMAoIH3Ppct3cYMM4ITrKo2jAwIGFmFfXbE7PcYB__Ode46-kwpcBxvuvZ4Yk_lunWdXLjlVlhzjzgu1Pd-AKlQJfMfGE0V-GJqkXt1oB5Y4Vs2xbwX_d-UqFVJ6Tg_dEPsjqz1rXl6jVwSYWj1sxVGngprApubXM-HD6663WdA-T6x3eYydLSuX5I53Q6gEdjyw3JxDG2EOEmQgjMUwz7jfDWNEd7u7POTH1fBz624PBoEwOnAryZix2C-1Mc1wQF3YMWMQxAK5hrT5qXLDNb1emHEhd6SHs2RvpTmdd2Q7KZO_Qr6FL-duK_TsrhJHpdLOCDfyiZYKQIofDyAXVpbPEcHnz1LNKFTMDPFDTfTyoqeuufcG01P46SVlVS5b6dOT4VgbM0J8iTNOw0iupuPAi6oBczop15g59AF3hBwWki2uwDCSDMaaFcM-aHX0E21BJyj3OXHIEnJkcu9rlCnWx2r6N46eE5M40gurgatH0h2xNlSBYJ-lSTTutt13518WoV_zjnNBZ6Hz9cSe4OQ5UzUmzd0CcEVy0lHW0Jsroyj7ri7cHc9GSudzLDrVBf_yNoctwQewwPrdpq5MqVG_udpV5gQ2b81j2TrphY_ujD3L49VEdVg3wHr4oyMqbKF5YM2NyeaFpiIfdT8IGqTyElyAhuzl2DjLxTC7aMXaYLOJepw_6Cs1vmTswF6FphLBtYOzvszPZ7wZX0p8y5TagE3GG8aXVyb_ZOgKwi9gyLb9jhyqvwXpquzbuQjXKz1HZSWsUvONrLYy86UomcMrRypFdpeYLWl7otJSZ4QSrwvywPTfDjDLR32byTu8BxVkPdiAC6oTPh_L4l0DkizRvfQ87hBOlEmo_rmcJm_HMuKZ6_oqbw0hEDjKFLL8hXj_v7QbMiZi9_8SFkXDHq5tnP34M0l-TmntqxAARTQBpOiPhjhM-idVYdxiBBSgK05PUl1U0wK0sCeXqY8uTszEMJWeWApi_exBGIjCiCfpiPlc3aAVKW_WHtpWRAihFmDC3ZPStbc-KdRX_a-supp10KE3KOTt0ALsXhsTrH06Z8yI98mln4DkP8Re71Ry-GLFijJ1nVv3-1-PqKVwcmq-rtjCB7-eJSsTz4pjU7H6dpGNItFuEGGD1dZmPFc0VrdYWe4eP49UWQrEZ9YEOn2dK228sCMuD74L8p42Yfj1TSCeIImowvaa6Z2j6qlVmKTVz2luaIuWEPktV8oM5cy_W7_-4SgtUCQHsUf54ssJdDwVad3F_5dMdOQd1k-dv8-Watxj2SAQIQpY30eh9ZnfAZ2vqsRYbAQ74Nct9vEwWRJrGV0rDBP3tP1MSPWS39yp2G9JInnTW4zVtag9RTn54GpKjaG0ddfUsC6tmUPIOqePRZqIi5sVIbM-hjD19q1kx4tNwk8KGnK_vFmEB6Hi490_SikA1gQGcJBZ2aVNbWDO6cvYSL71qf4c-IvQU5jq-x1LXwz1b3SivgPie1mOC_Bi4Dh9fbflfA3UMpzb9SGp1vg6ZaiqNvKm7mA8-pmP688xh7UussC6LPSE9HKR_3jqZ8RohCLVVTpUbohwYD1O7fUJAWv_zBwarzk9_Ep573P3S8SCi0zlSAuaT5aOOGVNmJVa7kPEWfqM731meFRKeT0A3FAtqnlnCVm7djhsdmneznnOEdlAfxiWljwgFc7JOmUNKih2p6jltY3UpKw9t1QzMLjlKHuGVhoViqcgn6R6Ug6d9KtyI9J4ktScZUN8vBM5iuDiRrKuusaR_ixXaN7zDhmHiBYE0Xsp_zvGYtQ3pw2BfP41OFNOVC_Bkv3vTWpP1PShdGJeL3sCATrIi9XXOQEDYzdnwdYl0AIUruvQtawzgIDpPi2VJqH5m0HcIkywBQsQwyjQrxAo49NYUjD0kQDFDGESE8WNhfxEIf8XZiM1TsQ-QUJjHfODMYepVS_w7WQTJWH6QLNcfV_Qx9lVOGx5n0MTWQHveKqnC-RjZ5",
+        "summary": []
+      },
+      {
+        "id": "ws_0772b6d8cadf4c75006b2810de606887d19cf3ddddc097e464",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "2026 CPA fees small business tax return average cost",
+            "National Society of Accountants tax preparation fees business return average 1120S 1065 Schedule C"
+          ],
+          "query": "2026 CPA fees small business tax return average cost",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/retirement-planning/smart-tax-retirement-and-estate-planning-moves"
+            },
+            {
+              "type": "url",
+              "url": "https://www.housecallpro.com/resources/average-cost-tax-preparation-cpa/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.rmcpas.com/articles/how-much-does-cpa-cost"
+            },
+            {
+              "type": "url",
+              "url": "https://upcounsel.com/cpa-fees-for-corporate-tax-returns/"
+            },
+            {
+              "type": "url",
+              "url": "https://bpa.tax/average-cost-tax-preparation-cpa/"
+            },
+            {
+              "type": "url",
+              "url": "https://qxaccounting.com/usa/blog/tax-preparation-pricing-guide"
+            },
+            {
+              "type": "url",
+              "url": "https://staxc.com/how-much-does-a-cpa-cost-for-a-small-business/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.countexperts.com/blog/how-much-does-a-cpa-cost/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.countexperts.com/blog/average-cost-of-tax-preparation-by-cpa-for-small-business/"
+            },
+            {
+              "type": "url",
+              "url": "https://venturesmarter.com/how-much-does-a-cpa-cost/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.carsonthorncpa.com/news/average-cost-of-tax-preparation"
+            },
+            {
+              "type": "url",
+              "url": "https://www.cpasinflorida.com/guides/cpa-cost-florida"
+            },
+            {
+              "type": "url",
+              "url": "https://kclarkcpa.com/wp-content/uploads/2026/01/Business-Tax-Prep-Pricing-Packages-Edit-1.19.2026.pdf#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://expertiseaccelerated.com/blog/average-cost-of-tax-preparation-by-a-cpa/"
+            },
+            {
+              "type": "url",
+              "url": "https://kclarkcpa.com/wp-content/uploads/2026/01/Business-Tax-Prep-Pricing-Packages-Edit-1.19.2026.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.hbmurphyjrcpa.com/images/Fee_Guidelines_2026-01-15.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://s3.amazonaws.com/asset.theinfotechbeat.com/2601-AMER-PricingBenchmarkReport%281%29_260227011922.pdf#page=6"
+            },
+            {
+              "type": "url",
+              "url": "https://0e190a550a8c4c8c4b93-fcd009c875a5577fd4fe2f5b7e3bf4eb.ssl.cf2.rackcdn.com/EINPresswire-841645248-the-end-of-hourly-billing-ignition-s-2025-benchmark-signals-pricing-shift-for-firms-1.pdf#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://northeasternadvisors.com/wp-content/uploads/2026/11/NEA_Accounting_CPA_Tax_Industry_Report_2026.pdf#page=12"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/llc_life/comments/1qjkyxd/how_much_do_you_pay_a_cpa_to_handle_llc_taxes/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/smallbusiness/comments/1jd5xww/scorp_owners_out_there_what_does_your_cpa_charge/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/LawFirm/comments/1yluftd/solos_how_much_does_your_accountant_charge_for/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/smallbusiness/comments/1lztgvs/what_are_people_paying_their_accountants/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/llc_life/comments/1v4mz60/what_is_the_average_cost_for_cpa_do_file_your/"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0772b6d8cadf4c75006b2810e0377c87d199e0b0b7043eb2e9",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKBDo_4UnM2IkeWyrj9FRij6KH2cv59UjC8_xb7ahs2KTidOHm_PUCtnu8cHzLW-TPWEFSVZ147YOaLYByRnY-ChLYOZiIQQ3dq4K3OqgBHHA-RMp_WkIoXES1jsc_-2Kz03RD54Pbpt2h0BmPHb7vs-xUJJkbuKft3BQRzvLW_QhEs5rRwpA1I8HTgNkuRQUv5wBL2r_KiUttS42PgeE6-9sykyDM6xbYYZ-tWzs4nl9YIlTCm4h_V5q2LS_6srqu3sh0msAroVqz1dXMO2bK3MfDLElTxrzUtNcpFXJquQC3r5OkZn5GRDzej15Ts_zxTR8AtJe9iaIaxrYUvZPCmxcd7sx4yo4_AfKSCCOtMfBvBpJRrW3nRtd5SYT3njYmd5DBUSsSKqeGE24WPRX-aFZ_IIx73vGSOYiEG-pPl8njSutwyLgUpkg8PAoUXKj9gK34QvdCxS9Sh3jL5vlSF3XNsKnQj_F8bL1qBe4o3CaLu2CQbgYXjUsNtToUJXD-_1I3Yo8DBQ--Emx8q1GqVu52ebSSSlNai8du2ajU5uti-X-Z6BwpdsB-2FsnFIYhrYYVd_BlStrIGVUqUjqoqsSDJheqECher2jtQJWZGo4BglkGbZZTyrA4I-G2kbt7x13vTAasVr8sG-5CJlaajxp8lE6LJR2f38-OaJPa0bmgeN6HU90DRgiMFxlb8jAUdEnLo3N9OuLB_WdtLVc4ux8udkL0Ywon7bIF-WRARt-CnvrggqYsn4KZDxsNeppUofo4nplWFRfbGZ9PHJ9jBtL_wMyURn_j2yQe7kHV-45-nTO3Bjo3aF45ZRKa_456q6xPEZuNotWh1cUmy_XYPVea2ROo6V59tvvP1FQem3XqWKsDFcJ8HvwQ4drB1qcuk3v2w3RSxXz9n3xBUatD9luQeg-qB7lJ4b-gGkjScFPpvtAU2MRgfBjHt2GZ-ccjpr1jc78bglChU1OgvS3drSFNSAZTYTnrP7ZmCZ61GDF9VF-oxblbDzTFf6Ytv522ut82k4ys0Ap0IcrZTxFliXRotFHJBgP8hN4RTeCWmBc9WR-Y8Dh8AzmtXUvi5N-I7bt3HS0A1_rtk_UImTtgORKGXjEFy1JLlK-10iHinfSKU-sY2Bz8Wfoxc0bgN9f0Y7loJWM1kMKL2uGDEczJSqj3e6MAQ6xLQHf8qVCpu72ei4QzNED6opGucjSWwjzCZzoL7lnL98XoF_3aM-ZcTSWRC8lBVCxggPdMcPKmmDtEgNc8JVNWh1KYfQbQ0QSMmdHVI4S7FlWe1SEzCx4WFwPYvT8V44y9wDF8XgyqzDzNKjoqCM1b19N89SSUjeiv5IPVt7yrFN8s6LQ_8_0NTlT9gG1YRWDBVqpbjqMGnXh-12ijbABo-9TN-JTifmpDOqfll1_c44q3GBTbM0Ol0QYOSjbJwCfrKrwGLnr3cmjRRKm7R7GBGrhKp445jZ8_Wyp97KkfQuavNeIOPL0Cm5v7YQpJPO35udNhr6mqyIJ12codnLEFFj-2rvbg79d8wcYyoUEaVN4ylkZ9F3wFVk1Ipx22PEJcrQUFaMXzGvmdJyHQ17LXJLCStRiwVMRlhE_FIlrHQ8_nRpdVh768qOTubAe7R_tcP83zHPNQUJ3EbLU0O00vDg2zvCGQxeO7-xB-cHzpkmtOaKLVOzJMZhQYV5HT600WBYnaq_4bZJC3hKLnmOlpTl5YEXIBJruoFvSGfAf8lshGRn5LOcC6wN2qi6bYKo1P-9KWu3ooiS9GSKJ0Ua4b_Ko3wFX1FCaS-mGKU1k6KJfI8i6QLWh35f82itZNsOX43lYKCC15kkImkfddobm60cALVaERmGTyoK6n3au76gC-QgBZpmT_JiY2g_S8ybAQdMcSPiC58SRzyRNKGA1VAJj35JbLISDcGdQemyrt_XZkT9k3xvWfaYMSgSERBGpLy6h7u7xyIOkxjNZZxMBnmHOSaw3k0UD3Z-OVsGINntfybbpGUn1r0r5Ozokvp8GCzbdemf4pfFyDOBGXbmnS-uPy4fob8jA5MPGEDENqQ5nY2-nLTuGsWbPQUxB8LOqC7-cypBgcaQioMIJwsUnurwXux1wThHFBPkg_vOjXz8kxpVtATLOHPDAM2ebgpkQVR1oPz1zRbdpCUhdkmpMYuuFAa81afV5xG4BCL7KRzS4A3OYUqZgo6zTpNOL4ctVM4gvU5cSB2pORLR6YgA83FfbHPgOGCS5RZW3bFyNhYnRWeitQ1Hass2kZaOqfr3qOevM1bK2mO8EIGsbg5Hm67bxlD_R7dLzsUUL1e_aAF-6ib2J4DAD5DwUST7e7ThcCYrH0okXkT6Gur7roCWu-kavs_q9REgQOvn5wZSnTl9K17H1wYbHT8xSY1e9At1eHChNLf7B6B-O49YAuYuK4t_Z8IWCCB22HIYRj9eHlMGvbEYHUzikHjP_tLym-Y2kiEhzHE9d7be2jy01FIDegst3Etc2Gpy5Roxq84wWGTUDnvILYIv2iur0OZzBx-fK3hxiu_nHmNjo2b9jLJ9vUfso2RW4qpd4WPQ98UKn9rMiYhu0s6xXzV-Dfib2eXrefKow45d8tA7pRK5ScVXH-ZLnk7o-U-zMX_wHHiIktHKzYAoOnbSLnLUiKz-jlcMGDBX-Twgl2nZpwSyUUIbnuAxHuI172pzFqAqCa8qzFDYDCx9ndB6LWPbd6RgI5gAPVHRNSCsP1ks0eQzXiZDvy6dj2SolybBpOGKd4ICNBUyISSky-pS8OmqN4kavbeGKe3NQ3j0F8R_pUDXbeJQKvwxtdn79RQt1XOG2sHwd6SR7hQHb9UKCzQWE87IwZb-cBt4Wl1NeG_bt_6q9a8nuxCSINNv1Wzh2poYNDN8Gem99Y4Q-Yvz1q1L8vA4z7or2VIxNeGNIXn6EaMZWN3l6iRXlv6O_apb35RzN0KjKoPDbL-Sm_fwmbouIWrQa0UJxeMmXQCS0G7EmaO0fBZnZE0efEfLL87zvz-bRIjGSzwTqe7cKgD1GzqfMNP_r_faYLbrodJdhu7Z8IV5INB-X8HUSoRgkWLkx0zMfnFDVk7TzaOdyTumAA-Xq2K351TxMD64_d4FLJaR255cPDRkrF_5jN4nFVb9lZX70bzVKdvVFkOOfri8vCJxlbNx7cHK7Go5rautI50oXHcgSoRzVu8lXJwtAuVE32VKTCsbz7OJYcwIstSRH9aunsPiTM5SdUdFq4ZdJiwwPaRjuoWviyFFvxfJnCtrKspkg_oTUY_OqeMtoT7x9RWPIK87nFYKYWlP5p07ukuHNo_ShirtWgQdIrY5dqLk3iiCoIZ50MYtcCrRMKmT2i9_1z1Bu19vDcOlzgL8hOBt4zQMRJYMiWo6Mo38e0bebeSlUA1yDUaYJjODGr-EbuRnLysPMKF-PrSvUAH-WQGW9XcA=",
+        "summary": []
+      },
+      {
+        "id": "ws_0772b6d8cadf4c75006b2810e0e42487d18b828db7fbd00416",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "National Society of Accountants income and fees survey 2020 2021 average 1120S 1065 Schedule C tax preparation fees",
+            "NSA 2020 2021 income and fees survey average tax preparation fee S corporation partnership Schedule C"
+          ],
+          "query": "National Society of Accountants income and fees survey 2020 2021 average 1120S 1065 Schedule C tax preparation fees",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://higherlogicdownload.s3.amazonaws.com/NSACCT/725010a8-142f-4092-8b5d-077c2618c728/UploadedImages/Membership/IncomeandFeeSurvey/NSA2020-2021_IncomeandFees_FullStudy.pdf#page=110"
+            },
+            {
+              "type": "url",
+              "url": "https://higherlogicdownload.s3.amazonaws.com/NSACCT/725010a8-142f-4092-8b5d-077c2618c728/UploadedImages/Membership/IncomeandFeeSurvey/NSA2020-2021_IncomeandFees_FullStudy.pdf#page=79"
+            },
+            {
+              "type": "url",
+              "url": "https://higherlogicdownload.s3.amazonaws.com/NSACCT/725010a8-142f-4092-8b5d-077c2618c728/UploadedImages/Membership/IncomeandFeeSurvey/NSA2020-2021_IncomeandFees_FullStudy.pdf#page=81"
+            },
+            {
+              "type": "url",
+              "url": "https://higherlogicdownload.s3.amazonaws.com/NSACCT/725010a8-142f-4092-8b5d-077c2618c728/UploadedImages/Membership/IncomeandFeeSurvey/NSA2020-2021_IncomeandFees_FullStudy.pdf#page=73"
+            },
+            {
+              "type": "url",
+              "url": "https://lili.co/blog/cost-of-tax-preparation-by-cpa"
+            },
+            {
+              "type": "url",
+              "url": "https://assets.website-files.com/618e9beef05de766bc5c500f/61d87c280b84b8395d05d5b0_NSA%202020-2021%20Fee%20Survey%20Excerpt%20for%20Website.pdf#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://higherlogicdownload.s3.amazonaws.com/NSACCT/725010a8-142f-4092-8b5d-077c2618c728/UploadedImages/Membership/IncomeandFeeSurvey/NSA2020-2021_IncomeandFeesStudy_NationalAverages.pdf#page=22"
+            },
+            {
+              "type": "url",
+              "url": "https://www.carsonthorncpa.com/news/average-cost-of-tax-preparation"
+            },
+            {
+              "type": "url",
+              "url": "https://taxscout.ai/cpa/tax-preparation-cost"
+            },
+            {
+              "type": "url",
+              "url": "https://www.taxslayerpro.com/blog/post/how-much-are-tax-preparers-charging"
+            },
+            {
+              "type": "url",
+              "url": "https://bpa.tax/average-tax-preparation-cost-small-businesses/"
+            },
+            {
+              "type": "url",
+              "url": "https://finbryn.com/us/guides/small-business-tax-preparation-cost-2026"
+            },
+            {
+              "type": "url",
+              "url": "https://bluecloudcpa.com/guides/average-cost-of-tax-preparation-by-cpa"
+            },
+            {
+              "type": "url",
+              "url": "https://www.latrustedprofessionals.com/accountants/cpa-cost"
+            },
+            {
+              "type": "url",
+              "url": "https://www.getcanopy.com/blog/how-tax-firms-price-tax-preparation-services/"
+            },
+            {
+              "type": "url",
+              "url": "https://expertiseaccelerated.com/blog/average-cost-of-tax-preparation-by-a-cpa/"
+            },
+            {
+              "type": "url",
+              "url": "https://cpaadvisor.us/articles/how-much-does-a-cpa-charge-to-do-taxes/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.ficmn.com/feeds/blog/tax-filing-fees"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/tax/comments/1svrd6d/tax_preparation_reasonable_fees/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/smallbusiness/comments/11lbjo9/how_much_do_you_pay_for_an_accountant_to_file/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/taxpros/comments/i6utu8"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/Accounting/comments/1p6lgjx/2025_pricing/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/llc_life/comments/1qjkyxd/how_much_do_you_pay_a_cpa_to_handle_llc_taxes/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/smallbusiness/comments/1jd5xww/scorp_owners_out_there_what_does_your_cpa_charge/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/taxpros/comments/mog0p3"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/smallbusiness/comments/1jzyl4z/how_much_did_you_pay_to_get_your_taxes_done/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/smallbusiness/comments/rddd61/us_how_much_is_your_cpa_charging_for_maintaining/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/tax/comments/1isoz4o/am_i_overpaying_for_tax_prep/"
+            },
+            {
+              "type": "url",
+              "url": "https://assets.website-files.com/618e9beef05de766bc5c500f/61d87c280b84b8395d05d5b0_NSA%202020-2021%20Fee%20Survey%20Excerpt%20for%20Website.pdf?utm_source=openai#page=2"
+            }
+          ]
+        }
+      },
+      {
+        "id": "msg_0772b6d8cadf4c75006b2810e390b887d1a4968c8674e91857",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 1282,
+                "start_index": 1084,
+                "title": "2020-2021 NSA Fees-Acct-Tax Practices Survey Report.pdf",
+                "url": "https://assets.website-files.com/618e9beef05de766bc5c500f/61d87c280b84b8395d05d5b0_NSA%202020-2021%20Fee%20Survey%20Excerpt%20for%20Website.pdf?utm_source=openai#page=2"
+              }
+            ],
+            "logprobs": [],
+            "text": "For **small business taxes in the U.S.**, a CPA commonly charges anywhere from **$500 to $3,000+** for annual tax prep, depending on your entity type, bookkeeping, payroll, states, and complexity.\n\nTypical ranges:\n\n| Business situation | Common CPA fee range |\n|---|---:|\n| **Sole proprietor / single-member LLC** reported on Schedule C | **$400–$1,000+** |\n| **Partnership / multi-member LLC** — Form 1065 | **$1,000–$2,500+** |\n| **S-Corp** — Form 1120-S | **$1,000–$3,000+** |\n| **C-Corp** — Form 1120 | **$1,000–$3,000+** |\n| Add-on state return | **$100–$500+ each** |\n| Cleanup bookkeeping before filing | **$75–$250+/hour** or monthly fee |\n| Ongoing bookkeeping + tax support | **$200–$1,000+/month** |\n\nOlder National Society of Accountants data showed average business-return fees around **$733 for Form 1065**, **$903 for Form 1120-S**, and **$913 for Form 1120**, but those 2020–2021 figures are likely low for today’s market. More recent 2025/2026 pricing surveys show many firms now commonly charging **$1,000–$1,499+** for business tax returns, with many raising fees. ([assets.website-files.com](https://assets.website-files.com/618e9beef05de766bc5c500f/61d87c280b84b8395d05d5b0_NSA%202020-2021%20Fee%20Survey%20Excerpt%20for%20Website.pdf?utm_source=openai#page=2))\n\n**Rule of thumb:**  \n- If your books are clean and it’s a simple Schedule C, expect around **$500–$800**.  \n- If you’re an S-corp/partnership with payroll, depreciation, multiple owners, or messy books, **$1,500–$3,000+** is normal.  \n- If the CPA is also doing planning, bookkeeping, payroll, sales tax, or quarterly estimates, expect a separate monthly or hourly charge.\n\nWhen asking for quotes, ask: **“Does this include federal, state, personal return, business return, K-1s, bookkeeping cleanup, and quarterly tax estimates?”** Those are often priced separately."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 2
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 15017,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3712
+      },
+      "output_tokens": 717,
+      "output_tokens_details": {
+        "reasoning_tokens": 227
+      },
+      "total_tokens": 15734
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

@@ -1,0 +1,267 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "cpa vs bookkeeper difference",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_0305798bc0e20985006b2810c05af887d1a18a91e4dd933ce2",
+    "object": "response",
+    "created_at": 1797787840,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1797787846,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "ws_0305798bc0e20985006b2810c1064487d19c2e264e1203a490",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "AICPA CPA license requirements bookkeeping difference CPA bookkeeper",
+            "IRS Circular 230 CPA representation before IRS"
+          ],
+          "query": "AICPA CPA license requirements bookkeeping difference CPA bookkeeper",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/trust-and-estate-tax-changes-to-watch-in-2027"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/retirement-planning/smart-tax-retirement-and-estate-planning-moves"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/office-of-professional-responsibility-and-circular-230"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/frequently-asked-questions"
+            },
+            {
+              "type": "url",
+              "url": "https://www.bizfair.wa.gov/Portals/_BizFair/VersionedDocuments/2023_Materials/Accounting-Basics-and-the-Importance-of-Accounting-to-your-Small-Business.pdf#page=14"
+            },
+            {
+              "type": "url",
+              "url": "https://insognacpa.com/blog/best-cpa/whats-the-difference-between-a-bookkeeper-an-accountant-and-a-cpa"
+            },
+            {
+              "type": "url",
+              "url": "https://brainyadvisors.com/blog/bookkeeper-vs-accountant-vs-cpa/"
+            },
+            {
+              "type": "url",
+              "url": "https://nasba.org/exams/becomingacpa/whatistheuniformcpaexam/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/opr-taxpros/2026-7-in-house-tax-professionals-and-circular-230.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://actionaccountingusa.com/bookkeeper-vs-accountant-vs-cpa/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.xero.com/us/guides/bookkeeper-vs-cpa/?trk=article-ssr-frontend-pulse_little-text-block"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/irm/part9/irm_09-005-001"
+            },
+            {
+              "type": "url",
+              "url": "https://houseofbookkeepers.com/bookkeeper-vs-accountant-vs-cpa/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.megaaccountingconsultancy.com/blog/bookkeeper-vs-cpa-for-small-business/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.cpasincolorado.com/guides/bookkeeper-vs-cpa"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/opr-taxpros/rightsandresponsibilitiesofpractitioners.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://cloudacc.com/guides/us/bookkeeping/bookkeeper-vs-accountant-vs-cpa/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/opr-taxpros/2026-5-drawing-the-line-tax-return-preparation-vs-practice.pdf#page=3"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-utl/circular_230.pdf#page=14"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-utl/circular_230.pdf#page=5"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/Bookkeeping/comments/1n0wfs9/are_you_a_cpa/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/Bookkeeping/comments/1wk9hkh/cpa_or_bookkeeper/"
+            },
+            {
+              "type": "url",
+              "url": "https://nasba.org/exams/becomingacpa/whatistheuniformcpaexam/?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/office-of-professional-responsibility-and-circular-230?utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "msg_0305798bc0e20985006b2810c2c24487d19ea6f814c6b1014e",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 905,
+                "start_index": 811,
+                "title": "What is the Uniform CPA Examination? - NASBA",
+                "url": "https://nasba.org/exams/becomingacpa/whatistheuniformcpaexam/?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1344,
+                "start_index": 1221,
+                "title": "Office of Professional Responsibility and Circular 230 | Internal Revenue Service",
+                "url": "https://www.irs.gov/tax-professionals/office-of-professional-responsibility-and-circular-230?utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "A **bookkeeper** handles the day-to-day financial records. A **CPA** is a state-licensed accounting professional who can handle higher-level accounting, tax, audit, and advisory work.\n\n| Area | Bookkeeper | CPA |\n|---|---|---|\n| **Main role** | Records transactions and keeps books organized | Reviews, analyzes, advises, prepares taxes, audits/attest work |\n| **Typical tasks** | Categorize income/expenses, reconcile bank accounts, enter bills/invoices, payroll support, monthly reports | Tax planning/prep, financial statement review, audits, business advisory, IRS representation |\n| **License required?** | Usually no specific license required for basic bookkeeping | Yes — CPA license is issued by a state board of accountancy; CPA candidates pass the Uniform CPA Exam and meet education/experience rules ([nasba.org](https://nasba.org/exams/becomingacpa/whatistheuniformcpaexam/?utm_source=openai)) |\n| **Tax help** | May organize records; some also prepare returns if qualified | Can prepare returns and give tax planning advice |\n| **IRS representation** | Limited unless they have another credential | CPAs are one of the main credentialed professionals authorized to practice before the IRS under Circular 230 ([irs.gov](https://www.irs.gov/tax-professionals/office-of-professional-responsibility-and-circular-230?utm_source=openai)) |\n| **Cost** | Usually lower | Usually higher |\n| **Best for** | Ongoing monthly bookkeeping | Taxes, complex accounting, audits, entity structure, financing, tax notices |\n\n**Simple rule:**  \n- Hire a **bookkeeper** to keep your books clean every month.  \n- Hire a **CPA** for tax strategy, tax returns, audits, complex financial decisions, or IRS/state tax issues.  \n\nFor many small businesses, the best setup is **both**: a bookkeeper does the monthly work, and a CPA reviews it and handles taxes."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 8640,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 423,
+      "output_tokens_details": {
+        "reasoning_tokens": 45
+      },
+      "total_tokens": 9063
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

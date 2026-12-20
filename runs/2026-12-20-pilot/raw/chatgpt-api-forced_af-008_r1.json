@@ -1,0 +1,451 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "what business expenses are tax deductible for an llc",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_0a1c35404de2b1be006b2810f4948c87d18c7495258f8fb85b",
+    "object": "response",
+    "created_at": 1797787892,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1797787909,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "ws_0a1c35404de2b1be006b2810f54bb487d1aa9aef1d5357b4f6",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "IRS business expenses deductible LLC ordinary necessary expenses Publication 535 2026",
+            "IRS Publication 535 Business Expenses ordinary and necessary deductible expenses",
+            "IRS LLC tax classifications business expenses self employed deductible expenses"
+          ],
+          "query": "IRS business expenses deductible LLC ordinary necessary expenses Publication 535 2026",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/puzzles/quizzes/holiday-tax-write-off-or-wishful-thinking-a-whats-deductible-quiz"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p334?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p4012a.pdf#page=116"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p334.pdf?responsive=true#page=32"
+            },
+            {
+              "type": "url",
+              "url": "https://www.heviacpa.com/insights/what-expenses-can-llc-deduct/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p4012.pdf?_ga=1.56947434.1796779469.1473269841#page=123"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p583?ref=receiptsai.com"
+            },
+            {
+              "type": "url",
+              "url": "https://itap1.for.irs.gov/owda/0/resource/Commentary_Files_Redirect_ITA/en-US/help/ordnec.html"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i1040sc"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p334?utm="
+            },
+            {
+              "type": "url",
+              "url": "https://www.insureon.com/blog/llc-tax-deductions"
+            },
+            {
+              "type": "url",
+              "url": "https://www.zenind.com/en-US/help/post/llc-tax-deductions-a-practical-guide-for-small-business-owners"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/irm/part4/irm_04-019-015r"
+            },
+            {
+              "type": "url",
+              "url": "https://ramp.com/blog/llc-expenses-cheat-sheet/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/faqs/small-business-self-employed-other-business/income-expenses"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-dft/p334--dft.pdf#page=41"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p334"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-dft/p334--dft.pdf#page=40"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p4491.pdf#page=99"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/llc_life/comments/1wdbahf/can_i_write_off_llc_expenses_if_my_business_has/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/llc_life/comments/1vxn10h/can_someone_explain_how_people_use_an_llc_for/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/tax/comments/1i30rjc"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/tax/comments/1q28753/hobby_vs_small_business/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/llc_life/comments/1rj5u8g/no_an_llc_is_not_a_magic_button_for_tax_deductions/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/tax/comments/1hi6o1x"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/tax/comments/1rdqmni/no_you_cant_form_an_llc_to_deduct_your_new_car_or/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/llc_life/comments/1r0ohbl/are_capital_contributions_to_an_llc_tax_deductible/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/tax/comments/1hripx1/llc_tax_write_offs/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/tax/comments/v6ml15"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/llc/comments/1fmbghz"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=IoepMOI0POc"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=zPHCoebpDA0"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/llc_life/comments/1w548ib/starting_an_llc_while_keeping_my_9to5_what_can_i/"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0a1c35404de2b1be006b2810f7e46487d196ccb7d3cc546855",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKBEGmNgvrPX_WYbNIffchNnV9gbKrxjOiHxiXVeiLG8vzkr_BLq5Oo6AcomMaNAgqED6w7DrNxaN0VQBEeAHNFLIGZP-jskYDXJKYrbw3JkGlEo9b0Sz1GWJOd_IdvrwBS43mDyhEMYqB80dsdj-QaOACEr-azna8aE739OllxQsgqAIfcDhBKasK94JyEhXVvUNRie_4G9QVCggHaCMZFHxta8s_xdJzbftdhjpoPjexZaVaTqtT35xMKlSWnEmPPG_0YF2Rx8_XypNVpbjXCCGwiVlB9YHM2PuvN4Krb_0W8ZTPmKG12-FdbSkFV0O2QczrJ8-iJFjKWU-ZqkmlXxIkcznr6Rg7GSZvHyNUCOAQf3vyqbkYjyOeIYHhrusyDMexNax_L_Hl7vEWZfaoAF-s0_oc9OjAIHtLouT4dHBAQ4SLfn6HIh8wYHR3xTOq0qPCRNKmh7g41o9--tcc1HbSdbwDiZFZlAAfw6K_UABth53_yQ2lw4tRn6oaDeLuGKncub7G7sWW47HteGFyWNb-9jo0ySOJhNXMJ1-bopZMrkzmW0_QjblRIa_uy_u4O3K2gwg20O5zpxjm7luIPve8Hl4bKa258zHRbxOPiT5COla1ZhaoubyZ2PTby0kmyXQkPl9B39kxsKrGUOVRu9Q4iowNVvTtlQ95OOh91a6zTErp34txheCDkRGmvJsgrFkRuZeasK6WGtDsNbfwPjAUewfwxfOxwpowusziOBMDr3BWSL2sn3HT-6SRDTOzuDpoH8RKiurlYMmH4szAFsXVmgsMfeEbXDJCCBDY_UVoAd9nttHhrd1kGLzTIPz4pL9WTDsDdJ8ru_cPkFzU_ZZeQ8gfbKSIbauUV510GEdhVleOdDdm27ADAuhrJPtq1othileIiBbomhlcD1n9DyV_Ljn3oX1pInrd_WhYz8MBzIsqu36zL6rkqcBY3t7h-rF_6m4UOIfBXLO7VWdRpsNAOZu7fq4VPj61ZqQ6IXBq9DOl4_LggWlVtTIFBFMNwr-CbMzEBWRRI13c70cTFgKDD-NRA2IjqfH-SLgB2ssYA_Vdt8QYcaXu0hEAeKZH-ODJQ-hKCqgQ0c6GcUlx4FTDtiO8jD4kOEz29l1VNmLj2axa5ySit4XDhNbUkdoXjF-wtxUp-HMQK70-eQJ2iAlMbaLC5W_ozM1yspJm5gVlp7ewOAMIdedH6eNLFwNVdKKX0wn94LfbUcTdnvafeneWYluhsbfb79Haa6CNJHbfFHqoezR0cOatWZE3-FTo-lBcJgGxshc2tMLz5b29936yeZXgx9vC3iS-DVYZhAnXIwUMeXFCOlWv6Ls6c2n4nKcDXdmC5gkVit7Q6GPaSuwnTjMIdGmvyDg4rFm3EH1G2qAFqIZzempb-u_6BzDzQNKKqO4GpOjKfQ2tEmLY3yfEkymOKuO7ev1g9RPzJVstOA_JZhIEjP6PwZYy-yJmfXcJyKRzYoLoG9OaLwYjLBNK4WB6N5jtopY4bNYQAmKCcvG7ozJQAJyTmTRIQWNzLJGSoLYivnIAru0VjIh6m2QbBHj1cfE8e0nFU9DiGDmdPAOMuyfYdyQMlriGmzhwPpCG8yVigopvibCE9q6cLi8n240bOT_yIkM3h8zDieb6-y5-QR80D8A_mNqsqkFviD9nM9MKLG2amF6wUBKtZdEKAcTBJ6TSQiUZLuxGwsUi4sGUW10l6KchitZNbsHJ8wLXKndn2sGJDyBKbreJhFmCevxYLEFaIjwXNRZa36_ykdDR9f1tA9r6qzQQ2FHKiyDPvGQuGOjYLyfMaCx4aeezXFFCahPZSauDjUhFOMl7ZIp0gGqMF3xqKedJsxa9sAIkJbAX2I8XPygI2lHALFBMfa4RrCI2ROSazLC08v3MbxDhltbmkmfQOSvJ1vmlTZDdbcJ_s19PrMRKt1aAm7eUToeJfoQS4y514hVXiCzzFoSIaGxmuUIfcKmte0Pk8MVertvQwp_5G1hz-d8VSeSSxCxZBmUlwgthqjnXcYghd43yPlfo_ILgohTYKd2sWLrZJFCjTdd0cvmUBHxMR209fIGtP97cFLxeZVyBUlwycUEmNgXbf8EuOmxH571x39Gi93D8Kx2ntctfuUQubq6hPJj4fclAMTT_fthwT7SAC-oD6bxd-4rw2nFSHC9JG10m5BNsL4hWKykGGRzlluBkebidi-xZ-VoFmStk_nfcz6K38LbIQzt6e7tii6k2Dna7JvNk_oZaFADfj8KNjQiH2Y5zQAlxDXYOB0i4W71W-oFRf9eC0AmnfPPTB2NrAeYB7pN0O-hVdVKa1q8UbncXS0KN0Ys5auUDKwcbaTD8Ob64sIrdCWIJ9vQkSt2qkj__BzaquxjX7JaD9-O-8c-KROFPsE38HjGDzcORVyY273wq0Xt8J2rVonNGvFPABf3-TZPN32pS3KHBl5xQuYdCr5MlI2b_5MUjz5orfAYUPeSDgtibFnOQAIhSuPtkOit3OdDEtR6paH-5LB06QCt-Dfx7W7wQx5Il_pj3a77a880J37m5FGj39Rx0RscHzAYbgUjhKP2ejDiLYTnNvwT_3ABmx4qLSUxL0KKMLPOWwdfU2d5VaxwVLKo6dAwBvSe5-DDf4xsXjoW_slsbW8q8ddbaSrBWPaAo_Wsk_N3NadU5Sx00DqUdhL5ivO2QuIhCshGvTvBY1qKLw4CcyhDQ-P8K6ZVIWXG318e4klbmvfo4Y1W_iN0BMDogTcyUxzDYXyq9R-JX39N3ZNVVf9GaFYJW52Rx9Gc--9KLOrx8IUvFFeuIiIaoHQTh-q6VZoLbUzrpzS9IcFlTj0jHRbl4832YmZaO5ZKrhg0Y5wWLCFeA-GPnW3CJhwEdTNcxQyoCS3RV0yKt3nDCg3TH8ficm6Ci_3d1d3DMa6lHRevIFJmo0CswdOIJpHRNZSEaAZc9v9y00ddOzSbGNwQGfTqOxXQQMBRsPM-Y8nwqCovrNa_6SGwjAJCdUwlKrtyK95aa9xEhpiH6C5kKqvfsVga1GIlXDcTV0BSubtarxOJ9_rb0hGiYk4LPIK88x4_D8bCaVdUF7cvpmL21363sIe4EfgGGk1pBvt6ag5V2eQtAO11sSUE76kmfnQ1ZePAugWf3sQgNCbds1tvc1deIMvXF6FpwYmpbzKem2Qq7Wb5-D-8Zj9jICPGaVpHZFuOIJMX9VmlsUbXGlrRrWvgsNiCWfV-gLsJWqyg6WS8PjzFy0Z4S2wwFDkPBMR9Hgl1tQrIC3pf5U1l4_0UHx67t8VcOqxB0fIw16B5gD_S02o7mNOvg3Za91kARBNmGGl6VcKqJGBBN20LtkOZq80xaGxNsUfG4AqA3BaMb6oKjKPto4aRs0cw7aGHhIoW11dXh-7UOkkoyOyPx_xquQsNvO6NoX6dUEgjbt0mGvAg-hmHdQ1gbfe48VjUJgeux0CMiEUyHZmlYebhca6rAr-9R7bpgrf_w6boDx6nOjfUFwnLsR1fQ265dsxXN__wIIc_nmeNT9HvLPRHO5hxBfKJDTnpCm0ucbWAwKDtvZCjQEXK12wmNNmPFEqAXOHEEf4DdYeURM4azyrvgWcZAlaPtd1UoXs5K1NtGFUvhgwi4kMM-jbdSXw7sYzuT9nSMypBTym0vRxwiJL70l34Y9pf-1EknEzJk2_xhvmB095Ly2h_pmdjyHXoFRrYm03DA2txMBA1nvOJrzbzcjfSZKVr7j7fI_do5Cz6NvW0oRC3bD_k-uAnnhzU26zQS4Zd8KkqPKCuHuzrRv3Xd5F08SJsmUadSV-andHoqZ_KDg0M2tHGR1ZAtOYem9iQqzW_GSmns-x5_5Mu-UEDmjsZ8eBGiP0sCnaN_L0UPpnDSTxgtJ5y25IK8Vp0G3N9IKy1ftNhSfRU4SCIKDRTd3f-1aQXcweb_8fEIPKZFfHJzjzke_f7SGaooy9ThTKsIUsydd-llzMTh9wZXnOsXsGFGHylalP-L8ldqcoRarzfUyVdjqEcvF33uGqQzii4v__6eLDII1QMCxPle8-RpgkZ7QrT-p6hdtsA58CGhW08uXepr2fQU4dBOw6tfsccrTCuAqelXlQmtCbgheRN9WKUXZJ6OujRVoOIVic3HS8qbxxt0FK4KwKAeMitjbWR5K4qSubAgOnOMxqEE8tiBmKatNLm8tHbH20wS9F2KzbXj90WszQEc6Qm5j-wwxHRJEREnLsj9M77gZGuoss8xXgoHxDl8fysZLaxDdOPM-KMOJD6Er7iFCYjlK_4Dy-idTvu0nhexJh3PoX8ZGHKBDdACTvi-JxkJQdjZcu2QtVdwW-AKMlDxpxJfdmV6eIbMZKFokY9A1XoRM0wUVbD1dJKOIExo-4hgA==",
+        "summary": []
+      },
+      {
+        "id": "ws_0a1c35404de2b1be006b2810f98aec87d18bc56c08e4ebdb7b",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "IRS Publication 463 business travel meals 50% deductible home office business expenses",
+            "IRS home office deduction regular exclusive principal place of business publication 587",
+            "IRS business startup costs deduct 5000 organizational costs LLC"
+          ],
+          "query": "IRS Publication 463 business travel meals 50% deductible home office business expenses",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/puzzles/quizzes/holiday-tax-write-off-or-wishful-thinking-a-whats-deductible-quiz"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p587"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i1040sc"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p463"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/i1040sc.pdf?year=2026#page=16"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p334"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p463?ref=receiptsai.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p334?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p463.pdf?ref=xoxoday#page=15"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p587.pdf#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p463?ref=ambrook"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/irm/part4/irm_04-019-015r"
+            },
+            {
+              "type": "url",
+              "url": "https://startupsavant.com/startup-finance/how-to-deduct-startup-costs"
+            },
+            {
+              "type": "url",
+              "url": "https://mercury.com/blog/us-business-fees"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p463.pdf#page=15"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/newsroom/business-travelers-should-check-out-these-deductions-before-hitting-the-road"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p463?trk=article-ssr-frontend-pulse_little-text-block"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p463.pdf?ref=cdn.posts.market#page=6"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p587.pdf?mod=article_inline#page=5"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/llc_life/comments/1wdbahf/can_i_write_off_llc_expenses_if_my_business_has/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p587?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p463?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p463?ref=receiptsai.com&utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i1040sc?utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "msg_0a1c35404de2b1be006b2810fbbd2c87d1adee9ead69512b97",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 373,
+                "start_index": 305,
+                "title": "Publication 334 (2025), Tax Guide for Small Business | Internal Revenue Service",
+                "url": "https://www.irs.gov/publications/p334?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1227,
+                "start_index": 1159,
+                "title": "Publication 587 (2025), Business Use of Your Home | Internal Revenue Service",
+                "url": "https://www.irs.gov/publications/p587?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1768,
+                "start_index": 1700,
+                "title": "Publication 463 (2025), Travel, Gift, and Car Expenses | Internal Revenue Service",
+                "url": "https://www.irs.gov/publications/p463?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2010,
+                "start_index": 1923,
+                "title": "Publication 463 (2025), Travel, Gift, and Car Expenses | Internal Revenue Service",
+                "url": "https://www.irs.gov/publications/p463?ref=receiptsai.com&utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 3409,
+                "start_index": 3338,
+                "title": "Instructions for Schedule C (Form 1040) (2026) | Internal Revenue Service",
+                "url": "https://www.irs.gov/instructions/i1040sc?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 3922,
+                "start_index": 3854,
+                "title": "Publication 334 (2025), Tax Guide for Small Business | Internal Revenue Service",
+                "url": "https://www.irs.gov/publications/p334?utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "Generally, an LLC can deduct **ordinary and necessary expenses** for carrying on its business. “Ordinary” means common and accepted in your industry; “necessary” means helpful and appropriate for the business. If an expense is partly personal and partly business, only the business portion is deductible. ([irs.gov](https://www.irs.gov/publications/p334?utm_source=openai))\n\n**Important:** An LLC by itself doesn’t make expenses deductible. The expense must be tied to a real trade or business, and the tax treatment depends on whether the LLC is taxed as a **sole proprietorship/disregarded entity, partnership, S corp, or C corp**.\n\n## Common deductible LLC business expenses\n\n- **Advertising and marketing** — website, ads, branding, business cards, promotional materials.\n- **Office supplies and software** — paper, printer ink, postage, accounting software, CRM tools, business apps.\n- **Rent and utilities** — office, storefront, warehouse, coworking space, business utilities.\n- **Home office** — if used **regularly and exclusively** as your principal place of business or to meet clients/customers; only the business portion of home costs qualifies. ([irs.gov](https://www.irs.gov/publications/p587?utm_source=openai))\n- **Business phone and internet** — deductible to the extent used for business.\n- **Equipment and computers** — laptops, tools, machinery, furniture; may be deducted immediately, depreciated, or expensed under applicable rules.\n- **Vehicle expenses** — business mileage or actual vehicle expenses, but commuting and personal driving are not deductible.\n- **Travel** — airfare, lodging, taxis/rideshare, parking, and other ordinary business travel away from your tax home. ([irs.gov](https://www.irs.gov/publications/p463?utm_source=openai))\n- **Meals** — generally **50% deductible** for qualifying business meals, unless a specific exception applies. Entertainment is generally not deductible. ([irs.gov](https://www.irs.gov/publications/p463?ref=receiptsai.com&utm_source=openai))\n- **Legal and professional fees** — attorneys, CPAs, bookkeepers, consultants, tax preparation related to the business.\n- **Insurance** — general liability, professional liability, workers’ comp, commercial auto, business property insurance.\n- **Employee and contractor costs** — wages, payroll taxes, contractor payments, benefits, commissions.\n- **Bank fees and merchant fees** — business account fees, credit card processing fees, payment processor fees.\n- **Licenses, permits, and regulatory fees** — state/local licenses, industry permits.\n- **Repairs and maintenance** — repairs to business property or equipment; major improvements may need to be capitalized/depreciated.\n- **Education and training** — courses, certifications, books, and conferences that maintain or improve skills for the business.\n- **Business loan interest** — interest on debt used for business purposes.\n- **Taxes** — certain business taxes, employment taxes, and sales/excise taxes if treated as business costs; federal income tax and self-employment tax itself are generally not deductible as business expenses.\n- **Startup costs** — if your business began in 2026, you can generally elect to deduct up to **$5,000** of qualifying startup costs, reduced when total startup costs exceed **$50,000**, with the remainder amortized over 180 months. ([irs.gov](https://www.irs.gov/instructions/i1040sc?utm_source=openai))\n\n## Usually **not** deductible\n\n- Personal, living, or family expenses.\n- Personal rent, groceries, clothing, vacations, or nonbusiness car use.\n- Commuting from home to a regular workplace.\n- Entertainment expenses.\n- Political contributions and lobbying.\n- Fines or penalties paid to a government for breaking the law.\n- Charitable contributions as a business expense, though they may be deductible elsewhere depending on tax classification. ([irs.gov](https://www.irs.gov/publications/p334?utm_source=openai))\n\n## Practical rule\n\nAsk: **“Would I have bought this if I didn’t have the business?”** If yes, it may be personal or mixed-use. Keep receipts, mileage logs, invoices, bank statements, and notes showing the business purpose.\n\nIf you tell me what your LLC does and whether it’s single-member, partnership, or S-corp taxed, I can give you a more tailored deduction checklist."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 2
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 17185,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 1178,
+      "output_tokens_details": {
+        "reasoning_tokens": 276
+      },
+      "total_tokens": 18363
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

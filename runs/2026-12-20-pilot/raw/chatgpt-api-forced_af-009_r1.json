@@ -1,0 +1,283 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "how to prepare for an irs audit",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_01ea990052bbb0a2006b281106d50887d18ac8c607124c0069",
+    "object": "response",
+    "created_at": 1797787910,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1797787928,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "ws_01ea990052bbb0a2006b2811078d4087d1b1c8becc6228ac51",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "site:irs.gov prepare for IRS audit examination records rights publication audit"
+          ],
+          "query": "site:irs.gov prepare for IRS audit examination records rights publication audit",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/audits-records-request?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/irs-audits"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/irm/part4/irm_04-070-013"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/irs-audits?_bhlid=9691a3010df1eb0f290b8a90cf838562ad31c1ac"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/irm/part4/irm_04-010-003"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/irm/part4/irm_04-046-006?utm_campaign=public_index&utm_content=brand_context_card&utm_medium=referral&utm_source=parse.gl"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/newsroom/organizing-files-for-correspondence-exams-asl-youtube-video-text-script"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/irm/part4/irm_04-010-009"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/irm/part4/irm_04-010-001"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/irm/part4/irm_04-010-008r?ref=taxcourthelp.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.taxpayeradvocate.irs.gov/get-help/interacting-with-the-irs/audits-in-person/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/irm/part4/irm_04-046-003"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p3498.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p3498.pdf#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/irs-audits?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/newsroom/organizing-files-for-correspondence-exams-asl-youtube-video-text-script?utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_01ea990052bbb0a2006b281108fda087d194b995438173f9ed",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKBEY0XFEvluCFx2xn9JHSgdVYZIv12uYGU1qCQ-mAmtrplCDC0zesDiu8QQy_a2hkT14l4SaelxLUKBECYYiJu6_lLvzGg-UyNdYmhtIUj_tbeHyGFUItPpSMxH0b3Czq-Jl0GO7O4XUWzTG_xUWXvQwewK1XfBX2l9u5SAMaK4eRs_gAHu0m0oWLvQpBaVJKTOeFF0Pm5W-BlXILAEpQ0O65FTNC4gUk_RRDCZawXxC04VitfJ9yvPrmSTD_HnsrGUS1QGjw1M8teOkkFV2Wmrd1aqR0CddGGUIB8kZyDxseqlY8xkjTRqQ4lWAjxFKBtDGUcBvB72hc2PcegxtrLrH7t8zVUZk2RwHjP_zI0em9ruatrYruzjQwMkht1Odo8KSyhUojzEtPxX2EG_76bwesftYtbsZaThc8ZTCSRCQbWTa917ROMi9Bp3omJ1erQJ7mYKYe0aIIrwD_R1-ksqgaDaC4Xl1S7e2oaLHOGITgZzEkqdYOzuQ0vwhmCYOuvNRHtrZ63_yFcJQq3YNigUTDjMbZZt0t-iF7KUPYGz-_LUnKCDNs5LnkV5WXv4IpxdN2N2Fx1yi2cS79iAanimUGIO0WqOjcoks25GlQCE7cAN-Hycx_bYm2TUseVNjUxibo0xpKusaH0IMBKHn2feFo_Px5fNriC1Xuxa8UWVyvecGXDYfacg6LozDK7RpmuFD6Jw7InrA76x2NcIiIWwKerU87aUF-iNvHi4VQTxdJOEZCEWr8agrw9mcYpmn55ssLn6dJ0DZWvue3iPL_tBwzyyinlQRwTuaQa8IudzLo-F0DkrJ-AhBmCTc1i_Dgu3yQz6pJbe9Ixk-k582Ra5G1LTB0u76CxyRRZxIxLih7kLA4314lPzGndi8CLfus7AqOxrFxMec2i42H3L9e4PjbJ1zJTGjN7zasjt2nPKAL7UA-5M7sYGUPZAoGvbaRANUK_BOJcDWLfU5SR3FfrOBPJismMT8GpLY34DN3O5s15Sfs7T4v8MVgpUdocSZA8ipdM1JtXPHACjEk1-lKoutgWswvdoN_glk4mgbW-aegA_d11F0ZuZHVmj2ipgCoesKaLO4dg_LyjKausS_8XlWuyCkq50OsIX7A627_X-LqXnEE-9BE0KYEwVX18C_jtgUZ0gI8nogjODpfQhCKFf5v0QnJZ4St8eKV65aNPU7JS9x7KiUEw43fxzSFaRsIOEhPwSjKRVUa0UTNnFhhWP9pQlZqjhyWBs-vVcoYfIjgXj0tsAonkJtl-nPYNx-LPlQBugCkSYsGKOLI2v6gxEB6JC8IAWBITeZiG17f4AfhL_npYzgZxDq-yy9ZMsc-aXsIypFqTXvwEh9XVwhux_R1pLB2HwbN1comqpjR-vXvIddxwlgFXBK6kEnRc3FhH5z_wEed1m_aNUe9IEPrNu5A5bom1JRu6dzkwANd0d15YeGApc5zQPwnJNeveZh5iYR5oaGh1SWvhx8R-MWP6oNnUrITcozhdcNXKGwS9dBY4vkjoksmE0D3QSq08a4Kbqb3lVdKhblrw4E5NGeUMOKDsGgiyi6e9p7lFqMMs_pDKgcDUHOfSFKi3dKId2-TQJ9NdnNN7wwtcQM7NNyW78WxG7OoL0uG9WksP3j3QDP57t_4_ChqKqO8EEkyOmqdbZcGorsENdSmcL0BbTJX6qu9WQ-NoeAj-S6eW2GxVhuR64sl8RzXF6bUhKN4t8JttHHUa4oBkLH10C9sef77ZWucs3I26JCsuTmp68gxy-ho8G_63Difa8bp7ZhLQ2e035gtWkZvCD6uDChhTwEhSDcvPYN3t1uC-Q5KTTRBMAGwipAZmRQMC_pZFim4agYTThYcAss8Xq0W83G2rXUfoiAS4VQUtVlgf9lr_I-9J_cghRlLRWwqBzUB2XE9DgzHsQZ0HAnTw49Th0vw-zZ2cDV8zxSn9NVLXe6bRTEoEePhbpko4w9R8uMvsWUsMk3f2JOWjBGkJ3GTv4fBsctIZCoRoT8niqBPNhZKHXL2OeC_pIZyIiQ46SWXtiQDMu-Lx3Xm15p5qT8zvRXnKf2_rrrAvdWxWN51kNQU4AzJr__aCoDQYC6-lDrerv0839f7ZSo3iCSHL4GhVOwPEkSqpPf9_nO5QhNsPljb6Ohx9Cy6fWM1RdKfAAxP1-FSxsSBdjYGH4e5nXe5B9i7Kmyo6-c3t59XhWSE6bgi_O4e8iDMGYb7j6lxjzfLARpFaBMM1WEWVU3iNgP87MSxKebBosgnMFfXx9AfKG2Wd926ccNHrGU-0hplnH4rtoAS6_yQjaBlPgEVJ44GFSRpRW40g7uMiKEGrU047oonZfvq1ug2oq2xjS3Od5Yh6qjTBF514RWTkvlf84zlgE4cYRWGFbsdCzi554vPoO7loAmaM8M-41HCn1YjbnGSfMCg2nlWzudGWjJwDVXQGF-oilvEV1k7RM2B613ankTAeGVjXT6TlVTnBtAJ63eeWyD9RoxC7EWPUn9mJPd-yQ9srhppvaNIYHkSjqptc_eHbcyL5RgTa-ICPJkKLkMflpzgvCkB456hg9q01bl4PuOT_oSbE0uk1RT7JQq0peEkoN11dP6L1oTZ7EzSrHHycVQX1w3Kt-pAiOUKHjDzvouXM0gam20upQvDv8Z6dT5vRxfBkcJRAL_ps0UFFTXyVk12rcyf97KX-oVGqG7F9yfoRosqVc1uQ_oj6X0oNgPEG-YX0WrZy2HQ-sYQO34GsKEQIQdmwO-yCQfBQY_BWLn7ibgmSHTtC3xyOldUwXWRZ28HcZX01m-R9COdA6c-vFhN_rL9XpYsI1VAZ8XtnPkSBk1qF18qqEmnJko78XSRv2q7SpywKSnVg3CXgRL4RRKpT2xdt_RvDlgwOQKoR87EduhmTsxzUXJeCuRriDK8oxFiHjSYoW4_S2Nji1cv1r2jS2fTVF_VZQ4wmwApL2QsUKQwOx9ia3i8zIupCNv4AOJk_EufbQ=",
+        "summary": []
+      },
+      {
+        "id": "msg_01ea990052bbb0a2006b28110968dc87d1ba7365f550f8c3ac",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 592,
+                "start_index": 489,
+                "title": "IRS audits | Internal Revenue Service",
+                "url": "https://www.irs.gov/businesses/small-businesses-self-employed/irs-audits?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1304,
+                "start_index": 1189,
+                "title": "Audits Records Request | Internal Revenue Service",
+                "url": "https://www.irs.gov/businesses/small-businesses-self-employed/audits-records-request?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2104,
+                "start_index": 1989,
+                "title": "Audits Records Request | Internal Revenue Service",
+                "url": "https://www.irs.gov/businesses/small-businesses-self-employed/audits-records-request?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2620,
+                "start_index": 2489,
+                "title": "Organizing Files for Correspondence Exams (ASL) - YouTube video Text Script | Internal Revenue Service",
+                "url": "https://www.irs.gov/newsroom/organizing-files-for-correspondence-exams-asl-youtube-video-text-script?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 3659,
+                "start_index": 3556,
+                "title": "IRS audits | Internal Revenue Service",
+                "url": "https://www.irs.gov/businesses/small-businesses-self-employed/irs-audits?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 4094,
+                "start_index": 3991,
+                "title": "IRS audits | Internal Revenue Service",
+                "url": "https://www.irs.gov/businesses/small-businesses-self-employed/irs-audits?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 4795,
+                "start_index": 4692,
+                "title": "IRS audits | Internal Revenue Service",
+                "url": "https://www.irs.gov/businesses/small-businesses-self-employed/irs-audits?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 5101,
+                "start_index": 4998,
+                "title": "IRS audits | Internal Revenue Service",
+                "url": "https://www.irs.gov/businesses/small-businesses-self-employed/irs-audits?utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "Here’s a practical checklist to prepare for an IRS audit.\n\n## 1. Verify the notice is real\n- The IRS **initiates audits by mail**, not by phone, text, or email. Read the letter carefully and note:\n  - tax year under audit\n  - issues being questioned\n  - response deadline\n  - documents requested\n  - contact info and letter number  \nThe IRS says audits may be handled **by mail** or through an **in-person interview** at an IRS office, your home/business, or your representative’s office. ([irs.gov](https://www.irs.gov/businesses/small-businesses-self-employed/irs-audits?utm_source=openai))\n\n## 2. Identify exactly what the IRS is questioning\nDo **not** send your entire financial life unless requested. Focus on the specific items listed in the notice, such as:\n- income discrepancies\n- business expenses\n- itemized deductions\n- dependents\n- tax credits\n- charitable contributions\n- rental activity\n- crypto or investment transactions\n- home office, vehicle, travel, or meals\n\n## 3. Gather supporting documents\nThe IRS will ask for records that support items on your return, and the request generally should not require you to create brand-new records that didn’t exist when you filed. ([irs.gov](https://www.irs.gov/businesses/small-businesses-self-employed/audits-records-request?utm_source=openai))\n\nCommon records include:\n- W-2s, 1099s, K-1s\n- bank and brokerage statements\n- receipts and invoices\n- mileage logs\n- canceled checks or credit card statements\n- loan documents\n- lease agreements\n- business ledgers or accounting reports\n- charitable donation acknowledgments\n- medical, education, or dependent-care records\n- proof of cost basis for investments or property\n\n## 4. Organize everything clearly\nThis matters a lot. Organize records:\n- by **tax year**\n- by **issue**\n- by **income or expense category**\n- with a short summary or cover sheet\n\nThe IRS specifically recommends organizing records by year and type of income or expense and including a summary of transactions. ([irs.gov](https://www.irs.gov/businesses/small-businesses-self-employed/audits-records-request?utm_source=openai))\n\nFor a mail audit:\n- send **copies, not originals**\n- number pages\n- keep each issue grouped together\n- include your name, SSN or TIN, tax year, phone number, and IRS letter number\n- keep proof of mailing or fax confirmation\n\nThe IRS also advises taxpayers to send all requested documents together, never send originals, and make sure dates and account-owner information are visible. ([irs.gov](https://www.irs.gov/newsroom/organizing-files-for-correspondence-exams-asl-youtube-video-text-script?utm_source=openai))\n\n## 5. Reconcile your return to your documents\nBefore responding, compare:\n- the numbers on your tax return\n- the IRS notice\n- your actual documents\n\nLook for:\n- missing 1099s or W-2s\n- transposed numbers\n- income reported under your SSN that you didn’t include\n- deductions without receipts\n- business/personal mixed expenses\n- credits claimed without eligibility documents\n\nPrepare a simple explanation for each issue.\n\n## 6. Consider hiring representation\nYou may represent yourself, but consider hiring a:\n- CPA\n- Enrolled Agent\n- tax attorney\n\nThis is especially important if:\n- the amount is large\n- business income is involved\n- records are incomplete\n- the IRS is questioning fraud, payroll taxes, crypto, foreign accounts, or multiple years\n- you disagree with the IRS\n- you feel uncomfortable speaking directly with the examiner\n\nTaxpayers have the right to representation and the right to appeal disagreements with the IRS. ([irs.gov](https://www.irs.gov/businesses/small-businesses-self-employed/irs-audits?utm_source=openai))\n\n## 7. Respond on time — or request more time\nDo not ignore the deadline. If you need more time, ask before the due date. For mail audits, the IRS says it can ordinarily grant a **one-time automatic 30-day extension**, unless you received a Notice of Deficiency, where the Tax Court petition deadline generally cannot be extended. ([irs.gov](https://www.irs.gov/businesses/small-businesses-self-employed/irs-audits?utm_source=openai))\n\n## 8. Be careful in communications\nWhen dealing with the IRS:\n- answer only the question asked\n- be truthful\n- don’t guess\n- don’t volunteer unrelated information\n- don’t alter or recreate documents improperly\n- keep copies of everything\n- document calls: date, person’s name, ID number, and what was discussed\n\nIf you do not know the answer, say you need to check your records.\n\n## 9. Know possible outcomes\nAn audit can end in three ways:\n- **No change** — you substantiated the items.\n- **Agreed** — IRS proposes changes and you agree.\n- **Disagreed** — IRS proposes changes and you disagree. ([irs.gov](https://www.irs.gov/businesses/small-businesses-self-employed/irs-audits?utm_source=openai))\n\nIf you disagree, you may be able to request a conference with an IRS manager, use mediation/alternative dispute resolution, or file an appeal if there is enough time remaining under the statute rules. ([irs.gov](https://www.irs.gov/businesses/small-businesses-self-employed/irs-audits?utm_source=openai))\n\n## 10. Don’t panic about being selected\nAn audit does **not automatically mean you did something wrong**. It means the IRS is reviewing certain items to verify the return is correct.\n\n## Quick audit prep checklist\n\nBefore responding, have:\n\n- [ ] IRS notice and deadline reviewed  \n- [ ] tax return for audited year  \n- [ ] all W-2s, 1099s, K-1s  \n- [ ] receipts, invoices, statements, logs  \n- [ ] documents grouped by issue  \n- [ ] written explanation for each questioned item  \n- [ ] copies made — no originals sent  \n- [ ] proof of mailing/fax/upload saved  \n- [ ] tax professional consulted if needed  \n\nIf you want, paste the **IRS letter number** and a summary of what they’re asking for — without your SSN or personal info — and I can help you build a document checklist and response plan."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 10551,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 1325,
+      "output_tokens_details": {
+        "reasoning_tokens": 76
+      },
+      "total_tokens": 11876
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

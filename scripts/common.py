@@ -3,6 +3,8 @@ import csv
 import json
 import os
 import ssl
+import time
+import urllib.error
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
@@ -19,11 +21,21 @@ def _ssl_context() -> ssl.SSLContext:
 _OPENER = urllib.request.build_opener(urllib.request.HTTPSHandler(context=_ssl_context()))
 
 
-def post_json(url: str, body: dict, headers: dict, timeout: int = 300) -> dict:
-    req = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST",
-                                 headers={"Content-Type": "application/json", **headers})
-    with _OPENER.open(req, timeout=timeout) as resp:
-        return json.loads(resp.read())
+def post_json(url: str, body: dict, headers: dict, timeout: int = 300, attempts: int = 3) -> dict:
+    """POST JSON, retrying dropped connections and 429/5xx answers with backoff."""
+    for attempt in range(1, attempts + 1):
+        req = urllib.request.Request(url, data=json.dumps(body).encode(), method="POST",
+                                     headers={"Content-Type": "application/json", **headers})
+        try:
+            with _OPENER.open(req, timeout=timeout) as resp:
+                return json.loads(resp.read())
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 500, 502, 503, 504) or attempt == attempts:
+                raise
+        except (ConnectionError, TimeoutError, urllib.error.URLError):
+            if attempt == attempts:
+                raise
+        time.sleep(5 * 2 ** (attempt - 1))
 
 
 def resolve_redirect(url: str, timeout: int = 20) -> str:

@@ -1,0 +1,359 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "how to prepare for an irs audit",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_00148c1286397975006b281162a52487d1b0cb822fdda218f5",
+    "object": "response",
+    "created_at": 1797788002,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1797788026,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "rs_00148c1286397975006b28116360b087d1b14fcb1e032d1609",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKBF70GWNUTcmnsKkxHDxvQdMVhFWr9lIbkTyYlJ-RnFy9KHeEw-5qXDAyvnw7qVYHokJEd19kcUqRdOXSh5Bz_Ay-NLaALxVS44XwSM_EGX6qQpfTE6jnRN0jVa7trZcS2Aigbnzol1WyLUhxfsUdGIGXYfzaYPq-ialq54drb5QG676ruCsyH2a1BViYBznpWzyCnwgfrmOdsOsGGDcEmg2719NfqzPscDHIocc2W2MioQZp6WPzUkXQmIG3D2nOwnarfUKum0lmkvsp3lkWWAoDcKvMkZG4Tb3nsNbFtX3u0-K_IZLTR2KWcLJtG4Va9hyetapYyUSEglf3f6mTfcM1xTCyqUPqz_6WmOs2dlSX8vvVBW_qV-Mq2vBFrAxIIc86wKGfFrDf8ns1oYVw6Nq6YJoIPSmG0ERoyh80dSygZGYun_d7DuBdJEzq64youpciCcbzImSEldAQy09x9RGq4mSajbk_ScD67uZnh9VBIhC6hmq9wq0xBS89ZNxltNlvgHHRzHytLWRDvtivtEuNbOpLEXaVOCP7z1AHU5pQN8vdAl9tXw0O-yyTdG7GxDCe1eG0NHLu4bgzz-HCTCKEXxMZ44-HhjjXJvN79RrdivWrDoN45t3p22Tph-rhZXq1bw-bOvCTRiUq2RMO1ErDHSH_WXvWXobPeYn9zQ3WCV0MMIhxSrdwKe9MaMYujDg0FY2wgi5PvBXGGy9bK0g_J5yju0YT9LekQp60Ag4bWppSWjeh8HHmmWrRDQwdQiygRBTDmkZtmoPdNe4GK0zSN5ipGi62vNRduEgIFv8Oyl_85vn7NhSEqFy_CGPgiBGd_NiX_VWlf69jDpR6zcm_lPb1484v9jqbQEesmFxh8uVPAI6EyECJUbyUCx-klzIbM-qzPKLdyauVt2V-puU5gWiiqahD35fyxKbT7mGk1Xa0B11DySElcCUTOM6vajEdqAEoEFCkD-lZIVOTKPnN6G9zzDVQhZKo1Iw3opfIjCHf9YQtF-MOc2f5FE4nr7a_5vPbD-8pC80BEZLwj2bhkBKQsTV1fjZujpyPlZujIJHPLlSJbFLoIX3JtMjLzm0sOWrRofKDMqM55a_vfqdEs0eLQsu7T9QxmpMIuTYoQuOd6cr6wytYzSVN5VCkU7Wzvombd2Ppt5Ck1WtuB3kwx90_BOS71PzVQXXti7vArzOvCyioH5LqZfMbE9VneNiBIRlWu8YFCoqX8mHLBiZG83974WXR-JPqThuASF3XxlPUr-0duP3Nx-LrEgDMKx7QpnW0OlFtIEtKpcqICF-fq1xxemaZgZLZxFZg1pGZ6-5OcAIo7VZUngapzryo7idKEQD7jXaG60rKFL5WUllFkoESqcJVTKbCMGJk-4-g7f_WkcvPJrrcn18AdE8ha0tUPjrkA8E0xnoCce2_wlANi8JogNVx6RMHnoR1sbGQsQq93FWLQv_lmPUwgpRycwgbAVqt91huZXEz_8ZBiCu8Sd4dl78rGZPxDvdJuN8jT2vJcVhxnqrtAWy9l2pYtee38dZuXmU80lgEUGEkW2cH48whcZr-yEAWzixne0CL0AQZQeDAXtdZu4vXRqdvQSgFmwh8Up7nvUgoOR6t0BE0979cRoVoM18Urw1rvk4chI3ZzV1o75LuoLwAHDVU_7PpANpFYqNcXV6Ud12rfoa6qlWqTwekwurbEzUxaWwJI-3Fz3NBTk7qJxRVA-dqKcSB0nLNLy6b8uDy0zffVSkSVw7yEVMYCik0xbclssG-X7qHTk7fNKMXOyTlYgnBxiL0rMeKmDZdCAHoj1r4dG_G2e-inDZST7yt3I-ZUWyOfUqYZfyvUXeZKb33HDEeCHQrrPcunYChiLwLQb0cLrHAjenuB3EbvckGPVzMISNULM_3RKcxeOAW_PPWtnge3uEJX6W8yc2TCVK8NykO7364STiMlRzl0vBCDhuA3poYOgnbwTD7Dib1bGpwLhQcAxgbwaOjiy4cjJ92FGMjjB7Du4leQSk2zgbkPkoD2DsGAUrq-vAsBCVDKhgblT7GZivkskOvl5UpsI_6yjwC4Kdjq-UrCNlG7FodR4nGzM6sIyn-NlgvgFX6WJjhlf6rk4Qum2olGOuefziqRVTqpIialG5AmuwUL9-0826MEecotJby39aPHWLMTFHKg4QjYFGfH2dFzWdQ7PB30TM2OeIwTdCntm5HNGKzoFzR0vMC5am9z4_jyCNhg8lKz4KgiitWPkHCGL5mPgIqVzG7XL3cK0l1Sou8Z7YJG7TlbUxjMJIiwiHx-_AKFf3jCavQpRe2dMJXeq-AjVdnjBVsTl3eScvBYtLX7taCclaMJ9K0QvkklBYlMcrWy8uC_6p5Dbl_L-kh9XP7Yh7y99PJFGoN4FHNoXslPd-eXSt4AFKPekjnew-4G1e9ahk49oLb88UqUq_h2QqbS-Vg8sP7XyZ0Jl5oAcr8I_5E6Tmh4v4uD5QX0nkw9myakR_xyPgqKJhFE3gIrLwKq1-CpbA9xNuFlmhjJhNEPfvQGcUZTBSSzLrgT90c29-jBJeUV1wLRz8YlKqMVUjm457lG7rNz7bFsM99Db4pmRaDk3C2qlMvY6RIIsJi-AXV98RZ5X2ETc1ADGWasKq6KXWYC5TQKO_RvnGDvl16_4Zn9SUGWivk69n3XIxjGcb9e2c3XCisIiYGlCaGAxx405FcJMbqQu32d863ENT5a2tLVh9Luu-dKzobDjBf_6DRc_ryXIm8Dk77Bkce5dhkwW6z7IrVQaeFg==",
+        "summary": []
+      },
+      {
+        "id": "ws_00148c1286397975006b281163e25087d18f917a56842eb308",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "site:irs.gov prepare for an IRS audit what to expect records audit appeal rights",
+            "site:irs.gov IRS audit by mail in person audit records Pub 556",
+            "site:irs.gov IRS Publication 1 taxpayer rights audit"
+          ],
+          "query": "site:irs.gov prepare for an IRS audit what to expect records audit appeal rights",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/audits-records-request?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/irm/part4/irm_04-010-003"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/irs-audits?_bhlid=ae5adab5cea23511be5b17f48a820ae79acba614&utm_campaign=9-29-26-newsletter&utm_medium=newsletter&utm_source=taxstache.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/irm/part4/irm_04-046-003"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/irm/part4/irm_04-010-008r"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/newsroom/audits-by-mail-what-to-do-youtube-video-text-script"
+            },
+            {
+              "type": "url",
+              "url": "https://www.taxpayeradvocate.irs.gov/get-help/interacting-with-the-irs/audits-in-person/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.taxpayeradvocate.irs.gov/news/tax-tips/receive-notification-tax-return-is-being-examined-or-audited/2026/03"
+            },
+            {
+              "type": "url",
+              "url": "https://apps.irs.gov/app/understandingTaxes/teacher/whys_thm01_les04.jsp"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/irm/part4/irm_04-070-013"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/appeals/considering-an-appeal"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/newsroom/organizing-files-for-correspondence-exams-asl-youtube-video-text-script"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p1.pdf?utm_campaign=Resource+Library&utm_source=landingpage#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p334.pdf#page=48"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p3498.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2026/01/ARC_Publication-2104_2025_Web.pdf?utm_source=chatgpt.com#page=23"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p5335.pdf#page=42"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p17.pdf?trk=public_post_comment-text#page=128"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/irs-audits?_bhlid=ae5adab5cea23511be5b17f48a820ae79acba614&utm_campaign=9-29-26-newsletter&utm_medium=newsletter&utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.taxpayeradvocate.irs.gov/news/tax-tips/receive-notification-tax-return-is-being-examined-or-audited/2026/03?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/newsroom/audits-by-mail-what-to-do-youtube-video-text-script?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.taxpayeradvocate.irs.gov/get-help/interacting-with-the-irs/audits-in-person/?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p1.pdf?utm_campaign=Resource+Library&utm_source=openai#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/appeals/considering-an-appeal?utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_00148c1286397975006b281166e89887d18395797f3ae856c4",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKBF7QefXhPLn1N96Zr9q80b_yxfZ6QF0mTpGvJFrl6bdmf0Ik_LpMchJ3Um-PF87FjGRJlCOfekBfutHTie3sFnoxO7nAPTICKToAxrdyNbuCb29DKfiH-nLlbG1gSmDHn_SsABgT4I3RlKuKKyQU9wL0a3hBpDkxSwObId4jnuE860o0x40QDO8OxKOTSeFuCT5ceALq3tpGUDhWJTMVf9Yc5AsaX4Ym0dBdo9ybhR7cZ-TziV9xhyc2WjBHhjjhJSNAnuV5qQqnIBDV7oWPMNzse-FhwUM3OA4ctDVPqfuZmxj6mvi7fWRm5jsEcemsU7NcY1BidUCXwsmymsEvERT6isrvr_-b4vlGeRi6jTo5xcafISsYEGuufAxvwt1WmsNa0zpBFH1xajRd_CiUQXgC-ZyG7fGgyYayekeXV0NjotaDH9uNqqWciaYE_si5SsX2Q3MormrUADhKV-_ohDDf15r1qZt1dJx5gZnoTkFNSXADZrgw5YGSp__vrcPvx3tY9l_ZcY5i35bBE9yWbjYv06U6Nzknc-ZuvmktKKRwvALrSXpcB-cSxY8cRIiA-gL2IX0PTl8U8Z1Aa-aUSkrScRXZDrPIYHzJtxR3HUmzPtT1Dya-O6wtqfDkUAFc_dW8svqmy6EDlUKIZBsXCH3xCnEkUkOsLxjAq4ieI2MFojSg126fpDvsVD1BS9ZuKcNqwUrSsaq2NTOrYYv3_XdcOFMvuuA0VpTDTGk_qVXouf-0zDtWtppDPh6g4PizeIWksTTW4xA6_KmIpOXPxYj6p-vZW8e8dLt18A3zPC2cB5YEgHtBd1CsVXkQJ-NSK4udyXDG4jtOw83GZ2rqRCw8gEE0anFK1Me02u2q7L4XpYrzoXfz-jIUMZkJgpVjNNrnKz0lootGxscp8d3QPNllSLVRdYc6tRkNurrS0_sKfYy9F2ef9Io0WB757O-14jDgdw-KeVlEe3KfExLeF8CKCkfP_6cGpwr3VJCJyxnng3CUdqN0ovaUTZ6T-bK1oqeGRijlvN1ePtNcGnGIqHbq-uP2xplAI7qBTxDFLDLg8VazD5qGXUbY2DyMrHsg6rMKX0Oalywt1gcwUDMvfDO1BiJJ6qtRZCO1R8kKky8kzIYABsfC5QmENA9d_l1v8r0WI1tBY9snUQOmyFPOptvPuqLb2k-OdljSc0ybfyf2Z_02Npa9LhmojijD0Ga2gSyZgz3Z4KORjVEjBf9e95wHdNIWbae94q5LxVK75Me_PEteHR6M1dHHahWTon-cR4Huzf5x0CNFjtikZeatWWx8HMAGaXM8LHkFG6NwaKuHJD77tgG2dGZLeQ861Ca6v8OdUxrt8cnAFjyED912uqsNox6ePNUeClvzFr2ikXR0lz0foxLCuA_PGfSwTiR8x7gPaP5UFtZh_f3R5sm-3Erv2QVv8z52BMbRQ3QmN5ZNSfy9LCCGpTa76uxEdyiUAKsswqyZkwQISpBUBvWsNp5IHgbSQFZjeP9Oa9VVyv-aTxjq3dksq2DHTCAhDlGS21zsxT4q9re6tYRm7AyJ8bvrpHioceM8ITExMta4hLtr1S0sQJn4OSQr94p34Cubt93g2a8LdxcWHlcjX8mxIYCpL2Y73lPS70-hP6dLga9L8iRZbWygodoAO6_mxfslBIPGzhYkhRZKcvXBe8oygcs48qHpQ9pPE-PAx-A5O3x5lteoY5YQmjIBvJ7AamBXguG8sL1n8Wp6OSZ_jsiLUzQtXWT91Snwl25UWadx6Rai64Sbvlp8oAtrkDRMK-Wbh05D5TiK1ycESatEXu7mWM_31C3wmCmYpnQGTqpKdYOEOGc0wQgiiMwXQT79PTBtKO3Xfwv2GNm8Ph8-rBsm0ibwqN7K0DrSqVjbOQqzu9yH8AM7edmzk4hsLSTVp-OB263PRZNMFWGYtH73HMG1tAh6lYrUaF1CfJthZZjzJKbmNeSIBXIa-y5Clil2HlhB4YrkRnypHE7VTabvsjQ4huW1UOrOh0JQEk_XRKAVsLyBFq8wRQZEEeeCsoERDDBS4MElDNgvlY3cj8WTzsQiY5oftTGaJutAehBOunEmYAFpKxvtGFLro8df64Divk6SRtamXxhN5XZrPXhc8LNmaXLiRyh0fr4TA8vJF0oLrXyLWdchaoe7XaCMErU5LmcZVAcBf6tEQreNC3wqXn_wUIryCNKcRjXbZWGQ4CU7701nWEzYomSD2-lTMRpGVgBMNIq_ySM86qImPobYv6zZ1pryGptBPuJ5FCtOHg3r_N3xmtxr5Ob0ptQha_CqyHpPjYk2nQLtAmbPjEJV_ihGS4cjjEA9eJJKnRnoA0F00sDLY4O3VyMdeMlpwJGPkCHs1CdCnrD8t9rq68Fe9zfgbv_VmpI60suGc0z-8lxxKYX92kJ3jF0pjKSrB4mpCSm6l0i2WWv6-s3U7B3NB8-8RZfqLTxvX16p0bof41oEQLI1tQk82ob2nAGxqBbZiJube8pIBNL3px8Fipni6Q4kYn_TJBO__3e4_XZ8V-gaxMiui-2MV3BUhSAuiLnfw2sKefUHQmEyXwraYPu0kK3JdS3Ty7qaE_I0sxrYrZVNcvAhvO9KtpRNv2YYhV8IzJ8B4E_FXTwBxIcyjloVhz4ot9KpIYPy9KeSbvWbBzJQvz4c-nuHRJ43psE-kGP_QheTK77WFHYxleRzmOoalY2yFEAt9qrqa84GqfvfDvhEcf6F6cbIkQ-yo8VpQQr4aQPfEbqipOEM6YjvPXrxGcOVKhs5O1VWh69Af2J4hz28He09R6ACnfyHyF8Lp0ZXEepBXWT9UbeRATdpzCULrauMrekwj7sLjkt9JOlQU0IYJwVXARzY4_MimltcMqr0lJvpI3IOPaJEVO7SQS0DSll1ECOV3ng1otND0Z5F1Cgy2vaCrWH49XX-kOxKVxNoN6f1IuyWOghE404KT77x4jNpmShii4PuP3ZuggtysmJb2paI-hLIH6Q3onRH0K2tJFH-msEFfrIU35Ez_xV7mPb36Tr2z2OE3A5tEPieFA7tybUoICMFatNR-oY1VngZU0bGTdM-8uj6-ANYLArg78oHO5ilQ==",
+        "summary": []
+      },
+      {
+        "id": "msg_00148c1286397975006b2811677a7887d183c870c05b58c07a",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 827,
+                "start_index": 622,
+                "title": "IRS audits | Internal Revenue Service",
+                "url": "https://www.irs.gov/businesses/small-businesses-self-employed/irs-audits?_bhlid=ae5adab5cea23511be5b17f48a820ae79acba614&utm_campaign=9-29-26-newsletter&utm_medium=newsletter&utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1608,
+                "start_index": 1441,
+                "title": "Notification that your tax return is being examined or audited- TAS",
+                "url": "https://www.taxpayeradvocate.irs.gov/news/tax-tips/receive-notification-tax-return-is-being-examined-or-audited/2026/03?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2007,
+                "start_index": 1892,
+                "title": "Audits Records Request | Internal Revenue Service",
+                "url": "https://www.irs.gov/businesses/small-businesses-self-employed/audits-records-request?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2667,
+                "start_index": 2552,
+                "title": "Audits Records Request | Internal Revenue Service",
+                "url": "https://www.irs.gov/businesses/small-businesses-self-employed/audits-records-request?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 3287,
+                "start_index": 3172,
+                "title": "Audits Records Request | Internal Revenue Service",
+                "url": "https://www.irs.gov/businesses/small-businesses-self-employed/audits-records-request?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 3804,
+                "start_index": 3599,
+                "title": "IRS audits | Internal Revenue Service",
+                "url": "https://www.irs.gov/businesses/small-businesses-self-employed/irs-audits?_bhlid=ae5adab5cea23511be5b17f48a820ae79acba614&utm_campaign=9-29-26-newsletter&utm_medium=newsletter&utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 4513,
+                "start_index": 4402,
+                "title": "Audits by mail: What to do - YouTube video text script | Internal Revenue Service",
+                "url": "https://www.irs.gov/newsroom/audits-by-mail-what-to-do-youtube-video-text-script?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 5310,
+                "start_index": 5174,
+                "title": "Audits in Person - Taxpayer Advocate Service",
+                "url": "https://www.taxpayeradvocate.irs.gov/get-help/interacting-with-the-irs/audits-in-person/?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 5648,
+                "start_index": 5542,
+                "title": "Publication 1  (Rev. 9-2017)",
+                "url": "https://www.irs.gov/pub/irs-pdf/p1.pdf?utm_campaign=Resource+Library&utm_source=openai#page=1"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 6391,
+                "start_index": 6255,
+                "title": "Audits in Person - Taxpayer Advocate Service",
+                "url": "https://www.taxpayeradvocate.irs.gov/get-help/interacting-with-the-irs/audits-in-person/?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 6732,
+                "start_index": 6596,
+                "title": "Audits in Person - Taxpayer Advocate Service",
+                "url": "https://www.taxpayeradvocate.irs.gov/get-help/interacting-with-the-irs/audits-in-person/?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 7119,
+                "start_index": 7039,
+                "title": "Considering an appeal | Internal Revenue Service",
+                "url": "https://www.irs.gov/appeals/considering-an-appeal?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 7838,
+                "start_index": 7671,
+                "title": "Notification that your tax return is being examined or audited- TAS",
+                "url": "https://www.taxpayeradvocate.irs.gov/news/tax-tips/receive-notification-tax-return-is-being-examined-or-audited/2026/03?utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "Here’s a practical checklist for preparing for an **IRS audit**. This is general guidance, not legal/tax advice—if the amounts are significant, the issues are complex, or you’re worried about penalties, consider hiring a **CPA, enrolled agent, or tax attorney**.\n\n## 1. Confirm the audit notice is real and read it carefully\n\nThe IRS says it will **initially contact you by mail** about an audit, and the letter will explain what tax year, return items, records, deadlines, and response method are involved. Audits may be conducted **by mail**, at an IRS office, at your home/business, or at your representative’s office. ([irs.gov](https://www.irs.gov/businesses/small-businesses-self-employed/irs-audits?_bhlid=ae5adab5cea23511be5b17f48a820ae79acba614&utm_campaign=9-29-26-newsletter&utm_medium=newsletter&utm_source=openai))\n\n**Do:**\n- Verify the notice number and IRS contact details.\n- Note the **response deadline**.\n- Identify exactly what the IRS is questioning: income, deductions, credits, business expenses, dependents, etc.\n- If you need more time, call or write promptly to request an extension.\n\n## 2. Do not ignore it\n\nIgnoring an audit letter can lead the IRS to disallow deductions or credits, assess additional tax, penalties, and interest, or issue further notices. If you don’t understand the notice, the IRS and Taxpayer Advocate Service recommend using the notice/letter information to determine what action is needed. ([taxpayeradvocate.irs.gov](https://www.taxpayeradvocate.irs.gov/news/tax-tips/receive-notification-tax-return-is-being-examined-or-audited/2026/03?utm_source=openai))\n\n## 3. Gather only the records requested\n\nThe IRS will issue a written request for documents supporting the items on your return; the request generally should relate to documents you used—or should have used—to prepare the return, not require you to create new records from scratch. ([irs.gov](https://www.irs.gov/businesses/small-businesses-self-employed/audits-records-request?utm_source=openai))\n\nCommon records include:\n- W-2s, 1099s, K-1s\n- Bank and brokerage statements\n- Receipts and invoices\n- Mileage logs\n- Medical, charitable, education, or dependent-care records\n- Business income/expense records\n- Home office support\n- Real estate closing statements\n- Proof of estimated tax payments\n- Prior-year carryover documentation\n\n## 4. Organize your documents by issue\n\nA disorganized response can make the audit harder. The IRS recommends organizing records **by year and by type of income or expense**, with a summary of transactions. ([irs.gov](https://www.irs.gov/businesses/small-businesses-self-employed/audits-records-request?utm_source=openai))\n\nA good structure:\n\n```text\nAudit Response Packet\n1. Copy of IRS notice\n2. Cover letter / explanation\n3. Tax return copy\n4. Issue A: Income\n   - Summary\n   - Supporting documents\n5. Issue B: Deduction or credit\n   - Summary\n   - Supporting documents\n6. Issue C: Business expenses\n   - Summary\n   - Receipts/invoices/bank records\n```\n\n## 5. Never send original records\n\nIf the audit is by mail, send **copies**, not originals. The IRS specifically says: **“Never mail original records. Send us copies.”** ([irs.gov](https://www.irs.gov/businesses/small-businesses-self-employed/audits-records-request?utm_source=openai))\n\nIf mailing documents:\n- Use the address on the notice.\n- Include the IRS reply coversheet if provided.\n- Use certified mail or another trackable delivery method.\n- Keep a complete copy of everything you send.\n- Request delivery confirmation; the IRS recommends confirming receipt when using delivery services. ([irs.gov](https://www.irs.gov/businesses/small-businesses-self-employed/irs-audits?_bhlid=ae5adab5cea23511be5b17f48a820ae79acba614&utm_campaign=9-29-26-newsletter&utm_medium=newsletter&utm_source=openai))\n\n## 6. Prepare explanations, not just receipts\n\nFor each questioned item, prepare a short explanation connecting the document to the tax return entry.\n\nExample:\n\n> “Schedule C, Line 9 — Car and truck expenses: The attached mileage log supports 8,420 business miles. The vehicle was used for client visits and supply pickups. Personal commuting miles were excluded.”\n\nIf you cannot fully document something, explain how you calculated it and provide whatever evidence you have. For mail audits, the IRS says if you can’t verify something, you should explain how you determined the amount reported. ([irs.gov](https://www.irs.gov/newsroom/audits-by-mail-what-to-do-youtube-video-text-script?utm_source=openai))\n\n## 7. Consider hiring a professional\n\nYou may want representation if:\n- The audit involves business income, rental property, crypto, foreign accounts, large charitable deductions, or complex investments.\n- The IRS is proposing large adjustments.\n- You lack records.\n- There may be fraud, negligence, or accuracy-related penalties.\n- You’re uncomfortable speaking directly with the IRS.\n\nFor in-person audits, you can be represented by an attorney, CPA, enrolled agent, or other eligible representative, and the Taxpayer Advocate Service notes that an interview can be suspended if you want to obtain professional assistance or speak with your representative. ([taxpayeradvocate.irs.gov](https://www.taxpayeradvocate.irs.gov/get-help/interacting-with-the-irs/audits-in-person/?utm_source=openai))\n\n## 8. Know your rights\n\nIRS Publication 1 explains taxpayer rights and the examination, appeal, collection, and refund processes. Taxpayers have rights including being informed, representation, confidentiality, and appeal rights. ([irs.gov](https://www.irs.gov/pub/irs-pdf/p1.pdf?utm_campaign=Resource+Library&utm_source=openai#page=1))\n\nImportant rights include:\n- The right to know what the IRS needs and why.\n- The right to representation.\n- The right to appeal an IRS decision.\n- The right to pay only the correct amount of tax.\n- The right to challenge the IRS’s position.\n\n## 9. Be careful in interviews\n\nFor an in-person audit:\n- Answer honestly, but don’t volunteer unrelated information.\n- Bring only documents relevant to the requested issues.\n- If you don’t know, say you’ll check.\n- If the examiner requests additional documents, ask for the request in writing.\n- You can ask to reschedule if the appointment time is inconvenient. ([taxpayeradvocate.irs.gov](https://www.taxpayeradvocate.irs.gov/get-help/interacting-with-the-irs/audits-in-person/?utm_source=openai))\n\n## 10. Understand possible outcomes\n\nAfter the audit, the IRS may:\n1. Accept your return as filed;\n2. Ask for more information; or\n3. Propose changes that increase or decrease tax or affect your refund. ([taxpayeradvocate.irs.gov](https://www.taxpayeradvocate.irs.gov/get-help/interacting-with-the-irs/audits-in-person/?utm_source=openai))\n\nIf you disagree, don’t just sign. Review the proposed adjustments carefully and consider requesting an appeal. The IRS Appeals process may apply if, for example, you believe the IRS misinterpreted the law or used incorrect facts, and you have organized records or other evidence to support your position. ([irs.gov](https://www.irs.gov/appeals/considering-an-appeal?utm_source=openai))\n\n## Quick “do and don’t” list\n\n**Do:**\n- Respond by the deadline.\n- Keep copies of everything.\n- Organize documents by tax return line item.\n- Use trackable delivery.\n- Get professional help if needed.\n- Be polite and factual.\n\n**Don’t:**\n- Ignore the notice.\n- Send original documents.\n- Guess or exaggerate.\n- Volunteer unrelated issues.\n- Sign an agreement you don’t understand.\n- Assume selection for audit means you did something wrong; the Taxpayer Advocate Service notes that selection for audit does not automatically mean something is wrong. ([taxpayeradvocate.irs.gov](https://www.taxpayeradvocate.irs.gov/news/tax-tips/receive-notification-tax-return-is-being-examined-or-audited/2026/03?utm_source=openai))\n\n## Simple preparation template\n\nYou can use this format:\n\n```text\nDear IRS Examiner,\n\nI am responding to your notice dated [date] regarding tax year [year].\n\nEnclosed are copies of documents supporting the items requested:\n\n1. [Issue/item requested]\n   - Explanation:\n   - Documents enclosed:\n\n2. [Issue/item requested]\n   - Explanation:\n   - Documents enclosed:\n\nPlease contact me at [phone/email] if additional information is needed.\n\nSincerely,\n[Your name]\n[Taxpayer ID last 4 digits, if appropriate]\n[Address]\n```\n\nBottom line: **read the notice, respond on time, organize your proof, send copies only, and get help if the stakes are high.**"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 10728,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3712
+      },
+      "output_tokens": 1795,
+      "output_tokens_details": {
+        "reasoning_tokens": 135
+      },
+      "total_tokens": 12523
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

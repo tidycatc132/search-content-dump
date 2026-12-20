@@ -48,11 +48,13 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--run", required=True)
     ap.add_argument("--industry", required=True)
-    ap.add_argument("--model", default="gpt-5")
+    ap.add_argument("--model", default="gpt-5.5")
     ap.add_argument("--effort", default="medium", help="reasoning effort: minimal, low, medium, high")
     ap.add_argument("--country", default="US")
     ap.add_argument("--repeat", type=int, default=1)
     ap.add_argument("--only", nargs="*")
+    ap.add_argument("--search", choices=["auto", "forced"], default="auto",
+                    help="auto lets the model decide whether to search (like ChatGPT); forced requires a search")
     args = ap.parse_args()
 
     for p in load_prompts(args.industry, args.only):
@@ -60,22 +62,22 @@ def main() -> None:
             "model": args.model,
             "input": p["prompt_text"],
             "tools": [{"type": "web_search", "user_location": {"type": "approximate", "country": args.country}}],
-            "tool_choice": "auto",
+            "tool_choice": "required" if args.search == "forced" else "auto",
             "reasoning": {"effort": args.effort},
             "include": ["web_search_call.action.sources"],
         }
         captured_at = now_iso()
         resp = post_json(URL, body, {"Authorization": f"Bearer {api_key('OPENAI_API_KEY')}"})
-        raw = save_raw(args.run, f"chatgpt-api_{p['prompt_id']}_r{args.repeat}.json", {"request": body, "response": resp})
+        raw = save_raw(args.run, f"chatgpt-api-{args.search}_{p['prompt_id']}_r{args.repeat}.json", {"request": body, "response": resp})
         text, fan_out, citations, searched = parse(resp)
         append_record(args.run, {
-            "record_id": f"{args.run}/{p['prompt_id']}/chatgpt/{args.repeat}",
+            "record_id": f"{args.run}/{p['prompt_id']}/chatgpt-{args.search}/{args.repeat}",
             "run_id": args.run, "prompt_id": p["prompt_id"], "prompt_text": p["prompt_text"],
             "platform": "chatgpt", "repeat": args.repeat, "captured_at": captured_at,
             "capture": {"method": "llm_api", "tool": "OpenAI Responses API + web_search", "tool_task_id": resp.get("id"), "raw_path": raw},
             "variables": {
                 "model": resp.get("model"), "model_mode": "api", "thinking_level": args.effort,
-                "web_search": "auto", "fan_out_queries": fan_out, "logged_in": False, "account_label": "api",
+                "web_search": args.search, "fan_out_queries": fan_out, "logged_in": False, "account_label": "api",
                 "personalization": {"memory_on": False, "custom_instructions": False, "search_history_on": False,
                                     "prior_turns_in_chat": 0, "notes": "API call, no ChatGPT app personalization"},
                 "location": {"country": args.country, "region": None, "city": None, "source": "explicit"},

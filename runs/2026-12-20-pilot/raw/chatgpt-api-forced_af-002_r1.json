@@ -1,0 +1,382 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "how to calculate quarterly estimated taxes for self-employed",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_0744934c70542151006b2810a0fd8487d1aa2b5c1eb4dbeb4e",
+    "object": "response",
+    "created_at": 1797787809,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1797787839,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "rs_0744934c70542151006b2810a1ca2887d1b85db6ee323a1e6c",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKBDACRVj_9N2Zldc4WWmf09uj0_Mo-82yyJvHW6k2qSg85Yu-6PlbRCz7cP_RTWesG5rs9BTRkI1B6rdqP3DQP9uK6AOQVFasCRN7LRm4_KqnCRuJG8Pucfc-8yMJIwW1ldfPY_og5OJLDzQJGQn8w7YDXViaxg1rsYXkqJSvOiNU3Ecy9de66s1_nd6FNGItk7O64sMPfL23yCpSjMZvygRhl3_W2_UqZSq9mZurZKtzaVIJwERo0ynFMBeXxRWwpxQzh5ngk3hgNedGhWpkp6ixPjgfZVY9FTbZep44U6lsNvzEzJhh3D0rj4mPSHiw5IK3cp0r4A-4Evq_G40pmVcJ5qqMNXBaBv6eRJGxDW2oainGWPcIFfq4VFzh_i75MFNZa3cqfoMsEeOJH4HBV0qg3Qcios_q3YkTSLK_YMpKMs2tTg1tkFg1APdqBLjRUpiv6vSwh6891WihMqYgHs9v1VuH8XgVt-KCA92e0LailufQlL7Xtv3j1KHtlB2bH0Lpu2t60jRBs_kR4ZWB4HiTMFdSdQ9C5KuJrbQAVt-A7BbNmOeLCVFfRDtEc2ciFh8xpZLBu6DrM9fJK6MBrlCfAFKTVkmVoZGbyJQMu-11I1CWaftDSqg9hFCts1pe9uQ0ho083JwUlwS92PkNAd28lxCBwUDg7Jcg0g_nh3NMszt8Y06Mhz-J0Fca7GSJ7myztQkYcCb4h3JhKrbgHbHR9ZR_7XdQKI4tkkiiR4PlJRAbyxc9xBc2zYX9xUSkKAu6akB9KWrxVa2YU3Sz25jFtlrSJl_zYFnGiK4OqwHbih357EvbEWLXQAPrIVc2KhqKjTQJ8nD6LfYzhV1Jce7Nvfh3Ru8r3sUb50iWciLJA2PSOdv-WGQmLvCQpzAXhtLdDnC05Nkonsqa7wx7TA8NWmKRjg-nY4WCMqW4oKdvKteiEu9Ap4MVk17xJ8iQ7aZAW6-BfERjBwrQ6WpOrNVo3a-sLPgh0BI7zji5fZmXXCCiUPdeRA2XHhKCYfMpM53CpIJNCt7xqyxuENmBTYifmUpmLCGxcWs7OZb7WDfLLiohaAsjUXU-XPbYLCaqjr15cK5USchL9ZAFtPyd3szAdlJCxMJiPzeI8ToBvdneD117OLVnV4zyyPNBM1TZFeBO9rav3D3HVglgR7b24u0aTmY9gpGKM_Zta681SCFJ-_eVOwpBdJqM4pgWjoUcQpdbBNOGQHeCIcwKIQ1yc0OT4KWN_tnZSvtWLbb3Spk7R9T4jGLGoHF9XT9vbpfmVBJM-y6Y4zRXSrdcijHfjwI02n3P3i9yxFF5XKvg0b4A2hidUPOyzw_22xsFGTnmuVD_LrkSzgzCllzkVgFnqtzGsTSNHzs_bituwB4SYcq6fiZSXagy-lGmY1iu7FKSoqDMRHk55nzZwYCNr9wxWjhNSL4aGiBKfHXQ4_QDEImeUHtL0FpiscEnYjP-OLBujUJCtixsMI_ZrPKGcaoy9EZ4OrZ-EAsCpoZHaut3MDbI-xcaD7xwwpxLBVoyX7vchoDqO3iWMwLbddmZJripria13ep9a4lEXYs3Zd_5v7YWq_q9P0AHGRjPDxOM9SDJX_4-m-z4R1R01yTcidc6sY4DbOV_ahdPFz9aaSsNwOJ7T4lXVKSeSDD8GOcA1eJwNk3z_HivdVNyCXr4Kz_SluCZcDUq_NPT3ojU9-zUVRXWpa2ZPTxN80nm9mGsGj1i9WfpEB2CRyo2VuXuEWIndgjqVoZ0CByE5ZoHACLtBjcsnpfheu7uOd_NTgccR9XtvHOc4OOGNhmzPFbmidR8VazNprgZ1LAyNH51skioeXUa6sPz19UOU9aNmyg5FEkzFQ-04i_J7y0PGBNU8oqNhUlTgClPxauQjD0A14mT8M0C2kL2ntGPV0g7uNRESg_6w8nNjlfUFcsqw4F0Wd51Cp_n4fep6JNurMjQ6HiNuXd7upWxMny81AyEEctJXY_M8em0PiJIf9jR0CkOrgkB7Ra3n0txY9G8T7-P93qbHeKD8bl7wJYwWQhmPbuB40wLUuif3diAaSPheygA2S_BS_bmwgvps8-kv_t5TJHGN60QD338YV2iqm_so_8seO6p3QXeDGAWmDkzHWDCfSZF4mYJlm2KuSiBBAffqH-N38g4E8pvB3sfbdlH63acKQGm7iOz3jXs8rGvkrTgC801rxyTxdKsdUziOd-ZNdNZXWxv3kyDHMMcl4kEV6LuKEK7qVtcK25KvfmA_A7fGaln3kLuriWn4YbFMXtbZzyK9pE5rl8xNOMF_bTeMn9h-Hk4LDqduvlL_j5r43S95ZzvZdDogzr0B3ctw53YeWdQD1iM5ik5_YsYiAP-BYms2UsUZE4h4J7ZAyFf_hAhcAwO32C7Mrk1-21OVgP78WxOhbAlKR1L0zQKU8FycKF-ZY2XkCo5W-Xs4slCtD8A08VDevISa0emaGD96WcM7bnoBJ5FVsvsAt3-n6OLRjUjGcDfTPwK0WDsh0gck13cNCi6dJupJ98QImJrYFmx_ab40lGc9RvNk28bFeZybR8O_iACpwSsDirKVrvU9OPnb0yAmj09zaqzDOEnIeUWAa6GKSpC7q_Sj8B-yFIfjh5NFP-x3ONlx8luO6a7FZqsAOXLV3FRQg7YONhPUWkCnbmnIG7AcPUUsfnLW6zBf_4GKw3YLIQt7P8x5VHO7V0qHPI8PDiDyibpP4EbkeqQ992a0QSf4Km6z0bVYjDp3k6GgoVXudQoBL18PJwjRW7jHaULc2YXFRkI0sUf4Tq92WnO0AG-bc0epT8KQ563l-SsKzO4mGequMxI30DotCim-3mESpUBt3KNjmpFM6w3C2TtgQzvZvG6sI5TjhDQUcG2BI4756V_lwnX5BuG9nQUr_hkqla_nwv0e6qM61It6pQdIZLtdE=",
+        "summary": []
+      },
+      {
+        "id": "ws_0744934c70542151006b2810a2420487d1b46e9f6a5a8bcbd1",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "site:irs.gov estimated taxes individuals self employed quarterly 1040-ES 2026 IRS",
+            "IRS self-employment tax Schedule SE estimated tax 1040-ES"
+          ],
+          "query": "site:irs.gov estimated taxes individuals self employed quarterly 1040-ES 2026 IRS",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/retirement-planning/2027-retiree-calendar-social-security-medicare-taxes-and-market-holidays"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/ask-the-tax-editor-december-using-savings-bonds-to-pay-for-college"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employed-individuals-tax-center"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/f1040es.pdf?os=io___&ref=app#page=9"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/f1040es.pdf?os=vb_&ref=app#page=9"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/faqs/estimated-tax/individuals/individuals-1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/f1040es.pdf?os=io....&ref=app#page=9"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/faqs/estimated-tax"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/faqs/estimated-tax/individuals/individuals"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p505"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/f1040es.pdf?og1=fb6b7f87-ce4b-4c46-b858-22fe768a064a#page=9"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/forms-pubs/about-form-1040-es?isVariant=b"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes?utm_campaign=july-tax-loss-harvest-cut-your-irs-bill&utm_medium=newsletter&utm_source=silver-and-cents.beehiiv.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employed-individuals-tax-center?ref=bankless.ghost.io"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employed-individuals-tax-center?ftag=YHF4eb9d17"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employed-individuals-tax-center?os=www.youtube.comwatchvep9iyj93qii&ref=app"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/f1040es.pdf?os=io&ref=app#page=9"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/f1040es.pdf?637976574601693894=#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/tax/comments/1tngvhe/as_an_independent_contractor_in_the_us_how_can_i/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/TaxQuestions/comments/1sh6w3v/self_employment_quarterly_tax_payment_question/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/tax/comments/1sih5i7/do_you_know_how_to_pay_quarterly_taxes/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/tax/comments/1rohv8j/calculating_estimated_taxes_1040es_line_9/"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0744934c70542151006b2810a43f8887d1884a2beb978b64ef",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKBDAoP4l-ui0N-6Sh5dXn-JbEkCH6eCpNnPOriCL67qabq4amlAqoOInofh4BmRDXh2RUbZh_3rhoH40wilJBVLZH7YZ6bFcuVTkbTSRByWCLb3GX8auoIgA_BTRDFpu0Fr8vgGeU3uz1X0KhFEzPNR5KF6IJYLL_vME86oYvNfa5oOwytwnpdcyP7nscBbYJ2n3hPXeR3h3Z0oUWgF-t6qCHV4nv1qYOkEXrPFA2FJVoOOvQtieeRk_7zc-loQy2BTUrZO3eEJ6SmY3y57XbJjsPe6OKEZhPlmSv5G06J_seZ-7RUirw7YvHKMJsGjTuD8Beg5rUaVf_ulxFri633XCi56x31XqpH0miG5PtQ4v4bzSfZiRltNwTClQwrAv9wg51W_EYWoRbKAz8XejbeTwMJOwPlrpw3VoT0vQEgRp-zgxpYuWQR96_DobVwUSmOmiYyXmqHB8Vd0w1-IqV5EgUp7NToseF_XKkP-ztvhQQa6A3fkxGu64qF_glvhrel1hKlOUVc9U0aLLT4dTKQDAwXORzh99_g9Nm-Fjkw96R_xZcCrKFDqf7bWj52zm0h5lR5Aq03UxsSYutucU44ZTxpS6WEHoUp8y4I2aF7AMLx_uiyuULCSbrKYkHcaIkRw-LWU7ZUXtdkx1OYnt8BpPeAg-aeVlFbSPtuO0VsJjFjSoKoYmKI8Dy9sAU1mTUKSltmlQx2WP3wkxuQCJOV0rnlnbcE7e9-Om1l9kmU3AeQP8os-kitmIsQ3geyVKWq7i-obks97NCO5mRPNvxIG_I5bYBmW5jed0o9nAL_G4Y6QKhouoiht3mRsUsXX_kt1Dj7inni0q8LaJ2_PDgWpaxKuKF6pnwlYLxLZ_aoAEQH_bY6u0aCyJZlJYbHme6YURSCyKgdX6Xmi6Cm5zW4olsA3M7yqJ6v3xBYWJ3y9kpRv2tWnVR5MeFmVp3RALXsNKiJeZEjB5UGfjesn8-MnvnIh3ayMT2NLS26uYZgdm1VgjEKKlSU6vvdOR3rIduIyiVN08qnLMrjxNGy7gXUBzoORsTwzdiKe-PGYs0Sbx1CCTcKwCm3YLTyOMhipLfNNI4CtvAfbSpi--ckB1sLNO447RNaloLYXyYf1cc0Wa-PBHd3i4jNZhwttrsiV7HIG-nZXNgKHLb34zBq3lkX_Xz8shTl6kY1WYYtZVI2DJH2XMGYDMk5gk5Qb_jRhN_JGfDAJsCuwGN02P50hR6m39qIoVsXxMQF2iMp2VPqo-eR3yoDmmsIa1VIF-1461-BX6JsxJHNxRa3fIvCnZ7EzurhKK5ZvMVHpMrv9tz0R9nWxU_6M0KQiU22ic_XQ4UY2yMW4sccjCTvrPO_vF4oIUJVpL0cP-lGJVT6JOagYOpxJU815HH9VlDKb15n7OU6gnAj-1d5Wripc_a9e1Cusi8QVUbOGGTfJwNWc4T3y0q2HDA8fQZAW_8WeYMs8_IbCAbXE4oR4MZ9FvNFS9BkZgvbaWCIcJiB9RnmwKz_PiAQ5Pswuyw676pQDXWFIom80udIHyH5DU0TONI3sx8e7aDo_P21FmdvwYNY6fq7KU7RfdMd1SRUl1b0SlOS_AaVu4aLkPQnKxCL6H8OO9umCLu7A19jLjP1vWlJrwYuU9JJ62lpec8wdb0LguD9G-Dh5rVM3PrhvJPj5lDP1m_a1a-zaidYQDV5v3dylhQhF34DhXD9lPbQmcXWQDMvhcwLp-_mfEcRUYrkA-yH6ZpdbIpH1jR4A0d0J2-hxbHkD-jAwt1Ul5FmXLnFsNKN2a4pt4dJ8e8dNYLUh3b0ih6547-k0g-3FTBlvaZLyvwLD2amVVPOzckurAjno9fJmHxgy7O4Rp3fYbjku7iswqnoi0h2P5ih9KRFf9M7kMh9qDMbu9xCs8V3od252ehmo_Kf8rPM6uhmQNUncU19vIPF1Se-C-lpZRpWv4vas2NY2q6WuVxiFHnUM_0lDhGs2dxwET6Tj-geqnuPNk7UelDNuxEzVH-k4_ZzeCykhBEFUUpJcGN8eKvYEVGrf-0stwmTFcVH0OU4bpOxkXqU6Kb7SOkeH7QWLtLxLA2aYhHdJx39h6yxelMWCBdp3fuVRxhJP5Sk3XnZBHhwVYJVayqNzFUqD8M8PP6l6s2LzkAOHA1uz-ugcYdXzfy-8sbh1NtNFXwfA5wkMie2xMGpWFQe9nGWniehJZoLX-21X8CtODe1_Nw7tpLZDSRSe3HpELNo0WN6cOpFngkfib1aXcrorPT2l4_D2sCNMYI0jdse01BwBcWavIzP7bXiJkRXwPFGp0HzzRvwaKHKC5kGsoS8wq7QO7Al5AdadFeZZVTBxOsKSBaukOtVf0Lp6aFkGDwzP4_HhRyAdCvZq65Qjb7ncNiHp7LKx_0K2kbTxn-GAYu-98pdjsoxN-lABM1EuoL1PjeqJIBqks5HGezvJ0mB34lBSQUwq7F79YTaTjRyy94CkOyzaRn-I2muj9QHHRu8NYLmobEFeL7fiLlFL-zcF5qubSEuFS4LA-DEGimBUiVfwyU1gCsbBG9IN6Y3T0vZeuNvbaQB_DIXxeI-XzNUWblpbzGCXmp7FLKSxhrwvfZNTUiSQpCv55Kz_8esP5TCkAKM4k1_8RHT0FSGHli1oXHoLdOZwLF10KjcE5As8UBMU48wIBDi4L5hy4Df_y5LA-4OrJhzMeA1MW_A6Ms5D4YUwpfiY3vFuuswnCI7fAJ0tTq4Q-Uq3w2heHMm-pXXziU-tuOubDijYkbzuMAU_NmHpG1ygGRFVefEJJ2bIQlaHq9S-Kgl1_xraezEQJcqPMYzzY25sB89rNn3VbKvm_XB9i4BOA6eoOfjY9741D5__cvqdWN5xNZ2QpWwET-HbIHP-4Cskdun-PY6new5CcynHbzcMotNVG36BgNTRw3EzALGQLU1BWx_nv-R6zk5sd73hclDXK1DpyX6LBzguTIqbe1rqhKiq8GCjkF78H_T8PMq0MXaVkpN089Y3Pk3041BTHfzXu9ie7PFjvy6eqvcN4_juQ006JDVRSOwEO4TPAQip1kFCtZjAuJBtHiI-rEHPlW2WyfD9wLN3pknv5nry_HI4gLXOEs4fqs1x3zBVnsaKdum3WAYAaP2I_qXHuVzWU3Zvozu6qcIywONdQDU8YIQ5Fqodutnw8YsHtK4A5alBPSJpXXth3UcM6UaRGq8ow0SxZ7kHX5KwXwbXxxiRqIzsEoTs_JO9j8vPCqxMBEOG-S1rXCsEHfvWhYRMHodmAwfzwUThehDHs_u2AwLcpg3xNABqyzu_AbhJD4blOJ5a5XrN5Jl8Qr1MH0PoD6u6EfTrebA4ehgm7QncdVkjZTZ1Nd-sGMexb31KXuh4I0tALFbfzeSt8pGDe8VSdCADLClzoE0OtX5ogaNhE0Yn4_avE-obI_a7tk8DjmVQq8n35S5xcZKef_raqxFE7uykexpCbqAQvYmCQEd_iasg4gw1ePdr5kwiifNrMjAFAXPoQHtSQU_YWjwA5gHL8exQa47nm6EXfQVRZRIfe2Sd8cCVD7ekDX7HCBpTp4oCVhocwOX2nIBYj51TxvOhRNUKGiF43cfc80d5e-JUSkO4m-BuDWpAZnwTlnu7RdjlIljDDBH6IadxJAF6mWYf3x7f3crpEsuyXPERSg19Y_BwtmZTgrrG8TxkcJOUboQ9BUU_Z_pkzBpRq0SUiolwV",
+        "summary": []
+      },
+      {
+        "id": "ws_0744934c70542151006b2810a5264487d19364bea68613e9ea",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "open_page",
+          "url": "https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes"
+        }
+      },
+      {
+        "id": "rs_0744934c70542151006b2810a6593887d1a5b5b9a4e57b1a47",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKBDA10QPxUOEfaU82Ct2DuapHtvjJQ7kmzeYEnEmd9tVIqsux1fCP_iTa5qCyH1Ensiukx9BEfxLQqdgHj_pZB5JB0AFvUMn6l2uZDgqjgC1W2nlhgJDWWQBUEpaWm5v2lGhNyoSYsmEVdNEwtwFzdcPFyeW2rTjU6Q7IjoX5J3maESsEAUl4eCE8RUVG1mww43Ip1GAK6ImaUbG94cH6UJKmmoMiTUizLlma8r44JhV4Y7hqRiQTtu2PBleWyiCe_o_GflEfFFOg4cgvhvzxgLpeR0T-G8rQaJ7kmA79oIs9apP4zJSooiCDdaMlwi2G0SAgPRLWTWHRX_UxFtncJW_nuYqPzAt9GMXM85RTk7VGBmLGOGt-UZ9wyk3gpo02gXtPOJ1kloAINdG-NXUo6_P7Ew6c6yxOw_bmCNG1vsGT0ixK_OdxUxijQ4K2uUuDKOdNHAqkKTYYEwscmMW1pvf-_2EUZ5Z0BXsPgVBVeRkp_W-TTRHidlO2Xn8HhLULXmBNBwqs888caDT4dShp2u1mQ3oxdawIZsptdOAcbcuLOtxeg_rfTYUE5MVhlP9GwbOZ2OQZuQvXtukCyLZOp8BTAbfAObHUbGLhMrkYgWsBDznJf5Pd_U8ubrkfYHMDH_d8-eDiYz_4Wi_XVvA55hDCVMAcUhRWLrsRpwLtFDVt6t8P5Zq3jPg0vJxHHEhR-lTxM-rrTYfp4Neb2by1QWiSm498OJo-Yh0j5xqLWt48NE1uay1F99k8_qv2KBwYSvQRtSTMNj88iWauyLQb6Qx1AYRt9454_LZc_IjXPcO1pc8lu9CCqj2pKt5xp6cPfL5pw3-m_OCvwCWDRnLyLW_mo2HdahBlDBWHh6ue0MIa_gSiGeHGpPByc2f_OZf0V6Muax2IYEugDnoqkbSNoSE7s5WrSkyjrIyCndj5hbvCfv9yhl_kb-c1ePoPb645hvhl6VGDHEIiOi0nU6nErdhPZb9g9XGM9JLcalxKHSM6QJ7zpiFLUfUJ_lajqb6JvCZ4Kynknbbb9Js2Ew6y24K7mGWAnjVNNXjPE488ZvgBqYi-A8I2HBSSt2t_lOugS3itbYOcA58O_7JuOVMC6ENWB-ljzdKd5pJZqaSzsumnTWt8OKXaiCQcKnjjDOkDoNNKAQgFxPeyeW9wPe86smrgVs07J9ne9W8-Txzh92Fmmy59XwpbJvuUR34BiJhlzkYRESSZaeDFqbXo_K0nzTRFIF3MwBaAMhYmpnA067yn6SiCiC5LGD-8jfbVsxRD58s64U-IZlwB_BflK61QAV34pD7porHvbvPIJaL7B5AnyejLXjNd08hjtzABDUeqXfzhxJkvJ6IT1S1lxzzMV4TLPj0U5RJrO6HXsDpm37zVTElHnFGb-sixdvJCu7GE15NtnMA0DAPVDP8hH5kuI0QuJ3KlT5NkRagVG2rGQGCKU4Q7iYR7eZyJ88EDKh1cXes-_gfaO2zjPvsN1LSsKeLRRkh9Alx56OSj1zaBd95mx1kENl72aXz_pNgBEeYScC3vsaN6YJwPVPjfJDy_DxIQyvvGF0lHtznUEqMqZ_X3LHQBvvEqMkYPFcEVA-HfH-6dNbZQbBuxKrUPA4e7yyLxGbuUe3Q90GDBgZtBkz1ngOCJ1Z7xKRuY59hjv2pk6bhBrRpXWoGtxnpemp1e8q07cHGJ_uIMrK3KpNP6WhtkZ_qyUirh-bS92mdANHt1D0iZZxmw_MnBztKzhuZJ5UNHl5tYWg0lwvcs_SSNXB2BOx-gDowUhETllDWBz3xn4Xz1eOXKt3nOp6dN901EJ7uet4BJLTAhLPwloNb5MMwBzRgTcvg0VtuEFun6yggSdlbIwfdzoTUz2uYERzwf19ZUEHRHTI1ianqUz59Lh2Rr_oABRj50qYdv574CzmMpxGClNZ6pfbQ5hKNZTHfudIOYC6RZj3MQ5lTXNHReOjlzMFO_Q8r5COGiERITWtY7i1yk5_g51p7q0jxQlYJDrEt3z-NASt7QC4epy3LqdIcY6A95BPNE4oIw6mVK1yHRa7GQcHghFztZ_2HaGF-Mu6v3s1Hzhl69Bts3qGe80ZX_XhlaXQ9vtZ2z6zr2wiUdXx-hflwMe1uEFbHXn9t3TubVDprmr5uu5f84fi5d4JSo84_-yMhqmBWYZoo9MMbDaSob9HcWlovRe1kg94skdjkur8lRfWY7Vacnaycs1NwaJDQz299do_l2JvHxiRn3DBc0jKDfuvAdMLuFmgxEF4TzBTvQhaGbPULdIesREZM_8gj1arMQQBQPKBf-eM-OWof1TSn8xbHcUEjtNiZjNnjwXtSlti3pHQLP0fX7zbCt4P6ahQcf-uc4R9gEAIGmbtu5QPTzIa7m5n_M3-lfaXCg2kgsE1wTt9E_HL-qlfsd0h2rH8qnlhPpncI9-Yx8_dPVg9qfD5iXrpZExjlmDkBFh60Kn9G5JBv1skPDeLeg6I9HgDL-5VaS3XEo3ynoIOovWMSzoAm6teLMf1ycxdKv_YzfLjHygib3nv05uUMqIOXW-P5B6zlgfv9wSxEN2Ux9pu09AqvUjRA6RPCYchHZIWMMcz4XcGd8CPOUjXLNIv9UkKz0SQREX6JLX9_jpOi_pmiNWfcicGgGP13kICKLLKC_A7GCsg1OdQmFu9DuTYbIaZpIC7HKTVjgbwmEwAnkNOTB90_f-h14JXPoAHlLBNbRsRNo3q8E8vK_k4mqt5ZQMqIgOfi4ElGte4w4CrRECOxZzG0udOKfX0pz-lnmPflHRidtRNTnZZhtfGy8rpq9k25mISKPuQ0F1M_CHCkQ5c5w2wxV20kFh7XAPE5fHZgnH7QKSyjrTQA55GAlJZHBlarrW_jldkTu-rPPNRUEx5CdMBXaFaYpe9cynIM2uZW8UQ-Y71wGxd_h7qziyw=",
+        "summary": []
+      },
+      {
+        "id": "ws_0744934c70542151006b2810a6b30087d183d5cd7bba337133",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "find_in_page",
+          "pattern": "Self-employment tax and deduction worksheet",
+          "url": "https://www.irs.gov/publications/p505"
+        }
+      },
+      {
+        "id": "rs_0744934c70542151006b2810a840a087d18894092a371d6fd8",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKBDAuaZPxdhAzBnTHyYCZFGH2S_zBQurIKUwaX_GQfH1j5wkO9EAvHdYCWyl-TDmNXYFbrcaJIFnsLUUqO8DOqVJTCHHZmONSVX9sBn-3p4qvzpejhNYc1mbam3sHWDYcO-BI6x13I0zSNUaKsT3aucRBmkqNS0jknhLhpv8HVXAskaPDKTa1MwnrOJW_0ZGwBuFuSJf1Ru56ja7ryc2Kiq_0Eb45IiMot9GJSgSqekYXM3in5Ep0Iv97dhXrE3T5_vpY2U5kTec5YZItSKD-x4RGQQIaf32J4kgCtJlkMbI5E101r-zqjWGkqKHw5XkLis3cr-wTkwfaO3dyvD4SsO1so-0rHocg8AkJdzYIe0uudQZi85jY14nCAvTu3xl2hHsczII-utz0p3kvLcMWKFC5poEsEqA2set7ARBI8KAYE-CTXW9cCK-gKn5suB5v5CcKRT0N-2lAcHkRoHR5pSRaWMjC71d9Gy7wnSXiZuA_DSdupq-Uj-rnH10POc4akh1HQHdZ7rGYwMX9fjQoWa8ffDgTOHH2a-mJW4sF7ZVMnM1c4hBJZlAnZrzgn5I4RW07jstZxsWFJtCFcDaQNgQjhM4kEVQ2xT3hAaqqtWq3Oy9eHkZNaaPgni2ejp9LtWrSGfwgWbQCC5gZg672WODdAHR-Qhrzll426UPu6OHLcR_jJojONf0MR4sRsS31G7PGUJkSzbvNqnbXypDYNxqeMe1AiexfuwSMAp9vPHhyVQSR_q0QiqDtescz3zo_bFc3vBNo3LAXkE8VP1-JY9K7rxCuBO_0-CHz1_5RhsPPck6GpqKbE3ziUwgY7KkR4Z5HEJMHWe_ci_eJl8HXnPrDgOILP1MHtIO5aThaYmjzS7IuXJB2Qej6U1yXOSlDyzRraVjpkDU_rf_6rSucfMs5_S9a9gC_XcLJ0hiWIcdbcgdgK2rv_Oo-ufnZrtz0nRkVnBPV-wNPzxziDngLOuU-w8Z7rTcLEsKt5DuHNnVK_2rLN3UbRcENnSlJYkWb5Zb--5VcIodSzdcnoIGDhJukH2bnPvMfdMAwA6_b-uL6nf6eGafg4pxbl2ccJxWLS738rsVCghHJKnlU0FEFRAFDxugkFrwZC3pdXrADxwDnkwEGDPDN4RrwN5ujDIOizXHrmpiaZjWACZrrlAaK7H20G-bXp2tIvc4fG1XFZQ2POEfKJbA90BJYW-gydc46dQV1mquzka9840Ar6vqeRJA0GjxIFZmjM6uJKGWuApUOulT5orYfoTlVG6OaKrxU1lavpYAK0vFe2uCNrGatudzdFmzHSEvTjPTa3uDA6ThAuZ2ydd3pYUNoYitXJ8QbjLsRTYybKtN_PwsYO56QVPL53Gg2mzOl6_WiHX1-7VmS9dF1q15q4aVl3yC1jfCjTOs1NxO608Ch-Rz96CCZACXPNEgHE4KV4E27yuc4xBS9yiGwah7inbOFKcZPQ173FDbAOCDHt6FNaFiN1FSvHM8m7QYEXdnO4bZ-izrT-09rbjLKUvJlbpR9Tx5NHfPX6pIF5OYomt7qE2wfpIk5BhcIxR7rAQAiL4CvE2T59Z-lQb5aKhf84FM7Zp4dIyVQX5WbTQCjwSEpV3GFiho1oA4DHdoZgBGOgpsVo00OVIZ5jgToKu17kV44BzHWFgoVG1X38kukAP1I5mBw7u2s5Mu43WquQDatqS8ey6rEcqcJIMeXwjGd2LzvXmULcNRVpAZHPDsUESc0az0AtaqobHMX8tvDaDgjCyrmisW3_Kd5nhg9cjwIYxtylaHkatFpb32BTVMzkQjtcAH-Hw8JRKc1ASU8ppzbri1GuSl-T_VZaZ6VwDZ9w6kL-aBH9MvnINMGVWJ-ZajyIV6HvXukvZ6_3OmyMGqDZc_9TXyOXC2JmYQcs9JB-QyrcUCCThdl8BfjXgiv0-N0J3IpLGNlY8-LWFylmRj0PhjHvOP1wWY0KCcaSultXuWfaSRhrOV3Uea5_p_5plxX8emLo5N8D09Es0VVLKZqtHwe0iaMPfpVgLSyPlHW9ktaZOk6z29Bo4eDZ7ZxAaEG41VbmOo3sVig8CeP19M1xz50ArK0MSgLeNFw_DmxlGavjGel4JbhUSuhcws5mlVT_HNlzCapS1Grzk8arK4j83QzLBGzGxh_NGUfMufVpl7ky9NhdOfWFyKUj0dYIJYK6O6whEPm6aSihCeY0Wulci-TYKTOnHqpFUoj30rB8xBt2Ggp3VnaqsisukVra1O2L--ST0H_x9eyAtoXSVQKuaJchiUPAcqV03YbLvGoO5mIDFWoZXFX5Bz0Z2lVu2ltmJRDAvBV3UfFO7nAF2wy4coJanReMp6wHZX73xn6VGJX3oSzaHvWak_PSUQ4VVkxRA658EOrExNhfK9RHDSJemIOhQqWlWhpoapCKGIGa3ug_Fq-39cvdlsVQdoZxQ-z-k41fq4B73cCjW9tTddTnzwpR1Nge6ruJh6MfrZIvw5hH2O3vZc6bA8G_oIv8Zaq9Vqv4lXOufmMiND_g6_2VBEJ5mnDgSpdUOoAi8gw22UtCSSWGv8Ps7VaUHL28qUvQ7w82AixH5GqWDvz-1ZDLtND0SVA5p_NEumSe93BHFpE3WHgxRPIXwIHn9YjVTWMtM-wUSPQCq1_T_ZlYMypc1xOZEHYxWurx2l4S5Diw-6S8vgD3WbhUBc4X7he7awrP5kVGc7w1eBfoljdpwlMniwmGPZ7lXr_hEYLSTkQQekgxEE63ro1s5feEcPNaMwTHs_W7CPIjhUTE6RNHovgKnCUHWrpitbh3fjLdHxjUWGLYp7-t8K4Sgt9wdc8D_acZuINPlsCVmtTk9yfUgaTaZlOd9IEK205XoHaomY2XRrP6Z_jQmPkLljy2wsCOhZ1B62ps1yRUF4S9SXjH937hmFnriUpiYGa1_1eXH_WAxIxaVpOKwWZzOR7Xkt93Jg1rUQFUs4kxzyCBx3CV6co93-u1Epy3SSoVpiZEP-4bJgFb3NiJ4IKIMep3W4nFhSaq3Ho1jvD7tiplq5KG76-ObHehy_poziZKwEBaZUeVHS_3vDSBjWruIeMlV3FBPwdiT43FiR97fF6UelADU8YY3qy4ZMPVeP1ZM=",
+        "summary": []
+      },
+      {
+        "id": "ws_0744934c70542151006b2810a885e087d1b500c1d76b46b583",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "find_in_page",
+          "pattern": "Payment Due Dates",
+          "url": "https://www.irs.gov/pub/irs-pdf/f1040es.pdf?637976574601693894=#page=1"
+        }
+      },
+      {
+        "id": "rs_0744934c70542151006b2810a9e2c887d1b423cd48a4d9ad98",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKBDAg2iq1iQXPtcclps28vHBp9G4I_kvQV4WEdwPY-acKjHuO12Hs8Lfp3WsrwlnNMbUV1jCaB3YmvqrUGfLH9Zu3gysHYmvi534d2lZ-c3pDAWgcCF_Uu5rNEkr7PrFaxObmYrh7-ZnvjrdcgWgwxmwtzQGLQS6AjTEtYgdHgUy19ELX9pXNUkccRR8xQDwBP-ubwG9qh2FijYRSj2FZu7PIV8x9Rl1IoppDS3s4W8y9iZTLu9ocBKIN2cOvrU2oavEA4ctvAV_EDJSSXPjI0nbu-QzaP9Dz1cmLloDi2errFGU2lLa6ESOP3D4sjzmrLr8uhkrEWsdJIHwDLSAXx7oiM6nPwuvlF9rtV64VdN-IyTnPRTYpWXTCR8fRpIcmUkhsUVayMv-DUwlGEfFnWr4IZlswQ5K0Fu_FcQllnPjgu7f7f3vqvm5fC0xVcBv062IfHTC__ghKnE_rzISCaK5M2kYqSJ52usimY0hMZMj1tDoOf5qucft4P9ph9k3oHEYG6d6TdA4r_Tfq-BSgHHCjx9dMwjRpAw712hGvpuCxZ3tpQOG-BTPo70aecBKwITNVa3Q4y3H90JgSY-zcfT7XnGLhDcoH_X-3HU5SQX6szYA8KaCkg1Cr8bYgtI_GPp69J32xuX2LDvd_gATLkkxCoCc_0ck6pLKJjK9c8VjVzvg3RT_w0SmAONLrT_29h7fm8WHVaNUPYpLOchlssz-ygRUF03Y_-EfL4SewTkC6SfLWmhw1w5IF-ZcyI8XDStv6Mesc--pdh-Madz_jGeXZHyNnXWiggIJC9g2T6p5skcwOvoWMqAl2u0V6S926iTsIOl4WE1P11nDQkcq3FG9-h7751C7MnRu44DTecwPP63Z5fJ2PTl8TuJibL8IXrPpsWEKBg573-xtmvuQ2P50_xyYgUYfMlRUJeKltcjIfcrRJfbPZmSKaZI0NrQLnaULLQbQWqqsrakODg9kD2QfYax8B4WLjoMtXcBWiLsTFE31rZYXbQhoT1fXkECYssc3-DNag8gOip0rr6W2M0a5SI-_cr0jl77TZ1Dk67_sSt9ZIFqW6YdyPcZ9i5-lPwDr6dMzRvzv1cIo9010IBS7MizjApv4ClmixfaP0T0T0ueu0XBrpWynp0zlGsHvk6JsJfG01kijNEUKmvV4yp3KHft7BM-morW_MhFY36SsFwI2vFywsreCtIdufPQTtZWcnTew036Ab3-6UX60r4D2oW9HEmaxydi5uWuVuCmDdKw6geTMJ_NmxOehOUEdIndKFGGUmx1lRVSEPLY4WErAWfnlE_qJQdwhQwjLgq9p1r0Q6Xr0W31T1GlzZvc6TkXnKApdF6J9oylzoaAuDIn-mf88tfD7-Jup8eBvP3aZaLwEVLzoU0ra1-cN7ltItdfKEMHxHvCgey1HLMkdupKmlHNGN5847YHyrMAA77sSDLr6NnaYN5Qrfa8Hw_MPvhPtZttBrZ3bNsV7DU2i8qqCoQ-u5FML5Oz28QWCSMLSU5LEcjVz-Cyi0ee5FZClWfy8rG2pF_tHG23ftEuZOGCY0oDClCnGn4eM1QHq4mDh0GBg2wJJBZV53qKBESxy8Cipcg9ubl_aiUzaipzT_cW7prIJ1Yjnwc32kVBDv-8Ad3sKvRmWT5EuX9qlrogE4AfytCloSmFE61w1OSjWPZ5ipsP3SIspYwDnXK-yj0hFf4if9ODBfGINcWOCTzsdiPtJCrVRhXxLpZhYgmX_dUtPqjqB-GgIi81b7HpV9oZF-CCxuRQvVKR52CNTxWmsrv--qHKhk9azLuc0MY790U7L3ClIH5eXpR1Wxp6n0YbPk7HV19cPluQN0MQkb_3Hqniz7GFRF7qLZXHOhGsgiB0dMjbLVE-RlZ2i7IYLSpT925SPjX7_lHxNsOJCQSnyccFAjCijuVq6B07rgJne-HP40xx-x_rn_kdAKlwlqXv5YLtmyE2WRkAsJhuMzqSDwQHcifZnq0Q1n_2YrOPjz3sGZSraleOVZU1e5AbF6YU8_IT0adDgve_7dIV3JAxJWmPBs8kTyhWuWJjD7gtE8kSC92DxA5RA8sXsfwh7pmZV5t9tQFGm0M7Zwr5lRGtRvW_yTE4v5drsEHhB4ZXIKxBMNQhidj4cvso2RL1BhF6k5znozqDpa46yZxdeK5LiF04cCkM9smOwckuTNNQcH26CbJOqsNM3MVhM8GbmWGgMQNgiJJn9MJ6ahRCp0rWh191oaVCCi-UMKQp_uJZG0vNWTfxbthXRZibnaSAi_HSKvggvG-OqpClvSwv5QAZ0ozAzVzmJL46371yknE9EHaqe5Kb4v5wnAOqzBHLqJgIquZ9X7wX_Cw3tEJWi17hfOoSTAn7VqN4c_BHG99HOKtEqp81_JgSGeYOxnNipPo8Tkz_czkuWAxGIlHWW7i_9kGa1H5aZ_4ZItENbJHU2M3yuYAGzWtrCsT7fyt-cUSmlNaG5ZOypcKkFDF8dBQcHI9yR-SqRHrYRRFeEePwqCgXTgh6B5PkqLlY9bs66ZrgHFoZFM25DN0NU2S-Rer5J202wxdQawSIAP9xhAgAGHeJplsINOWoHM2XEfDm29m5eUANlYTiJdr4FnWNhXEDcbUJfmnVRtQ-KmbT-gTCfv3pgks9jLHg_UfuznGDpnL8DM9020gzA0NN6u2lo43lyjbU1TZjELO65IgOQ2GI3srOJRz0dpw27l2MnGGeR5mdJbznVTEH2jUVsk2WZ8o_07Fb8RPAJeLY9MxsHwFwdji9V7xp-6lscAh4i-g9v2zRuoSBzc8s1LyVckWCLjPh1uLU_DdqSLxknJOsox5g5F43-FCGSXK9NvdhEdfIMTeNd12yGw_nRkvKVdzIGYdzVGYhi7bLxGivX9Xmnhn2s6IAjT6oq58BPYVz4XuSvjsBSxJrcMkw1MrAVMOSF8uS6M-Bkk8iTdRE8FSu6TokKcZ2o7z7P5fq93TqJI3w9fIptgDAQkAa7rzg9wLEEh5D_NC0gspq_9NwHVlXTX1WaHVFsUYpzUbvR2XKMUGZ7DuT_hy-FGPmegdu19l7mmedVokvJktVdasAemcOKWw-t-vlpQOk5Xw3Lfpf_Ll6QNWteMUQqZHsnnKEiuMA4hIg7wHyDsMIMka8Jy94f1LWta4ens39xQFbxiK7EnkGJK3JTrRGH7xRPxiNeBP7e_JWwyh6UOCdabCfN6aR7cAthWvECrAttKK4gpgbH6GnJibF91vsY2r5uGdpcSu0CTxNStoZcs2LCUmtZOYoLyNn25PQgf0AZVXOQmj6t7tBccFWW2UVay8ErLzSJiXOatZOE3sj4w89FBWetGNLNhKAlNMaYz1GZYV0vPVdPgv7t-KySaJBJLTtMzOw423bsBULPptzjIrGQKuYEzGPPGw83dIbLo1tSs-dEpTfQNGZsfn_DtAGoXw9-nouNZfHcifu5oBEjfmeWMXTUg_fb-RDixOq0zvKlhUZjUuBkK1hMH1OuLAYZDsZvtnezEbHsTl0a1lrRoslHsAwHfHR6Jg6XgXXiZoTFrBoZuHXEgZMUJbAzWpqyDvW7SG5wzuIEVIlydKZAcn_hr3vgOZpLkVKeJZuQzy0A-Oxb2iTU_Lh4XcGLh_K1hJSNGPy7mpKiZtVasDo2fTNP52g_CZKbkaMIPxJZw-lsXkNoUtWmw21DtPb7wEJluc32Nx4CNQjilsuBBgy09VWt_EM5dL9jqZhbLywh-984iP309P_jDJSpyMEhp6-ra0DgOw5ZEnWvLn3bZ-40_ONhlXw7IlRG4sRNL3FBNDgHZMH0MQZFoajwwIHrfc1iBYE4YnT6NWaTAmjtlLcV6uijqCUwwgv36SZq9gFzSsDOnEvxUNOK71dFX552_qlQR9-U9AFiy2ZYH8cnyCI5_pFFQ29Ter8gsGoUqcyhtuBZSgTVQCdShWqBB6q20ns5v53og0a1Fz5CII0AHsTa5vIH_YHdfYMIKOTR2UV6f3-D-1G2ob1AqZm1FjNvUy17bSnNetajJWwCqc1jHfbFvd0I13QIv4bpucfbIjHRMoFhoeSPk_ykwrMrd3qVm0M4TXwg-k9lv3WBIuT0gM4q0Xz8UvSi8jsdHyYTSR58pP8dEIPrCUZ9Bg1UvDeutQyTF1a4KxL0zJMKZJOz17bvGnZ2WseGZJOIvaAiZEgP6DVmpGyLFFhMfCanZLVTc6fcHNdTf4igK_-BVgjvhag-01siqSMRIckiwtGdFOL-40IPRJW-uS6tI5YEF3X5dOj_m_iv4pSDu0snEzpSEz16fjyhYpNNwseSKtKmKWAbAdywvzfMHPoG2jk5VGjoLp3HY-Hj3dvkCS4s5jrM7rSANG4FwacFNDp18vwiEluLfUH3CPdOok-zegQOUFBJrW-2BSKKPeN_-xNHuPfqUwsnsaQz6eJcQ-C-CGCkYTBlflcpY8dcmehXdPuCs6BGh9LxV4_V0I6ZTU065yZHOewO60SBbuGgP0emqas7H0lDHE5erHI6velULciErHM5Hnr30oDm8cASl7NpUuwLLg2XX-7OcWJqh_m9khnI-vRSQZYH58WyWVK5DlJOD6OCr--G1-NSgtW2rxxXk8qKu9wxk6DRjg2PTL4tPFg_v22KRN4Oqmk7FW6KKP2LkgvD0mEkOe23ue_h5zAikD2GPrhYZAfZGrOtYzYZnkABG0iTVd_5onyauKsh-htXBzaZwM-pMxt-FquLIXb315dMmzpPYhl1duZW0bjSvl_VTdK7iwfx2-2Scby95gxcaCwiObbmzHG6n0_f__ZDVdVi_38QoTHbxzwBbEfXNBCsnTFxAy7_-T3kxXPchCBTp88srcZq-SGDxp67oP0RvWKBqjoNMpUo1Izqx5Y_UTlPsm9lDKFm-mjCTmoG2ideLyxp3bJFQjEM_Z7xqRNVsCRiw2qYotnPF_j-hB_7uCJjitOeKsiSEYBkj_OXQaDlq3LYkoCmYDyxlEAqu41zawS4W0JCEjKa0GUQUXv4-VUtsY9Uxl7LzMSDlxwXbRZOgLydwO2o-kUFR4ZRJUrNeLwOegySsXjoBsVV1AFcf8qO7WVtadoHIN9ty2VwmP6ElR78ofWDvzdKYnz1hxdniFq6J8PqtuFkJcxHBeqfySdbcgqDzBNsAd8rIE7nkwigQ33W7fiUCQ6pq00pbu1L-ThbF5h4KsvXyyWXbhZjZYEpmc-ghjk_674C0PPxiRnWW6t0aut-q1IV_7ikWtaMIl1ag2JGO0WZrP7p0AC_eKR6w06lHX08lpUYDYZ2pHrGPUu6pOMA61nZqmSpH8U751ILiRQNIVGeHa8-RuDT99g11mpMjLx3b9wYjkqMltH3ImNF-2AHWgoUFtmeuFiwnNoJ2hQPwcvBSV0WXuudy1XLNS6Xbf_r5YENREZukjjnoEcKGf8hHLdxhKxTC9imXbxszwt0pZcxiUhtGsDRKeeCrhvMqXBgLvo3nHSiRkP3sxRUkfNEWz3I-si1NL0BV9lHBJ4A1J_oEFqoLF5FlDCv4aoU4kC2f3pq0zKfwQ2JmOT9yaKO9n7W8pd7hH-zRFkKu-hkisnZHiO0m91oIa-xUvSignFBVow_K_jLD4tW4yGk7QWYBiPuzLDCBs9wLiOyZmWxRzbf_hoTroa-OECS_gc0WZDI4QvedDz9mUbPIeLFi6SlP3aVkDlFKSg6dzmPp3oqNuw-BRJKoYn2akD2d7Y7CEbtJ1_UeWv1rTqlO-72dqLFqMXZItNyXFz_jVhm9Ev3IiMOai73gDNPJN3ceroBRGFJrEghcezH162Kq6ADKPHAMx2197EU0dgQdqepcwGMkl-tBb7XHnYF9pgWLO_p8ke-uJiJ9F5S4N-q4fJEiRd7SDUrpJwlMWx7kqFyhui5AjV_5tWZPEOgSRfQlHyWODJa59OK14kJ5Y5v5Tuj8tQHnPGiVI_aLrQit25vH40SNYw0flmoakOWJfk5XQX3JlrZOpvF-HeXdWdbfOHcGdnmjIqAq-NRddtxYUsVGtRA79HAwHK6jKNBeQXDy9pTrfseTKfOdKxbyhc7qI8pTD0CyR_2mQSghaw2K-gI_ymZhuE1yPJis3zYvCIxcNlefGlHKHXozKqzu3ZRDM0ZgpdcePXmCyOTeKDV5vDJlRjRv5vL7zx4AV3kOx2uLd85gWcyN-LRq4hzNnSlOLnmCYoFe7aKrx4Yu1dprPifV9FKUDeHgQhtTMY34MMOOAh-BJQhbg7lpdRVCBXKPfoeGm0GK0eLnracjjC9Kn3U4YTD7W05aQ9tsqSgyCqML2esNGbqVqFf3at20md5-CaLaxsE88O3A3PRuFrMFbCzpqaRgw-cqjmaS5mfaGF-aPHLnm_TnT_edcUID1Ua4F5dg60IO5H4611heHP2Dqe6RNtaQbqr2Y_-on-dtt8AreoeCpK1PbWyUvzD-pdAqJjkKRUQjht-I-GlT3BwdXQ7JUmfDWXDn0ECyu25cjPQNknhCIHWGt1Jw8qrDt7t1BW8DIv_si8rSqq7bMG1YfuWuJ_909WCfo5gq4jbAQGhibQUL3u1OwplJy_m3HirGZuDisf1TNULlD077QSSKLJ8RHn0JtcPYN5XFu-L88tcYvy3DEj0CX6KY4c-D3VTRNKkUy8r64mvziFTZ_ukPGFtDu2NRcEz2GQUswdYlaUaZroS2g1MRl8oy3bkbQ5rOJM43DViClIWp8T5IF_RZgFNMK0_z4n8kD6q7TvSxGO-sU5SJaS_dAxMHbOxeflrm0GX5eA1p6F7tMy3MxOveFrPpst7HV03u9hCtsCEOurFa7fVvrKJu0_0aqCNcyIswaQ6ygMEE44ed0EPw0-auUfZjmM2huywS1NFpouAQeTtZWbWDKk_5tCV1QUeMQ_rOpTful3eFktvx_bkD0_ThvCB7k8yINjmnY-LQTgfzbDCJUPCqnNGeHCmzNd_aCzz--ROG4fwZFW7vXltXi68CKvPqPlRYxhxttxm3g9Y0xGmgmoOdFm3L3LgNGmGWejod-8LnlTezQG1lEdlVfTXaSsSz3CImrK58SVIoI1R3BcISDm6I68JxCs59kFuRb7ujHLCfMAOk4EMemHcqTCcPdU7mJXdhsF0Mu6C-gBPBIiTXGOs9-iK2QeEKeXVG_tM3xhVxhJ5AH5O2MNvnNbMFdVzw4PzYp4ho2xvprd4XWima42UyH7Zcu5jjhm6OfFmdoRIjQMW7af-0_cVyaUj9AqCB1n8IsXjQ5I-7tLI_MUVum67TekumvWn6f7bmo2sPY2cdF7FQbuxfXPgNzkFs2Ju0P601SMoDvzanONEa3q0CTs1K2cXmdhQm5ctFaRXOO3fO4vkQEPaOb7V89leHt1s24MRE-VAQ38W145McxjEtynS31RdT1IqHi1mZ8nBTY-ZEN6HUp_ovTC-I5EqIMNHNWYpH8BVN0thbcTjMHfgEXEB9c4xmJ_6JLNlTNm0b5Rl91xWe4wdQOM39cBwpaXVESOhoiVkjudUOWBjHJ65JHg6ShzkAuQfHcrBDNQ2iT66MCMg1U3aBko70himkeheWffxzZ0hEptgBJXOLZ3FwCAaGc1cpAFzrCg1LzuLYfSMBPTE1GsEf1NGXQHiq1eD9v6kTNACmVTKjNuz1qW-pmlrtD9nGFQKEDF78fkCeWgAZgxDWWEup8NncVyEZduGQiGHmJt6sf5-tE6CBRTpRJ7xeCDc8wbY4x2V4sjVpUTI4n9Cvc6lRcKhn7CQjbT2d9H9Jhuix9Pt_qLrDKNJMtSmPWk7O7DmWnHfXS5cc1S7arVGPcUx39NSdIFRHSmH-KFrImRRoB-6xH-VzF6ycGXf_WfFhR97jaLalxWD33bcHjDH9koJMmHaLdYNnE7HdkuhGQevEwJoqhaqIt_1Ia0Oryke92oMjfiBVIoWTLJzMhV_wm2Tz-dRHivm7rIdxjZ_FMTnJMHN-EUgEE_9BuNsoccl_twyohMfRlfKlp_mU80=",
+        "summary": []
+      },
+      {
+        "id": "ws_0744934c70542151006b2810ae789887d180995cf644930e3e",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "open_page",
+          "url": "https://www.irs.gov/pub/irs-pdf/f1040es.pdf?637976574601693894=#page=1"
+        }
+      },
+      {
+        "id": "rs_0744934c70542151006b2810af6ca087d198c92c5dcda3ffbb",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKBDAXT1PWjvrsgGDovtpZB-mBAf0eTjNehV-Ck3dFwn3F4K2HxVtgwRLSdXnBCQkkPGAQ9W5w1XRnX2N8rsaPCIUdImX5ILdN8nAO9kjmOhEJVMqWLCGnLbzo82w5DcP1jE4RIHEiMoDw7xw6o6hxX44_YeTazhho4I_MCyPEDZlFqIus1rXcIyxq3Lul4sLgK6Fb8-oRaWbbalGvyyUKrC8xkCPh2GFFN4JDUtmNUsKKHLm9fjzgSn3GXh3U1vAT4tNutS6tGoqDCj2xvQ0CMEVmiv_TcJb1c2b4QvsqxViTM6aGS8GvSWXHKhXruirsfJBeRnJ-cXRmTcjOQVr6lOWmxtVnhVauul4Pi9lFAXwEWCP_YdBpyxLaNYfhIGLlsIac5aTc5qj4ywtpzfC6pZixgh3J8ARS_Mi1LInF8SB8FpZ4FpxYrMRJ7wf1LpvjTTG61I0fW6FSeLuX833UbCrhdKiqNN8wdKiKZoYwzpyTjBwQSWyzhapzc7qH5TU3emMQ43KXPQwEziupXAzuk93Ws4UD8mcVBBzszWNPX4xcb6wiv12XN6J-v8qQ6p_g59QTeIxOJSmS2Flfs2bwPT59EfaxkBDVWOsKUeuOHofoTFLb6LjYpdeCIkJtZv62S5VTWyTN1rL3P8N8EkZtE3XzrfFjAMMeEg8vi-qv93yCJD2XW0GKN9t0YDSh_7jHgyf7b3IZSfSBtT20kGxUpGCmr__6X2dit53QLBRYMuoYk1NfiNEoIEzQrwlhQpP4Q37-KPuwj5mcxrB8iOj-PxW9czqWQ6WO3QK-J-kVx0v2LrM5pycfipxkWQbCGivV1T8Gq9w15j2ZAJJMswYQaFTHD9sTnjNeBQJzpdHRuY3EMy0XpHbuiO86XzV_Xy_vkatb-sriSSGnvsY5yha5DB5Mt63g1GuSmGBk-fn813WOx3PjfDbeUcIdEaz7Aq5RAUE72E1C6sDspuf79WlpFP57sE7da9jfhooUEZNx5JFeQ6wbNkdOpJbEqLuXJTknz2EffWCJdS0txlKabxex425MS_UdvESfIDCNKcMGTCtS3DnvAvPZl05lI4f0LlRwFK_e-qf4Xp-l_YQ3TkbtWgQTzBxgPgHpc9Q8OvyAYatIAPZuvdWEokyhK5Q61UBlP9qIpwwoDrIQ1qN8X9GsdR5giSjyiBEN1v0JL536jroPKVzvcSPPCA07oq-Z1VjF_5qw7s8pru28ioqKxv5GUr8yTT6tuFoB41gvpQ-91XVpzX1LQ59m4gRJGhc1IrpQ241lTYv49EFUBzs2WzADM5BKkn1xlIXQyCpvpWJP4ZBlbBzlKGv7xOpyaw1cHLeg6gGsM6Vziocqnjk0UDK77sNkGgdkvgNzK-zERaYbOMx5l5G7emSWTBIaLnWIpVv5oBIy-uDV9H43a3b8EhY_f1rfy_XQ9XkOSmWWA8A3yO2iyHW372Iwo7lchiPChUWXbW_Lc6-aqWyHnu3xWVjPisnsIiMLR3dUJgsnCeKWMotdEn7iouz2sIPFi4xbYeV6DpSsivTZIuhgKGW28EQ0W-iQUCIW6fnncM8-JI-k_EqO7YmNWMsGK4M91T2nYyFMJndjZbfN5ALBC-l6CX1yVAGHWTxxmw-i_m7sQ1U3KUgFUiDSuSKDRRG2oMX-ZdtbxZd7yNT0C7Jgu4ER94C1ba2ataTH6K-TdK8jyNrvDbL_ErJruk-DmOlLGo7zjW1SzHyKHURqi_mhXFCF6fNFOd7k7E6u9dLWhXAo6apqUTCmrU1qRyrnS6DT1xlqM3r4GzzqijIKxorMysg2vhxI-YDz0r9b5KYcqr85o4DbBpvNUjLnVAmiehcQzjjToxW_SjtkOFBRsSmMh7BJGsiR7fQ-YjVN-t4SELai_w9ve9NI025xdA6Sp_80dk7XP2jlKxfnuW44JLYwbtrBe7j-KWuo6wikbi4mNb925ksIAybdYws-gfeX_-gGMgKUaPzVsN43kQYHRHi1J5S17VeUXxXmC2A45GUOSOEvQZfUy0kJAum6_G1y5aEpKKVecj6P7cPNyoXsqO50M48aFbb_feKe4jY6HmBuHz6RJYv34l-IoOAZDtIAfGV4QjN_rOtaLk6q-MLQ_kVMl6bW2cQAwukowYCYP_q7kv4gZ5_V5HzAMLpt6amYClJuUMgVWTQ-67DJj6KI44PQogTkSVsBfFWIVDCnR6zd4vi3ShiPUu0bCZ3Pk4DbwMNZofzdn8Mg3GowHhdbOf-5V8m17bPQFmnZ-uKCeMRfrMn3lypj8cPU7vQ28QesEALLo6jYgRIUvuSMKUBTaFHym9-h8QjIotePXse1MQQd8uYqBEFft6xiP0JysFYdl4-KxVScPMQLQiMEpD-Gr49wkD3wPLVLgwrJXSC53XtFlo07hwHBrkOEZoFodnjUvpi3d4BGmjP8X1BzFTjXfXyOIG1gyUYQQL0IvtpmcHnk2AWhflp07SL9KGQhP7XHnlwIYVfvIYMOAjMTp_LQJH93O-8Ws-xx2EF-2IlHf3qhekpru_2IkoQYGSFnOq474z9QRf0bIUYKJWzaENynZS7355t0B7K9mZ0fPRQUfc22fzoBtv6OEzwqca_YgAF3f0ndXTLkr5yd26TRTNsf1G8hjzOfmdhKyg1utDVy4UQ91eCubiFWDELDi8HWTvb5VSExCWj50INLDoT3tAJCzzoSd1Cv72mHJpfIqZlNwOWe1lHz0oexEhvQZ_NZ5WfgcShY40eeOY4GF0v3iKvEVf5f8XMX9PUtsiGCSbvyhyX_KW4tv2p-04h3HYAnLB-CJdde0iVKMFcjlFbCVbr50XkkRrfsAk9ZNHs3ye9hNEYx0qXo9hq-cfDMUCZxCer1BORFnvqLc9JTdabempD4IoJGCPWfGevtN9Yct8qa8WKp6XPJTHPFvglswblOUJIHvj7Zw1NAELEUisKoQBUCLsIxdyho5KWQdgprwftMp0r6Xx06z3Dgyd8qoiMmF0_gbxNPNGQSkoSU1jBZiPtYbzJPANQLSSra7E4q1_hXn4gFKKQCSAzSAleyg8Bay619lxPeoEd3RBcSGaOw81VXIYUsYpn_JmIlooC_IpdDEMbU8GJ-Cp-4VgRquk-HQ1jA2hRZsm2mXIAgKSSBQ5bx0bxSHvDFRRZg5g6VgepIXQvwbA1IbjB77SuRqqDivTcTHfeCCUH9GfMtgoXuCDpyCcIJiDIZzG7sEKmLLPVWy1OAe0wiJxIfZkE0mFoORDkjgs6vfSy-3_1mToWWl899zNp88hjvdrK-p9zqZoD4ahU9-FO755qzqpC_BCyQqvC-QAuBHTCIw7X99f7xlHCgOg6TxljGh8QWUFbuUMjgRjAPVxr4OJbXSJX6YQq8_NwpkZ2_ZTFNT2dj2gV700mR8hBjb_sjSTsV3dmpYCT3Bw88TszTesb6CgggOD8EvXlTDl2_J2KNR0Jk5MF4FCFErT0iKZmSYmGe5A1PYT6-h_NkkUOQkZoBdb_XFyz7MknIqutJjsKZ9mq0w26UK53AVq1Z3JRoohVYT0no6HQbXGRZ3tsy7OfyXffdIqCLxzgr_UyeOogUUV5v9p0x4qKGqr0BxJ6QS6ljFYcbgqvSgU-R6wWyW7nWUgkiZC567bGo7Di-57x28wKSyPK2dSy9p0OIyDAbdKqsdtFFP473ewH2Do1alfHmkRri2pA3SP90j9Xts4LTMy40rMnsmmF5nIwbMgujH_g2zllQXPKqum_GSrlEVkxNa3cN9bS3SR9o8oqdQ-dIOM9zrgbuujMlQ2e_9wVVG4L_4ihk3KigyRAtKenQ1tdbWUT7HL--9taZUSi06E7XILqc7eHBYQBEOGc9oQk3HbnR5RErMZ59l87YHAFAjOgVjDKfMwHbanDgeUvbHr-PrGNDPx0J3lsMC22wEQsZCSy8Jj5JmPiHjMrtxPFCILhBr0W_RhkuSnZtNfO3wXEMuxYi2W2mI54_Z4z7l-eqrKqERItUH00OjdGmtCFVN9YQTT2deosjkNIIIJG5rTZ231LJI76ON4mJ4fKs_iqunYTcy3UXtKW_wmS-fMcUpKRV0WB1Sjbnf1Lgb4_eZGJrAYcnFaseVgVPcG1UqrC2pNv2fTLhEFAWEMtN4mECVy0m1Y-61GzPrDyoULQwNy8utIgFzyz3tCPkbHiFvYU4OSz7oSOAcN7BnEUSdDo6-SWtaA6V8v7V-OMpty4R2Zq1_dcOFiBecW9YVn8v0GKPKiifSC2iuIYmn27aeac8CfGkFHScVjoC26W9b-gQmpPvSz5AsBVlnTbIK29uVvUqHGySK1d79GnL40oYmDLLPp1xzz5iBGR96rvKoaNwGi6hT5slCONxhYTvWezkT2mXLT6wyyKg0j7J7zuGPwVc89vZ7tGA5rYWr2rjg-PmR1FO4hiIhvGXrIvsgm7c3Tz-Axfoc6_en7BjgpWn8fTTXLcs-MycKt83u-s_v4QQVOEmwFgN_x3j2LsNW5VKqslz3lCqaSJwyus7ONE1cttWdIJFnwS73PDH7MbEcv1oe79W0YInw7iQ3s3P_z2ynDIwkLRfRD0LxIfZjEFHsXYsnXAmzz3Inzq49HRVgKf0pQu-DnXVtl4tb5LfylseTYe6vqvTfiIQ8ButCbYz3RXNUnKHSF-6cvQU555GZWETZIgh0U7B_OYLVj1xPumzN4WsZpNTJp5YFMesdwMz1bXla0aqMOxtlq4JsRYCePPC4kQQ-CXq1ZYAWlTROu2buWudS9T7qMkja9mPPrIOBNRtVTt46hnnkp0mpw_Qtz57dfesmO2VTRYcnSAefvmROWar2sJRqF2-KWIu9UmyjKvfwtFbfSbvVFcQ9pRxM7y3W6XAHR1_YSs9_JmXCnL4ziMZC6Yw6oS0dDeprw1FmBO_WgD-SposQIkoUdDEgv6tZIA0iK8yhUnw8PmNH2pZLO2VC1DAn8jiDela0Aq5mvnVHlpIDaBe8GvNb0KOV3XZNgNZe04SI9O4HRZ5i-ClPZOToKZezF_zI08QabAXDlGTrPDu7AnrwxkRG6TW_QJ7TNhv7Nhp6-qD7h7r1FhTuJ_TMwNSOHjWjvjvKAsAjv7n3VkrmC7_ghspT8ofg3Buzeuf9zf3-hLVT_3RWPNbF75O-Szk0HojBlVC3S9UiOIzArRN_4nYNqxZKE7_Q8EYyTy2YICTbvePBM0DaUSgrJsMkkA-N4EJIL1MG2MzuRBBDNuZ71hOVuMysDns3kAiICd3W2IzjPBftr4eqC1qvDtWY72wN4d5e-yAHmJcTcbfMkXMygmp-GvcAE--FvPAoFnQ7wtuWOruf-TkSkhOj8EITNFl-feA4Iolt6VE0fITCtpPvEE-c7CxnIEHwzMrhTCymaOjj9RBSmnpw0d_Hh-pQFVOz5y7bXyL4ikAz59ZQRwXiTdwbpYp12ALLYW3v5CVpJoiLYdh38Qppbr8wWnQ9oI3f7-sGFjhuEv1mZKHQwGz2R1MsXGkE1_7RGzfZSb58j9GePst9r0jXPgzhsmp7TlNohinwx2XN7t_dtw4U2iKWAgha-a1I843RGRDUN5ChykCCCisYoYMnMAts95AU3oo3-2gf70Kfh844GqqeWAnAa7j0b_BhbtfY7qthBotryzBAo8xyGxnQVvO-a1Dz-mJeReSfsMmrUZRaTwGrB5DsRUbrUCXNBo_u1oPkjYW9OO18U9SwDxZpJehFBswiyQn5GtPE_be-Hxxnc3VSBsk4Qd6MQIn5MWkhGrWLBFLQ9LSr2ZeLojv0y5A1znPV-Y9uGaq3evLVdxvHuoqqagpQ6gRddYiMjBFxEpfi3QOWHKzQ7JhdNwkgTgVI4g_yjo0tw0f42H9KhG7YcyHAwTPCslewMbTkU2A3H2KfBqYKf6u0B-wA8ZWjDTYdGsegFh2tdTNWkEbK4BawCTrD6rd1FBzCv5wc_T0eVGeD4SpB4VlLT18-kTo6IuDx6dL23Ubm2X3J2Yx0nJ7qszGIv-jVw8ZPZdU74DiZLGV2ivGsX67UelRV8bh3MtfKay0LKfsYwbjomU_iLdRypIAmwDyQtO-iTf3wWez3qN5gc_cF0nj3tP1UHrCxj-An0quY6mVPxIXdA2Lnmk9bIJvKRGzRk1oqoO-BcJjmPhZWOT_ooZrAaFl9bzWaaLC2XBXBNJp4UNTuD86A95GzfFjylhtuPNdZQOOV3xyctcFeNH8iJuuwxd3Yg3sm4hsZ-5UsNcCRwKa-qYW4pPZLQ10N0p2YFJfcQWSQ6cMAudFnZdo_AjhhjFN8LTQD6T-X4K8J-DKJQvZ6v9mWHu-fIJL-qZ1d-7Rq-hPN1lmw2NIZiRmcFT-6w7CJPInXsCiQ05ETPgXd0xqGVzmZT5OBhojHh5iZxE_LMXdzb2kB6v0O5BI6FCMwadsNX2VFZyaRaECJ8uGNweZC61L4LqZptucJD-FW7zK6LVxaOqNOVOXTWdVMYayfz_k0w5zlEU_51ul8Vcx9R-bIpMkgztmjMiGYFaEtz6zwnZueTO4RQzHPihTkdOQ2n1mEkubskWahRH_F587enJM1HP28QBu8SvslNiRlwOuJ2AaMoLk7EZD2fUsQU9JkAYkxCVFaYyy1SlSnO78p5VtTfltO2kiy1qb0jhIMimLGOTabUBXsQBgGXMbbO9ycvTkzs2TNmZQz6ez_zKr2eoldY5bZV4PzfJDkZCgmvU-HQ0-4KogbYKLC80vCi_4kHDsaZKE_Lf4OsirX_5XvShKSpzf8qZEWFR36kOluqAk0vSKXPbdDLuoodyCkNChHLj6CZiiLtNV3mdD_6PDkkv6hEy_-Ap4gcWP58nTGIr22sVxWNviTnZzqZmbG6YBpcaHAZ_voQnurMoEdWyUy2xf6PCKOdKYGJrh0Lz51JK1hYUGUPz7AOvXBUy4-P5asuPi_auz9HAnwaS_HQAkxgUnyc6rFiaAfdQyT3nt-LT83ADF6Pxlss3tB3xAj58fd2-tG05BxUgo4SIEBanMAmQFxlNM8zIe4_bG6F0NpUYm9IoOkih-8DoVzkICxklbrDErn_E2A-MfUNSb6lXN4vUNnOL-290w6xP902_VEhA6nw3CjQrDWxVNd_nouxE-HZUqnZh4PlBYg0QF13xBhsWR8kiaDhLAqxO2QbvuHklor2CiS9ecRVtzvAXdsyUG2fkHSRh5vFO4zckLkZMKLbHZrRFgflFtfmPZkAYsBku5bIg0BFiWZrjTRTyYB8lOuGFvuhS4ijYenXPSXQX3wtKFYdtlZoFolYX-ZJ3zCYlw--e7063ACxmq9KzZoQrIS6l0DRMHzjJWBjyYA-hLDx6o3RHxiA1XK0He1qHeWGyMIRf0uDxCoNDI_QpfkMzC1q4u92apiz2l5EvIpI8f2TaDlPnUCoHOt1Y-pNzD88I_oX4J65pgpm6IqKPxtvjOm_9lsARjd3g1eWJSS323989AWUvEreeL6ysFb62UfutjVP6ktT0vo3P_rz1mB9fIs3UGKEYpcrm_vuDPxbzFvpqG916UJHKOT3LSi9yTsek-eaMBLUL789HFIeDwXg9YLQ4uj3hE_vfu5VqDBAh1Bfn6v1dBr71KpA8DMv4e84Oynw=",
+        "summary": []
+      },
+      {
+        "id": "msg_0744934c70542151006b2810b4909c87d1bffc8a9d5699f006",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 552,
+                "start_index": 462,
+                "title": "Estimated taxes | Internal Revenue Service",
+                "url": "https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 926,
+                "start_index": 843,
+                "title": "2026 Form 1040-ES",
+                "url": "https://www.irs.gov/pub/irs-pdf/f1040es.pdf?637976574601693894=#page=1"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1746,
+                "start_index": 1663,
+                "title": "2026 Form 1040-ES",
+                "url": "https://www.irs.gov/pub/irs-pdf/f1040es.pdf?637976574601693894=#page=1"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2045,
+                "start_index": 1962,
+                "title": "2026 Form 1040-ES",
+                "url": "https://www.irs.gov/pub/irs-pdf/f1040es.pdf?637976574601693894=#page=1"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2648,
+                "start_index": 2565,
+                "title": "2026 Form 1040-ES",
+                "url": "https://www.irs.gov/pub/irs-pdf/f1040es.pdf?637976574601693894=#page=1"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 3039,
+                "start_index": 2989,
+                "title": "Publication 505 (2026), Tax Withholding and Estimated Tax | Internal Revenue Service",
+                "url": "https://www.irs.gov/publications/p505"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 3432,
+                "start_index": 3349,
+                "title": "2026 Form 1040-ES",
+                "url": "https://www.irs.gov/pub/irs-pdf/f1040es.pdf?637976574601693894=#page=1"
+              }
+            ],
+            "logprobs": [],
+            "text": "Below is the **federal U.S.** method. Your **state** may require separate quarterly estimated payments too.\n\n## 1) Decide whether you need to pay quarterly estimates\n\nYou generally need estimated tax payments if you expect to owe **$1,000 or more** when you file, after withholding and refundable credits, and your withholding/credits are less than the required safe-harbor amount. Estimated tax covers **income tax + self-employment tax** and some other taxes. ([irs.gov](https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes))\n\nYou may avoid an underpayment penalty if you pay, through withholding and/or estimates, at least the smaller of:\n\n- **90% of your current-year tax**, or  \n- **100% of last year’s tax** — generally **110%** if your prior-year AGI was over $150,000, or $75,000 if married filing separately. ([irs.gov](https://www.irs.gov/pub/irs-pdf/f1040es.pdf?637976574601693894=#page=1))\n\n## 2) Estimate your annual self-employment profit\n\nStart with:\n\n**Expected business income**  \nminus **ordinary business expenses**  \n= **net profit from self-employment**\n\nThis is typically your Schedule C profit if you’re a sole proprietor or independent contractor.\n\n## 3) Calculate self-employment tax\n\nFor 2026, the IRS Form 1040-ES worksheet calculates self-employment tax roughly like this:\n\n1. **Net earnings from self-employment** = net profit × **92.35%**\n2. **Medicare portion** = net earnings × **2.9%**\n3. **Social Security portion** = net earnings up to the Social Security limit × **12.4%**\n4. Add the Medicare and Social Security portions.\n5. Deduct **50% of self-employment tax** as an adjustment when estimating AGI. ([irs.gov](https://www.irs.gov/pub/irs-pdf/f1040es.pdf?637976574601693894=#page=1))\n\nFor 2026, the Social Security tax maximum earned income base is **$184,500**. If you also have W-2 wages, those wages reduce how much of your self-employment income is subject to the 12.4% Social Security portion. ([irs.gov](https://www.irs.gov/pub/irs-pdf/f1040es.pdf?637976574601693894=#page=1))\n\n## 4) Estimate your income tax\n\nThen estimate your income tax:\n\n**Net business profit**  \n+ other income  \n− half of self-employment tax  \n− other adjustments  \n= **estimated AGI**\n\nThen:\n\n**AGI**  \n− standard deduction or itemized deductions  \n− QBI deduction, if eligible  \n= **taxable income**\n\nApply the federal tax brackets to taxable income, then subtract credits. The IRS 1040-ES worksheet explicitly includes income tax, credits, self-employment tax, other taxes, withholding, and the required annual payment. ([irs.gov](https://www.irs.gov/pub/irs-pdf/f1040es.pdf?637976574601693894=#page=1))\n\n## 5) Divide into quarterly payments\n\nFormula:\n\n**Required annual estimated payment**  \n− expected withholding  \n= amount to pay through estimates\n\nThen divide by **4**, unless your income is uneven during the year. If your income is seasonal or irregular, use the **annualized income installment method** rather than four equal payments. ([irs.gov](https://www.irs.gov/publications/p505))\n\n## 6) Know the due dates\n\nFor **2026 federal estimated taxes**, the due dates are:\n\n| Quarter | Due date |\n|---|---:|\n| Q1 | April 15, 2026 |\n| Q2 | June 15, 2026 |\n| Q3 | September 15, 2026 |\n| Q4 | January 15, 2027 |\n\nThe IRS says you can pay all at once by the first due date or pay in four installments. ([irs.gov](https://www.irs.gov/pub/irs-pdf/f1040es.pdf?637976574601693894=#page=1))\n\n## Simple example\n\nAssume:\n\n- Self-employed net profit: **$80,000**\n- No W-2 wages\n- Single filer\n- No credits, no state tax, no QBI deduction included in this simplified example\n\nSelf-employment tax estimate:\n\n- $80,000 × 92.35% = **$73,880**\n- $73,880 × 15.3% = about **$11,304**\n- Deduction for half of SE tax = about **$5,652**\n\nIncome tax estimate:\n\n- AGI: $80,000 − $5,652 = **$74,348**\n- Less 2026 single standard deduction of **$16,100**\n- Taxable income: about **$58,248**\n- Estimated federal income tax: about **$7,527**\n\nTotal estimated federal tax:\n\n- Income tax: **$7,527**\n- Self-employment tax: **$11,304**\n- Total: **$18,831**\n\nIf using the 90% current-year safe harbor:\n\n- $18,831 × 90% = **$16,948**\n- Quarterly payment: about **$4,237**\n\nIf you want to fully cover the estimated tax instead of just the safe harbor:\n\n- $18,831 ÷ 4 = about **$4,708 per quarter**\n\n## Practical shortcut\n\nMany self-employed people set aside **25%–35% of net profit** for federal and state taxes, then true it up using Form 1040-ES. But the accurate method is to use the IRS **Form 1040-ES** worksheet, especially if you have credits, W-2 income, retirement contributions, QBI deduction, or uneven income."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 33918,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 2530,
+      "output_tokens_details": {
+        "reasoning_tokens": 1347
+      },
+      "total_tokens": 36448
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

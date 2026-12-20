@@ -1,0 +1,444 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "roth ira vs traditional ira which is better",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_0f530e9ed2771305006b2810f9929c87d1934266f3bb5cafe2",
+    "object": "response",
+    "created_at": 1797787897,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1797787923,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "rs_0f530e9ed2771305006b2810fa24e887d19eedea42d96191d8",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKBEUaKbzYGZgz8-n1nFB0FWYrdENftusRBMQXauv67GHWBFcJrDNKAwW4KlezUJxpUfYxXrXqJVdcIgwIvVTFAQIiILFVxzw_kOTK6cWuaVeEKeA-2r-RKVxAsp2FGyxbn7fpJmj49bkTIHSwzlevMfaoua8818jBIO8k5TBOAMKx2Rp9TCEfgduBndfr0XAocq7RyzqFrTbiLWiw3ScP9zjE8Jm6pqOvefhipuYvNvyAyIgnrAvf9VC4JptiSCBHjguqi1-ZpbeMO1GwJ_Jhp7p0WxhVmIGcs0yhOZc-kzphOGqm0cRqY5AnHgFJ3aB0SJPvMQb7LVuNCXy5lXMxH7OgJluQ8wVdvjIQd39tUfQ2bLPjEV81RIQI9zX9kZo09T-OehI5WnUohLvZlgZ_GhhudIKxds8tRcurCamB1__zTRshRYdU7GrDBDLOXt-24Lz6-KkfUoQHKNSStQzXvOCJMSfnJKnbytp68V5p_S1pp56UoyTZ40oDPUVPV_P522r2OFykkdP3zcm6VmqYb0X0pmIXFe0SI36MxJCpciBPKL6mNktzixmsBbx2oRNNZ2tIlVmRWrR9XsbFTjIVS8Iz0MhtnQYVLtSrwx7yZH6i_Ci5lG2Az1J-JhWseDLUJITfxjpfvvmlrnxCwuyXSozCMr8FNDTKxxrV6VDforj4sJQWto07UcOeh8h7T1y3ZzmeXlI4AKd2UiTN7PMgE625XCxSDbAWBenKoCH-nwymCLKftyUgKRDHisRLctOjAg-voz8V77y9TmY4cZywPnVVzsfJYr_z5P4KtzMUEB06uGcF0E5AJl3yncJbjYr3A-BycKu9-nr6tM2CC2Pyd7DwhXiP1mKgEqjMJtrR-YDz5F2G-9BRnsNSOZXFlFwDiw89Z5mxXrDPiTlmePgdEu9KmFcjsLstYwt6BFNvLSCZtXwtj6qK29IvQ6C69CQDz6Jb01qKeK8_yU8tFFpuQyDp4FsK_sLCuIfoXFr2w1iCSjqE04aYsj6haVuV7gwxITxFFp-dh-TfCp4bHXq4CIJJpJoRRy5yn4yUyxPkSWLObA0-tObljAN3rfnDPWVAd_qXkeYhTxhyix56abarF3Xu9zItpbzzWG9mVhxqL_RKw37uh94OfjGuGlhybVrgYTc9dJ24S3u2KUj7ZewzphL2-hI3XiLZp6AxXIRlXhpmwe6IZ5oW1ltSi9rKGbhUlGhFXjv-VuSuLa50wOLqSN266XXoL8o_mW8KYF0AfNnAoJABeR5vB3OdZcOoa_eSMoGBbYOwP880C4euB18OwXI2E8yWH2Ns1t4SfqgtutzLtyzkSPbavFBHoPQWI4MEwpURD67UfUTi70ssaFP0yaaM1eJRR6ZXCr-l621hWJAULAH0_9mgSsahsgTMJWVbRFiaARGO-JpuZ6ZF88Jn8OFO2Cb3GxKcVS9axoAw3fSh8V3VrPJYfO1ckTaaocc8bStoljcPEFprzoy4OmQ9tW9XWqMfGwyRatm0J-Xo6Wt532m7WK7GzT9LGDUwd7wABQpV7mAPJejU1T1PUVU6ImVChPhVOQsULSqonu_iop8rzl2lML6qR6OzVbRzOCRpdikzEkYVWqX-LkmUGaxIoPb2R8WeAUIzWiZ8Zzy7VhYjj9IK-MDX0mmX4QrRj3hPVxeo04a94zjRY4VehX8yxn_KHkFMh0FNJ6WKb60wTTvxcqz6W7JDBpmbdoAxZ9sqY4qa-YNY3XJ9RSZNw48valYd3Bc1eCjkA5aPKksvGVykreH-6YlRZge11ywRq4brYClyaSLnxoyOzVrHU2E0zc58utgppkAjYYTGuPfEZF_XAs6gOIBov-8g6ennSJtS4X7zuwtOLh_1ZGp3UTM5VrCv_RSJHG3uxWjVJ4bWNO6BrFJgE7MAVC9fKE7JjLbA0afPaKu4AkP5AjM9YKhNW31X6294mmAfJwam01A57fNzW6ie7cPgmDewD75V22Ne3L0AFuWqp6TUHh4Sj6t0kfk3m0HHNfSe6lF4yHY_4Zzj7O_DxaIqE_kHCoq--R5hgV52mNil2jfO82NMm0ySaRles-9PXnFNH2mL5d5xRPdyT2aB6ISb5JT4IDRDp2lqAs5nPA16KwGt9zX0mXV1lYT3YNlvlHiaTf6idCJmBGLXKgQPnBdEt2TApZq9YTeFuQwcAnYlx5JfQacsRES3_dOnZ08IcDeldTOTQUF0PXWAtladEdG-T3Bl26HfwbPRFGgF5pp1SeU2SQWaKHEGLmkHpRNdkgLo0riUv3MHNokRBIRpRyhvFbSMGAtU3kSc2vVFKlv84hEi0Evi8C_-v4phjJGo5zpW87bHIZXWxjJr64HMN5qkgHvrO5QdCex6cTnNUtSCQG8mOBHn8Ytuzr-TJtZOPlljbaUKf6YV-6bOAz7TIOyL-7znc0cCrFeoMre3BBkJHt0DsVLz-NcBZySd5Xt2NYN91jbLwiXZmiUah4MHWZox7lLXmE8uVXOn81EVdLXWzlDamlPkz-LD5R2qPK6Hi4wTAD4jH-JXiw2bkE6zzHBC4fPB73WOWL-gxQYQkAJkeT7VUskPDJ0WjCwM7X62iCMt5v6f3hfc3YNrjmwE9ySFylbTw7VfJiQRhbIckodtdwApQb-Jcuvzotau0vIwHuJeXxheM61Qsvkyq0pA7a_qrVJMZi57KxCAOrHBzN_hdgvkj-mZFB-06R97ePsc7W03XaC6n18nphg5UtQL18SBWAadH4ObLSvDsyKQO1FRbxVfTjHocfLtsnY4SIGG2ff8sC20nDHxcjKNg0ogPNxw9ooyujWASvKOOWx743Dl6KczuV6VonO0hy7-5qSc2uqsl5lYFVepnUIoCA=",
+        "summary": []
+      },
+      {
+        "id": "ws_0f530e9ed2771305006b2810faa79487d1b339a0af1b0d7aa9",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "IRS Roth IRA Traditional IRA comparison contribution limits 2026",
+            "IRS IRA deduction limits Roth IRA income limits 2026"
+          ],
+          "query": "IRS Roth IRA Traditional IRA comparison contribution limits 2026",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/iras/the-average-ira-balance-by-age"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/happy-retirement/you-may-want-to-think-twice-before-selling-these-assets-in-retirement"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/roth-iras/backdoor-roth-iras-help-your-kids-keep-more-of-their-inheritance"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/retirement-planning/smart-tax-retirement-and-estate-planning-moves"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-planning/year-end-tax-strategies-for-high-earners"
+            },
+            {
+              "type": "url",
+              "url": "https://theweek.com/personal-finance/dont-overlook-the-charitable-tax-deduction-this-holiday-season"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/newsroom/saving-for-retirement-iras-are-an-option"
+            },
+            {
+              "type": "url",
+              "url": "https://www.fidelity.com/retirement/roth-ira/ira-comparison"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits?ref=finco-services.ghost.io"
+            },
+            {
+              "type": "url",
+              "url": "https://investor.vanguard.com/investor-resources-education/iras/roth-vs-traditional-ira?lang=en"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i8606?utm_source=chatgpt.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits?utm_campaign=roth-conversion-regret-you-re-stuck&utm_medium=referral&utm_source=money-mogul.beehiiv.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i8606?utm_campaign=roth-ira-five-year-rule-explained-2026&utm_medium=referral&utm_source=dailybaonews"
+            },
+            {
+              "type": "url",
+              "url": "https://www.nerdwallet.com/retirement/learn/roth-or-traditional-ira-account?trk=inv_ret_pl_hp"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i8606"
+            },
+            {
+              "type": "url",
+              "url": "https://www.chase.com/personal/investments/learning-and-insights/article/can-you-have-both-traditional-ira-and-roth-ira-rules-limits-strategies"
+            },
+            {
+              "type": "url",
+              "url": "https://www.capitalgroup.com/individual/planning/retirement-planning/ira-comparison-table.html"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/irm/part21/irm_21-006-005r"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-prior/i8606--2026.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-dft/p590a--dft.pdf#page=3"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p4491.pdf#page=14"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-dft/p590a--dft.pdf#page=42"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-prior/i8606--2026.pdf#page=5"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-dft/p590a--dft.pdf?secureweb=AcroRd32#page=42"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0f530e9ed2771305006b2810fc869c87d1bea646ece0807e1c",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKBEUyEF3ezu54USsLRsfZyzuGJMvAQF6wXp7cBqpyPo_MXNcz5D9XHvsZvVDbJTiAMkkwuXEUg-6RXs-Z187QO6HxuL-Z_wOHDbwBnBGTCJo2lqR2QugdQeNO-00Qdlqv0OJkewRYpbnHiHFvwIq_eb7_ZCnZ6CJy1SKKE7TkJu0NHwRVqhi7BgXlYGKaS0STWKQb-iWZNzxx9fFF81O19aSdzZHce9rPdfNYTDTeKGOSy6wm189fCMEH9SdUvQUoMk842B0WwtQcFWKyx7BgZJZCiEM4f9iun5KPncHN7wTgEX_doXkDEYsKtXPltw9fqnrSusm_4LR-mZgBMI1Biv7sL3pIYdYuUCbSAapIPPdPhsZd3bRLlKcBy9QyN7cJ74LEMoDj3JZrJjbe8UNfGHoS-uarBLHEo5CoU2jtmjwq-jdgJatO5ejNFUevGq0UfOKYXMmb36yLKdhsqbwlDtgxR1906i1hooksxx9XBN_B7ECRES81p5q5q2MYVUz1ERQKAencvgA7aGaFjb1GhbqJEzzYSlvp62eOGBXswUFbLEEMeGvP55mBvIB9tRHoNAwwjP8w2Ng3y7FV1bw8see-jDwIK2_iTTYSuC8vTKV2DouHVAHr1rpmC0TVOzyoksuaQbYJnMOnJqYd82nVbmL0heiqo-lTzGEWwd2w429imqIpKBrzQ0XnmR4Ox7mAI8tgxkiuDZyp1VXQ7fqUpu3VJbvd8lqBk6xsNPaWg2C9M7rrvXpD2N7ticZyabjOKLvf5Zen4iTlF90a9agL3izC9p3WKzGR7olPFjk3Ldb_0ByNRz9lt40qSdXRfKzSldxKtsGGJAfQHudDPcrkynjQv72QZY5cZ0H26NMDK783Q4KYlgWUU7tZpW8IZDh7RBwlLsuyebbCifmEfPT-ciTR6yiCq1k-Q117mghWnYiDgLPqJTZd7bHMhGssChVD4Ukic5UgVidQsAiysVAMM14zApyQ3m50vvzE3sztrlt5TCr6ZEB0wK1nWBwj3v6PC2cixW5lwQE5_Q86uTny2zkeM8dECfdEeTZrMHyVB8sOEbbvvlMlJzU_W-Z0eLWoUUqi7rIEiFHq6JD5aVPL7VlACsOLXaU_FJj2koQdVfIb2btBi48RiYHSgMshjHgSZyueUnmwkDJesrMCg4wowZbmX_fWh0S6TezKiRKWZnitgojLeHgj6VPN__JYm3Z74-aPtJe1O2hRmhlAVnBaXVsLUX-olR_GnNWrzOUrM7rbYxaX4WVRBXC2fycwm740Q3gq7VdtlVaSSGFK5OqOq4FX7cISOqKBTfGu3pE6rjdUBkogZ1RoXpizcuqXd1NgPSt10Fd4nIfeJLS4iFO0-wlkTdfZqV3t7v501jk825RAWJdP4LnfszNVcvcFozI3XkrTIDiH8DePbr3h3LK5372_1iWIUoY7m14dYX1wF8R_NLSNNjjK67E_hhkjg-28TzIy955fGBlAIP6LdL-0O8NtuDmi3NAIaK1dbpGSPYwmrE4ThZhfS8egWvLSeqmkRYp54wPQk2JtSHJdMypuc5jdusEcC31nKRRI-Cub60CdJsRfTjD0w48yPuDgHtfCz62KATdaSu4sMWD0KB3dqiE-2xa5eDqXyaYx41LKs4eJLDINDYDQyHgP8YRxSxmtHJ7GaPpTD3iuV5O8_hP-hXGke-1MZaEMho0rTRk2Dflne03JjVZk4pZROi8d6fQFB1CBbsWhjCv4QbMNCCYWthTzE8LR6OEmYfZnJXhDErDxTIG2c9CUvSj30DVBxiYr8Cx2HzWCXDs70O4z9BpbHN800537KwdgRVHsepcb53u8JGFVy5U86fPaRLQLPSZZUD-XwoAJqaYQ_PuCT27i_N9rvvDo9aJFPXXsZhisIEtyHv--EtAjgk3bDVlyNUTw4GGuxz3Ud87zjHBqaeRYt7BfmgZ2qMvc8zq-Xqr0gUKEwuxNiLhAGbU317ZFc15RwDvT1Ih3SYbMalJ_mqDxjCbScL7TU1OlfdH4L5qnGW0JiZOtWK8J47eNz5-kQtv6kKg9lls6uhBPG-igpy5gKUNvUBZmYJTe80NDaBSqfRsOG4lCv5bj6mNUsAG4Qe5v7MzcPIdPhaft2lfOScx0u4lKsKcTluxajuyeNSfy0O37qi52I2VM6vq6ViprtBVoRZulBC4D3cNcxidT9_nEXkBcyEWee5YbF7AOXI9fJeM-bVIlhv-l8vS6PmIGqqiKeJi8OfLGDqYGYgpQJr7ZJuHgV1hq06DJ4kiVDtFjR7ifkTAo221O3opYwAXM1TP1cmqkdHhiEa9BxBHpQsPlJQtNBQD7AKYVG3oK_394DbdHVPvMev40l9uwBxwoGy4ihvfYwrVRXOP_KzWDIKERfSSQlEe1ul_HRwqKay--BWemgnhcbAe1FFhWkQFjXK8fxPGbfi7wJNkFq3EOj-niB1b_yKXOH86lkRiegkCku4cNhgaBk75oXbVbvCf_bkw8n0Fhcxq3OVJSSkv7mt2LFHPx8xg1dJeWE_mb_1yddzbGurHRkhi56cB5lcIIjuSqbedx8n2NmMu-Piye26Lrsqkxh0luBePklvyixtYi4JWu89_1-xZMyCNUP52EjJbbIfTJUcgzNVNWWccNBBhQybymNMWS5zLzXm98IptmSk0KqOc_SmAuqPvJ0przm-1rMg0j7B-u2QkxT5De1uL8B5A_C7tCUc2mgypKOQwirR4gg4cPy2AH6nRlvKJ9cU-UP2rc8AWiUC_FQ_HuHFWX4UTsXvYgCZlgcIVRci8nkYM7wPHfnDb27hVpxfvULQBBTRotAUVVWBvMpc6W0AR2BIf-_0DtAkVy8magtc-_sJmelvgViJJ8R76PlDPe4XhoAAwROlts9WOfI3Viz5olc-5plaF_J4VVNuzjiqFU6kgnnRB_rjl-UOFmu12etPHfXQowOJaU13KCSzPcfl7sVAKYA4KR4jB1YwSEzWe1-AGABf9o5oL0LmD9KCDA2kIppIH0HgjzTIal6pfnn7jxoWxc6Z9ZZqZ8dHpihKeaH6kxTGPR_R_Evli1MHGzP_oLHTIFUMT7cAj54NEYj3YJhRLv4qo8JEx95GKqb-JqIXFtzCs8EIBTWBx9sAhxjwQGvf5wdrDUiax4cxd-OuhF1dIoDSJYuUCkQ2ocFequKppgiOmnZpn0imOxC5i6uC3rs4QsMBaioX0u17b8ijXwKjqx7iGRf5kuCJ_osy6VwqVbluHQU3EXw62AtSRIhXmSvizQ05Vqhl5bOEm8efpEeXJbW3BfUetZ5M_wQdcBl1wObsazjyEMn4xPK8tm5C1n9RaleCkclz8XOcFkxnsnhceBW1qD8h06mSR4IzfB_-Qop3ZS8LzKpPy5oL1iJPsrHGdg0sLcOltJPvoQz7jcBtzVwUgJQHh45NfCUoyfqBPnzxpqSjFSu_k-5Oe1ZrQLniCp8wbOvhrcmdbfjI6Oq8XCw0k-xqwxV1qH2kOjdK4Iwpr1rH5kPjhQSrTujounGAZRn79wU7X7y2q7FYmtmIaUOIWPdZzxx56j3Hjv_PZBMY=",
+        "summary": []
+      },
+      {
+        "id": "ws_0f530e9ed2771305006b2810fd714887d1a41d6cf68de37c10",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "open_page",
+          "url": "https://www.irs.gov/newsroom/saving-for-retirement-iras-are-an-option"
+        }
+      },
+      {
+        "id": "rs_0f530e9ed2771305006b2810fe837087d1b94c62b6ba415271",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKBEU2bSOsMbdV9EWvwGWmZN5y9ppNttX9m-yZr6eASRhYTs0Mer41GyuPkbMuMHmK52GHcCYQkAfagHPO3Fgwuiw-BOJZPpghZw4tJ-yqq9iV3EPtKAdQReNtdLaQsyjxSAgIU6aunV7e2VyVyv3FvUTedNHPqF7v171mdq3ctK8w4rOY8F9vastjZMifjbLuTToskFQfiGlYHMY5otmb1K0ijUy3lvMyb5UCAxs-3gA46uzDoPvOUA4Qek6GwdTsBm8mntnlXHge49UtD-nf75EIqUhdoMgp50PkVbgh8XaR0YSUUBEoMJa7L8q2WTVR3hyht_MNNeb8CGVLrcU3YOzl0cJMk4gw2BmmiNPmxgMkkJtOhalbOp9XEnxbIwcUE-KctZxUZnndu2MMHwbRh3y2ngNQLsxvDuwvFM4Hu-Rgr7AtL_CjQoSKopPSKu8eAuVJgk9ycHpO2XBAYqY7t-574FKgWfFflZ4EDUX00yUcm3mTMbSFzcNJOr4DFQdKZdlY6pg4i5w4ws42dpq4WfiqNjfxu5omse49-VRQj9CQAsIwLZCiLo-pBDE_XkLUk3jfw-RecXmQTWH3XWXxMzWHhy0RJArJBnaS0LWKqXUnUafz3BJfPI0Dy7yrzz0hSyFRyGZ1BQ58jEvZ7DPFmsU_Crckf2Rk7ESr6-DQhDy7VuW-TWWKP4_gqdl6RMJis-2ffiTCvDsBS5BRzpb0JEIsrQMapTxYLEfSP0svFV_RY552KCSwBKGW_BGxpCgnpHcelh8L97vlnZzxkaLmEh1Kt7wyAaY27QaLjIvfo-iYOkBXkubcDShBsBKMSAy6hfoLtq9xFMpelYXlYZNbu-TBNo2N9mERQWUA8FU4-g5ifQQSg6u6Ow9FT1T7s_nMdBf2e5V_uoWMvjtHjbqEPBVusZeKlO1rSpFRb5taYAQ3-0pJAgHMTzzusN3Vxz5eZKF9vnkFqRzdSP4VwKlpIFPTG6qITXIorp6yfPLqMlZcMPz26s173NjFvkMtmmhIIQImeauoEcl0KFJUAYjsbxq3gfr1Zg-buC-ct7l4ezgRbdt_o0ZDV8LbNFo-pTLEUmtPTTve3KlLJAd7CNzOc11AayLHeOmmHt-TT7OQywlOuW8owsK4bmkbUbX71gQaxo1Y-bA4FJ66NrGgGZsq9xJCz6Eq-8SdUOU7T-w0Q35oNMg1Qe_RURt_o4CrQpnNV1V1bRbQtfHE-H5KS0B3PbjP2rrr1bjQQ1aXmNO7olK-sK_ciVMR7kkvpwSP-UcuFss6BdVz0mU1q5swnbKWlgZ_kM8kb0oNyO2332Gy5Wjy3BM8MbvanCd5pEI7BGw7EJnTQK3c2qTQYCkQSYEgeXyq0QBZE2MTMSjdZdUQWVdM80BW5oJnyCRlkxPefpbcinoQkc4SLfjoFZC-bc3cELT8E9I1IlBL_-BWDWdZhea925o-txL496vqqeyLjK1Z_cjNsJ9dw3KiNduSG9BFFQCebYT3GshZp_q-kLYxJaw2tjvII8gn0rMnDAwwqXJTeKF3w_nwUCrqQKYQjFZ-8uaDmI5DnmM28rnHe_fjFbFAAMK4ixi0zgGx1-amW0ohXugiLqlOuvNfJkKpcdZGbn-pGIbI-LbwhiFabtbiCGsydYamhhtal-fpLGHJD7GWSudsVZBFKhXBXaSECU7mgMM4WrPdJs-oo_31agEgJMBOSRsf2yCjdZpBFatzVm19TS7bcS-6LzqYUoz1fehekRMkjH6J2MLIYzOqoEXGrsroHumxLP-MP5OFbtgEHH6kd4KvjGy-G-13m68dG8FrWVVVEz1BpRfF4e8_C7k4oZjOq5Ci9RM-B6uuuC7qqKf1qa-y78y_ZMoeKqtP-MCvInR07BZqkZaQiNnuUQgvHQMaTOZ7Ad-ad7-to_gLulmOR26kRHZLam9QGY-OPGGdMXfn5w8E1Fs5F8DUAa0t8BuIAUCwat0mwaWAsp4WBkhKUBBXUKWrO0h_bzhnthyRlKuaBle5QrkY7HQeOaQOhykIXj4Qjd4erMIBTWUal1Py8DnEqJpdOiD5o6_19oI9lQvEpIRpNUiHe7UQu27X612zrWl_6RWTV8ThHXiAG_zlAEw1qKSf5oZLLeS4lWU3N0-pR4eIEKL0utDCj0AGFHFHuRHhya8lvXGIoqOjqOHIzRWEXMLxLvLNzWtyIiZOwmdc42AI53GuEYJkKSZvQW2Ax7hVTG9FfUykh4W3Ce_n3Hkgk1FR80f9MX8j3CMInP_N0zXvdFtRmmtdwDCAvfWpwfGTumfdKSTflHQYTC9htDiE9gbFTXUcVlaIfkhGkTrZFf6mfAxUmtIMpChfexX6ouNkDVGHX20TCyiC-o-V8RhQoVphQekJkzZHn8LpdW74M6mADZqmkoDQmnjPIX3i7BlGyG0KZf11WyTSoBZPD7rdPLPArgFBpk0F9rRlBfJ1mzKrkMPG8BCBjWeWEOWHOGECPEeZoKEpIYaQoWg6SamHYwSxft6to8zReC6FH45X7Ub4PFo5e4EOG_HMJmPev2yeYZW60ivAcmZBEUKVIiSJSyOQTNiHxLPqQ_Z4J2dEUOIA1lVqZPIMgfuimXVOvpLojOnC3oIPlRyQnG4DDuj_aQmkLUMJjzYhdU0GOZQKxQU_24x9z00guc5a2iOLldXmltPAYI9rXJI1fvtIwWVUFuyxD8sjuXXqdczcgCHVwQHa_CH1AalixrshAsCe-RAJoC-lbF8PjhmiPzAmlvq-WJ27fDm8hMCX3EUxmqupDlED4b_5H0m7UbBGyHsrEa0C5N4ryz0MKRPMLH80dyRQfk2FmRf6VHdRAyuePCz_TCmTZxx3kCXIa08V78Fv4f_mI2QxGlCUrA-qWHQ9KEvRqb6f3EmzYOB65GKd0DeTSOVZii32Igbg9qz4g5qLvmBj9XOy4qo-4fpLsLP_ku0Xsg0hzyuODQaqVzsdO-G1Zguuyj-rKYWCkCcMq97_G76LKCGveOdQS5eADeIpOQgOQ5NGzcmAFFivZUo0cmZTddAiaJlKHor-F-UIeTGD7ZVqh1AQ110AzRp_edf_Zvbhwxp9k30gMOxg2QSTYsaLHtdwhVd7tEILwrULGV1oZ72d_J0KYRcl5IN7FpXcQIh1IqnZ3uhVbyGcT619dO14U8DcFrkTzbVoDNl7s5Xg2zwrWqpcTR7C13h9vXmJAzNd6pfUNOj_wIZICWqosX6rfj3x09tvgmdS-XFjxpLywicbjxPVGFgUmkCAarNhlz70M7IjcAUUa1SRUO_lN-MymeWdVCZNFa2EPuNtIqpaLL7jPDJCjVsBqmJvtExynb0lE1aEVsLycc6HXFtpmT5bHX9FiTDIeoSYfnVQE7sNpj159UgJJIi1mf9zfXTCoYZrO31MwOYWmCL2r_TVXDzPVom13P7bbcyPg025mJiWQEg2GTOKvezO-Oy7jDLW8tHsZ9OGNlNYDzX0yS3TiVRIDMoouc9qjs4Wvobf_Do5Zsf4HsuC2AAOWQQqP5RNYJucQSnQO1Mt0dKeoD7rZh3riPKVT28BwdoKnRMpWJpaXhysDs6F8qgkDhG9D7qOXu_nVxtTduAWgPuRIOsDn8zFJ0Q3XCe3JKwr8ehNTqVRjeQj4bTSV7-OGC94QiyBAu2KJ47ZJkL-Yl8A3eLc-c5kLVGTTV9TVj5L6xzSKmuuS1TGQr8KJW79Hzf0D-zYWqyuiUP0ecn_omCnZgtGByN5x_DktaKVwjo1MXfNG0LvvqjDVNdLyC9t8vthY5JUHzDoUr7nCOtiESl_oI4ySbe7n251QxNrkcE7YzFoKroVsnYCQiySRwjj8nvbwRHyGntWD01YPGBkpVPYA3w9lfvmWgANoZ_Y-xM1apKI5KkkxBh5u8kbcnUkNfNhUjLlvGl3kX97Nemarx_lYRATax8NKU4_rneJMyWGXpJHWk0-e94_z3ULq4e83Jvk1B7YUzXsdOeKS1YfdD3Mi5R0vwI_VxjdlpffGAWQaPdvrhyjh7ypEwQ2FGttd-PdEN9pglXwcoj9PX7S7WqwIp1ILlpsbHJacxIm4NJYCpjSsFe781W_in5c-Q6apQiWqwnhXlemhUjxq2C2e8zen4l4LqqVWkqPbKc6eFm_kGEXikX_cAhiPS9aggItxO1MnawrPDjLDmrCZ_y54GloBvv4ekCdq9FxQ544Vd2JvdNQcAYwbj9KYPp4OXiOznc7wiR4Fp_JpKCTn6ndfJpUJpNGeWPWis69dDtGFFTPn4msBv-ogA9UMPBelYBwvyc5Qv3JkfEYmnX8JTroJNn9AQze0sb_NlZH2Ew0YbpXAHoGLkHVH5IDE8yDFrD_jL1x-SnxGN5d8TMEgbMICsb6efHr9n_NNfTL63rbT0GG2Su7sn9EdoOFz3UFXOQpf2mrIEsNqrvVSN7R1MMftrsqQ9uhSy8Lmb0kaRL1k48xO9ZN7Vdjyt1hsjO5PQb4LE1Sgpew7zwdulWnxPQqZWU1JW-z-bqangGx1mV_6a1vhduX-yUwt8WpxFPgBAA_BFZsCIbiV9R1VR4aqe0iADhJQtTB8M3D0HYuqQ4BZqD0sC-gpdggGLArP9-iblZc8EdgPK5-481n_Xfz_m7gya3jSDRq9T0-tcQ9YqRMWM3IzPuXsRjBvcVWa-uupJ1DXoJ_TiT1GPrpsvX4D604V5jxhpxwASQfehpTdgHUKZapBWHfB4_kPmx5KO8P3F02m81Wn_qmRGINYCUZ88PzS1vZ2ZuduiJPihlPAgcU2ecfYElGwGtrE5uNJOAPw8nBgWjQs2bCkqyGSuY7Pz0W5xmDdnWm1G8dQ8_PE66IDRCoe5Sna-7--63kLvloAB0kFTE8zXKmZhT6uoxcfvKFpbM7V57eoRT-FZXFWpv1kHjdNPfNAkiaCX8x8aDEXnodPxOZ2iXQlfDO0uxcocWXZ9eyhnzhI3sig-KPMCGdU0v5_VJh4t151FBGrrcX_dBEhybazCXr-zBSry2xcX8QhcwwGry2rO2o3w9JsTnIbiXyWcgd__gzDLC8FX0V6AjLJ7NNksaIRyI-tiGkl4dGMm42EyDXLMMMgd8WBRiqE6VBNiz_XLPCXinFacbhTMMt_LDorx2ygJQ0-eQgSOizYyIOlBfL_SuwdXE-f3Li7qu97joV2MpJj5JZ419I-qqpPuc4lh5NTUYfc-NKywv0uSTMHd8kl9wSV35s4wsCJT1WEFmr41s40Fk7kPSzm6sI2k-epXklod0h2XF_Q9HpancwrZRfEbj6soMfsOCM7tTxio2QpuWZ2xux82FEObbmil9xTRKzVnz4V9c6vA9dtOHxHnyV5WSwPq1BXXX3V7qmlgwRx6GTTcNJ9MX41tLTVv6YqqlTJF1oqfAdhZE-XdQgOiB5HV22EDTcnUHEadNPAq57-tuiNtTbxCWxNF5udcHZRVV98gR_NHVbsFGiDtqgm43C4NprUB8yXH_7zXfEuH4X45MtB5J7ZUxIi4rFXzVmPjThsOCWWGbgsj7ViPnV3DgMbB9SQKX4ncsoTC2dln88EFc722BvrmSWuA_zbVST80E_BRcMjhZvG7-A-AgKWyKmlTn0a8D-6Wz9MQNwc3pG8RQirjBSZ3Lbyr-lX059LJZjkfz-93Xdoo3DVZurBCn1wrpr9BWJA0yzPKIy4QGCFEV6fHfMCLx062H4sFgxqwoi4_UAxfAPuunBNaz4DUr4wOAuHnVSF-qJzK5Ldq7mblLEFvgu977Bz3H5hsBTxAjVvnHBiZEV_NzZObYzOCyWFb4JZCPMKVqa3wlgTfjMBx_uNHF-GFlGc_UV8btrBpNPOFG4LyTO7eDOavrAcN-ZEBN3QZ1xGUXU04-EkRKdUUCJOM=",
+        "summary": []
+      },
+      {
+        "id": "ws_0f530e9ed2771305006b281101c10c87d19e5e93d13022ff0b",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "IRS traditional IRA required minimum distributions Roth IRA no required minimum distributions"
+          ],
+          "query": "IRS traditional IRA required minimum distributions Roth IRA no required minimum distributions",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/happy-retirement/you-may-want-to-think-twice-before-selling-these-assets-in-retirement"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/retirement-planning/smart-tax-retirement-and-estate-planning-moves"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/iras/the-average-ira-balance-by-age"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-planning/what-pension-holders-should-consider-before-a-roth-conversion"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/roth-iras/backdoor-roth-iras-help-your-kids-keep-more-of-their-inheritance"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/retirement-plans/traditional-and-roth-iras"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/taxtopics/tc451"
+            },
+            {
+              "type": "url",
+              "url": "https://www.fidelity.com/retirement/roth-ira/ira-comparison"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-required-minimum-distributions-rmds"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-required-minimum-distributions-rmds?utm="
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p590b.pdf?mf_ct_campaign=msn-feed#page=4"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i5329?utm_source=chatgpt.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i5329?utm_campaign=roth-ira-five-year-rule-explained-2026&utm_medium=referral&utm_source=dailybaonews"
+            },
+            {
+              "type": "url",
+              "url": "https://investor.vanguard.com/investor-resources-education/iras/roth-vs-traditional-ira?From=RetTestA1"
+            },
+            {
+              "type": "url",
+              "url": "https://investor.vanguard.com/investor-resources-education/iras/roth-vs-traditional-ira"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/retirement-plans/retirement-plans-faqs-regarding-iras"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p590b.pdf?os=vb.&ref=app#page=4"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/retirement-plans/employee-plans-news?utm_source=chatgpt.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.fidelity.com/retirement/required-minimum-distributions"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/fidelityinvestments/comments/1vdr96n/roth_ira_and_traditional_ira/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/roth-iras-what-they-are-and-how-they-work"
+            },
+            {
+              "type": "url",
+              "url": "https://apnews.com/article/2de3743253f4267d5af45ccff545f62a"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/iras/what-is-an-ira-and-which-type-is-best-for-you"
+            },
+            {
+              "type": "url",
+              "url": "https://apnews.com/article/a9fe6fe5578d13f7f5c335e64f402913"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0f530e9ed2771305006b28110426e487d1ba21f3e3aae12adf",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKBEUal_846nTBRKjWYwEnTCKJBnIO6Lz0gFDcrN2a9Ziq2yMV8ofiqKenV99nbx2qd5ed1yAZnzikwOQa-pxeNDhhZ84lcJuNn2eZTS2ZTAgZOyQoBKQ4OG9oVgxjA8bbcmYzBqqWutF2OSkeVswWG2dXRZbvnHTnE0waIWWVvHaw9Hg6fPyw9NI2PdD65x3_89Jf6BhDvT7JM617F9U5avVJWo8YQj3ZfROx0fa8vTmIXSz68ZAO3ED3Z07KJyS_8KSmWyek0Rb-XnN4m55ri9wHwF9khn11ynYuQQveKC3thjiy_scN7BcEl4r-7vnRz7VoKtdX3VL2LFNEIO0kW_fmtVyr8tIaxioetzoQnCOJWlv6rkS3UyLUzYBhQlPfbnsSnD7I76PI3PqHfMHHRJkfVKj-d3tdxocEi-f2XQHhu6TtbsxdZRWj3Gx20QmqjGQAP8U-GQL1VUH_YbaGCItG0fhdhCdcfNeSmgahSNnKugNhYjNwvCjWq-rqb-NdSvz5j36xspuibJWinkuAPm4R88aWj7SRsJRLz1fEATqVGdx1lkoU_Ib_Qd3_xUdZF-HyV8mxNN1aOCZWpbt9KACWJz2u5TIIfI0-eXrOuG0V7VlqubAZXVHlrZZhGJ6GfTFooq7C_QfAhHTN16QbUL8lFZD6gWkXOYroNdSNT8ewM-HEKEXNN_7qf7bfdtwnpZfqb7jog29_NJUgbQfPLKKxpQ0NP7Hjcr3uaPB5fStPgK4IcjC_lYlfyPXrHrggVkerGxlRYfo4ghgNkl4ZpEFq14P4LGNH6lOLgdgiyCJcFH0q5hJvQOGj-NrO334dxO8uv7e9tC7ieprRqwZfWuBklkj_RAY2KVKnwF3trYhy8bbCEVsgQhHwraWVhYigJOTr7dCcGWsnSkbJCxVvJ9MHktIZrUV4VZH9XCKTS7wjNdJuRsbAGlNbZUtmOAyVUQstWUKfto4XMRCBoeeaNC7hpXgXx0kyqjNkkS5Xde9b7jyXNzjjadZeGmKgmSeUbtRfna2y0YabxKv2__yiQ5f4SVzCnwRDu-fiij9bLbdVa9p_xyVHpgYXP0pR6WlI8e6IamsD--ri3PscmArg69GrqrSbk0WLN5H7A4ogRVYfy0UrULLfOsch206qhubQYC5AosaXDdSC65mkSfdQIe-VFGBhRcXX8zjEaX78dWKiWNLf41QfX5-XQGFvVp0UNoEJ8CCGMmCek0U-_Xkhhg7DQpJlKxKHju-lvtlfLxd5Gkf60WTL8XUjPcS1JldmAM9iRaESLqUL4KlO17RKjIi44kPZjC3alpWHObrSu5gsUNiG3vSsEXkN8SpQt9qpm-huZ-3PetGwnfHHWcTEFDSpMWs1c9ieHSDt9vfA7WNZIsdNWrVp6mf5rNtP93OVMA6_UsTQ2R8KH_g8l0C9ObPOQs1P_8HrTSqeGeeswhBPsoR52_Rfkfwxq_Z44AsLZoeQ5KQT6iRkprp4RPye4pVUhYjt6ybmewOPIYwq1z66sv31t5WUuXfgbgQmK3r_Js2FBYFHgGZRW1bMQ0ygtwhqbtRWw2S55m6NcNjdK5ZW8sdDTTO_WdH7FaDGW0NB0S2Rh4SSUlOy7kPVgK2JBeItrIa_VLmHp08ZBbFrMVXKvLcJoZr3OGFRmKQp23a31bEQWRVyFWhLi0F5z26_PuVPE_3npWWKhmyR_4IRADzZXUq2e3NasS1wpVEf5BbTeq5kef4N3MliRafQUDs6_LfTgwsvWS99oAbahRBdzxxTc9FIgldTAdT9qFwU6X3ZP-OjjCrzbtVM8wbkSS2gIvSgPQ-xYozmF1dFJwcCGEaPs6pVbzxcrty7CNPtoKFEHScS5t93WWyugBNAqn9hb0JFs4CMsjzjtpSs0Zno5LObZWYXbCXV8n8DxxGZbuvdRYkqGZ-yb8e5drtFIpMv1318AhecV5G351cjElujxLiptpmY512ige8mPmxr4d3mTPjCiZQVtp3C4K8vprf2Bn4a2XILYJNDpp8EXfH3QznmkiAQhjhISgrefZsEaXrYO4b9zgJzr8mODa_HGaI37Qaqd2t__udXSWT_AjP6pzkW656aHTvnarz3XkH9NEabrcck7K44vm_-nvi7r9cjTrGLkB3jJiBP9q46Frt9AaXkuEMn9sOwJiGMP6joErdPrT8ds6Zq6CbTSUF-hryx1ucHoN4ZG1MB4WamBkbr8NxXG_mMpUzGpwaYaXhwjsCWYd7bWViqd4d9sKOFPeVJ2r4TYOh4OQDw47LUhMh65oNkRfUgwVf8AxcQE3KD01d6unOyu2SiW_EPqzYMQuizwQxa-D4jlaJLqrg5HL_EUrT1Te_VBt9eIiwLKa3GwvTbTW-M3IZPzVlAts2-o6ribSZaNX9KNhu9oZmzVnn5Vp7o-MDXyz6iu5CY-MBIv8C0lrBBaLKVSuzLOPQJTnwB8eWVvg3kB-VPDJmu4yxmU2MumDvxwpo5KMtyt91sRDUplN9G4ju5VmcPH1mxvEz-3W-rILgeb4WSwz3e7rNcDgV-qDA1k57v2Sb5zhzqXHOEPbACUMGo74z9X5V7UEOgaM2TuOjlgfMd6Etiv6779eQKDq1fQwB8GOVuNhPSpFTbobueK56dsDa2bMAR4oSX4PfKLiRvClSP5RpUbWvO7C48YYY9aHJj90VTyH_AYaDZj2ZMQk8PKx9OzMrT-iV9boW40TGTvBg_2ynkfB1-ncxpgY26xH5phsTxEMdqLVxrdqdvwGwtRSUU52lEsj2cgQEM1GYLMhDQIuzpl2wZwkGLp_1s61Y3xkAiymWcQE_Bjd8I-uHbmiA4MNzP8xtwa0x0WcIY9a7uceswaGB6w4qtwO0ll9r9A_rvVZNiqYQwecz_OcX5p4mWU3qgifd150QWQ2AvQI6wYoeubJ8HStybgzJtpzqNg6Xqoo_M9WuQ2BFZabwo14FiaeWAx4659axt-DLgDD1aj74HzGM2RoLxfcljufLi0RyCks8175HKURWsgo-EO4tZcF6PbLxI6Y-gGg2l-NCCEyZuRB4y5A4vcAqxJZWn6hcWqodUdhY6jnLLXBfUFFbvLDXEDvAo2XQPGVJI5w-cfyJYkwDHN9vpWWpvqFl9CtOr2XrdVqp0CqKRhblIWEy4FurumD62AQndU9NUnK5u6L3j_q_-k-ZtZI_s2b4xCN3-NRgimeevKSrlQD-WtLLHMm1-5qzgQ0MsQpLFI-YQONt1u91_5LGK22C5Qxo4as6OJKnFKEL59WBfX2Akncs3MJStiu3kof559WmTEtQEnxCQ5513ZkIaxVFwiESUAqWmLJW6IwZHlRA4KRGzKNHdP9oVOZ-8t8DeQ==",
+        "summary": []
+      },
+      {
+        "id": "ws_0f530e9ed2771305006b281104a32c87d1bddfdb3fd1068d26",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "open_page",
+          "url": "https://www.irs.gov/retirement-plans/traditional-and-roth-iras"
+        }
+      },
+      {
+        "id": "rs_0f530e9ed2771305006b281105781887d188cb993bfdbf34e1",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKBEUyle5ayJWFCP6tlPNxUoTuKItxflCc3dgJi9oQ5tuKwU9pQissUF_jMB_2xvpo7IAz6qqy9uHhpqUt4JrjxpWvghz_NaDmasgtz-Kqnh5IpmN7_Sfzq_PM0tSPAN0pZKyuBqoKZVRICSel3jE8hp_lzoWEmNYhcXh9AGyca84CzNsSJc0_-E8bdu1TWKN4lOPdPEUNhjZUG3li1YZc9ydijDSqNq56Vmv4SbF4XwRhyaLq8DIs8zfvgMulIJ9JgEdQWuf2_y2BHEfNyke6yEsoPt18JBQ8iCPdBYwz6UJiaGXCOzqJcWSURLvJYzHAcbsIP7IvS_DQq_wVBSWvSivOftcHbMDg4l3dPjAqICXhcPsTE7rWVfOrpE1uJ4V00qo_KDlC7C3qyIDs0m4O8sE8LseS9ej5SJuF8xYyCVTyNndS7Qi4RQp5C0xbSgUakhGK14O6sdNjkZ_BuY-hBb40j9b-yH_9_4R295scBib_z1t2LpSTsm_DDZB0htTOSzVJL-HqHVZNa64eiAZ70y9g0Z5qOWfKAAMcnMQbrIz9SJQxPdIuUVdyxOjIZBOCS8ZvkXbJKgA51r0ZoSKfsmqcctJv7gRooZq3koprIx-xkL7itWfUZ3ScFoNhmuuLqjfrWwL-4urz7gbznKYigJnFYemFYHHlr5ymMO9NpYS_oLN5M5FiCPCETF8th2kPqRdb7ay4pOiPv8bHBrF2YRUcYADTMmSI-8h4cFe1lPhgSEfcfbTRroeKKUWpyzuXQwE7CVf_A9UH6cCJ2D7gr_-uRUurbDXc6e3B58HFLB6c1UuiBf1WFbYFRwEI_uX4B2D_Lmx_bl7zBJXuNOL1JM7gVEwJBlwSG6-WXRUqHZwwt45m1PcNKhWUg0AX9w4tUZgxEuXZ0sSilvP95Q9pdDrjVLQgPjbhCobif6Vfv5MXcSCaabVpDdAcOvhSoZJxTLKXdwcyNCQyJXgH3sNaCW8mA5NrzJtD8aFu6126Tsu9SAzeQFU4nlWYwkHlDSFL1kHNx57ASMObta5bRKuQ7EWfDSRRJoj36hJFjWhxpvTY8RUZwF9Uf3ynH-CF_qqPUvkpzhKLhN9MnlbwC4jTQhB3-eYkh6raDm6XgGInU-oEPe0XCEl_3k9ff5FQwv3dPIs6QhH4DrAYTlJ5XKN1QXa0K3t4cZyvE25BHLxzXGPPkQydLbEa3hanVNN0KgdNISSDhu4quv953oGJTIuhpvlWvsSVsOzQK2FitKtP6GjYYsRwwTCg5uJldYGSJjnVAhD9kbs-SiXtvJ9BNyB6t7Xu-eFhK1eHVI5S24k7_b8u14CYMfVQOXiVdictYWK-4PtsxOVrb9USP4nX9hqSrHzL82dFYle_0wa0cUNwEWuATsVDU87ZB1p3K3YPNNKnNY4WzRNOlwgtk4DiePBunuaMmnFQEuhBsG7YQMdC-i107U_XR8yOl8NwB7tjW3n0wEaxFgYU2R91gPZBe6QapgommaofB6s99dEEaQS91rt9d0KsF0spsd2gNakRjWpz8hgvkuvMCTefE_UA749_BFF7KBuKByFgqc5YkMMLFylI3hJn3nHYIaBGT-25YELmCfcY38G9nUDTXYPLQXTXiriKnY-d1Yg6P3HU7pdFvYvfS0xC2O3OgnlJi3hKR3XHP4Yu6P_OTgNL9GXMx5lzaPRsoqNXhvKKM5FFymlWz26C8wIXFSik8CVexjh4wf_CUMNsApoEtXtJbw3cyvtBozC1gjBDKRbcvTdxUCbWfoKruSDMivZhM02gWhIxA6k0INNoII3Wi0ZhGN-nKyqLDqVTO5e7_5CQ5HS92InFFfWwrHsUp3U-64VCDEOMmA8Lqwq9Cz1hA2eJfW2Ba4xU1G5EEKFMQr1ElZcaG6f2AS5Jcf7NmktDgCzpkuoWbRTjQ6iQkDXIB9PXBN2n4o6CyENPk3mIN0H6N3sCvXZXMT8M4r21535UvJ6Fa8sHYYw9AdqlbqznPQlFGUcG1Wp__2dqAZGndd4dcsAhXqANlkez1VZFZP-ndpeH4zQ4g8z7ha60pjcJDaBENn-lvK-_vJOHKIixMf_G4JMFRLNc8TEavOjsbK6ysAilgABP97gx01hFlRhMBaKH7AeyId-zp2UFdRvroJ5ctkRUfzUDiXzulEcAumTAE88DvOUOf0k17pKDL3_TYUM3uN9XJUIBY1nWTePAxQ9tRJXQuLy2SWAVFJwmP_NEtXnMjGg7dVAgfKEzhj2V9zOGgVDOiSkaB640HzHie79SjaNR52TKmbQdRVBA6RF3WLTYdWr4Zck1AF1cRnhGoK135-KIEoyrKC8MTDoESFVK-dpj9EXmKX9ibInF0WINinCvyW7o7VenZBujlU13deFKMtV2jJxeAoahFrAMmG5rM0NF58oBS-ek1UhXO532CPDXiXh8qvY10utAJp8SBmzAgzRdU2ZWaBYVl9OWENY39pDCm_yyqzfm2jCwOCwHkULL-391ZwT00qZzKE6FEHu6FUcpg1LAxYxMmTQbFeyCqmEBpNM3Ar0DdtzSeOLNjWSwwmE7lnasFFrycQwl3Fpc4a2d3JYnkl-ZLiZLHDtG_CpvS9dBKpGTAxQ-vr_Ol4jKeZ1yaKdqsA1ShB6Itrhyl3aRj-lYeTLeH_uazA0IkldqVUG8sDhu_R9hXDJX0zSyAfYVDeBk6sOwsFFWnBtPnm3p0-rk6h-qmpmaE-8aQ_Eb7Kkm-BV6hfuieBgaUZS1w3vHwN9I6R7XPybe5ZY3yAaXaUo9oHhTvmYn0Vt3nW8IgdCowwXsvBCcJs2QjHiuYrakaSq_xJldKQquLlNxq_peZ4cClUcGiXb66bbposYKF1oE5oZd_lG5OsN_K9SJlcpV6LrzyseHVmjLB5bvFhfM42SDqR0imh1kgA-wgS_BehFFhcfuh1KG0-UX9j2iHfCcO_EYtvazcLvGQFtAiuLDrmyxBY_f73kmooG9Yn6IBTO71dj98GQE7Kt31_LvWO4pOG447-XpFNIXk5oK8D8O0Imj3A0NeLKI1YD6eiNY1NgfgUy4A4GVZzds0GSDM7R4bIy4g3NqG3bAs2VpFTpHmHIHrBrdSpv2aLtV1EXr8n4_1s2BHhxQC9GRcPAlN87iagVZhgvx88-tGruhJ7Tv4djIYWp77Y7cI7i_6H0U9QB-WjI1VENOd4GruMsQHr421RcOQVV0uNZo1NKf8S1khvIhQiNvihm1DHQlM4XeOVAVjv8qWxGiBNyCUGh0E-WMhhGaiJlSZ6zUzPfeJgttrwy0AisUit2aI05UFtx9FGmbCHBt8cGLTwZmH-RJ32g1ngKTU62xcXf7NVKY09BgUcPBd1M2gASIZAj57Of6ra1B5ypi-dd6gZfOE9NVqvFrpxFfbzF-k3yCMdtZEKvXY1O2JtstD20GA7zLqJei4ExIgO3BPCNi3rHSCCBfvmfcxff3m2Hpc95GSkymuqXpajnU6mtr1tHx6SU5za_UZbbHb8y704zdaRzU8S_4vY9-QV76Q6Vlz7yrM43wLDFk9aHXgqAMsoKerLiOhVXB_ahHVd6Jcw93d97H_Ly3He6_12AgtL3vKVNeJWXaN17kXp7ImJSCD3-aQj-uUg5gvSsSBub0UaPHz96DH6Ny01XF_rWgq0WYPVK9Dhwuv-ZNR7GRX8ggjw2tf5jAf-6RdKMJFRxbgo6xkPhdS-Ijvyrhtpzabry_4SZZKMGx6xv1gWsp_TFio5yApgM48Q4hnDyo2sc--0_FBTLYausaUfL7n6oZnlFdBtVOWfmNVcvWlG1cqVqNAUwH1mZy35bD8lfd3EbiiOJcjM4uOZ5KHVqCCx1AiI9eQXSjgdWh25kHle2_HHJ3kNXgirMbFPmQilwAoa5pLP9VH5MBfSrI40OI8I2oBljK_Q9oaUCXDfdVohWT8pU-BSZ6p04jrHc-2q3QAelU2wmqOw9ieKFRQuSUS2w9P8OQJHUMmBK8jrDj2UVz6YxDBo_jv6oZ3ORYPP8k5Mgaw23MP_ggaBve2K7_IkUF83ANQ_9tBobCZ518Vp9G5Df0Qwcs7PUKWzaqerodFLDa_T-dFvro1K877CajjUOO83PdT6Ygc6RQjqjMsXlEqlH7gC1VaNfSWwWVOl4H--KDR6CGR6clWNGBPpvqZfAjIUaUQAQ22gmhdedHMflYTBOsdsEIK0ZhGyL68Tx5xJwmbqla33S0FPXEmbcZeZHaQx8p4mjTitVJyGheFVnZvu2cepkHlvn-_i6Wya1UDFJn7YOk1Rr8B7D2VerE8NiPgJx4PH2TiboQ_IV77JHsYnQtObE0OuEpbuy2qq6N5_rFa2H0E4fXr6MzNK-esApLylbWAotbAuqXa9EbvQHlKBpZfrwMYgaokAAiOwS8NTGw4fBraKPGo9aADJKBGgx8dVmQz4MJDQgZh8SO2DMBu5OIg8uHCYAYWRcAOdYWaDmFRft1nPQQw9SD7Q5X35r9D7Hiyo_z8sXJAwz6z_KY6ZvRcL-ilnudBnhqaru0mpBRiBW8fdv4TVDQDR-c24yDP-YPK9Y4x6S0VEPXbOedKrNaJdwUeukmIJEqLKg9pX49gqO1p-0ZCI7TPutUSJjY0dpHfYk5RIJl-21FquQXkFLq0PK-OqlTfZMxL_yA7xZhhOpt8Gf-kApO8EffqymQ1IJ3Z0j0CDMWuX82XLBvNN4xztlAD5DozPJHWJ9NxdowtzWMyeKjNyhyV7p36fV8WEiLnIU1sdiDbSdUCBjXVAMUCnLxLwfkMtwPEdaFnGLkpb-vugksnhB_X80PRszBOkjey5X254d7uc_1-0uNQlFbmyo9nJlb4aw1ShemoZXbKuLbpqJfJK40xH8Ra_mTp7lrd-VCDk4OFk4XjtXr_MQOfC84rI-HDNacMopQ7ZzWzES5VwrXmsZneXThVnfjUtvSkUsPHbc1o4c8IiOf61V_Cy7hJnzFIsGKG27oiwWSP-0f9BLwchBDtMMktg_SEF4_fMhBYmkhGSxt0s3EpQ-R1HRFWxLS1L-vtBvdRnlBMcqbEXrjobMGvaR-Cy4qsTQasUHbclPIxyT2OKWODVchHthmzAb5bsO23lyeRU0fzjVjbQgeOZaY7PfyLF9uTDtMe4gOs0me9T49GMo8P37YwEqC4KqzppL0S56iE2EOZVsmetQL63q7LI8WTXZKDUTRox6sl2TmrRHrgcMq6Xv3alZgl9Vi_kKvSvxKB2I1xK_AglZlhCokWL8H0rAfQP1IYOmTO4g9o7YSfpIzymIRiBxvbLoXpJ26uFYQ0wvpovDs8DF913gFuz9XyUIuJHi5fysYrP88wyuG5aG5fqd1FghHVB-DWJtMChMiPqgsBzcVtExso9okU8CbdccjfuLx2T4tk350o-p4LxedENnAPNNEK9HAGKII1SJzzKUYvSVv_mepEmgeR_WKdDL11PRRum-nrgMJuH0FLQKBZpmazZlRj077pQTojRNvH686LhveM8iqcyk1u3f0RydpEY7vUFkne2Pqr04fQ0IcDGJiA5DIKGrOCTT0hFURbUKHMKYbIFPnaDSpcXLeSkf7f41ZJIWPtO0QErTDoxUZZbvDc-6nBwSvvo_Q4_cNh7x2B8321dFOuSszVEIx4fRZIQ2mpjjF2T4b5LMgmLF1gpJ5uM0pn9O1tFDaqSWj-PNzGO47a7qY0MgOQ-H01Ga08TtsHcltHA9lMG-ssTRkE14Fq8CPy-f8igKsGdLpkE0ZGfRaRWoLvYVkLQUPPGxa6AKt794JYCxRery2rC4XW1KRtlSV4nZYNwtlqsftLZvcGcrUML0IDrG3o-YFl5KMh5c4rK0bOZyfZpfTPaoIeVCLh0Hm_G1ouf-49rtvweISu9pjm9flUcVZbp7MkoX1bWiiFVpBGH5uw2ZYEJO7zdBYcGFazTh2nsWA6Nkd58MZybLISWa86L_QoAurZL3URABDGezs7a0baMLBdQLMv0W2ERPZybH13zroF5ncatSlsk1uurKyW_4SgCSmJapL7pOFVHOp3HlOecTNxamj3BCAdsQd9vzTc-u5z-zqdLd3jvElXkDlMavF1lIOGuRCQ0vOcXbd4rwM3XQzWZZiWM4eAL3pV_GZHuS_daK59qDCcVf0FJ0l54KdqL9fFS-aBi1cE_EZ4i87AWbBG-YTzUd9YE1xe4X6YgJ8nxbXt9zXMahplhpI7cUBVGIzFFAX7H1Fek9nA12JpUie5JDodAFN_Wv7m-0jxVc3c1Ngm0vuoPzSOlq7Kqx6fVBLfc2YOaakbKipcvJEZnjk_ifIqakzvmjC5x3ZnTer780BX1fTg5jRroYN7OhoaVFLLKd3uc9uhXOKwsFCGvpE8S3arh2U0EeUTzULUkFOW8JNjAzOczSUoCJ-syfMWAxRXi8eZi3Lu5jXIDH-d61_KYvvgqIDclEQHHGkp-JYGOCKf45nvrS44iHR7tJ6BLaiSL8dFreLTxUQmYwJHsQKEKS1rpRojkK8SRmTtEQgb2YuTAkV31wUatfW4zWdDFkvNSVfnKY9xKU8MehlvqY4yS0tBWhHWMQZ-q-EF_EeaQes45urMJ99hjR4yj8v52yz0iRyTtYr7Dwhf3ucAosR0GeVjCnm4bYpywHp8GOJJJ-iaLbyEtBYLB2H6fOBylWi4CcPrb9YbBoyjoblZKa71f8TNEu9zstMNSP32M7tSqrn8ahZM8NduH6riDVkyYEj1VAGNN3xqZ4GJGGoFMdM28MfpqKAroA62J8gphxDDz2Cq-tWBlWtvUOudPiVHa2AHCBe6uexQE2miHIJjRrmm2gVL1UPEEyf9tAfvl0JZmyBaPdTCT2RlWGvOv7_dQ0v9aTZy1xgwql8uL7mkbX4F-hC_yajobuPe27uX1VyPzEQhMzVRb3xdOi94RpL24R609IRtLAJUS0xCfLgZQquVbYKMIWG7PcDoyenTLkYc33ZFkbWiToJNG3fzvzvIjTsf__CaOKtsRbR9C83f3lV7HGpCgic_wfJ536NVUqeteEJXVxDKCoj7BiaqHpUJNW7HAOrpwBdxzsGi5CXMMulzXivgYmEGsOo1CQJZKWd4tA0gsk9eOet6DfeKm2kiGJuqRyshBxp-Uz3MtWpkS8kXyko4NugftMRx4zRpCRmyyzPtse97MAtJV6OFc9Swph5i1Q5jDTFB3RPHQfo3aKmhTra97prBQwaDdNoAYEP48Ec2CIXFvh0Y6P_xWqWEZw6pYYzFWOsqZy60Ou-7lXeDl78HuYSvf3zYiQrNXJanEhWBVcM0AhOK0gNQxJNxIxKE51-hkNQ6fY3oe9o20zkMCeNky5vSsu-wnV548cIzWqYMrkhEFTalEHGAuwy4oKwRAujPuIJital1rRAhH4g4gKGjM6BTFR37FdihrGXvcQVHr_G6w6o-0R93XsO_mgkUKN68e0-PXmNYfgAUxLML_ypDpjTpDRuSVUtNPPgkFuuLYaHJy2g2cZnCkS_tIB-sbqA7pSjzRegmxSCUpdeXqKk0nC6kLcz4xUCeIeJLARtLbpbftfRFsy0uezbVy66v8A1hGrJSFQMlhn-JqoZnbOhMgODeM_dZWMXUxknKYeY9DILNIJqHcsqzBUav9uG8csxVslzfyDb9zLbsJ3RoTeZ0tHJUuKJ8dWWiUAH8-KcJRTLRNYVr6i8xjlg8p5kicUOKktuMHhpO02FDJKyqBHF0CUMPrmqPBBX29zCC4PPYp_Lt2dNMNBS9W6bmeU0BDJI4iOGiBOtCg4vBForB151La2VkDVrUCaRnlqGC5tgLXwfolXvv9x-mkMD3uzfnCn1p2QGPgfc7UjeJVfo-x772J0E98LdPeuGyww1mc7MH-JMyEj6nFinLauvgASxuaU--Q8blqKQTasN8npyWsnyQVTNRFpHCFGOlaN00ZSkDla1u9OVIYwVAfQzmRGB2Afdssnf_od3UdsJOiUONjbkOUFRfQ3AqSURDAexCu55Hwr0LjEcNOA4uIa3Vn7hzxznez3ZkuLbTjUO8CsXS_LlsDLkT1w2kiXwdGOCGQQlhdghSX8lhctToAkMtubogFRQ9_7OaNsYNFoKVZGhqi_Pm1Fgrqzhq6TYYGMnV5SXg6taj0BKKypYbIvbW2zvqx1PWDkJ50GxTLHOwlVFoW4uSEHeejoMEAT84cAb9vZSoNHrQO6meB9gI3GRQf0fTqqmG59fKWlJiVMTpvsVzPKf5cnpGkpUpFoPhZNqGXfgOXpJzhVkrhYRqSJDa4YOAc7goUKEfsN0xRqfCm-JJFwMHZP0EUdVEogi_usgfWbNdX9pifyECfr9ZoBQ6b_WIlbZM5z6JbmJQwQ4KsVa1W8NrP4Mn2rSDGzAVdMP3V7oAPom__E0mfr5kZ3VxnDD-zor1I22NVkTuuPg1-emTpmRTTfgREQyW9kHMkk0rRmTj13vlOiH8Mvfo_CiZPGNAPb7cpcQXk3OTQmBS2F3EVgsy-H0qU1fJJDU-HHp9XB6Z4lGgIZShKnxQ1W2hVREUT3Cngx3xod6YIxu43zW0qO-qXKOeOD7ieNIOeqXbSkY7mm-gPyi8p6R72YVSzZdO4EYrDZKvnBb8e9B8MsvD19HUZvx_kqPL5NnuemxGr23XJ3VM7SY8R57oe3Ga7IHI4ijY84qGfY4oIfkgtncJEqlfSR__aalZ2Pi7wrvEXGqND9DLGi9CYB-tgKHsKbVKhX8fka-DJAu7HGVyzsjN2ZCuSBSouOd4XlJZqk2CNzOp-nT-qpg997DaDJs8TfsxHgFndVqiTNXTG8lMWflZ07quTtW6Kc4k8U6JLDY1b4o4pZ2ASsFje-aKivIN9SRTZG24Ky7JgWFxP5b6elZlkuhVwnk-ixpB9CftBCMuCJmFqe-rBNqhc031y3vjT8dQ3b1DG05Nr-iYVQVaFBRNzJcYJlMZRAqLlibNJgI3cN8AGxSFVcEs4BdKJQzqGGv0CX_6eq7g1BC9PhvFzPAy4Y47XmWnMsS-2UyBEtrGPiYZUADeG391nj0NHiUqHNaV8APnAXBjeen6gnd5971PYQ7JZBb_Gn5wf_Ye2w6jv24RArZis9H5VB1DdhqZdQfqJhQcZFDU6wPdtOMOKCmMmgSBO_b91643VikPftLjGt8brF661Q49BR25gMmqsvRM5rQ3JBwh7TmJFK7colmslW-JdVUdzPfUw4oE4k10Lehq71ClLadisVDMaOFC1IBq-QnBwbsxrDX_Q7pUM0hglsml14E-_P2SQ1BrLzCbwMr7GcyIgzbAgKV8gqam-DsZAb3zc9bezg47VCJOMa5KONcmFI8hoyuWQdywYLoVMcasfY33s3VAzbU1D9qWAAvFpf-jb0Dbbjp8eGzRxEOXnNihpNusBGSpHoU1pLjn_X77OgRzNLoTJHB53BJvQGrrMptAxVV210FfboTDYXxm3MS8gF4YckDoqsWz08bf4ZkPjoG_1q9EahDmwBoRvqU_I6FkgH",
+        "summary": []
+      },
+      {
+        "id": "msg_0f530e9ed2771305006b28110bfb7487d1a617e29da8fc4222",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 1460,
+                "start_index": 1378,
+                "title": "Saving for retirement? IRAs are an option | Internal Revenue Service",
+                "url": "https://www.irs.gov/newsroom/saving-for-retirement-iras-are-an-option"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1776,
+                "start_index": 1631,
+                "title": "Retirement topics - IRA contribution limits | Internal Revenue Service",
+                "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits?ref=finco-services.ghost.io"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2154,
+                "start_index": 2079,
+                "title": "Traditional and Roth IRAs | Internal Revenue Service",
+                "url": "https://www.irs.gov/retirement-plans/traditional-and-roth-iras"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2965,
+                "start_index": 2899,
+                "title": "2026 Publication 590-A",
+                "url": "https://www.irs.gov/pub/irs-dft/p590a--dft.pdf#page=3"
+              }
+            ],
+            "logprobs": [],
+            "text": "**Short answer:** For many people, a **Roth IRA is better** if you’re eligible and you’re in a lower tax bracket now than you expect to be later. A **Traditional IRA is better** if you can deduct the contribution and you’re in a high tax bracket now but expect a lower tax bracket in retirement.\n\n| Feature | Roth IRA | Traditional IRA |\n|---|---|---|\n| **Tax benefit** | Pay taxes now; qualified withdrawals are tax-free | Possible tax deduction now; withdrawals of deductible contributions/earnings are taxable |\n| **Best if…** | Your tax rate is low now, you’re younger, or you want tax-free retirement income | Your tax rate is high now and likely lower in retirement |\n| **Income limits** | Direct contributions phase out at higher incomes | You can contribute with taxable compensation, but deduction may be limited if you/your spouse have a workplace plan |\n| **RMDs** | No required minimum distributions for the original owner | Generally subject to required minimum distributions |\n| **2026 contribution limit** | Combined IRA limit is **$7,500**, or **$8,600 if age 50+**, across Roth + Traditional IRAs | Same combined limit |\n\nIRS rules say Roth contributions are made with after-tax money and qualified distributions are tax-free; Traditional IRA contributions may be deductible if you qualify, but deductible contributions and earnings are taxable when withdrawn. ([irs.gov](https://www.irs.gov/newsroom/saving-for-retirement-iras-are-an-option)) For 2026, the combined contribution limit across all traditional and Roth IRAs is $7,500, or $8,600 if you’re 50 or older, and it can’t exceed your taxable compensation. ([irs.gov](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits?ref=finco-services.ghost.io))\n\n### My practical rule of thumb\n\nChoose **Roth IRA** if:\n- You’re early in your career or in a relatively low tax bracket.\n- You expect your income/tax rate to rise.\n- You don’t need the tax deduction today.\n- You like the idea of tax-free withdrawals later and no lifetime RMDs as the original owner. ([irs.gov](https://www.irs.gov/retirement-plans/traditional-and-roth-iras))\n\nChoose **Traditional IRA** if:\n- You’re in a high tax bracket now.\n- You qualify for a deduction.\n- You expect to be in a lower tax bracket in retirement.\n- You need the upfront tax break to afford saving more.\n\n### Important eligibility note\n\nFor 2026, Roth IRA contributions begin phasing out at modified AGI of **$153,000–$168,000** for single/head-of-household filers and **$242,000–$252,000** for married filing jointly; above the top of those ranges, direct Roth IRA contributions aren’t allowed. Traditional IRA deductions can also phase out if you’re covered by a workplace retirement plan: for 2026, the covered-worker phaseout is **$81,000–$91,000** for single/head-of-household and **$129,000–$149,000** for married filing jointly. ([irs.gov](https://www.irs.gov/pub/irs-dft/p590a--dft.pdf#page=3))\n\n**Bottom line:** If you’re not sure, and you qualify, I’d usually lean **Roth IRA**—especially if you’re young, not in a high tax bracket, or already have pre-tax retirement money like a 401(k). If you tell me your age, income, filing status, tax bracket, and whether you have a 401(k), I can give a more tailored answer."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 2
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 21750,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3712
+      },
+      "output_tokens": 1836,
+      "output_tokens_details": {
+        "reasoning_tokens": 1087
+      },
+      "total_tokens": 23586
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

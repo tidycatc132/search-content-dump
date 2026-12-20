@@ -1,0 +1,293 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "cash basis vs accrual accounting for small business",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_0adfb43a6b04ee4f006b2810d6cbd487d1af17e62be02d8097",
+    "object": "response",
+    "created_at": 1797787862,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1797787878,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "ws_0adfb43a6b04ee4f006b2810d788d887d1b1197ebed1e9bfc8",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "IRS small business cash method accrual accounting publication 538 cash method accrual method"
+          ],
+          "query": "IRS small business cash method accrual accounting publication 538 cash method accrual method",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p538"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p583?ref=receiptsai.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-dft/p583--dft.pdf#page=6"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p334"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i1040sc"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p334?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p334?utm="
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p334?utm_campaign=ugh-taxes-again&utm_medium=referral&utm_source=the-yakity-yak.beehiiv.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p334?_bhlid=ccecb4b7204f77701ecd80cdee981f00be00f6c9&utm_campaign=10-08-26-thursday-newsletter&utm_medium=newsletter&utm_source=taxstache.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p583.pdf#page=5"
+            },
+            {
+              "type": "url",
+              "url": "https://www.dejavu.org/cgi-bin/get.cgi?url=https%3A%2F%2Fwww.irs.gov%2Fpublications%2Fp583&ver=95"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p334.pdf?wcmmode=disabled#page=14"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p334?_bhlid=a632cd8805d3b9f6d4d0405679bcf1af6e5b8e37&utm_campaign=10-15-26-thursday-newsletter&utm_medium=newsletter&utm_source=taxstache.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p538?ref=boxhero-en.ghost.io"
+            },
+            {
+              "type": "url",
+              "url": "https://www.stayexempt.irs.gov/pub/irs-pdf/p334.pdf#page=13"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/irm/part4/irm_04-010-013"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p538.pdf?responsive=true#page=8"
+            },
+            {
+              "type": "url",
+              "url": "https://www.eitc.irs.gov/pub/irs-pdf/p538.pdf#page=8"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=Tez5MthuV3A"
+            },
+            {
+              "type": "url",
+              "url": "https://en.wikipedia.org/wiki/Accrual"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/Bookkeeping/comments/1rauyz0/curious_cash_accounting_or_accrual_accounting/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/Accounting/comments/1q7skub/cashbased_vs_accrual_based_businesses/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/AdviceForBusinesses/comments/1xhzulo/when_should_you_use_cash_basis_accounting_and/"
+            },
+            {
+              "type": "url",
+              "url": "https://en.wikipedia.org/wiki/Cash_method_of_accounting"
+            },
+            {
+              "type": "url",
+              "url": "https://en.wikipedia.org/wiki/Basis_of_accounting"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0adfb43a6b04ee4f006b2810d9693087d19befdb8e8f9b2c04",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKBDnmaYdQ40C3HboZ2b3aDJGMx8m4XRvpJlb9v9ClCBM7XXmBE-iGYDv3cwzrUs1WD3szN-6OatwvMQfLL_1SJxM6Q2zTuSoCCiziK1VLkuwmGzUM9xtsO3rUB_2rJOorDQMvXHWi6-w_9mZWRO45qhM5-k-kSXKO2fgjzmBhaDAdKvxWRuf3LXAXDoLu77d-sUuhZZwH96uh_-afu0ZGQevE9zZfLHmSQxdM4akp35nwfivr6WXbuquu3Sf2YlWSfugTFfrjmG8nihEAYcTSfmRd13fqmDcmWnEmbiH83g9KG5LRWDY6uPF9WMfTdbT-4846Ngqqi7Sf4ymB34E7yb3LOTeFD3B1PpVZWSR6CIIxFEmf4MX5Gdvu0HXNDMuU9QGqFv9I8i3_4JZmubyGtNqrRDPBAl_ttbNXQRJMLVUlUVESt-sBf3nJbZCXPazkQdoriKSro84cssGgT6wIDHlsDVJU0FkFCLJ010KURDLgWo6AeEiIB5k24oeKTWF10kkag8AnrPixwUIwbaj6_7MX2ij417UhHNcesNX8k9h2XDtv1qnLTaS3pEdck67F6hrZmtyd8nQRO7nCR1u3pvKW0Y9a1ycPHWhpqKEdY2FVIQl3-IvVTUKoTv6pglYICJJXOXzFpF56BUj2b32WnbgVR3wiW8jOuw8BX3dFCObBJ5z0nbDi_lnI_vePLLV1ZHNlKEJzeNYLUaOSbBkypBhK25CxTtjFYNXmRDtdo4QGUoXTSkxREfWKdJcqY4rWDTOfNLA4UywhiqC6zb3ZFAvd5NyO9eLRUwZpiHI7o4GvUSKeQNAkAoRqexJvGj_62nK7yb9QGEmmNy7HvHEJQ94cZUTEV8iLSuXilyXjaVo12VP2xEM_hgrhBzRACI8UIKJdvEZQfcXEN9iKZC4fg91VDJVw8LLwlo9izMgj1AFhuZScLivOVj4w6fvfNUvmiV_yAHgrsaY3X-gtRUq9fdryB062CghZ78Mjce-S7QGy-Vi2LaVx2b43C-1sfqkuN9o21LgjizhwRId8z3CNgsDg4WDq6EDvMnXZ2jOuMqxIVikoC5Diutn99Q0t6w20nrV9YISoakkLKIE0jDaom4b2rDXrRCkPOYwz2IzLDCd_Y3mN1SmubMTdx8fWuUnXls9kojjFaK4Vgdpjw6txRlwMyYyhv6JJLVJZJfREJNEsjDAVlc53uq4z3t6tq3QAeB313u404CpPhqHZm1zGzuz4ZvsKII06HokeJ77hulPyfmqFqLs7QWQ3NnpAROHCazZUP362gHsI1t7VnVgm_gPYZy6HfiAz__dfZwB1tchdCxLX-IiXcI9y4vkOpxT_EbmC-ygjWTjjBePZcZaH8X_xjJtdJvB858SRpflPC5_5kMpQwgK-mAS8sT1aCEtZvBcUJRoPoEFilXBzbXnsg22MnTEzJYM1Zop3LegPxeJCrkL-tnFEQmKQUsnSYKdjMVby5sfpV_QGYKvaiwxXo0nkOqpNOZ83TYxz6XihJQcsT3SMUbyjD-cqNkckPeaHTBT1YbWIgU04e-ihWwxPabne-ce7F9V6TdrT1ybzPYZl6NzW7GswG8jU88IuQ-kJlzv1tshi8TCwtoT9lTN6pIJe-20lKbnGY3EaddHeXEUcpyZkQOq4ZbRgTft5R7kc_V1tqQTup9SHh86_8r5beiBXX4AxGEJwv9TaH4xpHhpdftaeaCaygmBxTaaGFIvmZqtzUX1TpdG3jzPCOcwywpdsF4760jmdnmZQWe0NFyEl0arzue6ZJb8e7RycmfqSuQHi69zukm34mV0J59GRz0D5fUp9egDn0u7-Obu5rZkBbrTj47PvJ3Jeqh7WtZzmLfhXbLlE9qsxFYVClyZYDmElhXnoFKDslDRmsxjK1QPeRWh4rHzeR33_xRpULTTAObeskdj6Z0rLvuTXK1Yqme95H7B1Mav_xPYLgUujpn8OSFS_uzovCqhQQyk2yjw2QcbKcdX4v6zniCSUiWbdTK1AptjSTMsT2r8qrHxLO3mzTVxNf9nbofOPwWsFOGbVO7QAbN-_lUbQgOgrERsiWY77nE9zMn7E5cjgd27jD1Jjmggcvc0QlzFLUuvIGC2NYG4uwRS6EaTzg3Xt0uTW7vyl59Wd_0kFt-AT7Egqb7e0M9cseDq6oBeX8p4TqTBWru-8a6OKolSW-cJdVVMvYb2L0mzPr97sIp1VxI_7ggeh0AtRKo4-E_AgFxNxQZeVAZRYQ1D9gnHmZvLlf5sytNHfPNfb4jPmp9Lq8co5EIkjdgCZu5uX_lLtKXa1lRNEKcjrYl6bn2c4DukXkUbHcNMVD9iWCGKmpdWSmr5vTBHWTgFRrubC4PP8cLtnTFtdWO9TaTsuPdmbcPt16IKIfrbbHnF5aNmt7F-nd9FY6aeB8XotDjbuxe5xrWDsox5Uwll6MwhU2svahBX3sDTgaCZxd08VMjhAJeu1vK7i6fzc-GK1oa2bzUCtWWWCBVKpSt8PqhTftssUOcQSmJu4hpjx82pdBZihRw4vHXkd0vwb3_FACSYaG5SP-xPHnOuY5eL4OeCFL7G27vLklx12CdfYJU-r-TVwEe0n0NjIYLjhTpj2LO7Txh_hgP4ecwSmAmBHJC3_0pYJ9iQhT73rfAiJmJtPvNqgkIH8lhXPVeBwUEaqUAiXKLvZYb1JAGA1x8IjFt25KSarkH1STrnxCKdrgfWb0nSWz5RCy5xdbUL-Jgg6Pq2XowmEBB3q6JeaOvM4fhlR54qrK05vcqnNZFJ1zHuWouz8rMVkiMg5b-fXCECZcERlVROID6qn1XMB5vYbvle9Fd3RnypptczDozfmaKwKmd1BHqceunzkRc5PeMozAoEw7TcSZ-fXaTO2uro6kwp_7ShQNDfVa34Pu2is9fDP_RngnHT9wDl2YjHyogKciLU3TPSxqmPoakqh2PeQ-f6ps25IIF4Zr3vQ2f7CVhtguWgMZG4vnFYGmZCI7cKAY5QslP5J0_kpSwrCZYy1EiclmyN36QgDuPPQ_lwtk-GTKNLs4ry-vRjfiQRnOWl_-Bb6BZiYjVAAEmVmpFTlevBROFv91eTBD6oo5IOPc3ek_NUj5DkJShnL6OEkPy9Ro1sDlTyfmL_2EEyGrFLKeIE9Y_9ippyTkvmd6GA3o-6EBviJbck1AQFQfwd21Y4TmEwiDYsxt-1Y_LbxfeMCcZ6HrF-AI0GhKMOzpENyzvtvblw7OCfhgwtqmkGYYr9XT_kAE0mM9Q2iulmOw9PZEth930d0jqMNiCOheF5g8RtB-WHwd_VaUJlQ5tUSKIZMNeHd1ABV1F9dBZzbluOUGbX0LGQKH87_1mFaOW9do2oOhF1-3JIiHYaB-MY1duqKYo4zpt9WLQi_cbby68PauSB4A4hHLJJLAUxaNS30iRyaLpvpwvMqoMXp-MqQRHKWSnoJv2skAxr9PaZIrQ7",
+        "summary": []
+      },
+      {
+        "id": "ws_0adfb43a6b04ee4f006b2810da2a3c87d191a235ca69b1146a",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "open_page",
+          "url": "https://www.irs.gov/instructions/i1040sc"
+        }
+      },
+      {
+        "id": "msg_0adfb43a6b04ee4f006b2810db4e7c87d194d670900658f864",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 2711,
+                "start_index": 2661,
+                "title": "Publication 334 (2025), Tax Guide for Small Business | Internal Revenue Service",
+                "url": "https://www.irs.gov/publications/p334"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 3209,
+                "start_index": 3159,
+                "title": "Publication 334 (2025), Tax Guide for Small Business | Internal Revenue Service",
+                "url": "https://www.irs.gov/publications/p334"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 3430,
+                "start_index": 3377,
+                "title": "Instructions for Schedule C (Form 1040) (2026) | Internal Revenue Service",
+                "url": "https://www.irs.gov/instructions/i1040sc"
+              }
+            ],
+            "logprobs": [],
+            "text": "Here’s the practical difference for a small business:\n\n## Cash basis accounting\n\n**You record money when cash actually moves.**\n\n- Revenue is recorded when you **receive payment**.\n- Expenses are recorded when you **pay the bill**.\n- Simpler and easier to manage.\n- Often preferred by freelancers, consultants, small service businesses, and many sole proprietors.\n\n**Example:**  \nYou invoice a client for $5,000 in December 2026, but they pay you in January 2027.\n\nUnder **cash basis**, you record the $5,000 as income in **January 2027**, when you receive the money.\n\n### Pros\n- Easy to understand.\n- Shows actual cash on hand.\n- Often simpler for taxes.\n- Less bookkeeping work.\n\n### Cons\n- Can give a misleading picture of profitability.\n- Doesn’t show unpaid invoices or unpaid bills clearly.\n- Harder to manage if you have inventory, large receivables, or payables.\n\n---\n\n## Accrual accounting\n\n**You record income and expenses when they are earned or incurred, even if cash has not changed hands yet.**\n\n- Revenue is recorded when you **earn it**.\n- Expenses are recorded when you **incur them**.\n- Gives a more accurate financial picture.\n- Common for businesses with inventory, employees, loans, investors, or more complex operations.\n\n**Example:**  \nYou complete work and invoice a client for $5,000 in December 2026, but they pay in January 2027.\n\nUnder **accrual accounting**, you record the $5,000 as income in **December 2026**, because that’s when you earned it.\n\n### Pros\n- More accurate view of business performance.\n- Shows accounts receivable and accounts payable.\n- Better for planning, budgeting, and getting loans or investors.\n- Better if you carry inventory.\n\n### Cons\n- More complex.\n- You may owe tax on income before receiving the cash.\n- Requires better bookkeeping discipline.\n\n---\n\n## Quick comparison\n\n| Issue | Cash Basis | Accrual Basis |\n|---|---:|---:|\n| Records revenue when | Cash is received | Revenue is earned |\n| Records expenses when | Cash is paid | Expense is incurred |\n| Complexity | Lower | Higher |\n| Cash flow visibility | Strong | Needs cash flow report |\n| Profit accuracy | Less accurate | More accurate |\n| Best for | Very small/simple businesses | Growing or inventory-based businesses |\n| Tracks receivables/payables | Not usually | Yes |\n\n---\n\n## IRS/tax considerations for small businesses\n\nFor U.S. tax purposes, many small businesses can use the cash method, but the method must clearly reflect income. IRS guidance says most individuals and many sole proprietors with no inventory use the cash method because it is easier, while accrual generally reports income when earned and expenses when incurred. ([irs.gov](https://www.irs.gov/publications/p334))\n\nInventory can affect the choice. Generally, businesses that produce, buy, or sell merchandise may need to account for inventory and use accrual for purchases and sales, but certain small business taxpayers can qualify for simplified inventory treatment. For 2025 IRS small business guidance, a small business taxpayer generally means average annual gross receipts of **$31 million or less** for the prior 3 tax years and not being a tax shelter. ([irs.gov](https://www.irs.gov/publications/p334))\n\nAlso, once you choose an accounting method for tax purposes, changing methods usually requires filing IRS Form 3115 or getting IRS approval, depending on the change. ([irs.gov](https://www.irs.gov/instructions/i1040sc))\n\n---\n\n## Which should a small business choose?\n\n### Cash basis is usually better if:\n- You are a solo owner, freelancer, consultant, contractor, or small service business.\n- You have little or no inventory.\n- Customers pay quickly.\n- You want simpler bookkeeping.\n- You mainly care about tax reporting and cash in the bank.\n\n### Accrual is usually better if:\n- You invoice customers and wait to be paid.\n- You have inventory.\n- You have significant unpaid bills.\n- You need accurate monthly profit reports.\n- You are applying for financing.\n- You have investors or plan to sell the business.\n- Your business is growing and cash timing distorts your numbers.\n\n---\n\n## Simple rule of thumb\n\nIf your business is small, service-based, and straightforward, **cash basis is usually enough**.\n\nIf your business has inventory, delayed customer payments, unpaid vendor bills, employees, loans, or serious growth plans, **accrual accounting gives a better picture**.\n\nMany small businesses keep books on an accrual basis for management but look at cash flow reports separately, because profit and cash are not the same thing."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 14812,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 1128,
+      "output_tokens_details": {
+        "reasoning_tokens": 150
+      },
+      "total_tokens": 15940
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

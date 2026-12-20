@@ -1,0 +1,785 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "what business expenses are tax deductible for an llc",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_09586c4b6cc10226006b28113c266087d1960235179104b4d6",
+    "object": "response",
+    "created_at": 1797787964,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1797788001,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "rs_09586c4b6cc10226006b28113d0ad487d1a14289bdc28bfa85",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKBFiazLnmEHmrCkxJhOvS-iVtseg2l9cshHl_WpLdCKEUm2rk6_KfGi1e-gRNK35kdaixzVu10i0q0ZOXy5QuelsJesZO6TWOul1zRh8KJdT9N6p7mJg3X4Uhhez70MdnzTYZ0p5WdNbwzXYcmyr9MLGKsdYR6rQZISQnbnvOKgqSEtnScefG2-wUX4JBX0TeXJu-R9bd-h6EU34gU2PjYX8eUtWbEBpijdGqo3ULZw8gjJ4s4-A86zw262TDoAHtOdz1rl_fra79lpTLerVX2Cbw6N_emj4lzXmROo7fYgteozq7xoqk9N2OLlxW9wmgLbZyfY7R_Z2E3JJyK3vETWxY-Ihki6hzTv6zwzsFIhl7IJ8ZrSr8PZPvcW0EhVlXrfcgNOHXL7LrG5KuVLvr_zQYVXoFqYXJBoHanU37-ir2FD1VgUYZyPENMiLk1h6HkmHAhHqoP78QQ6l-_4Lmj-Maa_MKA59q3wq1XgVCC-VthWPSH7iatSHYaVmBsJ-zUirnqdj_Z4cm8FVifi3ufQqCF3Lmm_9QEVrG6JPDd9Tyut1LYrqhLFAqCab_XV1OPRgO2shMP-lwHIB_U8AbM-QffitJtOLT4ivVSI1bTLWEdFNUkeTfYA5OZqLauQ0YwkFaeEh7mvkrD3iif3HG5UGmYpJOrBduiTvB51x9EzPoF3VUqQGvV0CRtUbRS5Tx5e0hrxmavAHTC5ThMRqag2DAXcqET6g5LnrEd2fF_nyPs9Yv4JgTreB22YqTq-3aq-1AeuxAM4abOVo1wIuPwlTJuczwECy1AN9rjiu8reaxNI9Gk2pR0pRKt99Up2-TwfSd0qFT9BjNVmW7tCAMXn-JTP3LCKbpt-62w2wn9iaX3rx8sV7pniAJqIhIgmN-x7uQDBl9EU2mBee17Q_fACMmsiLvPB1izRvHESJopYGTQmLG0GdwZ5SF7K1UMH1hA0XtgUx1nYYwd9HwzX2rDT0EfNfePE-q1r8jumLqzoAjVUieYaOZ8W6e6cdHw1wZ8bahpretcsMPeNzpScExCh_O_D3sRjGg17ExPeFMMa0J_zBl4JZ-fBhp9v-52ALKu6sy-mAMlTn0QMVL5UpGYLwjxYhmQukOOlSSvgCnTE_THJP88taM_xLyt5Ja_uBr1Wx3CVAx5_FB4QASnmM5fprATfH5M9wBq_R8aJhzYlK4ETM-1HY_2BMh7k805HI2tQ-qWk1jgfofuhJ0ucBg3r5P4TR8mwnB9ZKjpGxo3eLmDGTUOgb9VQtxBZe4btrEniudbqzSgjTwYpCLzEfK6l2wn3vEIaprfdy-V93vdiyvlYFYQ9jEECOLs95BsiS_Wst0gLEXJb5DHz1EVRESVr5yNK1xIDGaXD6hOGJNVQM4J8VBPLpNygK7xKZmHGapeQqxm559CbFgHeZa4S9p-zzNvbMXuEWCmERgAsJ6N2hson2QOq-CGfkchUbYpbiFR5ASwuMCUX1K-_TjuwuEAx4_vcESXmQMj5P8MH3nYGWyPnkGkX8cAsKLLyaXhR_4NsNX4RlrTPfLXZ163somW2xR1JmxaTr1SqZ_SEiau6AZLfcTidpcT3ijKAAByQaB-NdBW80_mGZP5_mpCWYdu14odLFXmxxbGwc45X3AxW7izFkNiMuYrCEDMPUcpP-CI3kPnT49bx_fs3pFUX94gne_Pbd3uRAqURu5u-Lsbk-K4hWaBh-uyBnbhLzR-Kk7Hh_2Pv7j3hbj-lXqtVbDZ5WWzSXn2a58sFV8XfDrsE8j3IDJ1xggNdafHK9Uz-CSFu7vPm53lHCX8TNezUYYgoY25VSMus9sUc1a14bXiuiPcgIln5iZbIC_90jt0ILZQdtmL9luK3rrlGhkGI2YBy7khFTjTI8idSWFP10r8QxLq6utBQIj4k_miY4txIFCTguXBoM1TmZFhdSJlJqfEWPO4toqbNtofAlxExhnQWpyk8WDXDA6kAa1y5cTi9dUyqPN5qxZyzK1s175mNWLj8OnZn6166YQTq8RSnpP6hKkOcj5501VVdt8Fks4nOcXlE24pclmECuTO6J-o9ySAB5CqrvCIpXWhnxHuC2YGOQdse98m2zqh94NFWQhjjoRqC-stGEIkpmoZCrAQBfKdcY9KkSoBN_qEzaUwwsiIwHWuIkkaXwFqNB48Q7d8DtqKkqJu9bb7FC3xSJ-8ltdWIF5QWZMy1U4jHh175zoCXbs-kR3dGKkyoFzOA-YlslCSwFgddJw5d0BBmGX2bkDCFY9sSPoMDGaSp17VAwHjCq09zg_n8Ioo1KdmeAWTNs2Cbh_W-8NLw-Haj18fY4moA_SvuR9ol8iNDVyR8qslXK0bVgovJbccc1nGjec_0Zvjl74TY9lcFNe2ouaqebhTAuaLJ8rfW4iQdlSPxuLZAVgqdEcfGolm-TxHO1b8HNZmL8GVqXoeyCLiYBCYMLOPkOa30d-JFptMXDQWvA3zEawO6emwpqHf4S3q4eA6AdF4P1KZj4erFp640MXuwHdpI9obZPgW0PKdW25xAsj07cY9IkYSr74EDUiqOtIN9l_XFEnH0IJXW24dqO-sphiex1Fa0RUvGRbPFNtoZJvspdMGLON28SL3HpmeFGrNM2_Vs4vct4ygU_IISkLRwvUr_mFyE9scbU60USe4KRdnwloTnAbA2CXsiCwJuPa7c4x092KEVI7ydJVsBNK9osaZ2Fp7Xl1T6vgb2UcVwmVfKSZgUTLl67jMUT4CrWPoe2rY5rCp1xGbNrReAg6kZZz1rMUjesJyoO3Zt4TJz7bT3weHrIhDiWKCeHukuzhzjmiCOI5zO47bcdAerWlQIWhwW9JFfRBiQ6BvDr9ZeVbbZGRAI8wcORNHTHGLZafexrVjVtdzjkwbsui_44xFX7AwAvtpATM1FK6gCQTh12EGLUo5Q=",
+        "summary": []
+      },
+      {
+        "id": "ws_09586c4b6cc10226006b28113dcaac87d1a85a69a21b29aa38",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "IRS Publication 535 Business Expenses deductible ordinary necessary",
+            "IRS Limited Liability Company tax classifications business expenses Schedule C partnership corporation",
+            "IRS Publication 463 travel gift and car expenses business use of car",
+            "IRS home office deduction business use of home IRS"
+          ],
+          "query": "IRS Publication 535 Business Expenses deductible ordinary necessary",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/puzzles/quizzes/holiday-tax-write-off-or-wishful-thinking-a-whats-deductible-quiz"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/ask-the-tax-editor-december-using-savings-bonds-to-pay-for-college"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-planning/year-end-planning-for-high-net-worth-families"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/retirement-planning/smart-tax-retirement-and-estate-planning-moves"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/usd2-000-charitable-tax-deduction"
+            },
+            {
+              "type": "url",
+              "url": "https://theweek.com/personal-finance/dont-overlook-the-charitable-tax-deduction-this-holiday-season"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p587"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-dft/p334--dft.pdf#page=43"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i1040sc"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p463"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/simplified-option-for-home-office-deduction"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/faqs/small-business-self-employed-other-business/entities?utm_source=chatgpt.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p334?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p15b"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p587.pdf?keyword=Home-Offices#page=9"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p334.pdf?ref=taxcourthelp.com#page=42"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p463?trk=article-ssr-frontend-pulse_little-text-block"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p334?utm_campaign=ugh-taxes-again&utm_medium=referral&utm_source=the-yakity-yak.beehiiv.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i1040sc?_bhlid=5da84603441f72131da1702122a506a1319b26f7&utm_campaign=ask-the-stache-10-17-26&utm_medium=newsletter&utm_source=taxstache.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/faqs-simplified-method-for-home-office-deduction?utm_source=chatgpt.com"
+            },
+            {
+              "type": "url",
+              "url": "https://savebiz.ai/blog/llc-chart-of-accounts"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p587.pdf?responsive=true#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p587.pdf?keyword=Home-Offices#page=3"
+            },
+            {
+              "type": "url",
+              "url": "https://www.itfp.com/pdf_files/%27Deductions%27%20for%20Small%20Businesses%20.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/llc_life/comments/1qgwoxk/benefits_of_an_llc_what_does_writing_things_off/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=IoepMOI0POc"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_09586c4b6cc10226006b2811404aa487d180b9b8d8c3d75b05",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKBFikT7eSSc4CWGWa966nH3D1btbDVtiaNyRFUO-VYR-4Xk_O1euPeAtMJ1TqRw9WO7y40t6G5Inpeb5k3nGL8KSnmhoPaNYx9HbaHKeMFzSPwjJRCo8BPYvGECBVmn1wvYsyBlRPs1bgOIICaWREDhuQOTNDZsFG1AgAD95GIbKuBBA3kk3JWmsID3O8XlnUZpIRe2hHJ85TS3oJiH8AA0AUZadC4rqr1ESjt1jHaSxTZcZBHzmSQeaDHVPaiLX0yDESCyWrzwpNKYiDAoR0F3_znRXwPp-WPC2qzB548QFIRMPGHyMePodtjFKDIplExHAzRr8yEXDJEh5fxxwhBFfO4WpTA-wCIrKV2nqRC8RmvGq-K_1c-ponFUuCuE0WIWxujdChJqXFIOuUiodo5TAknm0odSY3S79-Zw77W-r3eDgCPBx3yRivOiln--B5h0K4PT6_d3vDexPdbi6yKTpOHwb0jRjUHYWXzJRKx_Nv1IJlPNYahB5kSU0I68d42BPG4WhV3SN7MFqEDxlkqZZZTUzKqGqSs8DYJphTMRRra-qYmCoSwtm5rC9HoOZiM8ZV2US6-PDO0j7PGH-OFjExkVwIoVH7jbeYZvNoStguI1PPW6W7LX-LgtGfVPH38yHBKbOLiJZT4W_ocSWMsbyRc2nhRw-p8VNRVuA-H4LQeL361ncJIv5l09GtQHCAYX3gdxiW0mLXpxaw4P-h7Pwg0emxpbR8boG1PeFfyXNjVkZQyYqhCdBzx-aXDpUeXUxn6wVoU7VERyClkNp5AxPyO5xDZ9oIFrQNvXr5zMfk4JwY-0s4pRYL2KOyFdf15fip-_ECb1wqL0PSuDj_kSjd_wkKxW5_b79eQ3VTBpf5CPblqHYZNYmbPb9_9Y4RYcEE64aV6maQsqpLDwXiFa5tfDl15m8CYr3-FLarZ0sQewjkisJ6MZWIXpxhNbbKy8X9f80KL3PlbhTQS65XglOni-ziogBa7Jr5rxedLRvx_bqJNIxr6jh6yleFmvhlRwadRfjxZKU7tGSUsUrRUhuoWGbMQhhoM_kbCXx2WStjHeNUEaGNWpnCAmFBQE5UHTGFHkSgRCYHXqgoqNGhOgVJglyFieT6RfKcpgvToWgZ9R7tCXUjKIEbUXtjdZ8ztjhkwKBNiFZ8zjst-953TY_jmTLeXfjEva3dkkmeKr4I6k6WlTplDSaCPr-OY4uLBMhdZYDbFRwGlrbaGj9aUtSGgMEEop-R7IZERBqfWTO5fJNogTj1XsADpavng-o5NQAHI_A0IG8fgXtW2uruHnYNZsD4bXu4TUDWckk0e184ggniM4pF3v7FnKfPH0ftOh5y1J5rmzzLt6dHdigNw856PH_R7ukCSOoF4kPh52sWyP7cjmTblt5jenkGt8SsMAJLU_SkAGw4DAolN6wq-UEpfr2h7RiePjALcboGsh1TX_FbjTJmaSdgrW3nnPmMNsa_Jn4gJcc5nozoPe8GQDcDEx1_4EuwZ2tEnvPIX8KTEygLZb02YferfnLZDs1N3ciX8s-x4Qq4jBzypVmqC0tVLR3eLqLL9hYrWOUI5f9NOFIgxb40XKuttZbnfLWm5pqtqV4kB6DviPr7L1qQw7lDKSpRqwOoOATMSiYkl9LBa9MSX5-NeZY07S5DKe-hpb7ybjVW4TJbT8UKGsbCtORttvgeFiFFDd04_rC0KrJ5sWHs22NhiLKMbeaLI37rwYADcYHA6an_JQm-syrpZuK-5t139JVHpjBGZJg3pH2JarD_-H30bdsmYfkvnAKB5HEVqQq2U49G7GzKlnbDRGxapW0lWePzDkcXmHFe1z40wJOhsYwrHEJj-nOQpJB6oCzD0uIoydtTRkeognA_7XiqczlVcGjSLGStbpI0qvx_BD0OXIERQkKJyqaenQE4tDg9RxbRdAZv3yfSaQhDmOz1_ct8ms83DFFTmpIh4ERyMhGR55pky2TJb1pfLmgTKShqMwcUjUXGmmT14no_J-RGJiLb2qg75yvjDR2MdaCaSpbL4N8ev6Ug7lj2y2YhXhc9g7pBKK3U6JqEm39JwIvOb4EbTe21rEcu1_dIgVIgcvdpHmmhUKIB5ITtAmONZ46hWorYFGOpsRLlYf9nBdeW0l_mjrp8DRMO6gDFJ2nGt_7vTCDHdVyXcnC9dnIoa9v60ZeQVpjp8dtmv7U5MEFQ_d4cobEBfUaTrg2X-Ip-TGJdXzentSdNE8SsUwxYB_glokm71s6cYr-jbaPnIjyEJ4MqLyrPlgAeQ0G9-Jmu6XfQlNbBokzi8ua9GYDgx1CMjEFqRTo1Mh7BLhe7JP82dFuaA9UU3LajLRO-GLG1x5VA7lMnhq2vOX24lJj-C-ZnlrDBrClqZTb3xXFX6er9G3_vKFx0_IMOhrAQLREhfdWaB9W6ig16tsI-427mbvPcna-B-wtOexBoSQQ2sJ4C2LVsUgjXApFC-7jIbABN1YgE1Ee_fgRFAXoly0wlxM4Sh9yF8cXW7ipaObluLJhENrZWORTPsUvEr5NsnXoN7Lasumb3GYDXw076Da_sBWzrHCS8tWAtGlgx_lgBTUTXaNQ5Cwb_GqjlPP4yzKNTBovmkXcCtH8p_u0ababoZgYpUNMbd3WxovbRXSLWMnLCCjLR3WAmoIgiQL-pF7g4l69-C2KYO_lDElBcKYhNDkkNPiq1-gAzwxbXkROO-AhHx6b8WbyBBZOkr3Jefw1NO8YcJfzl-DVHa2zmHHfhDROkSeIuyt6NBhE7rxq-DZYbxDsUU_rug8OaruglHUPAQZm5rSmVmb0MtQNtXf8RNXbjVZufL1hs5XK2AQPvMeVCpcJh2lWZhXYaZyS_rmcVKIFZHysVeFRb5DsBg5g_d_JfGqmc78DXmn2zmNyoAAizhv1yBUUV77SzvCYemVowD324jta-HNQdC-lBY1Zvdc06ZEJn-Bs7kNoHX-6yyEJGbo7yaENztB0YQQTTjdhq3OkDOtXaoEPERzUsV-Q8abdGuHs-zpEXV4Df8Bz1TUTsz5jC2_GQq-8F269ekYS9q7bisHhfGr4nTMY-pnExOx9nfnytrcXml-KXslNTeyxi2yR-5YQ7_Ld9R9M3w7jqzr8ALY5-tRwaPVl-PxORtyw_fA_6RkX4DE6Fvkw3u0ent8gvVJH1uvlp0ha7o2Rsv8zZ1SLcAMIYaISDNX0-a8p",
+        "summary": []
+      },
+      {
+        "id": "ws_09586c4b6cc10226006b28114115e887d1a09ed4bf98a7386f",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "site:irs.gov standard mileage rates 2026 IRS business",
+            "IRS Publication 535 2025 business expenses ordinary necessary rent supplies interest taxes insurance"
+          ],
+          "query": "site:irs.gov standard mileage rates 2026 IRS business",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/forms-pubs/guide-to-business-expense-resources"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p334?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/forms-pubs/guide-to-business-expense-resources?ref=financial-freedom-101.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/irb/2026-29_irb"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p583"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/standard-mileage-rates?_bhlid=ecf659fab3a99c49ced70cb1a5dd417354a0e850&utm_campaign=ask-the-stache-10-03-26&utm_medium=newsletter&utm_source=taxstache.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p334"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/irb/2026-29_irb?utm_medium=referral&utm_source=smartbills.io"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p583?ref=receiptsai.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p4012.pdf?_ga=1.56947434.1796779469.1473269841#page=126"
+            },
+            {
+              "type": "url",
+              "url": "https://apps.irs.gov/app/vita/content/globalmedia/4491_business_income.pdf#page=9"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i1040sc"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-irbs/irb26-29.pdf?r1eavyzjtuo=#page=13"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p4012.pdf?os=win&ref=app#page=126"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i2106"
+            },
+            {
+              "type": "url",
+              "url": "https://support.taxact.com/support/749/business-expenses"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p334.pdf?utm_source=chatgpt.com#page=39"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-access/p4491_accessible.pdf#page=110"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_09586c4b6cc10226006b28114269a087d1b44af5b6b9ff54a7",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKBFi_IbWTvgZMkSX3Gi8Zmg1dwXKCIj73Fl52vKJrK0SQ1AdawjEHMgPGE4Bg-IWQ2IYAHjfENetDaVS6L6rTgOmWwWB5iGXPkZ2vXq10QEcoLDIi6B5cneNO3OdA-7NNW9D6HVQXF-2D0ahvHDMDS2v8wEwWJa8AEyE4L3hxOShSGZvGNVaJh8mxIIDtRlWhtFupIczFp2Ujcn4Z-trmIzsQrFc-ITagZnlNTTKnLK-J-i9B50uMg9DnPvYfW-VKdp8PXx8cW4OnnFT5m7e4IHdocBjHbW3zXyPt3FE-CHbxTgDg5k8AM1zbjKMwwtM9AXP9tQxfSBf896Y95vJkViYWTS5YgQ53GUfQqXesZFk2bBTR3egcvaqLl-HrAk_6FvWwrA91DRU6QuIANswOi0R7AJnt8z4myTJuVsUvMqBPc1Fp7LVJXGxhJ2OH6to8-rvMzTWVUziABpziCrECPN0IJpCgzjoIaVif2PHO2sSj8IyE3l8TBpIZ0WX51ZxZLnLxQf5ayYSzsBwWB184oumWJ6Uh-D2zZm1wNqQW7P0wO4bLYGJSNRe4bWv5eHClJpjFhY9cv77oe9yp-ogEWO07D1gKU-QRR1V8yshPrz2B_Q8Vno0Tmxo70bJhyHnEeyC7sEarrRN_vn6avPq2pzVaC3ML-_wzPc0mlQtSKPuGE5HY4YeT2vpxxj2DyhObNuYx1v-xFRRQKXeNs9d3wFs9qi59W-RkdpAfdD--e4YNHlWVGp4rVNz-kY_MqLFEec3Uq8hC7FvZ5m-KG0ANfrttZ1cQyhy6SOvchNQeTdSRFr88J2GVzbpOI5aj3w5W1XLKJy0951ZAoNuS_qEvHYVYJ7tpIE6u5fRf3fiEl8EHXYkqETB8fR56V62DGer3US7RSPkHc3Q7I-vNcfsMtwWwCqd51jI2TUtJzvuVT66vBFZc9e572J5L36IOxpsxQE72aY-od4fYCJL4pMo2UU4Lsb2r6GWvofRKrn_NBHxD4zrAeMm3m1pMUe5Z5ExAj_aQCI2TA_9OZE5QpMMI_XkXmQzFdJhKYj5bpqejmcW4neskPd57GH39Cm3qqVwnXi97RfN7-yNEgek_gHKcCWiL_jNFcy5LCJ6bbEjqqhO2XyBDCShhGcMHoY3sDneBCl3RirAECVtoIi9LZ3-ODYKtOkY7zEWMjKUdSB65QewaajHDlTJHwqVY7PNIwS16eT5HjMNxij10Qwq-w3bcZoFe_PByUHX99FILAL6aDQhoJt-3ADmKVgQ-cCeQzRUNs38irzIC8FJ3j1b31XD3PUoDoaaKCTaYJNO1TWpd8q5SfJL7p2wBhHB947B8iYv5kXmnS3jOFjH4piJ07PBHf5Y94_UhrTM3uNHdiuf4NBEpUb-wViZini-p1cPUyRtPrGNJrpvSDviG1R5Pu2l22DUi-oPjfEw1oAsbLUT6x00Hs1CDLXNThQ4M-G-qrTVDAJ4vURBqSpTMqGkbmaFIGcAQRSg-5fqOx2lmVlPfv-LKQldAmShg4CpqqT6hI9kj40hD4-sgjNCWpHuBLlcY3tmH5MSZldQrSYLQKnP1g70kVjJrFASOKDMcP4UfeQGEp7z6ZAgE5pilX3FhN0VlQQW22MLBgJUrAPRuTd3DEhN9e-NyoUYL3dll_PdgpezttqZVFXheAWd01rhDAup70BustDvaAHPHr42WWJi2BLN4foYyDp6wwRkxoo4NM78RBHIviTYgWgIR_1z7517ZhcaoGCY4d4sv8uSUvz5gme3e1_OLI4SLADJkC-wBA-S3MQuVUzQ4NFH2apWu2fhUTWZ4XasQuwa1Xkd9p2sAdh7N4NimLJxGxF2kQddj7s_8JKocIMjUSzN-x3iKFozWEioGfwrbmX9IztUzBHjP0RK6NNQzZlKoW-IZmCnEjce-hI0rEobbXNlVq3uzYLHSwO_Tw6-lzfEVt6_5CDEROyFlmVS4JdSacFG4e0a1VRChlOeAOZkoAhRKJeGcpG7IMKXUretflEn1PcASInqCnlcJM7cY0K1JBJ31LdnOBz5QHUBBKt7t5gSbFg7jqV1xXm7fFY6xKayOTpE5k0fVffcaQM65ZRFBhkbwS8_RIq-qXd9pIxL8HQkoKRIq8UMmqQzvwbV-GuAMGr9IT7oZ4tvlZMLE8vdUH13lKkCut0Db8y06Wr-GZ2TN1QAxG6gU9IpQ_3hdJt1E-SNwhr9rmhk7LsJc7_jvllSWNC7oh2IP7dFs-tWEj2iKkxxrvTOM7givEOXqiCGe3eYPVqrE9lmNXChoN94zOmaBQvBJWmUXHDflhzO3UG92MrC9ju3psWe6eegvqigmIhKmGaVZ9fl6exkwuPPTTVfNBDeqLwnPcHJhSOhpJqed9Fnk0Nn31K1okp5ANwOZrOorNpSFoXZxbmcJA-yeOIQ6_WinLK2xB39AYpsa2Nk8ENkV0dlyOJp77FMzI36gO9qPuVY5ODRR0w1dwwFhdar54eZXG8SvP6MiuJaD8VEua5bgFqWuI_JbNiyswy0aI62dvIGly6Rf8Ypo2KG63WnFfcrRylEXx84DSp8Q0AQO8W8U5qp17V0LPVqgIZznTuwR2xXRZqltWQ8sx8gucgGJigXTKQWoY-ZZjjxau0YBBSkbGKN1K0MP8CDZbwPF2H-Gl8g2rQv3GJKlifexWN6JW6ey2qNlps1strSzJoReL-WKcGap4EUYmdyr6S_DLSRipAUPeBvj_cHDEB98tzBc6xAgP8tGNedwsc0pmpXm8S8cjcG31w08OhMUIffQuJBRFXiVhVtUz8oTIuATe119Z1Ie4Q2E-2J0rXB32xu15VI6uIu59VQv0igzWW3kfGEzwDZ7Npl4rEucBiZj4574HJMtGBgq6mfICmYIw3j9QbC9LxmhKlDBHPARZsebEbGzzPDmHdP80U=",
+        "summary": []
+      },
+      {
+        "id": "ws_09586c4b6cc10226006b281142952887d190a7f25980adaadb",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "IRS business records deductible expenses keep records receipts Publication 583",
+            "IRS Schedule C instructions 2026 business expenses ordinary necessary"
+          ],
+          "query": "IRS business records deductible expenses keep records receipts Publication 583",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/ask-the-tax-editor-december-using-savings-bonds-to-pay-for-college"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/puzzles/quizzes/holiday-tax-write-off-or-wishful-thinking-a-whats-deductible-quiz"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/usd2-000-charitable-tax-deduction"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/recordkeeping"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p583?ref=receiptsai.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p583.pdf?wcmmode=disabled#page=12"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p583.pdf?utm_source=chatgpt.com#page=11"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i1040sc"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p334?utm_campaign=ugh-taxes-again&utm_medium=referral&utm_source=the-yakity-yak.beehiiv.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-dft/p583--dft.pdf#page=12"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p334"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-dft/p583--dft.pdf#page=13"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/i1040sc.pdf?year=2026#page=8"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p17.pdf?custom2=b37a277b-56b1-4f0f-8cf0-f9962747e68b&og1=b37a277b-56b1-4f0f-8cf0-f9962747e68b&tg1=opg_taxrefund&tg5=%7Btg5%7D&tg7=governmentassistanceonline.com&tg9=opgguides.com#page=19"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i1040sc?ref=blog.limewire.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/faqs/small-business-self-employed-other-business/income-expenses?ref=editorialboard.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.florencetaxes.com/post/business-tax-records-what-should-you-keep-to-support-your-deductions"
+            },
+            {
+              "type": "url",
+              "url": "https://kathrynmeyerlaw.com/blog/irs-business-expense-records/"
+            },
+            {
+              "type": "url",
+              "url": "https://startsmallguide.com/guides/deductible-business-expenses/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p334?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.vjmglobal.com/feeds/blog/form-1040-section-c"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/llc_life/comments/1wdbahf/can_i_write_off_llc_expenses_if_my_business_has/"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_09586c4b6cc10226006b2811448ad887d19f34353d1cb7a080",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKBFizCzpOYcd4KNJJ9hAiRyMg-DrPCf7B8bTnnqYlHD-A5lNafRaVHcT0cnuGVv-6V1iqZw7K2dvH9QJ9CTNfMEYnlSIMDO72xdieVMM13kZOxM-JuzfJ72nIuyXBm0uIBSScEbQopolno5lmQxkhf-G3x55tVwwEKq62iQxgJw_ISTX6vxR_2iSTBbZcoBt0a4Og6xCFtlCqCk_53MyoSIeizyjw7cTVA3JdWtqnNAZM4wfZsqj1W8ol6gkuE6OPdKLp8-jgw2k1Qln4Gp4GHYxrHcArA5O3D5iA5houWTYHYcQnUHeMdeRKZoOlVGBFd9kcq7ECFPaGF9fntgFoKkDwNknGSNrEAz2QCNV78SeDUeMCvXsGtFEzi2T6EAinncnrvRV95BBeoBljGkN-B8TFojb2Cu0f5_WRmq1Nivs4q00VWLEIB-kymHwHaVTYxgysXUSjp8iCwDSwt4BO714-XwWN_tzOkwFq2-LymtBKsy3o-HoimNjDDrwGl1-sRrDBD_U7Pa09IpUyIrm1LFCLdIfgv8ape8VL9s3ZXtOnIxVvly7733x-IyswWFgv6adIFuu6p7Hyhn7WI6EVGchIIIaxgUuwHmzDn2Wo6xSz4WaNlYOp8wR_dadKH6mLY0OQ9T_v9ro3FiIJs5j0qZNWJN8JdKfHhMAjbo0-R7PUv0WVjf4bC94gzyP5FeunY6N5mlx8RmgXGxqULZtO9IiaY_LbL26c-4rSsNTvKESvBuxWGROsw0aDudc9XvYPYMeSFxOsuqPtVq1lsxN2mDs_WpskfKWO7jE72BCiPlQlI3flUM12k-fde6b0t3v8JeVIZ7XzzvmlJMyS7s1mW-mzTtD9N3NP2kexUw1X-tiSDNMo4kzSpMTeBDEvnqSJS6wijgTuylwslGrFEXW7r4BvSwxkNhdjRH-e0aTlbpZ06GVBNL9-5XoW3AzxI7l06oqu3v2Qw7m-E-hqGY1D5L0LZSsBrGzVoTOaSRzhEyEIMvX_eGAPBdNPqen_PtQ0P9fFR3B3YSLIb5IuFo4a65DCOYtjI-vGF7bsjAYkojdG48EKsIt1OzFXkU_DaBFPOtJnLoZTSlJSeQIBBIiEIvpQ7O9RoApXj_v3L93n0O1f7a_gbnAlQGpP27rnuZbW8sluXfAAhcpv9bAqTPaxEEgfq9erabNX-92HxyvAJPEQTQEUdtCAnExa3YfbHdxL8BPH5OZm3pmqeKArbpb0BXpHe3mjiyqAiutl-jF2LuN82n_gDvegt7SYaIBF8NWlbQ8eqlTy_uPpG9YCgCrsP0EkyYsn3HTje_4FezmWZsXNp5bH-iseH_B1tVVrbqQ-NsjJX1YFmPKm0lj-fJ5NBnflcgUttmK6n0T8t_YxHMTh4e1P4Cyncsj4GCfDgp2GEZ-IZITw0ZGirb-VdxvHN2Dhsaz7g7BnghpMVCN4ZuU_bXspLClyo-EX-GkEnVofxu_lHefH_A1ueJuwJ7y1i3Bj5ZRBOaNzNJlfAxMLmDfMYHmmyoPmmUFrmfp2UhN6KLe2ZbZyrLGjgRNOiNcXwUFq8odS9tuaVvgee8zmNOr6QuMnD2vkrAVW-Blg8obbI_gmsUS4M97CDi-YJQLQ-8FiJsbTlOmWzxxMWpbEEJ8xR40S6o29PuEcWY5oRGoj_u3ahZX39yQtjUTocEy5S2BFwpnWfn7yaaAG5Y_xOXZGDPqt3FwD__JxzK9dgTucKXq-n53ngYyUYZ5B5LF7sX-1yAONef8jGjpZkoP6tKeDyqJeDEN7ya5yDwK4HfMDsv_kmUWVZem6oA_ACXGF6aLRmZDzM0uWM_9YvhDjHzaJTc5e9VDHp1gSnanDhTFY0uGNTO4ekXwZ8ciTThi2AQAPL-MXkty3AT1RgyPaII2xH76aj0U74g9EYUJbAe7ukHtUvsDdigc1q2zaU28uUJ37D24bfIc6ykGpiMNOJ69eEgbYNr-SMr1N2-Dyb4vr8mUk9rgZH3rSakDXeDyswBSKS8DnN3_tlq1oXvQySbFXTZUI5W8-zXlcUvrdb8uE3Sp5z3_IOSJnXLAIJB9NtLztadBhyUNBleCb2b3_t8cg6jwcJvYK2IpU1nf4jJg_C2kS_02j5aP7aiEQVtDeZSo5DbLR6faGJV4jjY7fBCEBP9kVwuOjL0Ay-c8NiBKxFyUkZLycFx3gok6NJPg35cvFwap7gfewJnb4fOCRLCkQy3m4rsXYMdQepF7RbW7bO5d7kVWDgMtFQ-ZyRRiaY7mGsa65K1NytzoW6qmwem3euuGBFapE9QlE1X_5N4lKVs3uuG-t2rpr7uFt7Y8oZtXXuSbTGkBroK467-Vqk1DMS0y5O4AxHWzz26jwmdm5mqrSgbmDQpVowjIv3WKZiy-4QdR5lxTykf_-AfId4YQWhoGGbbbWBbhcLbEfbHpEhV1joSsUCYhJPcimTEpOn2NAbFaPjgHYHk-Xa9FVvz6leeQlZwUos1s1TtV2d-W10gHK7hBdIRAC-zVoTuFnvz-myGOYeOhQ_eUbyrH77UmL6OZo7yY3C8nFAgubzP4rsBJlIXJcMfVS4mpcDLJnNUAsWJWWFNuTt4d33JZuap3b2KcMZKxHEAq7I3Fl-7Jk_UMty7giepUfcm9RDKBCvHCeJbItwlSkDb7qeLVonRY0ApdIs8tLSKUEEyC_qkEfkrpuH0RoPGlCyqkOLuFjSJCBK68_xQT3mZplE4EhfdtaJ89BC69X9yupKZgINinjggdpJIOTt8euQ2ILgfEU8MpNdGS810ufIwKpev0kJl3LYkOMZRseEkSlgHSCSpkKQGV4xHmaVJn342xDa-flDMXNMd3NkGRxLw_Hg7TShPq7s6GKHTW6-UzUUdqTZSaA8mAEc0UyBRjOkxv_WnB_QrRM2BN-0CwuDB251m0A-ypNVuFxiQMLw9EYIbbCROSUCh8T-_NEMZp-W8K_in7zdsD4M-9I9a0DodunFuvbrc2FBO1j7Rram1wZQRXL7_yqrc0cue38dUkn9S7HFqkbF6MEiDNI6YrJcgWKFLuP-5MVHCQlMGsVCZkzz8KbfUtFRk6x3JGJLoiytIWWC-j4DSQZJOsHWVf02IZ0HdB5mKrKcFu8ki-STLwJZT9MWGoW5FQ7rGe0s7UqWObLElcXZi7Vv3v8io1GD-wfRq-sui9llzZfSFwB-hlSK3RR4-9fadNj95t_UcxrwJSAGssRV6_xlgGKa5bwGoFefvxf5v9_S6swM6CRGi3VpMw186Tz7Uk2cv08Eafd5v5n0380n8qEFq3kj5mwR2t3CL_QuLj2wKSFqoDlOYXQgCCDZ2ErV1xLjN_qmDhch3vYwj-5xvHxBXmYELYahjvMl2v1fEPJMrcBd75jq5GE2gbinedIo5hBtx3AnAyu5jC2TpRZPpUQfimUaet22RofBYQSZYRDwCgCZqUIg10vQgjqFpRbiqppUV4Jd9NDFVTBemxbRa6Ein6Wok01kNNbmtJPAg448IALA3eh8ZMncv8bBUVEVfFoGyLbk0ltcnaimZ1-q44-eayAPTFq2Kn18BJXK8esOZHLgnpBARGh-ccFET8ChMfMydoJaY97DX-SVB0MGAkAQyWf3fVuEwIdoQd_xR9PedFjIylc71VH106PAqap_iGNFWK5xPLoF4cAOCJU255jW_M36z_f02VYlN1doQfNc-D9CNe2yaLd-QlAlI4aih2EGpMjJQe-Rgk0uay_Ns9TcBpyNugmqeOavC_u516XkZI8yZiSIDcfO-s_qZWTZ4RPmnMcpYMomdedroIn9rVZsW9L8AZv2VwH9yoke2T0ybi9UgXSpwty8LKArzZ9Oa25DbptUNoSEh2B2AZaQ9Q4L_Ip3MQojWo_wTHC-4br1p7v6wqyatQtFYYmhvHj_cDO8nko4WPq5qE-Ew5BL1EAf558hVwo0IMFz6cYg32opPsOHO26Cc0xesk9BdspD1kTOT4cFuwMzBybR-kvXezWpNF0NQbqI1JiiVAeP72Q38mvw_xLcnMFeW_0-Zlb8wLO38CTEDEqfnT4xc3WNVyuxvJI8JLEuHnBGX-sYG-S75YO6h2U7O_wWjIbIeJROM-y9-6X9Ti0BAZmLu7bjVutb3Zeesp7UlZSSc7bNVis9WDlDMAZ2wfK550UM0v-aQ4A--jnd93uIvRE032a1Lb-mBdMQXhz7-kS7w9coMF4wQcPgVJhAKeeD6V6DfkxXwQ14dTGUrJMU5e-RG_2UI_0MkLb_L3b3fu8Eb2uzh2qMOouIaalp5RJ2GD9jCbLyi-9wOaokZoPTbmHAaWucplA7ElvLE5C8QXgRGuszN1wEeqUd1bcVE0abnhnAHLBvEIyZSrKC5bzc6mB9vuARsPcIGbEe-U3Zt6xFirZxzeQCL4F_OmkvwQr_qCIiLywH0EvxGjZx_qw-2mHSpBkxzbZOwZlsKQNjIwj8gPCIMDKTL1CGKtFqQIDgCvnmMl6bZ0nWRBAS0dp73xdI5w_oJimWmFa0UYUP29jkgj7xjdOVtKymSMOb7Q5kNm8GvbBiz-9thGWxLH9K3nI58T2THcR2wxZ-tzLtHeomDT30lMMBBBnaTwXihUrwu9tGCLqP-FBAMlY5eRBZleCzghg0QvatcrgaM0VIjuBhnxMHloOTD6EwENTRMCQN0GVNxm2or64VIsOvzA3bTa0VUXbBehDg==",
+        "summary": []
+      },
+      {
+        "id": "ws_09586c4b6cc10226006b2811460b2c87d1ac89964e6850968f",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "IRS business start up costs deduct 5000 organizational costs 50000 amortize 180 months",
+            "IRS self employed health insurance deduction Form 7206 LLC"
+          ],
+          "query": "IRS business start up costs deduct 5000 organizational costs 50000 amortize 180 months",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i7206"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i4562"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p583?ref=landlordsheet.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/f7206.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/i7206.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p334"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-prior/f7206--2026.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://uscode.house.gov/us/usc/119-124/t26/s195/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-dft/i4562--dft.pdf#page=19"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p502?ref=maxedmoney.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.stonevalleyaccounting.com/blog/startup-costs-tax-deduction"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/i7206.pdf#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p5603.pdf?utm_source=chatgpt.com#page=30"
+            },
+            {
+              "type": "url",
+              "url": "https://weconnectcpa.com/resources/business-startup-costs-deduction/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reesetaxwealth.com/resources/startup-costs-deduction"
+            },
+            {
+              "type": "url",
+              "url": "https://www.certifiedmaverick.com/blog/business-startup-costs-deduction"
+            },
+            {
+              "type": "url",
+              "url": "https://bluecloudcpa.com/guides/small-business-startup-costs-irc-195-organizational"
+            },
+            {
+              "type": "url",
+              "url": "https://www.wolterskluwer.com/en/expert-insights/startup-costs-and-organizational-expenses-are-deducted-over-180-months"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_09586c4b6cc10226006b281148716087d1bb942ec035c78339",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKBFiG2x2ARo9ifWFBwXTfZHCY1viSdE1lBh7AcaJDjER6Xu6cPG3vWxMGFFO6d2XI1c3_40Z9ri8WSTpakeQCU4D1kIay195AOM0n_aSFkde_Qtt0tf9AWGCsPJn44ZycnPQ8owHZKJ0EbgEy5kj7OjMPzabW5wSODpnh_XgWJrM0ooJlCiUSWIdgazq9rdrMblunHNOST2bptQXxSpjHGaTLjGr5cFal9n0ROSqgbLh9JZolYtA3EDkUoE01wniKKCfdRALpi5hbVS6hqo6osdf1Cjg39PXEm9o9Ohj6MhSsCp-Xhs07gkbVUXvXE3qpog0RkaBv4vW_HRZj2XEO1Y7GoulLW13e3eGJaubsXxHQfwLFx7XWFVHl24MzPJhiQpDi8ifvsozugXHHcqUVtrMpra4uTyBjDZyAKeEix5dMzbI0mPjdlPWKfs_xp49RcjZ6HHLJYrBhiS1bYpouEPCvTiqZ5ZPl5Nkc8xr7xBaeuRXHfK0cjkBkXyk7CTc8nDs1Yz_dsrUdpuNhJVfsHsf5c2M0uZl7jSJp3ghzbAY-7xylx7SIpdq2rRViK37FUCZcKavabttCVhtfqwK9yel7aN01YdgptLr7pRQpIApr0oTGX5kVkS3Xz6K9EwRhXvnzOhdRb042_zypsHx-nnDDOoY4Rna8YE2Xh2Et4oqrEBoylB9sG0t2CjtdiolS8HeLvqEtqYxdd_pbXECRHvFxIlncq93cZUwaz39HHjUVO3cuH9QmjXMssqBBnen9YuZMmWOsE4B7QiFT4WDeHJ_OIBkffk9KRZSjU3J6-vCFbX-Rc-eK9sKX02vcINUo8YRclclJPS_OFTR-W2UAZuh1qxHMO9uvqAGzTYZnpPP40nQRg7LzsVV5YB_XnfZ16hXgzjwh2TYELT1r8Kht8pzB09yX4VhEIDjOnCWwtQJyOGVmXfecUo-EXyTBmaxKvFz9mPxCGOk2xcvpibbA1uXyOnekkdxwx8LFPBoUKdOMdKjNyZd-UTMf3G1VlGnwoRq18IF5dYRdC-LYAk5VF2fAQz5jZgvxvQb87MvmfnFwm7RKg2lcy0jvogtrWH3Mg7cOzqURUgZmr1XIhlEh_DCNzMYnXoaHM7CwNnItjBA112FyUc4xtbiDt_uLcdG8L8K9vkKHx4SuCFEfalM_7lZDYXiFoPnG_7JJ411toGKhU51h-3A0fXy1OuXFRpqMHM7N13VVExh-NLFrhj_WAY2F-Wv0Spqz5_kIJzJ0jcyjLkLaZypBj7ztSyNsBg8dxXYOYVGJ__wiQ3v6-Fgbat0l9CSEX2GeV5q9qH0acmXuV9LrHsEBNQ68bwS_AdRfIcib294NKUmrHEvk-AiubSAMuYlor3pF1sc3TPhpXlIeZXphkFfnOswDscNE6nxe4LQ-jXMWkypfSc1OXo2dRZQPKt4Xi2l7i8avKtPLFyKZkIWOMm-A4nNbDyd4JchLCblsMxs30mHLqdJJUW2uE7dJYwQkxm3oqbv-5ZrRdEuzoYCiYqtzTQgF0jkklwU17Hde2RnrgbF0dRsiyi-ANZVnOO-VuoRB04itanFCEHTBkSEGNtQ--iov7dl2RtpK-ElClctJx6TuM4JP9JBmZk5Usy-Z-P4T2M3Zyagj4AhJWnN-6CDTkxmAdHwuZNhQ9MJocTJA0BlPpGzrP4RRmIeYww_mD-PmwMh7pSW1khLiE_hEtwwH8KbouNZtfs5D6A4yIuEa5T9iMks76DdQuytLmqQc35FUNlBwWVn5dSIxVaT96NvOn51FzJaGoHbSd3gTmR9VJgID2WJAwRYcv_Og6LlczXxnXI7ESshUpTa-FtBEu1iAYkpp7HBTcO1hyX4t7rNyzJAdRRRCtA0ghB08oGXxEYTpWuWZn0riAxU-Xfby_JDx0JCV_x_X_xuEs757JJ9iqpntbBmOVwEWO1qB7AD-uWoVDHTJtsi-_4fnCekw1ckz-XMNCqyrmTQ_qVory9ePjlVDf2KYr0bt4M_Qtk-9vxb_Pj6vxNOMyqEwnXkJ3i9wOnNySw25qn51CcAf8qsaUmwwfsKKo4uxogrGBkPXO0cC_NDUYtnQuEQikp0GDnbek7tmZXkbLFMMwzuOz8q3jx-4P3VgwhLURvh3TgWd2TO3dLOWDbLgAb4dCsrwEd0CmcZOz9V15a9e-vGKq1mgliR8i-bw4TdZTsScOr2k3LJzVRYjkBdtMmIRsoTbd04N93YiB9Wd-4e9Np_jN2n5YDowVA3t2cYArsjEuJ3P0JCvZmxZoCb4dlovTmKc_OcgKPBJHWpZJa3oywkKN0KF9pcEAIQ2KU9Ze5IoOMVl5Rsdra1yhDwlbgrqFUD-HOpoDTDYKJOfPfxMrRjZe26JiX_iAkpCY_qXcpugRS9eg2llR7DLx2cglM7gBNmJEII1WTAYetBkQl-_i5OJvfeV-sgFaZmHI2U65Uiy1Pa-HKcsC1lfZYaAucPcPrSPcBZbi8DHsh2k4cLQ4TBUvz2euqE7H0io-skxbT2cGxnU_4d6MK0WNW2kqJ0D0KPaPEl5HoGv8IF95Dwu06NCuCGApRmH39-sHMFHCwBAw1XB1-P78K_KH9TliwXPwI2dbeK4HX86cSpsHFairOz3WajznwNFu-nWvLOVVmsscYhdAYsFoHa4aWhgjGlvQA4a0fCb58c9HnDlYoZnmSRBm9hdxlfprFbHRur5pEqKND5BkSmIPTY2WPuy5ZSW920RwWzaKnnHtfH5ANuWViJK2dhPtmtsUFJFtZ5GBVl6mERGLfqhuZAQ5vVa0M-qjnMX-YlAolu-_Y6pUFtZ0BKaDYgKN07wNktcRJaCBvBWi_1UTBpSWssdSWNwNcATJiJXFdzF9yN5iyLHuXCLvKzWcvx7mRAeYpJVJQef6xHoZ-ubZ2_Edrrg-4TFEIeS22_9Qu20KZ_FV16e3MMpnupCbDMrRkkqzPSvWcwNXpK48q3j6IW6NoeOmrVbIfI9M_vP6FxqjDqBGXEMYbvBawixyydMM0R_UoXZhRgzocVtYHizmhTC2T8RVRzMgLN8tP61yv88ITVn2uYr3AYuHe9cT5WHhImMnoPgDBdLVd5eMOohWN8lll2BTBVglGNu_9S2EejwQ3ZhEuRL_7XMlIkh6_UPTIOioSf0ZpqmxGh1A==",
+        "summary": []
+      },
+      {
+        "id": "ws_09586c4b6cc10226006b2811489b9c87d1ad481acc46d2a69c",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "IRS business meals 50% entertainment expenses not deductible 2026 Schedule C",
+            "IRS Publication 463 entertainment not deductible meals 50 percent"
+          ],
+          "query": "IRS business meals 50% entertainment expenses not deductible 2026 Schedule C",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/puzzles/quizzes/holiday-tax-write-off-or-wishful-thinking-a-whats-deductible-quiz"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/usd2-000-charitable-tax-deduction"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/i1040sc.pdf?year=2026#page=9"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i2106"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i1040sc"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p463"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i1040sc?ref=blog.limewire.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/i1040sc.pdf?year=2026#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/irm/part4/irm_04-019-015r"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p4491.pdf#page=99"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/irb/2021-02_IRB"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/irb/2018-41_IRB"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/i1040sc.pdf?year=2026#page=10"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/faqs/small-business-self-employed-other-business/income-expenses?ref=editorialboard.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p463?ref=receiptsai.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.nolo.com/legal-encyclopedia/deducting-meal-expenses-business-travel.html"
+            },
+            {
+              "type": "url",
+              "url": "https://support.taxslayer.com/hc/en-us/articles/360015900971-What-entertainment-expenses-are-deductible"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p334?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i1040sc?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p587?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i2106?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/i1040sc.pdf?year=2026&utm_source=openai#page=8"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p583?ref=landlordsheet.com&utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i7206?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/faqs/small-business-self-employed-other-business/entities?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/recordkeeping?utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_09586c4b6cc10226006b28114aaa2887d1bd97c9f1d45ce852",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrKBFihx_EP8XePDMkjuUA4NS9Hy58Sc-4KSRXruYaOZbp7Pjb_WFGcw2lnNwJmN-42BQFPF5RStdYXRrJZ5i7Y3zcnenxcZ7TMW06-RlIrassI87vniUqvJ3BLSJtRkQlKAg-LOKX15kYiUPsfrY__PPj8vJmykm6rp6Dv9aaOyVcBtXQH27H0A6scGZER4KQ-GbspgKYluAmxi1KwK9ptMGusdYrjUfhZ2ZQFp0v4G_sSZZeC2kc78dl90X8szTEo1jMglED4Yhwqlk0TcePfwYtr9V2nL4fRKsGM44GOwGkKztBJ-HfzpP98iipg9_OgZ6K78x7E5StuuSwRZa10JzXwHnNeY5ObTUZ7T4H90ufcY7bkrtemJMJOpJoNUhW-h8q6H8zyMpjCuSWywxvdTyXJdspTEXvb36YUw5OyXiti6AN9WNIucZQhhyUWan_8l0YJD0xJd-BMKXShM3LxcP5qwMcRm4itHxy9Rg1zmNhm8xv3upIenk1ti6bDHyRqTgL8jtZMsCAtorwxPzqsz13BFWpIM8QT6hXlwTfYdCyx3mKToj-6reOxniy7EdRrJk3b8_NTy9hBkPivKciGADqht6zMgIZiNWeVuGorosbIp8-5BpN41wSfEO7F_yvIN-Fp-Fi2yIR3qcgkTzZkP35o2XaJgROZClCBrG3zTcwAQIRp3E_qHxqDzhMs1Ge25twy-4JU6pmH2XLJurEJMSc-wGFkDBncjLEAKUOmDnosZ-UFrh-9OklmhLqCK95Bt2IkLpVhIQQ6svrD66dAjouA-BWKFMLYy8KhzH15Fur1lkIBfTUBiWUQDCX8sOiz1bTSsxEmDERwOZTNeg5gpNQS35O1mEgWcpJGx541hQHPXonKgsEuz9gffxqY1iISpJ1hG76DHT0AZocGgZXP1RLQLk1SgOjI-lgeDkmWexAAbI4pqKQWZcYaUxpN1kQiZfQIUHgrV-27Onc8P-75y9f5ewq13_ppHI_k0ZSNMVktcmtkjbfZ5CDhxNAPNVlMdRby4WNzUDHQZd-SmMlpSd3WrAgfttH899Ss-aiFEkior8wr71fz8IxON_THSkXGPuhfsCt4HP2Xkm2zqrwl4khAk7BOy6bNXMgBaw9A9GCR1iHytZ_9J791hittvgaIDMzuka-ErvJiYFfdfBKPGJveKZnHzMMhegntqAumyv3bU8s-6v7_STMIdmzYkn0QpaqtlV-MXUTdHqSeip2bOUqzC6bltotSqKOhoYIUfNcOFw_9BxiQUM8jX5UYfSlpJS60q6h8kPx0j_UiQ3j6EoNukMMu1XHZ4uIfeXaUPFl-ZeKND7KhTTe4csbZETqNxv3k_ZUCrTrL8d_6i-sOkfPaAUUR-iUJ-B7U7myG5v6VDpi3rGB1VbhpdTI8Rk0viNrOuhPryBXRb55awzlc3CZymVoGnjmA4GjGJEVLDOYPYi7hf64RxbHbZSEzjpgFmvaxySRAH3eV6y2SnWLDvMfHncIEe3k3GqAUv2Ty1sf8praGw8PQ-lw6E-1ZOAa7fQD2KulWR_bXoTgUNYKgURJOtFPaCFCTfvmu01hLZi1KYrnNswcyglQVBE0ax68GryZFt6TGUvC5oBUAmdPtWRjjfWStRwxcF93unkdNxDD3qaEG2LIm23hLa3ZuWJE62hSl0PRYCx5AUXRWC4HfmWHdw5kFHkwgC4Glkr6H_AO3J1gp_2XBIwBFs2pTDB0RzRZHGdrKLubPmuwnRh5SkJRHDkdbvDcS0xK-BjpZgTM1gRNrDezrVFeZ9n166UbNzDNIns09mxYol4s4n_Wt6_fSdxgHUGkWoHfjtyCl_VTgtbi3DdjMYDgRTQvxKsPRq09VPyX10UTKKK2p83xLnNub9kvhcoHlofZ6qqZvhP2OdsBcirOKkEYgCgyuRgKSe5mA1RzTcFMVSfpwbtl9FKKZ5wQmxdsim9pE7E8IH9I--qHWs0iypf5Jy9zDneieJORG9nymStVofNW1zomP5f4CUYTPP7MADUX1VkNZc2uVu08Pl6DKEN_BlQuaXR6t6g40Kn8lJO3NvV2gp-pkfNfj62lAYQpBf-4rZ5uN31pD96jEh64bKeSi6qmDXHfzYdHxrH9GVAyyn60FqMy2ckR9njfkehuLUYF5JXUZEWDzmrqOy5draGlyhU-vVowugAOCz22z8KhYvG9PCDfmMCEezjfp8HqIBMy0DnQ4Y7c8Bf9yWIfblnPgLdQJ31vlCJez9GE_yHuk9k79796QyWurYLLtLAx49VqeS-R-MejQ0fuCP55Lqzk6ef-arRbt-5nuBGxj1Un3YkFwZD7RiX2Ww5VzpDvJK1a4hJtorYCLQH-Iz1U1pcOcPX70zyPTA1NDR62sY7KRuVXjy9yEEgw1uH_d7t1RioNH7hy2kOn6DXmM377QyFt6527ZqU6D28Uawqsac0IDTY1hE8DkXXfD8qVnTwQmOci1wxXgKiLcYKwAtmXjhvs9JxoL3n7tnIBztwW35k4GPy70j20xmbwXDgsu5j6bJJ9H0dTgWhU_ntgcDoQE_B4OpRA7Lssxg7bATzkXYssrqOaIJ63_FJFP4u9uiZz4hszfvvNTPjP_1eNzVY0UvQZtkjxEnuyoWQvIrSvJOatlqZUgqVLTvbZH8qmVepMy0O1O505exI2uVVramgzEU2foBMPbMIiS68DkjLutm93gz2GE5qQXLNrsDz2RBEbddH9_MV8jPNj6G0Kp7biJ0tmF5oy-GpvJtrLiebtmN-dJYDInSXUZOg6JyrFw7BrrbALrTPznpKQK0X-Vp_bwzZzBWdpdyjhpUUW8_V5dtAxKdBVYncmcC_UKvIiVKk5YyF0xgcAcEiQr1nEIhIH1tPm9iuPqcYpIKse31L_fAcf36_mnnGkgvOKrqLxWWZDtW8_56lSzKG54QKYTCZl2UBUzC1tqW44FSWJN67oqV4EqGTMbdAFA3Gsz2sjPgnBBNADgEbT15tPdmqMXZWFwK3ZFkMzBLeaugPdIL06mOuZKvl_SXs2PuKzRuDXWwxqxVf_SqtW-Rt0f8Lrs4zp4oppkAhE4zL73Qo93srr-36fc7Z50GqI1_0imN379jEOnWg73Ki95EoAICCHxxU4krUD0hdvitWXQKYj4ixyyzoqzFiP-FHXetNQCjLz2EF9xWO1XlNSnoaJrwHzrbIuZrj9k_HYqHsP7FIOiMss2JqQ1BAKzuy3uuH1Rx76sURpmhYfIdOe0mopvmJu1kcLAsEWNooEVrdkGFuY3d53EjOb5w7jTtUQCuwHZRuL3oChD5InijtFlEeNJovMdqQ-CtIHCBwNaFVcJqmX66nmm_oRS5MSFyal4W1M4ZQTp2tM0qNf0S6Rcr-1VvPZtsuSKQTUcBAh6tJ9P78qGawE9KhEdr-SKm6VfTrEHLXxrzcXNVjjkiTFJc1LowXkkKC-6ovzzImxzuAY0m4m1GqFISdGbGhWIyMXnQ5OkuwMPHqAq8nH75x48YbmPgn28lQBY1XSF5VtYdYjBUp3eW7ih2Jd--Yfa_br2qXgjP8kAg3DSPMxHHBf1X5YMxwTXVUR2VR8I5TyTImmwPXa4FlwJl7V_r7B0AeRlTJNfdTYYlz20ur4ZzPsBu1VzIQRIvko7vJUd8J5ZFGRWyNTWYRQk3Y48vtsKpxr3CpkBJzvDrB3c7df9i38bXOdH5EmJ7jsrGLX77M8iO0UuK2mPSI4_I44a4Pduv4oI3lks_IOcBPGVEQ54Movw-91m42nQUTho_6bNgPmnR67-B8qeIIBzYpEbXnRdlNGbYq1nAe9AerFy1r0mXjzPP-aAVATD8PnNPxohgpFnu1f9DrcV-ih0Hi1ZNO2unvf6-XaicMlp3COPVaLOzo_avHDkc5KkMUWYKLpT2MkZRtmpwF5v-n6wtcmrSKY9b3ct0t9LD30o11xO2usIdShA5HWa8Bl4P3rqOUKhTCNc7yjycNc2BQRroLKwtWw27lilYv6ysJpdf2-sVWElntvsOEwN9U1ye-XZ1G_I_HxQwFtD2Y7T5Zwyc_TDoHZcKsVVg6vq9Kt36uaap2h-eDR3VlYBfu0PjdDU-eLd1gvx50iF4OaZdZpD2kf7faJ-hZ6H7zdLCtuzaQrsx4uwnNthatwr0ZAUxofWvTy4shR4hzknMcn_crotKKxPjCrKYaP5dJxsCEnxvXuMAVKTuKYEB5rH9Y1p20UI_y-xraSQ3anZkPy49NOxOd9s-kwgeGtnXobwf4Hw5dq-XREzH0-25fruoaWl0k4OXuAtMSUJvVIFMDfnSbhfy2h_FL2g_Q0SIhPRwya9wkmEbU8yXZPzSoAPcWk0vhe_neFilqhy2ledjiNQK_xKO48gcgVvhiUnmwONt-VvKxzRcSQ0pLsdOVRb9SBUsq-dkj6LYg-SIAfn4E6MwT0R_Bi6FAWbUL1oxTayStkSEwOzKLVX2VoNEDYybRjvyEWGtmg8G2L1i-P_JMfJr4t41pt64w0r-109vTgI_gEJaiFIWRyfmA_osFZsUlcW44JV0MEZeghN3vYLsFu7C8KBWz012ZJJp70RHIWe0mP-4d3vU7vjF1I6TyyGc9AxxZx9viIH01FXCKQphMxQ_nzI_ZtdMrxQiPkvI34LPi3DfNUX-cyt00LuoZfJMN0ZLYvnt2tJ-ctue8ruJVtgzRXaanv8E4CGwhUeqccXNS_O1_3gd9F9DjvFUiH6iZxHtJKZVWHwMAy5uRzMjCuE7UgJKjUvkFeCO2oixxP14tF4lrpeWb9MjbDe4HOaXC_YdR8qFw5sLUWvZSlnaaZeoB3rhPgxTOXjIDnR3mjONjLdy2GwWH09nruLFRrC_0Fo5QLR_eqUBNc2zAoarLBrxWPsmstjPpQ6WYelsInDctFvLFu9KzpTE--_dfXYoS95M_Dlu0zPWXMFhnW3MYOXmyighgJviGiNUn1zBlm13x6g-Q1gUjWEwuUcOZsEDOeBOpaDR9s3FOMocLNkNScYKa7TaDGH5hVYvu-_LDeNqNG-MH3GQoTKpJqJ0YmGADjLg_Emq9nRHmaPdcWAJk2vItASC2qxpP-Mzwlc_gFjTPva7SHFLGUfnPJ8F6WnckfDtrix8fxF3ye_2bQba4zeM8TuczCLiJeZsnAYPhD_eQRu4QI_mhw3PqrS-xOhN3STzkkoMDxzlxA0sqRokcZxYFW3LDApZaNz7p6UM_5odbdU5wIFNPZiB-VUnbQxkkhAvc1y4TCHmNmMwkgbb90COQpf3VxIHbDRLBKIl1DtYTH2OeGhn1uo7hYwtMv_zCiNcoJJx05GwQyCQ0zdQ0vxtnvvZHA25PBk24JtiOM5OYqf8WxNyoZy_B1RdD4W55h-RFoASBzpRTj7_-GTY-vlCxoB4RceVE4XCHMbWF8IbRmMVDHyFwFVAbM8v5vuDVNJxxwVNY0EO93DFY_IZkN8vrjGejIrJ29eDhMGoov5LIueXKN_X9RiNKUuPmIu0jU2oPcuCTAiWk20RXU28RWATvZC1t6nbSwUS9jVij1xGEQVsu6RX7cSYWfb-KVP2Crqawvfdk1vwerdq1ch46g85giSZaOTo-8-dr9cSgUc3Uyzb-GxieFKAY9XWr4xB-8m-90zP1EoBHpQCHh2euHXC6ccQSRO02nOm7pBO52DLrffNZJyh8GOr76Mba8k7WPwVWfMqsRgkLfOPHxJaPwQiPGtnxbdA15sgCknuip8eF7T4oOj9ot806rUhxxtvTU1jrO18BrDKNEjiXSimadLYGrKzQAhIRuIBFMiEzfOkMS-MCV1zC1QP7baW-hgbddI8BUtxCnH5E06VkCUKsPp_rG3anlw8c_j18ZV0rVd8oE6Z_PDAktCCjy07xjUvzrlNxsfzomdBnNc64McRB_ugzqNe7eCIKDnSlR393xc6kVNW3hnV44ei1KARsVdYnn-dzC2Dz8z7Y0KS5UstmHEqThpo1eibB7dPqsRhtlVYxsMXw66HaPcciG0WWxC0szbM-nu7-ZLgqHNiXq2IXx0ZIA8u9yMBkmDbefDr7vQgtr9dR_52BVSPNVFfUycLnL_ZoZdbRQNgWmL73jyrTOhnJvR3UfxVH7IX2wzqWynrq2gx2GgpT4lywHD7jqnmyrKXQQQo4gBSsf--YHXss350HIpy7FdfS1G9TSm6vczmjTJvUqt9P_NknLSbPnKqjC7wok-WNpIlvzxgJNpP7VmWLkA8KrLVvOKkx8QysfWFD5BLSs20nBXzD9mC-q55S30xidu50j3RJ4-jNTAd6arWCHnf9n5owvpIe7b99_65v5DT3gXz0vth-HqJcWPLh2Gxco4NCAKTzEIC2m3eVyMW337ZPswgRKLBx9DIIjyZyMJnZ-cc8GSO3Q41UCqnbrsbEXeOotZkCqvFGSGumfNWgO_T90d2votKvODizyn132SQgtSWgVarH35X_ZmPX0ihXpkaCHSlClOE6axlgMTNob1gk1mJ3P9t5S04BykpKxI_jTuV8b-SlFnvljSn6g_VKWW8MBFroy_x3F_r4ApugS96I0wwKm1TyGWyC6h5Xvq8j7R-UsOAoKnIe47N52ziMFZvFHDViGIWX7WsRiK1pcmM-JG1jK3wP4x_FwX3rX6qt3MbDJE5bNpDcJMMbezqXJuO4PY3dL6QDwzlt24au8BecewhYPG_BoXpb74n_7LyB0It6gf0FE-h5_ty30Tp1WyEjJKbbIVwUH0i3KXpfaUwAEoDehq3xLaZ68iMVJ68HPFZlcOvM52wgedpXDrSd3_eJIC75Vqn_kzyPZMlV_94YRsk76J0SPoqpbMYWHaeDJdEBUL3YvJ3NKJttFynQHvNbYHmiyrJTLG11JrAd-kSKPCRhXUZm8gYFrlS70xs5A3a2eY4hTnEz7qvDpnZwSTqPEDXSTLkG3EzP5-CKBtRoKaPXAiGOhiAlzr3AX2NEk-3c6viYsfMLJIRHctQrLTLRhWqzoFkqc0DOGYpKj8PURg9GltUCaez3Pcg7L2biW1xqQBrC_iSbWnPmMV_UEMhuVRVxAwfZRZnP4jYnXvSPz4PLlaAqAHAziMjKX2lYJBge5FSNihoxmKF4ZcsljsU0I6IKzzONoqd6BfitiZ8PlrR0un45RslHpxVVnaPmdXUeYFqwH4AdzSj7Pzs_C5Qx14Ghs1XHCt8IPWuYgGdroXuvp8-4Mlp4ooPAHgiwZEfXzYXOIAmqt67UYrmNamlCR6U5Fe8skplLXeR7IpkPXE9QzPFkMzuka-iPDIevM_L8zbC6Z6uGIdv10CC9lwPNFWxLiDhLw63C3osQFoaL_RK5x4I4MnIlWjQT9gEo9ah1ojLrfVq8iRsAwiKfloKgL28TDwg75i-vGoKQXxMgNPZWNp4krrXGcmTd2G39GfjQS-GDWCuAFANGXoHjhzvMFUwNsgfLnFGYIc0K3lw1rCpxcukH3L21ZSgOk0L5XhYHYQ9fhPmwA1YF8OAVm2Y6b4nnnWusQUoIWsDASdEMXs7zAC2GjoLdTQh8IT8DdVPywrJPbu_HpNYLaRqQSjgiPUCXwJz-flvtJWgRjKJ_hXZ-QRPbcb3fBUJSWOMOY35S79hh8mDFOcHoqgDLDF0eJ4Mwh-mpEHPPbJY8JPdhbIAbx-56gA7yVrFOOiImonbX3FLK6Srd-5ybR8fmKXE0nCpcb2Z0INuAMoO84-i5-e0C0ELLFHYU6oYPdhrJG0fJ5j5n50ES-ehGqwNKuNx0Q6QhSWXtqWwIOPOqm6ePdA4x15LIQ2N6yktx8qnwUgHQu7L-7vztd7RPSH_snnBkHgnEQQ4yk6Q-CJqHTqXAcpqjafz-jNqrnoXfMF40u8p34epnPmtuP03xbRwZbNR3Ku54TBR5U9n7_aOKc7p3D9QBgBrHBGzxWXGZafgI6DTNXYl5gwkzeKRJWiwpVAnEsRosKySGpiO616kqVXxnbBzZ9uIQJeO7rmf0JdHzDsClD35-lEWev3mkpQBrFO5prOzulWVxDem50FFY6TbYPenaSI4uABCTM8Lb6g1T67-MW7aOZkmh2r46jBH_nFmsD16ANkGpNwk0xbOOLySnF7_ca5SlNbd_esrBZtPL3XP3UdzN0JJVfIwI2s4E4SJPanNc_r6QHSE5ClSBRbsKX64rGtf2wnks8E5c6EbIwDUAxTn9alavvwmKSJH2Q_4g9w9kF6pDMquCEhkPXWFNJvHz9xSieDgYi6v_aJSkkmXqGIGl69Xg8MdUmC-cjpWBCW6pg41un2pW2_Z2n5VScoogbafHnEiK2307SALdbyJPeftL0jHwW1xgJDWoA572rTP87FgLEISYJlVu-T-I1Oot3CC157ZU3DZ_8u79hc8yylsHynGEuOrOFTLoATusQ07rFxXiL97gvoEClqMObzwtlurJdfxVdi4abHGPDzlyFICRnltropcErxnK8WKXj3W_5zmdrAMLh-BPV8NkbcOpIbepMj0hXv7J9d1UiYQk7tGA1uSwkks0vpwpeVXl7zswQMDjkwi2uzT5-8GztvY9f6V184Ve1pH5hE76-JRmG4t1Oj6gfNgZrWPvc08QQUBY0QeR13mw3JuXZSZOojXXXxi5lTgkzGkVxPvqez1vTWwbWUdyqTGelz6ZfS3Bz5NYzrGZb2PeofBl5Ilof1pLZGD2oYmksmW_quCoAFxeq-KlyD0zLimfBuTxn-Wbdd_vAHso1uroB9IUDtWffID4r9aEr7-P-Asjlyd9_DGEoms0gO08d5dPtsmfZmm_DaOM4bNE6Te2VB5r9neGMXC3Aoz078u6pK_B6ja-uqUgUeaKu2-XHyr88zmWb57Mk1-WsYsB8xkawJw6vh9KIse5ITiTJKYlQtKpCr0mR4sSZttG6E0T8tDgCMjsJmad2y6vC4Jt85GgwWDHw_4uYqcF3UpvJqczsc3Rrl5TUMCDqv5D9UPy0KyEYVaQwHIrgmdOoGOLDA7KVMmCBTmf93lVc9MJhxyHK6ApeSphj6gtbRn1oMWvVnhQD7V5kb5VkML19E-_Oh8_axcMkhHDf8fzeHNoMhLjUt6SCrm3GpMCPLwJ7eGfsglJRg_M0hPJLmlw47FY2WAds--crJOTG6_P4cyTZmqyQbRPWYBwdcSBJ7KIG6nQ_C-2dkgiPb-EJ-Hosxh9Y0J9DOxQci13_1-mp-RDpVpg7f1nS3LIV52WH9S2alzkfqhS81M5bX68SidgAFA_F8ctHFDHZGimXpGTriZXsZrHPEcb_Z8xnu58JufwDZcsMOs5QXJ8-SFs7rG7yydbt-Yx8IFKjMhpGYWKeQ7dYWPtuUCawCQEyiFdg0WJfka3BRJIzNnUgBS4abXMlILSW1qC7NlXPLnmO8lCfYHAhF7wBHs_UNJTiosso_kmrafC6Yjnu0IYAeMMSO8Pz5MpbSIGaB1PUSWS0zYjli3kSurw6j9to9HHZopGLX3ypvIgUhbp-Sgx6bG2qBCiBRv2cgWdhk2Qqs3nw5Cpg089ym824MjomX_H8Si8WFjssdx3aT--USfi8UacsxWM7gZ6_G1fj38ueVsi6JhB0kVxBdlsCEH2EyjJ51cSaeAgXn4sxCQgaaOR3n2Z3W58S_JZtwg9SPISFdOgeOflSYU-xQrsLyOnW6Ft2VXGcdz3Z--QTTVgopzTfPIvs2vnW78azTayvq3fvT6MXlzNBPxILX5_rQvB-WsUrH57K_43b1VBPNdnHl3RduUeJvW5yp-ZJBAxoS2sfFELS5ZtjLqFQPOqI-DyT6Eu0EMEN8va7ZGwvMD1ZdRwLMxHOhYybew66Cr5UifX8kT-HALKE80-oyNWWWYudzj0MEQUanxx04Ieauot0xCIAoquxpdcXg85N6a7ilU2A2XkuD2oHdSMaGioCZ2T4D-QGVhFPg0e_Ve8YZNmfVMnV1AnQc7GpVx85jB3X1yOxBNR4tsOcEs-0p4Ext2Z7I0nC7IYg0aYRJH1Fq8KjM3VEemgA1eDDwpHKV7AjVWMCzW-ViIaA4M1pDH9WFmr2Lt2xVMkAE-5O6BwpFcxZdwIvh7Jt6wAtvucVCB-Qcd_ryqgEgaOGOSHPwMPJdFTbhobEtiZQQuWKTfUOPIKB7rkxjsNXW8ox8un3OZepNjtsiW-srkYBhe_T4D7LY1qbZSO1VRWgWFWfE8vD2ErpFaYvYHKPEqQodcp5JH-upvz7yLj1X4a5Q1-kfTJjeIHPOomGp4DSgSdXYrnJBvy3i1Kw64E6pom_Qg_Ao15mN-cPykMvRAUGJeyj-TXA0dgvB0CuXbGqWeHNEk3DH2pKCbn7uk0d6Z2f23t2iLVbnHaJynH3H4sL13YRgZCcHjiuHrt6vt905AeW7u46nv4D4J-E0c_c8cMYZ1PAY4AC_GhPCJAc3KVYOkRZmD4wTSL1g_ggxYLYSGWD-lP3bQZbn9DKOwmlSEKGcVNhAmyJz91zyLUQvjufrxJWE-QdrZYqwRrL1VoJRg082LxhFCagwe8EkNHVnfxB2NYFSWC9LIdvmLG99sny4LEjKepVw6YCtCACp69oRAOdknV4OZ-DNduLb9_qoT1yFGSEOvsUnoDbmzZUkJk7N4Zl-7YHI1HFnxXFacNyvVcZqS2YKskIf3uM9ldVsnsuN-8v6B7FCW4htD0ZX-ZN3V8w1k4JdlyjZ1GOJRfFnY6VgiqwqYEdbOpd_txLn-M3qNjXwB6KR-3p8wpWxGW8eiDFhsm3-Az-d48XKhei3eqBJABuFSDbfkd0Jelq96HTvIwGBxmu8mwqt-dQ5YJrvQ43avbMAMU4y9J4U9UjC5vVCt0E60RdRR-WWlfanr-5DnDmirtHFRG95eLmN_May-P6riHshnxL7g1FAHf_xK29085ioC4T3827pEnOpVvY_zi08mtswO58gnKGkbTr9TtAjxPwakFDmODrO4sZPvgr_gZco_HfLaOdwVBwg8XXSJE22_wnh656Jm11iSMi_KVFCU23e6wnJYDBihZACWkLCicLnRtsUHpgbya1mka4PSrAbuhQ5x4hlzs9-mT0bHirO5ICJAce0LtgDwke10uhdMCf7Wrq4Jeg4RmVCN1zk3fbhwrrxCCih4Ci11KeCQ7E1Ar8AxjnnOaO60iKE8G8f-gRh_Mdp1JAingbrjKAhK8YDjBCumJbVAQL0cEnPPT-0P4Q3q2pOze2700LPGGbiemJnvU-9uEyl7YGCsQngaux_qUoiXddDbS-879kL-LssSYDmMELaTuvvGGBMXfAVEbgPRAIpuIBMS-P5I5fCGmg_6yO1eBF7t7kgArjbHSrhK51NzTYeNTF-Dc9pE_S74ZfCb4MDcvrTvX7aGKVmzW0-RKqHDSxA8NUAaecfvofb6GQUgOP12et4QZZ-NdqDKbUCE7824xTAwR8-mAKAeeUy3zUJ6_vA7D-xIQRYR_8pbKL6J79zysRKwGc99mT2oAimbx4yxrI6KUMVWoP6Z_zpOmUE6c7RHnYzOdBGdkpolEukS7WmpvScn4xxxwH1ke9IeMwY8njvMmaRw35wTKJ-zM4zJRQDU07aPkkVQWX0WDiJZyjuqjuAhQopd5b8ClSCcBUHs8XlPxOwygCQ0VYIXs5HELjeg7SSoRIaZzuqsqQSMKNo6HDnhCNnWi5pzmc11HDLFLRpZxcuf98hZSaBwcUaLz_7LwKMEMww7kHwegCyR_t5FtpIRF-F4HCuWLRNRRH3Ehtplsur9zzCAjO6NN-pdPSaJvM6epLJ2r8w-TVsKQs-wvK6StjRTt6QzgpT7p9-CHb7ShkzBbK7ZZdho_xO94nGneeB4wox1wmNYpJfqMrfgUGYXv9OOLpfUtGFzccsJaWJ6rRjhVWfT3Sn0gt4xr7lqnNh5QtXQjm7oAYoQ==",
+        "summary": []
+      },
+      {
+        "id": "msg_09586c4b6cc10226006b281152e09887d1847503307a252a44",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 479,
+                "start_index": 411,
+                "title": "Publication 334 (2025), Tax Guide for Small Business | Internal Revenue Service",
+                "url": "https://www.irs.gov/publications/p334?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 995,
+                "start_index": 924,
+                "title": "Instructions for Schedule C (Form 1040) (2026) | Internal Revenue Service",
+                "url": "https://www.irs.gov/instructions/i1040sc?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1536,
+                "start_index": 1468,
+                "title": "Publication 587 (2025), Business Use of Your Home | Internal Revenue Service",
+                "url": "https://www.irs.gov/publications/p587?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1875,
+                "start_index": 1806,
+                "title": "Instructions for Form 2106 (2026) | Internal Revenue Service",
+                "url": "https://www.irs.gov/instructions/i2106?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2268,
+                "start_index": 2197,
+                "title": "Instructions for Schedule C (Form 1040) (2026) | Internal Revenue Service",
+                "url": "https://www.irs.gov/instructions/i1040sc?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2484,
+                "start_index": 2416,
+                "title": "Publication 334 (2025), Tax Guide for Small Business | Internal Revenue Service",
+                "url": "https://www.irs.gov/publications/p334?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2705,
+                "start_index": 2614,
+                "title": "2026 Instructions for Schedule C (Form 1040)",
+                "url": "https://www.irs.gov/pub/irs-pdf/i1040sc.pdf?year=2026&utm_source=openai#page=8"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 3423,
+                "start_index": 3332,
+                "title": "2026 Instructions for Schedule C (Form 1040)",
+                "url": "https://www.irs.gov/pub/irs-pdf/i1040sc.pdf?year=2026&utm_source=openai#page=8"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 4056,
+                "start_index": 3966,
+                "title": "Publication 583 (12/2024), Starting a Business and Keeping Records | Internal Revenue Service",
+                "url": "https://www.irs.gov/publications/p583?ref=landlordsheet.com&utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 4365,
+                "start_index": 4296,
+                "title": "Instructions for Form 7206 (2026) | Internal Revenue Service",
+                "url": "https://www.irs.gov/instructions/i7206?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 5541,
+                "start_index": 5433,
+                "title": "Entities | Internal Revenue Service",
+                "url": "https://www.irs.gov/faqs/small-business-self-employed-other-business/entities?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 5936,
+                "start_index": 5830,
+                "title": "Recordkeeping | Internal Revenue Service",
+                "url": "https://www.irs.gov/businesses/small-businesses-self-employed/recordkeeping?utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "For a U.S. **LLC**, deductible business expenses generally are costs that are **ordinary and necessary** for the business—meaning common in your industry and helpful/appropriate for operating the business. The LLC form itself doesn’t create special deductions; the tax treatment depends on whether your LLC is taxed as a **disregarded entity/sole proprietorship, partnership, S corporation, or C corporation**. ([irs.gov](https://www.irs.gov/publications/p334?utm_source=openai))\n\n## Common deductible LLC business expenses\n\n| Category | Examples / notes |\n|---|---|\n| **Advertising & marketing** | Website costs, ads, branding, printing, sponsorships that are truly promotional. |\n| **Office expenses & supplies** | Paper, postage, software, subscriptions, small tools, business apps, books used in the business. Materials and supplies are generally deductible when used/consumed; longer-lived items may need depreciation. ([irs.gov](https://www.irs.gov/instructions/i1040sc?utm_source=openai)) |\n| **Rent / coworking / business property** | Office rent, storage, equipment rentals, leased vehicles, etc., if used for the business. |\n| **Utilities, phone, internet** | Deduct the **business-use portion** only if mixed personal/business. |\n| **Home office** | Deductible if the space is used **regularly and exclusively** as your principal place of business or where you meet clients/customers; you can use the actual-expense method or simplified method if eligible. ([irs.gov](https://www.irs.gov/publications/p587?utm_source=openai)) |\n| **Vehicle expenses** | Business mileage or actual vehicle expenses, but not personal driving or commuting. For 2026, the IRS business mileage rate is **72.5¢/mile Jan. 1–June 30** and **76¢/mile July 1–Dec. 31**, if you use the standard mileage method and qualify. ([irs.gov](https://www.irs.gov/instructions/i2106?utm_source=openai)) |\n| **Travel** | Airfare, lodging, taxis/rideshare, baggage fees, and other business travel away from your tax home. |\n| **Meals** | Most qualifying business meals are **50% deductible**; entertainment is generally not deductible unless food/beverage is separately purchased or separately stated and otherwise qualifies. ([irs.gov](https://www.irs.gov/instructions/i1040sc?utm_source=openai)) |\n| **Insurance** | General liability, professional liability/malpractice, property insurance, workers’ comp, business auto, cyber insurance, etc. ([irs.gov](https://www.irs.gov/publications/p334?utm_source=openai)) |\n| **Professional fees** | Accountant, bookkeeper, attorney, payroll provider, tax prep, consultants—only the business portion. ([irs.gov](https://www.irs.gov/pub/irs-pdf/i1040sc.pdf?year=2026&utm_source=openai#page=8)) |\n| **Banking & payment fees** | Business bank fees, credit-card processing fees, merchant fees, payment platform fees. |\n| **Contract labor & wages** | Payments to employees, contractors, payroll taxes, employee benefits. Owner “draws” or distributions generally are **not** deductible compensation. |\n| **Licenses, permits, taxes** | Business licenses, regulatory fees, state/local business taxes, employer payroll taxes. Federal income tax is generally not a business deduction. |\n| **Interest** | Business loan interest, business credit-card interest, and business-use portion of vehicle loan interest, subject to limits. ([irs.gov](https://www.irs.gov/pub/irs-pdf/i1040sc.pdf?year=2026&utm_source=openai#page=8)) |\n| **Equipment, furniture, computers** | May be depreciated, deducted under Section 179, bonus depreciation, or de minimis rules depending on cost, use, and elections. |\n| **Education & training** | Courses, conferences, certifications, books, and training that maintain or improve skills for your current business. |\n| **Startup & organization costs** | You may generally elect to deduct up to **$5,000** of startup costs and up to **$5,000** of organizational costs, reduced when those costs exceed $50,000; remaining costs are amortized. ([irs.gov](https://www.irs.gov/publications/p583?ref=landlordsheet.com&utm_source=openai)) |\n| **Self-employed health insurance** | Owners may be able to deduct eligible medical/dental/vision/long-term-care premiums, but this is often claimed on the owner’s personal return via Form 7206 rather than as a normal business expense. ([irs.gov](https://www.irs.gov/instructions/i7206?utm_source=openai)) |\n\n## Expenses that usually are **not** deductible\n\n- Personal expenses, or the personal portion of mixed-use expenses.\n- Commuting from home to your regular workplace.\n- Owner draws, member distributions, or guaranteed profit distributions.\n- Most entertainment, amusement, or recreation expenses.\n- Clothing that is suitable for everyday wear.\n- Fines, penalties, illegal payments, or certain lobbying/political costs.\n- Capital purchases unless depreciated or validly expensed.\n- Hobby expenses if the activity is not operated as a real business.\n\n## How your LLC reports the deductions\n\n- **Single-member LLC**: usually reported on **Schedule C** with your Form 1040, unless taxed as a corporation.\n- **Multi-member LLC**: usually files **Form 1065** and issues K-1s to members.\n- **S corp LLC**: files **Form 1120-S**; owner-employees may need reasonable wages.\n- **C corp LLC**: files **Form 1120**.\n\nThe IRS treats LLCs differently depending on their elected tax classification, so the same expense may be reported in different places depending on your setup. ([irs.gov](https://www.irs.gov/faqs/small-business-self-employed-other-business/entities?utm_source=openai))\n\n## Key rule\n\nKeep receipts, invoices, mileage logs, bank/credit-card statements, and notes showing the **business purpose**. The IRS says records must support the income, deductions, and credits reported on your return, and employment tax records should be kept for at least four years. ([irs.gov](https://www.irs.gov/businesses/small-businesses-self-employed/recordkeeping?utm_source=openai))\n\nA good rule of thumb: **If you would not have spent the money but for the business, and it is reasonable for your industry, it may be deductible—but document it.** For specific treatment, especially for vehicles, meals, home office, health insurance, and owner pay, it’s worth asking a CPA."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "auto",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 5
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 31229,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3712
+      },
+      "output_tokens": 2529,
+      "output_tokens_details": {
+        "reasoning_tokens": 1191
+      },
+      "total_tokens": 33758
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

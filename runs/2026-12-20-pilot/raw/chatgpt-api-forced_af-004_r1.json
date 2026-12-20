@@ -1,0 +1,159 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "what is ebitda and how is it calculated",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_0d75c716b7ade161006b2810c73b8087d1a6ccf58ccd4bb26e",
+    "object": "response",
+    "created_at": 1797787847,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1797787852,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "ws_0d75c716b7ade161006b2810c7e7fc87d1a50827ecdfdc2801",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "calculator: 100000 + 20000 + 5000 + 15000 + 30000"
+          ],
+          "query": "calculator: 100000 + 20000 + 5000 + 15000 + 30000",
+          "sources": [
+            {
+              "type": "api",
+              "name": "oai-calculator"
+            }
+          ]
+        }
+      },
+      {
+        "id": "msg_0d75c716b7ade161006b2810c9913c87d1ab58367f8ec7c54f",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "**EBITDA** stands for **Earnings Before Interest, Taxes, Depreciation, and Amortization**.\n\nIt’s a profitability measure used to estimate how much money a company makes from its core operations before the effects of financing decisions, taxes, and certain non-cash accounting expenses.\n\n## EBITDA formula\n\nThe most common formula is:\n\n**EBITDA = Net Income + Interest + Taxes + Depreciation + Amortization**\n\nAnother version is:\n\n**EBITDA = Operating Income + Depreciation + Amortization**\n\n## Example\n\nSuppose a company has:\n\n- Net income: **$100,000**\n- Interest expense: **$5,000**\n- Taxes: **$20,000**\n- Depreciation: **$15,000**\n- Amortization: **$30,000**\n\nThen:\n\n**EBITDA = $100,000 + $5,000 + $20,000 + $15,000 + $30,000**\n\n**EBITDA = $170,000**\n\n## Why EBITDA is used\n\nEBITDA is often used to compare companies because it removes the effects of:\n\n- **Interest** — how the company is financed\n- **Taxes** — differences in tax rates or jurisdictions\n- **Depreciation and amortization** — non-cash accounting charges\n\n## Important limitation\n\nEBITDA is **not the same as cash flow**. It does not account for capital expenditures, changes in working capital, debt payments, or other cash needs. So it can make a company look more profitable than it actually is."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 4628,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 413,
+      "output_tokens_details": {
+        "reasoning_tokens": 84
+      },
+      "total_tokens": 5041
+    },
+    "user": null,
+    "metadata": {}
+  }
+}
