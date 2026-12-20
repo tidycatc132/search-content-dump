@@ -1,0 +1,46 @@
+# search-content-dump
+
+Research repo for two goals:
+
+1. **Compare AI answers across platforms.** Send the same prompt to ChatGPT, Gemini, Google AI Mode and Google AI Overviews (more later), record each answer with every variable that could explain a difference, and note what differs.
+2. **Build industry content indexes.** Collect the pages those answers cite (and the top organic results next to them) into a per-industry index, then pull the page content.
+
+The first industry is **accounting/finance**.
+
+## Layout
+
+```
+schema/run-record.schema.json   one record = one prompt x one platform x one repeat
+prompts/<industry>.csv          the prompt set, with stable ids (af-001 ...)
+runs/<run-id>/
+  README.md                     what was run, how, and what was missing
+  records.jsonl                 one run record per line (see schema)
+  raw/                          untouched tool output, for re-parsing later
+  comparison.md                 the differences noted for this run
+index/<industry>/sources.csv    every cited/top URL, deduped, with which prompts and platforms surfaced it
+scripts/                        helpers to validate and roll up records
+```
+
+## Variables recorded per answer
+
+Every record has a `variables` block. Unknown values are `null`, never guessed.
+
+| Variable | Why it matters |
+|---|---|
+| `capture.method` | An API answer, a logged-out browser and a logged-in app can all differ for the same prompt |
+| `model`, `model_mode` | Platforms route to different models (Auto vs Thinking, Flash vs Pro) |
+| `thinking_level` | Reasoning effort changes length, sources and conclusions |
+| `web_search` | Whether the answer was grounded in a live search |
+| `fan_out_queries` | The sub-queries the platform ran; the main driver of which pages get cited |
+| `logged_in`, `personalization` | Memory, custom instructions, search history, earlier turns in the chat |
+| `location`, `language`, `device`, `app_surface` | Google answers in particular change by geo and device |
+| `plan_tier`, `temperature`, `system_prompt` | Free vs paid tiers and API settings |
+| `repeat` | The same prompt run twice in a row can differ; repeats measure that noise |
+| `other` | Anything new we discover goes here, then gets promoted to a named field |
+
+## Scripts
+
+```
+python3 scripts/validate.py runs/2026-12-20-pilot/records.jsonl
+python3 scripts/build_index.py accounting-finance
+```

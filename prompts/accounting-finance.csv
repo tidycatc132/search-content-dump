@@ -1,0 +1,11 @@
+prompt_id,prompt_text,intent,audience,query_style,notes
+af-001,best accounting software for small business,commercial,small business owner,short query,brand-heavy; expect product lists
+af-002,how to calculate quarterly estimated taxes for self-employed,informational,self-employed,short query,YMYL tax; expect irs.gov
+af-003,cpa vs bookkeeper difference,informational,small business owner,short query,service comparison
+af-004,what is ebitda and how is it calculated,informational,finance learner,question,definition + formula
+af-005,how much does a cpa charge for small business taxes,commercial,small business owner,question,pricing; local intent possible
+af-006,cash basis vs accrual accounting for small business,informational,small business owner,short query,method comparison
+af-007,roth ira vs traditional ira which is better,informational,individual,question,personal finance YMYL
+af-008,what business expenses are tax deductible for an llc,informational,small business owner,question,YMYL tax
+af-009,how to prepare for an irs audit,informational,individual or business,question,YMYL tax; service intent
+af-010,best way to pay off credit card debt,informational,individual,short query,personal finance YMYL

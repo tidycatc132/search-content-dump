@@ -1,0 +1,110 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/tidycatc132/search-content-dump/schema/run-record.schema.json",
+  "title": "Run record",
+  "description": "One prompt sent once to one platform, with the answer, the sources it cited and every variable that could explain a difference from another run. One JSON object per line in runs/<run-id>/records.jsonl.",
+  "type": "object",
+  "required": ["record_id", "run_id", "prompt_id", "prompt_text", "platform", "captured_at", "capture", "variables", "answer", "citations"],
+  "properties": {
+    "record_id": { "type": "string", "description": "<run_id>/<prompt_id>/<platform>/<repeat>" },
+    "run_id": { "type": "string", "description": "Folder name under runs/, e.g. 2026-12-20-pilot" },
+    "prompt_id": { "type": "string", "description": "Id from prompts/<industry>.csv, e.g. af-001" },
+    "prompt_text": { "type": "string", "description": "Exact text sent, after any per-platform rewording" },
+    "platform": {
+      "type": "string",
+      "enum": ["chatgpt", "gemini", "google_ai_mode", "google_ai_overview", "perplexity", "claude", "copilot", "other"]
+    },
+    "repeat": { "type": "integer", "minimum": 1, "description": "Nth time this prompt ran on this platform in this run (to measure run-to-run variance)" },
+    "captured_at": { "type": "string", "format": "date-time" },
+    "capture": {
+      "type": "object",
+      "description": "How the answer was collected. The method is itself a variable: an API answer is not the same as the consumer app answer.",
+      "required": ["method"],
+      "properties": {
+        "method": { "type": "string", "enum": ["serp_api", "llm_api", "browser_logged_out", "browser_logged_in", "tracking_tool", "manual"] },
+        "tool": { "type": "string", "description": "e.g. SE Ranking SERP API, OpenAI Responses API, Claude in Chrome, manual copy" },
+        "tool_task_id": { "type": ["string", "null"] },
+        "raw_path": { "type": ["string", "null"], "description": "Path to the untouched raw output in this repo" }
+      }
+    },
+    "variables": {
+      "type": "object",
+      "description": "Every known factor that can change the answer. Use null for unknown, never guess.",
+      "properties": {
+        "model": { "type": ["string", "null"], "description": "Model name as reported by the platform, e.g. gpt-5.2, gemini-3-pro" },
+        "model_mode": { "type": ["string", "null"], "description": "Product mode, e.g. Auto, Instant, Thinking, Pro, Deep Research, Fast" },
+        "thinking_level": { "type": ["string", "null"], "description": "Reasoning effort / thinking budget if exposed (none, low, medium, high, or token budget)" },
+        "web_search": { "type": ["string", "null"], "enum": ["forced", "auto", "off", null] },
+        "fan_out_queries": { "type": ["array", "null"], "items": { "type": "string" }, "description": "Sub-queries the platform searched, when it exposes them" },
+        "logged_in": { "type": ["boolean", "null"] },
+        "account_label": { "type": ["string", "null"], "description": "Label for the account used, never credentials" },
+        "personalization": {
+          "type": ["object", "null"],
+          "properties": {
+            "memory_on": { "type": ["boolean", "null"] },
+            "custom_instructions": { "type": ["boolean", "null"] },
+            "search_history_on": { "type": ["boolean", "null"] },
+            "prior_turns_in_chat": { "type": ["integer", "null"] },
+            "notes": { "type": ["string", "null"] }
+          }
+        },
+        "location": {
+          "type": ["object", "null"],
+          "properties": {
+            "country": { "type": ["string", "null"] },
+            "region": { "type": ["string", "null"] },
+            "city": { "type": ["string", "null"] },
+            "source": { "type": ["string", "null"], "description": "How location was set: ip, google_ads_geo, account, explicit" }
+          }
+        },
+        "language": { "type": ["string", "null"] },
+        "device": { "type": ["string", "null"], "enum": ["desktop", "mobile", "tablet", "api", null] },
+        "app_surface": { "type": ["string", "null"], "description": "web, ios app, android app, desktop app, api" },
+        "plan_tier": { "type": ["string", "null"], "description": "free, plus, pro, team, enterprise, api" },
+        "temperature": { "type": ["number", "null"] },
+        "system_prompt": { "type": ["string", "null"] },
+        "other": { "type": ["object", "null"], "description": "Any newly discovered variable, keyed by name" }
+      }
+    },
+    "answer": {
+      "type": "object",
+      "required": ["present"],
+      "properties": {
+        "present": { "type": "boolean", "description": "False when the platform showed no AI answer (common for AI Overviews)" },
+        "text": { "type": ["string", "null"] },
+        "word_count": { "type": ["integer", "null"] },
+        "brands_mentioned": { "type": ["array", "null"], "items": { "type": "string" } },
+        "format_notes": { "type": ["string", "null"], "description": "Lists, tables, product cards, shopping units, follow-up chips, etc." }
+      }
+    },
+    "citations": {
+      "type": "array",
+      "description": "Sources the answer cited, in display order",
+      "items": {
+        "type": "object",
+        "required": ["position", "url"],
+        "properties": {
+          "position": { "type": "integer" },
+          "url": { "type": "string" },
+          "domain": { "type": "string" },
+          "title": { "type": ["string", "null"] },
+          "also_in_organic_top10": { "type": ["boolean", "null"] }
+        }
+      }
+    },
+    "organic_results": {
+      "type": ["array", "null"],
+      "description": "Google platforms only: the classic blue links on the same SERP",
+      "items": {
+        "type": "object",
+        "properties": {
+          "position": { "type": "integer" },
+          "url": { "type": "string" },
+          "domain": { "type": "string" },
+          "title": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "notes": { "type": ["string", "null"] }
+  }
+}
