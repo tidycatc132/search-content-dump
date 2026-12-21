@@ -35,6 +35,7 @@ Run 2026-12-21 about 15:50 UTC, twice: with the model's default thinking and wit
 - **It searches for prices and "best" lists.** Every searched prompt is about cost, rankings or certifications. Advice prompts (how to choose, red flags, CPA vs bookkeeper) never triggered search.
 - **Its sources are small firms and blogs, not the IRS.** Cited domains are mostly small CPA and bookkeeping firms and comparison blogs (bluecloudcpa.com, fraimcpa.com, usenino.com, taxstra.com, countsure.com, misparbooks.com, ambersbookkeeping.com). Gemini cited irs.gov zero times, while it was ChatGPT's top source. Its fan-out queries are close rewrites of the prompt, sometimes adding "2024 2025", unlike ChatGPT's "official" and `site:irs.gov` steering.
 - **Many sources per answer.** When it searched, it cited 7 to 16 pages.
+- **Closer to Google than ChatGPT is, but not close.** 24 of Gemini's 95 citations (25%) rank in Google's organic top 10 for the same query, vs 52 of 60 (87%) for AI Overviews and 6 of 169 (4%) for ChatGPT.
 - **Longest answers.** Average 674 words (default) and 764 (high thinking), vs 634 for ChatGPT and 433 for AI Overviews.
 - **Overlap with AI Overviews.** taxstra.com and bpa.tax appear in both Gemini and AI Overviews for the CPA-cost prompts; reddit.com shows up in Gemini (high thinking) and AI Overviews but never in ChatGPT.
 
