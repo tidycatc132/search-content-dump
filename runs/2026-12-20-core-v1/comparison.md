@@ -1,6 +1,6 @@
 # Core set comparison notes (2026-12-20)
 
-24 prompts about finding a bookkeeper or accountant. Captured: Google AI Overviews (23 of 24) and ChatGPT via the OpenAI API (gpt-5.5, medium reasoning, search left to the model and search required). Gemini and AI Mode not yet.
+24 prompts about finding a bookkeeper or accountant. Captured: Google AI Overviews (24 of 24) and ChatGPT via the OpenAI API (gpt-5.5, medium reasoning, search left to the model and search required). Gemini and AI Mode not yet.
 
 ## Headline differences
 
