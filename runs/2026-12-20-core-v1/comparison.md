@@ -38,4 +38,4 @@ Run 2026-12-21 about 15:50 UTC, twice: with the model's default thinking and wit
 - **Longest answers.** Average 674 words (default) and 764 (high thinking), vs 634 for ChatGPT and 433 for AI Overviews.
 - **Overlap with AI Overviews.** taxstra.com and bpa.tax appear in both Gemini and AI Overviews for the CPA-cost prompts; reddit.com shows up in Gemini (high thinking) and AI Overviews but never in ChatGPT.
 
-Caveat: Gemini source links are Google redirect links (vertexaisearch.cloud.google.com). The environment blocks that host, so the real page URLs are not resolved yet; the domain comes from Gemini's own source label. The index lists these by redirect link until they are resolved.
+Gemini's source links are Google redirect links (vertexaisearch.cloud.google.com); `scripts/resolve_links.py` has resolved all of them to the real page URLs.

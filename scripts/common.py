@@ -38,12 +38,22 @@ def post_json(url: str, body: dict, headers: dict, timeout: int = 300, attempts:
         time.sleep(5 * 2 ** (attempt - 1))
 
 
+class _NoRedirect(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, *args, **kwargs):
+        return None
+
+
+_NO_FOLLOW = urllib.request.build_opener(urllib.request.HTTPSHandler(context=_ssl_context()), _NoRedirect())
+
+
 def resolve_redirect(url: str, timeout: int = 20) -> str:
-    """Follow a redirect (e.g. Gemini's vertexaisearch grounding links) to the real page URL."""
+    """Return where a redirect link (e.g. Gemini's vertexaisearch grounding links) points, without visiting the target."""
+    req = urllib.request.Request(url, method="GET", headers={"User-Agent": "Mozilla/5.0"})
     try:
-        req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": "Mozilla/5.0"})
-        with _OPENER.open(req, timeout=timeout) as resp:
-            return resp.geturl()
+        with _NO_FOLLOW.open(req, timeout=timeout) as resp:
+            return resp.headers.get("Location") or url
+    except urllib.error.HTTPError as e:
+        return e.headers.get("Location") or url
     except Exception:
         return url
 
