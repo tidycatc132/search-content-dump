@@ -1,0 +1,56 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "I'm a freelancer behind on my taxes. Who should I hire to help me catch up?"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ],
+    "generationConfig": {
+      "thinkingConfig": {
+        "thinkingLevel": "high"
+      }
+    }
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "Catching up on freelance taxes usually involves two separate challenges: **organizing messy financial records** and **filing late returns / negotiating with the IRS or state.** \n\nBecause of this, the right person to hire depends on where the bottleneck is. Here is a breakdown of who you should consider and who you should avoid.\n\n---\n\n### 1. The Best All-Around Choice: An Enrolled Agent (EA)\n* **What they are:** Federally licensed tax practitioners who specialize exclusively in taxation and have unlimited representation rights before the IRS.\n* **Why hire an EA:** Many EAs specialize specifically in **tax resolution and back taxes**. If your books are somewhat organized, but you haven't filed in a year or more, owe penalties, or need to negotiate a payment plan (Installment Agreement or Offer in Compromise), an EA is typically the most qualified and cost-effective choice.\n* **Cost:** Usually more affordable than a CPA or tax attorney for standard back-tax filing and resolution.\n\n### 2. Best for Complex Business Structures: A Certified Public Accountant (CPA)\n* **What they are:** State-licensed accounting professionals with broad expertise across auditing, financial management, business strategy, and taxation.\n* **Why hire a CPA:** If your freelance work has grown into a more complex structure (e.g., an S-Corporation, multi-member LLC, having employees/subcontractors, or multi-state income), a CPA can help clean up past returns and structure your taxes going forward to minimize what you owe.\n* **Cost:** Generally higher hourly rates than an EA.\n\n### 3. The Secret Money-Saver: A Catch-Up Bookkeeper\n* **What they are:** A professional who organizes your past income, invoices, bank statements, and expenses into clear profit-and-loss (P&L) statements.\n* **Why you might need one first:** If you haven’t tracked your business expenses and have multiple years of mixed personal/business bank accounts, **do not pay a CPA or EA $200–$400/hour to categorize receipts.** Hire a bookkeeper who offers \"catch-up\" or \"cleanup\" bookkeeping first. Once your numbers are compiled, hand them to an EA or CPA to file the returns.\n* *(Note: Some EA or CPA firms have in-house bookkeepers who do this at a lower hourly rate.)*\n\n---\n\n### Who to Be Cautious About\n\n* **Tax Relief Companies (the ones advertised on radio/TV):** These national call-center firms often promise pennies-on-the-dollar settlements. They usually charge thousands of dollars upfront, outsource the actual work, and rarely deliver what their salespeople promise. You are almost always better off hiring an independent, local EA or CPA.\n* **Tax Attorneys:** Unless you are facing **criminal tax evasion charges**, a formal fraud investigation, or taking a dispute to U.S. Tax Court, an attorney is overkill and far too expensive for standard unfiled freelance returns.\n\n---\n\n### Recommended Next Steps\n\n1. **Pull your IRS Transcripts:** You can log into your IRS online account and download your **Wage & Income Transcripts**. These show all the 1099-NECs, 1099-Ks, and W-2s reported under your Social Security Number for past years.\n2. **Find a practitioner:** \n   * Search the **National Association of Enrolled Agents (NAEA)** directory at [naea.org](https://taxexperts.naea.org/). Look for someone who lists *Tax Resolution* and *Small Business / Self-Employed* as specialties.\n   * Or search your state’s CPA society directory.\n3. **Ask the right questions during a consultation:**\n   * *\"Do you have experience with freelance / Schedule C catch-up filings?\"*\n   * *\"Can you pull IRS transcripts and handle correspondence on my behalf?\"*\n   * *\"Do you provide bookkeeping cleanup, or should I have a bookkeeper prep the P&L first?\"*\n   * *\"Do you charge a flat fee per unfiled return or an hourly rate?\"*\n\n*Tip: The IRS generally considers you back in \"filing compliance\" once you file the **last six years** of unfiled tax returns, so don't let fear of a decade of paperwork paralyze you before speaking to a pro.*",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 21,
+      "candidatesTokenCount": 926,
+      "totalTokenCount": 1938,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 21
+        }
+      ],
+      "thoughtsTokenCount": 991,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "nEspa_rQG6b5-sAPoOKq2AI"
+  }
+}

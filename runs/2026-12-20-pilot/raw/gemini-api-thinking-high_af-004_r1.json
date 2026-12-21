@@ -1,0 +1,56 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "what is ebitda and how is it calculated"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ],
+    "generationConfig": {
+      "thinkingConfig": {
+        "thinkingLevel": "high"
+      }
+    }
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "**EBITDA** stands for **Earnings Before Interest, Taxes, Depreciation, and Amortization**. \n\nIt is one of the most widely used financial metrics in corporate finance, investment banking, and equity analysis. It measures a company's core operating profitability by stripping out the effects of financing decisions (interest), jurisdictional tax environments (taxes), and non-cash accounting expenses (depreciation and amortization).\n\n---\n\n### Breaking Down the Acronym\n\n1. **Earnings:** The company’s net income (profit) at the bottom of the income statement.\n2. **Interest:** The cost of servicing debt. Adding this back allows you to compare companies with high debt loads to those funded entirely by equity.\n3. **Taxes:** Corporate tax rates vary significantly by region and year. Adding taxes back isolates operational performance from tax planning or local tax laws.\n4. **Depreciation:** A non-cash expense that spreads the cost of physical assets (like machinery, vehicles, or buildings) over their useful lives.\n5. **Amortization:** A non-cash expense similar to depreciation, but applied to intangible assets (such as patents, trademarks, or software).\n\n---\n\n### How EBITDA is Calculated\n\nEBITDA is typically calculated in two ways using data from a company’s **Income Statement** and **Cash Flow Statement**:\n\n#### Method 1: Starting from Net Income (Most Common)\n$$\\text{EBITDA} = \\text{Net Income} + \\text{Interest Expense} + \\text{Taxes} + \\text{Depreciation} + \\text{Amortization}$$\n\n#### Method 2: Starting from Operating Income (EBIT)\n$$\\text{EBITDA} = \\text{Operating Income (EBIT)} + \\text{Depreciation} + \\text{Amortization}$$\n\n---\n\n### Step-by-Step Example\n\nSuppose Company ABC reports the following figures on its income statement:\n\n* **Revenue:** $1,000,000\n* **Cost of Goods Sold (COGS):** -$400,000\n* **Gross Profit:** $600,000\n* **Selling, General & Admin (SG&A):** -$200,000\n* **Depreciation & Amortization:** -$50,000\n* **Operating Income (EBIT):** **$350,000**\n* **Interest Expense:** -$30,000\n* **Pre-Tax Income (EBT):** $320,000\n* **Income Taxes (25%):** -$80,000\n* **Net Income:** **$240,000**\n\n#### Calculation:\n* **Using Net Income:** \n  $$\\$240,000 \\text{ (Net Income)} + \\$80,000 \\text{ (Taxes)} + \\$30,000 \\text{ (Interest)} + \\$50,000 \\text{ (D&A)} = \\mathbf{\\$400,000}$$\n* **Using Operating Income:** \n  $$\\$350,000 \\text{ (EBIT)} + \\$50,000 \\text{ (D&A)} = \\mathbf{\\$400,000}$$\n\n---\n\n### Why is EBITDA Used?\n\n* **Apples-to-Apples Comparisons:** It allows analysts to compare companies within the same industry that may have different capital structures (debt vs. equity), different tax rates, or different accounting policies for asset depreciation.\n* **Valuation Multiples:** Investors commonly use the **EV/EBITDA** ratio (Enterprise Value to EBITDA) to evaluate whether a company is overvalued or undervalued relative to its peers.\n* **Credit Analysis:** Lenders often look at ratios like **Debt / EBITDA** to evaluate a company's ability to service its debt.\n\n---\n\n### Limitations of EBITDA\n\nWhile popular, EBITDA has major drawbacks that investors should keep in mind:\n\n1. **Not a GAAP/IFRS Metric:** Because it is a non-standard metric, companies can define and adjust it differently (often called \"Adjusted EBITDA\"), potentially masking poor performance.\n2. **Ignores Capital Expenditures (CapEx):** Companies need to replace equipment, machinery, and software over time. As Warren Buffett famously quipped: *\"Does management think the tooth fairy pays for capital expenditures?\"*\n3. **Ignores Working Capital:** EBITDA does not account for changes in inventory or receivables. A company can have high EBITDA while simultaneously running out of cash.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 11,
+      "candidatesTokenCount": 990,
+      "totalTokenCount": 2008,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 11
+        }
+      ],
+      "thoughtsTokenCount": 1007,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "GUspa-2IBZOQjrEPlYWS8Ao"
+  }
+}

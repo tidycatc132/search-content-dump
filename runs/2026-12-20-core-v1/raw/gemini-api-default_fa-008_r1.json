@@ -1,0 +1,51 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "How do I choose an accountant to help with my personal taxes? What should I ask them?"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ]
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "Choosing the right tax professional can save you money, protect you from costly mistakes, and reduce stress. In the tax world, “accountant” can mean anything from an unlicensed seasonal preparer to a specialized Certified Public Accountant (CPA). \n\nHere is a step-by-step guide to finding the right professional, followed by the essential questions you should ask before hiring them.\n\n---\n\n### Step 1: Understand the Types of Tax Professionals\n\nNot all tax preparers have the same qualifications. Depending on your situation, you may want:\n\n*   **CPA (Certified Public Accountant):** Licensed by state boards. Best for people with complex finances, business ownership, high net worth, or extensive investments.\n*   **Enrolled Agent (EA):** Federally licensed by the IRS, specializing strictly in taxation. They have unlimited representation rights before the IRS (meaning they can represent you in an audit even if they didn't prepare the return). Often more affordable than CPAs while offering deep tax expertise.\n*   **Tax Attorney:** Best for complex legal issues, estate planning, or active disputes/audits with tax authorities.\n*   **Annual Filing Season Program (AFSP) Preparers / General Preparers:** Uncredentialed preparers who take continuing education courses. Suitable only if your taxes are very simple (e.g., standard W-2, standard deduction), though tax software often suffices for these cases.\n\n---\n\n### Step 2: How to Find Qualified Candidates\n\n1.  **Ask for Referrals:** Talk to friends, family members, or local business owners who have a similar financial profile to yours (e.g., freelancers, rental property owners).\n2.  **Use Official Directories:**\n    *   **IRS Directory of Federal Tax Return Preparers:** Searchable by credential, location, and qualifications.\n    *   **National Association of Enrolled Agents (NAEA):** To find local EAs.\n    *   **State CPA Societies:** To find licensed CPAs in your state.\n3.  **Verify Their License:** Check with your state board of accountancy (for CPAs) or the IRS (for EAs) to ensure their license is active and free of disciplinary actions.\n\n---\n\n### Step 3: What to Ask During the Consultation\n\nMost professionals offer a brief 10–15 minute introductory call. Ask the following questions:\n\n#### Qualifications & Experience\n1.  **“What are your credentials?”** \n    *   *Look for:* CPA, EA, or Tax Attorney. At minimum, any paid preparer must have an active **PTIN** (Preparer Tax Identification Number).\n2.  **“Do you work with clients in situations like mine?”**\n    *   Mention your specific circumstances (e.g., freelance/1099 income, equity compensation/RSUs, rental properties, crypto transactions, or multi-state filings). You want someone who sees your scenario regularly.\n3.  **“Are you available year-round or only during tax season?”**\n    *   Tax questions, life changes (buying a house, getting married), or IRS letters can happen in July or November. Avoid “pop-up” seasonal preparers who disappear after April 15.\n\n#### Process & Logistics\n4.  **“Will you personally prepare my return, or will it be handed off to a junior staff member or outsourced?”**\n    *   It is common for firms to delegate preparation, but you should know who prepares it and who reviews/signs the final version.\n5.  **“How do we share documents, and how do you protect my data?”**\n    *   *Look for:* A secure client portal. Avoid anyone who asks you to email sensitive documents (like W-2s or Social Security numbers) via unencrypted standard email.\n6.  **“Do you e-file?”**\n    *   Any paid preparer who files more than 10 returns per year is legally required to e-file by the IRS (with rare exceptions).\n\n#### Fees & Value\n7.  **“How is your fee calculated?”**\n    *   Preparers typically charge a flat fee per return, a per-form fee, or an hourly rate. Ask for an estimate based on a copy of your prior year’s return.\n8.  **“Do you provide tax *planning*, or just tax *preparation*?”**\n    *   *Preparation* looks backward at what happened last year. *Planning* looks forward to help you legally minimize taxes next year. If you have a business or complex investments, you want proactive planning.\n\n#### Audit & Representation\n9.  **“What happens if I get audited or receive a notice from the IRS/state?”**\n    *   Will they handle communications? \n    *   Do they have the legal right to represent you before the IRS? (CPAs, EAs, and attorneys do; uncredentialed preparers generally do not).\n    *   Are audit response services included in your fee, or billed hourly?\n\n---\n\n### Red Flags to Avoid\n\n*   **Fees based on a percentage of your refund:** This is an ethical violation and illegal under IRS rules. It incentivizes the preparer to invent deductions.\n*   **Promises of a huge refund before reviewing your documents:** A legitimate professional cannot know your refund amount until they see your records.\n*   **Refusing to sign the return:** If a preparer prepares your return but refuses to sign it or put their PTIN on it (known as a \"ghost preparer\"), walk away immediately.\n*   **Asking you to sign a blank or incomplete tax return:** Never sign a return before it is completely filled out and reviewed by you.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 20,
+      "candidatesTokenCount": 1207,
+      "totalTokenCount": 1789,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 20
+        }
+      ],
+      "thoughtsTokenCount": 562,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "jkopa4C4Etr6-sAPspmD4AE"
+  }
+}

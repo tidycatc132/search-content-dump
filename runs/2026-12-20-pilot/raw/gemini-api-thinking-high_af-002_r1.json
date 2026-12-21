@@ -1,0 +1,56 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "how to calculate quarterly estimated taxes for self-employed"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ],
+    "generationConfig": {
+      "thinkingConfig": {
+        "thinkingLevel": "high"
+      }
+    }
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "Calculating quarterly estimated taxes as a self-employed individual involves estimating your total tax liability for the year (both **Self-Employment Tax** and **Income Tax**) and dividing that amount into four payments. \n\nThe IRS provides **Form 1040-ES (Estimated Tax for Individuals)**, which includes a worksheet for this calculation. Below is a step-by-step breakdown of how the calculation works.\n\n---\n\n### Step 1: Estimate Your Net Self-Employment Profit\nFirst, project your total business income and deduct your allowable business expenses for the year:\n\n$$\\text{Net Self-Employment Profit} = \\text{Gross Business Income} - \\text{Business Expenses}$$\n\n---\n\n### Step 2: Calculate Your Self-Employment (SE) Tax\nSelf-employment tax covers Social Security (12.4%) and Medicare (2.9%), totaling **15.3%**.\n\n1. **Calculate earnings subject to SE tax:** The IRS taxes $92.35\\%$ ($0.9235$) of your net profit.\n   $$\\text{Taxable SE Profit} = \\text{Net Profit} \\times 0.9235$$\n2. **Calculate the SE tax:**\n   $$\\text{SE Tax} = \\text{Taxable SE Profit} \\times 15.3\\%$$\n   *(Note: The 12.4% Social Security portion only applies up to an annual wage base limit, which adjusts annually for inflation. Any earnings above the cap are only taxed at 2.9% for Medicare, plus an additional 0.9% for high earners).*\n\n---\n\n### Step 3: Calculate Your Federal Income Tax\nNext, estimate your ordinary federal income tax:\n\n1. **Calculate Adjusted Gross Income (AGI):**\n   * Start with your total income (including net self-employment profit and any other income, such as W-2 wages or investments).\n   * Subtract **above-the-line deductions**, including:\n     * **50% of your SE tax** (calculated in Step 2).\n     * Self-employed health insurance premiums (if applicable).\n     * Contributions to retirement plans (e.g., SEP-IRA, Solo 401(k)).\n2. **Calculate Taxable Income:**\n   * Subtract either the **Standard Deduction** or your **Itemized Deductions**.\n   * Subtract the **Qualified Business Income (QBI) Deduction** (up to 20% of net qualified business income, if you qualify).\n3. **Determine Income Tax:** Apply your federal income tax bracket rates to your final taxable income.\n\n---\n\n### Step 4: Add Taxes Together and Divide by 4\n1. **Total Estimated Federal Tax:**\n   $$\\text{Total Estimated Tax} = \\text{SE Tax} + \\text{Federal Income Tax} - \\text{Tax Credits (e.g., Child Tax Credit)}$$\n2. **Quarterly Payment:**\n   $$\\text{Quarterly Estimated Payment} = \\frac{\\text{Total Estimated Tax}}{4}$$\n\n*(If you also have a W-2 job or a spouse who works a W-2 job, subtract any federal income tax being withheld from those paychecks before dividing by 4).*\n\n---\n\n### Step 5: Protect Yourself with the \"Safe Harbor\" Rule\nBecause your income might fluctuate, the IRS provides **Safe Harbor Rules** to ensure you don’t pay an underpayment penalty, even if you end up owing more at the end of the year. \n\nYou will avoid penalties if your total payments (withholding + estimated taxes) equal at least:\n* **90%** of your tax liability for the **current year**, **OR**\n* **100%** of your tax liability from the **prior year** (shown on line 24 of your previous Form 1040).\n  * *Exception:* If your prior year Adjusted Gross Income was over **$150,000** (or $75,000 if married filing separately), you must pay **110%** of your prior year’s tax liability.\n\n*Tip:* Paying based on 100% (or 110%) of last year's tax is the easiest and safest method if your income has significantly increased this year.\n\n---\n\n### Example Calculation\n\nAssume a single filer projects:\n* **Net Business Profit:** $80,000\n* **No other household income**\n\n1. **SE Tax:**\n   * Taxable SE profit: $\\$80,000 \\times 0.9235 = \\$73,880$\n   * SE Tax: $\\$73,880 \\times 15.3\\% \\approx \\mathbf{\\$11,304}$\n2. **Income Tax:**\n   * SE Tax deduction (50%): $\\$11,304 / 2 = \\$5,652$\n   * AGI: $\\$80,000 - \\$5,652 = \\$74,348$\n   * Deduct Standard Deduction + QBI Deduction (est. ~$15,000 + ~$14,800).\n   * Approximate Federal Income Tax: $\\approx \\mathbf{\\$4,800}$\n3. **Total Annual Tax:**\n   * $\\$11,304 \\text{ (SE Tax)} + \\$4,800 \\text{ (Income Tax)} = \\mathbf{\\$16,104}$\n4. **Quarterly Payment:**\n   * $\\$16,104 / 4 \\approx \\mathbf{\\$4,026\\text{ per quarter}}$\n\n---\n\n### Quarterly Due Dates\nQuarterly estimated taxes are generally due four times a year:\n* **Q1 (Jan 1 – Mar 31):** April 15\n* **Q2 (Apr 1 – May 31):** June 15\n* **Q3 (Jun 1 – Aug 31):** September 15\n* **Q4 (Sep 1 – Dec 31):** January 15 (of the following year)\n\n*(If a due date falls on a weekend or federal holiday, it moves to the next business day).*\n\n---\n\n### Helpful Tips\n* **Rule of Thumb:** A common strategy is to automatically transfer **25% to 30% of every client payment** into a separate high-yield savings account designated exclusively for taxes.\n* **State Taxes:** Remember that most US states also have income taxes and require quarterly payments on the same schedule using state-specific forms.\n* **How to Pay:** You can pay federal estimated taxes online via [IRS Direct Pay](https://www.irs.gov/payments/direct-pay) or through the **Electronic Federal Tax Payment System (EFTPS)**. Select **\"Estimated Tax\"** and the relevant tax year.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 11,
+      "candidatesTokenCount": 1499,
+      "totalTokenCount": 2453,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 11
+        }
+      ],
+      "thoughtsTokenCount": 943,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "-kopa7y_E4WR_uMPqaOXiQI"
+  }
+}

@@ -25,3 +25,17 @@ ChatGPT cited vendor sites directly for these (bookkeeper360, merrittbookkeeping
 
 - `tollbit.forbes.com` appears twice in ChatGPT citations. TollBit is a paid-access gateway publishers use for AI crawlers, so ChatGPT may be reading Forbes through a licensing proxy rather than the public page.
 - SE Ranking's data usually shows 3 sources per AI Overview (4 for fa-022), so these counts likely understate what Google cites.
+
+## Gemini via Gemini API (gemini-flash-latest, which resolved to gemini-3.8-flash; Google Search grounding on, model decides whether to search)
+
+Run 2026-12-21 about 15:50 UTC, twice: with the model's default thinking and with thinking level `high`.
+
+- **Gemini rarely searches.** With default thinking it searched on only 2 of 24 core prompts (fa-003 CPA cost, fa-015 bookkeeper cost). With high thinking it searched on 6 of 24 (adding fa-004 best online tax accountant, fa-016 best outsourced bookkeeping, fa-018 QuickBooks certified bookkeeper, fa-020 best online bookkeeping services). Everything else was answered from the model's own knowledge with no sources. Higher thinking means more searching here, the opposite of what forced search did to ChatGPT.
+- **Search is not stable run to run.** In a test call a few minutes before the main run, fa-004 with default thinking ran 2 searches and cited 7 sources; in the main run the same prompt and settings ran none.
+- **It searches for prices and "best" lists.** Every searched prompt is about cost, rankings or certifications. Advice prompts (how to choose, red flags, CPA vs bookkeeper) never triggered search.
+- **Its sources are small firms and blogs, not the IRS.** Cited domains are mostly small CPA and bookkeeping firms and comparison blogs (bluecloudcpa.com, fraimcpa.com, usenino.com, taxstra.com, countsure.com, misparbooks.com, ambersbookkeeping.com). Gemini cited irs.gov zero times, while it was ChatGPT's top source. Its fan-out queries are close rewrites of the prompt, sometimes adding "2024 2025", unlike ChatGPT's "official" and `site:irs.gov` steering.
+- **Many sources per answer.** When it searched, it cited 7 to 16 pages.
+- **Longest answers.** Average 674 words (default) and 764 (high thinking), vs 634 for ChatGPT and 433 for AI Overviews.
+- **Overlap with AI Overviews.** taxstra.com and bpa.tax appear in both Gemini and AI Overviews for the CPA-cost prompts; reddit.com shows up in Gemini (high thinking) and AI Overviews but never in ChatGPT.
+
+Caveat: Gemini source links are Google redirect links (vertexaisearch.cloud.google.com). The environment blocks that host, so the real page URLs are not resolved yet; the domain comes from Gemini's own source label. The index lists these by redirect link until they are resolved.

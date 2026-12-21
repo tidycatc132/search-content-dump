@@ -1,0 +1,51 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "I have a W-2 job, a rental property and some stock sales. Do I need a CPA or can I use tax software?"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ]
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "You **can definitely use tax software** for this return, but whether you *should* depends largely on how new or complex the **rental property** is. \n\nYour W-2 and stock sales are typically very straightforward for software to handle. The rental property (reported on Schedule E) is the deciding factor.\n\nHere is a breakdown to help you decide:\n\n---\n\n### You can comfortably use tax software if:\n* **The rental property is already established:** If this isn’t your first year renting it out, the depreciation schedule is already set up and you just need to carry over the numbers.\n* **Your bookkeeping is organized:** You have a clean summary of total rental income, mortgage interest (Form 1098), property taxes, insurance, and categorized expenses (repairs, utilities, HOA fees, advertising).\n* **The stocks are straightforward:** You received a standard Form 1099-B from a brokerage (like Schwab, Fidelity, Vanguard) where the cost basis was reported to the IRS, and you don’t have complex scenarios like unvested RSUs, private equity, or complicated wash sales across multiple accounts.\n* **Software recommendation:** **FreeTaxUSA** handles Schedule E and stock sales for federal returns at no charge (state is ~$15), making it the most cost-effective option. Mainstream options like **TurboTax Premium** or **TaxAct** also handle this easily through guided interview questions.\n\n---\n\n### You should strongly consider a CPA or Enrolled Agent (EA) if:\n* **This is the FIRST year renting the property:** Setting up the property’s initial tax basis is the easiest place to make a costly, multi-decade mistake. You must:\n  * Properly allocate the purchase price between the **land** (which cannot be depreciated) and the **building** (which depreciates over 27.5 years).\n  * Determine which closing costs can be added to your basis vs. amortized vs. deducted immediately.\n* **You converted a primary residence into a rental:** The tax basis is calculated as the *lesser* of your adjusted basis or the fair market value at the time of conversion. Getting this wrong can trigger tax issues or audit risk later.\n* **It is a mixed-use or multi-unit property:** If you live in one unit and rent the other (house hacking), you have to split utilities, mortgage interest, and depreciation accurately.\n* **You made major capital improvements:** You need to know the IRS distinction between an immediately deductible *repair* and a *capital improvement* that must be depreciated over several years.\n* **High income / Passive loss limits:** If your Modified Adjusted Gross Income (MAGI) is between $100,000 and $150,000, your ability to deduct rental losses against your W-2 income phases out (and is completely suspended above $150,000). A CPA can help you strategize passive loss carryforwards.\n\n---\n\n### A Good Middle-Ground Strategy\nIf this is your **first year** owning or leasing the rental, consider hiring a CPA or EA for this tax season. \n\nAsk them for a copy of the completed return along with the **full depreciation schedule**. Once that initial foundation is established, you can easily use tax software in future years to simply roll over those numbers yourself—assuming nothing major changes.",
+              "thoughtSignature": "EvkgCvYgAVjVB3vBlTko5UFJK75fUth1Yr/T3Y1Lzqhbtk1OBULDoJQZJl5oB1u05AVIOQY/Bei2fjmDFF09WKFzmcYOSR4j+7UGaRT8qfencvU4P1Q6rHIgDzE3Ad5fR4QCMwldNFghGS26/vWNjkxS4YmltXhAs2eKL17M+ZR5+AOWaNt4raG0POVs/4I/9xkI7UYCCslm1/nVX4Q5YXPCRmxoDFYcRpRDLyVEGI+t0oyJr9cDuGSM2kNX052KE5Jvx3WmjiBwlYfU87n7pUzH3bQNYvnM8GlZZWF2HopocB4yaTP2d5552K9GD35IBZNO7WlVONiW0xjvBsjL02rOAN75gX9kCL7czS/pya3sIjX1RqshmutN0ACig6USDiogOn/p+akMPUF5eH+fbHQREPhuVFR2+mjZozEFbxv1HX89GSq2zpukuASUCrXn+xKoIr2kValNiUx4YVwV15QimdOklsb1a2polXlMPDeKHGUAninLHSW7h/vZWr04por4Oqo9Sv5bOavDfJYDHjkgKvFF0fqVLQNbgL5JCDm4MfZVa7O6vdNMbpiu2L9pFawfZBwOaIvR1+y1Mq6JaDL9hhqeK72SGyWmX9lyo336RfHTLOlO0eY/YwznwBOheWa7yRVsmE9VNmSkeQInbKlv7RcrdHnBc7diBAfEEJ1pSVNaQHTEAgoNLmXfn8bFmElhVq5LKrk5U/YXuRubl5uEox80ZGq6fTGuFeH0xrCb09aCeJm26desuY8d/5Gja7zK+VqIi8LZNtfaH+3/S2X0I9u+97uHAos4ATC5is6RcjeCENgLnIdhQO8flf/aUmpMB90Cp2ipxfU8mmX/8y7yWD7ih5CQZbkEhO1Qp/Yx/tRFi7JTd2Pe1PAKTvSN7Jopn4tmpWUqWn/fkJ/jIPdYpnGFFAxzvm3iMWDMcvcmvedogBCqHM5Fk2i4qq7HtpKxozYmHtAc4XvBhJJ4yxRy4RyFReskR0CU1edVVvdiDqwxkJ5EAve647y4+4Y13D0LDmTH/PuJPp3Ay/HBNLradqGhRqoCHpS6MrHhuDKZgsOwE26O5MIK8npcQ35ojaPrmzKUmmRDdHYgumnuACm1+Q7DofU7KwwHgCFJ8X6p6jSPVuEbNnimiUVNESNbDMOj1iqw/UteUiYv1OsnQERZsiyrv+oNn3xzVpx6ZvaJ7cu1RYSlgc2rIHon5ZtOLItlLBx9AOH2jnzHHp604B65jmcLFg8Aof6lY92DJMWGivKXgU9AkCi1dkrvax4zz1/JTDLj71fhqYDqqUUxDuZPxtrOytGRIn3s+gRUxEz7otSqyf1be/hHMSun1hyINhMoW5DJj+bUuKRlZiYuhdiEeYMEdaJnZ9w1/jpTZtGaKoLxBV8c1w+OMVQndxOcwglOHW8yrCMdhYzihQoKkoggPMg9T+ro7IZzYWFXdfFp78dPuj18iLdwPAvNIdu8tnpaV0YLsSrxl+3ekd2Q1rALbIGnZh+G3mLMSlLrMS6+LSaHjU1YwnAVL5L1+bQyzIJe3dNSx3MB9FCB/bgsLsvppRQ/K/M6zBg8zEMLR2JSUhkpadR7oBB1t4m1qmsNP+mvNSbvZ0qBgmEXOZVbqyaLhLC7mNSsr97yupLefa3NfwDBSNH3WlrVplM/cBQHlTy1j9VhmA/jxLfuacerwu7BoZKTXjsyqY8BV/2YWjTfSynzNwxEWT9k1J376xe0zdWKOiIY6rL4aWfwt4gppDGm+EOqxSkSHeYVr6PUrJj2a7D0t0n/CHRXzslRJwvZZp+xNKQQ9zqoo9EJtMxID2dsLbpse3hYaumDt872IfsKcco8QsbU+pbtfCPsNKVVS3pF3HMQtb6QetVkp6qKrxEIOkp1g9itxA194Is4JiPJ9gH6q6ivRh0Z1GPyzpkRJBfU/zilkgIixKYZuFmxz/RzaZ68gRjwABmRBLwH8VVHnLQNnA90IJspAlrlYA77VkBzTol00XwW9jtmm9knc4+ISGIEv9KFHukY8mpBh+nuv08PIwk6f8VIBJrQIePqOlx1qDrBuQZLAccRQNpH9gpR9iKxRVQQWo59Ke3UGQju/MLe/K6JdiY//H4fb2fhyJZy8MAYoRtzYYM9oqRns0IaJBV8vbfsUCOcPeTjyhdn24J3ikiQbwwV/jYNySHw79zKLBwq5ckhosRXwv5EXFZyEls2WJMO14Wafj6ayhy+YbYFBXgZ2hrwfkw6hkMw7cp0xK5TqjP4/U5cgm1cjJuCZWoIDprftKCz2tiwpuGIel5GLhcEn7nmaRxCOlTwL85SsFFsrSA+7GYdOYlSq7KLGdfYPw9Y3PENueebK4E8RK8RqTfBu86i1Zmmlo0gSiKp5DG24c0Gv1RRvIRipK0ZGHT91OWGnVlnOuJ/2J4CM7mA77m9M4wG4tX9pN/zqDTTP1ANJZ143alNDUNFGmeqRKnE69nuIzf2jzg/7eWIFLSQgKr+qYAJ+EAQ4KzZr4oIRu/4uOiYZ1012uuUuuJzpF7Y560L9/8d1aMMgt2NAcJYK5w4iIBQfcUZ631DkBypM0vrctFzWuHEj1rk4R3H+01M0NtxpAaPz7vfTaGcU4t69iywfo1rysoxrirkxgdAjFN3JOobYdfo50oRivNnBs0lCpDqGAPD21ZfYUb8mpMHFmoG6X5LC3B9CkmAaP9kp7PWupaHtP0a2iXAzr86oBKLFzIieGeFPwgSR7X60EuodYkZokciR16QtjGWJ9EJteOhZUKm51+2ydwpQzjZ752DNgUadfKEjf5pSHge2ZT6k5Jvz77xfXHYMggmjKFI1AFqjY24mwcOvkf8Jh0Cf38s4r1kE9p/i71Io+p/8kb//cAzn5yvpsRsrxzwblCp4Gwmlb5+uG0Q1MPkWlvWZsP7WI2poU5HGfeOv/pqmFakGlfTwuI6xwa92UuoMdjZ+jZDQ46rBjGJur47oLBD4w7PUvvzXcn9PqwagHiSgkd8rHual6XxsnR7hmu8r0YdBbM8g/Hq8hVuSrQBmAc7XfR5g5VfTrZFwMYKLR97BuRBw9zkZkqnJzcn0VN9ayE3JLalbuVB3xrZaTXNRc6qtxSRQKZqKxdiYmODGEoQGoORgnRZOSM8sAcaJDepkqzQgUoMJF2Vn/ozqnQ5ai0erzaT/GF3zlrMJI+eW+YHeyRiCPHT6E0Ckx/Wia7dexgr2FHc8aqjLQoKFjqZfOGk+U/3RccfLaQoGGGM6/6nKiB4g2ILLzmoFrlrpC/1eSKdhjyUWNjMTcxCqtJj5YJLAGcteiJQlrklJ+9AbYR75IIYxPemTxIbscUXa1bRIjLe6SgIrwpRTNWg02vlOK10WUB1o5V9gLMmeUtaPpAYp28fdjgr2zai+MxC9qqaa9pjPo69vK3Smr9vsAYjqPWErBInM5w1ES16vl0k/pgCJzecCLgC4DJqS3ywWEBY2njKG3usnTz+NetlqMcQIw7FOE0NRZhGFwkSmWZpxXRWXLWrOAjuDwGg7pfOF2wJ7W9dTprOtaBQJu+w2a2iad7pkR64fWO/xyQQEp6B6KJYaV3djroh+m9x8ssZ6pFPtD7gIkcfyk8xYkqCPgEgYY+ng+rgZIyiwYTBQs4PgTof1HydwXniVck1MBXSKXfPpfKCFeQkRNVKS+yR6HtLheyxKXz0A38eT+EDUXMnOeQ5Avub0RUXU1rqeQJosZWqnvukhLGQNKWCy/W8G7o+xaS9Oa4AdFg1AAJsaNPqQxgOf0uchZu9SZ1kTAvUgBkn2vA0YKOfsWnHL83Em1RBKbaERXNNOEpcep9UB+qzHh/3bz1Vc+UDWLHVlmmRq9b8yftWp9qCXOfY0ho5qkamKntTg4cuuHyDbPQXnJS9G6b1bYNE2A/1UkbEbiN2NtlumXZwCDbmdl2Yh/xq3l/jnlYk7vOek1uOipBTDfrNnPM9upnx0LvbI4DkIzc9EDn2dVRZCCg/g/JvMKcamFzA4ra9sqv+Ey9D03VphQBhCnNSpIxUsUN7jxG3t6BXjz0gWG3vQu1ZomPL/nfcnlieGhjBBEEiJIEW2/cldvTLghq6WaBiJvNEWKJmcj4MbW/dHr/VvmNzTjSzOuk+MZFCzR1x72TcnmJetrXazX9v61u/n/pT+8JC5K686qHJL0cy54KCWVLHB4F0GbASIk3mls4cYMcz81j3HjjTME5T0h1rg7bYWoSG1x+OzL0cp1MtN72khUh9Em/kMYddfPg0C0yClp/7UPvXz+kOYV2496dvOZkajqzTT4Ny0ywKDkgwKEYCHMXfcmg1ylAfcyAQpavZouJFtmaUDFf8gJzCjfdhzUOyHJh55BAuNqDfBq8ftQ3KB+7A44/dSyDyUF2wfll0O7ySkSXs7vHRHmSvtav08zkz5OQw0wdWz1P6pbUe5P7mZIrCdbZ+cFZA6lCQu53du1JoV6o3oZndXpgsMVSc4h7KbCRKIw0otj/5lfWfECdlBquoTIcL5TR7BJqQ5DectwcdfjjjCSclMfMD1nvxhXGuiIqTRHKkPq1nNA5EzB9A1VZFz+pgpXLVxQt47NAuMkFjC41uZQtX9ZDLm+vUDR72AKYs0mYPcptVQTpt95OdJCGz0sdXNpcHpGNjafXlM5QkpkHIIeyS6unHTNTvcrqY8XLX6rQFMEcFXNhRzUg65HB46osDuvJRVzXr4sR0nnr1CyG4amwhHYqx655gfOv+nBbVYkkarsYksCkEZ5qf1oega3XLAAO2rLP/je5bflgGl9hwxcC4Uus5cWWH/O9qDPo+Ck/DYrfuvwvjuGuLBYIhNWhX2KgY8/UD/MiylOXMwf8Ov4rdinlRncAFHJ7rGEkv9WVHiv7tMGLqyTqUPXWDXQovuTwvsgga86+GDA9eGQZyrc5Gh743qY8pC7y1IO9390afzYwjGW4RLjAszP9bAQo5B5EtqkDqfD3pSsu9DhcFDIUomycWu8ZnK4JHfcckoe+Og47nNrCbVz48VgBDCxqGQU+ju6OKIpb3IKjUpbrP8LKOe6vmbNpgwblshYaCXwam0fPweKG/8eCVr+O2Ym8ulsrax07ATE9iJyFK21JIlgTL5iMbIsumH83r8jfmEy56dDKZ3Ums0YQ/GrGGJm85usMHVowq0KFbdlbQIjL24lQGC14DXWwzL0nH54W2TgqAiDP/aK3N679I5XsXhMX6oUmMavUHR7V6a5uC8zo4GK40yJFV8rOumxgK0TeL+brwGXwPvGB7vj9ZsQpx7kAdrPsp92setX/sIbfKSVqA+wXAgokrRPCs+9x/HHRSS5qWGWB+JamBwdPjSpPBS+qzPGHwaf1ZcyZoN3zNLAe9XFsaG7dQJc+pZaMtIih46ScbDKKbtnF2wDVw/8NXA42hrCflEcEzCJClBCyh1Bz4ZITKV40wDNRUmZz6ouBDmvCQa1RWoKgp+fXnnIoazISlSeitnA84PYRpY0kRCIlekZD9iptbmFPCNvU4GPRqPEPxuBLO1e98LmsemJS72rMCuu2nOvtAN7YOVgSuhsbFy068T+Bw21bAsqqWCQbqsxNiqtitlW2g718kHA7O3AX41QE7pWWhAPd+r9tWAdW2PEAOQAKx0nDcaqZnhI6NZZaONTc="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 29,
+      "candidatesTokenCount": 713,
+      "totalTokenCount": 1727,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 29
+        }
+      ],
+      "thoughtsTokenCount": 985,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "f0opa8rLAom5sOIP9qarqAw"
+  }
+}

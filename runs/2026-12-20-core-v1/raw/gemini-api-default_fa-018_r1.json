@@ -1,0 +1,51 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "QuickBooks certified bookkeeper"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ]
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "A **QuickBooks Certified Bookkeeper** is an accounting or bookkeeping professional who has been formally trained and certified by Intuit (the maker of QuickBooks) to demonstrate proficiency in bookkeeping principles and mastery of the QuickBooks platform.\n\nDepending on whether you are looking to **become certified** or **hire one for your business**, here is a breakdown of what you need to know:\n\n---\n\n### The Two Main QuickBooks Certifications\n\nIntuit offers two primary certifications that often define a \"QuickBooks Certified Bookkeeper\":\n\n1. **QuickBooks ProAdvisor Certification** *(Software Mastery)*\n   * **Focus:** How to set up, operate, and troubleshoot QuickBooks Online (or Desktop).\n   * **Topics Covered:** Chart of accounts setup, bank feeds and reconciliation, invoicing, inventory, accounts payable/receivable, reporting, and closing the books.\n   * **Cost:** Free via a **QuickBooks Online Accountant (QBOA)** account.\n   * **Levels:** Core Certification, Advanced ProAdvisor, and specialized badges (e.g., Payroll).\n\n2. **Intuit Certified Bookkeeping Professional** *(Foundational Knowledge)*\n   * **Focus:** General, foundational double-entry accounting principles combined with QuickBooks practical application.\n   * **Topics Covered:** Debits and credits, journal entries, accounting lifecycle, financial statements (Balance Sheet, P&L, Cash Flow), and compliance.\n   * **Provider:** Often taken through **Intuit Academy** or **Coursera**, with a proctored exam (via Certiport).\n\n---\n\n### How to Become a QuickBooks Certified Bookkeeper\n\nIf your goal is to earn the credential:\n\n1. **Sign Up for QuickBooks Online Accountant (QBOA):**\n   * Register for a free account at [accountant.intuit.com](https://quickbooks.intuit.com/accountants/).\n2. **Access the ProAdvisor Tab:**\n   * In your dashboard, navigate to the **ProAdvisor > Training** section.\n3. **Complete the Self-Paced Modules:**\n   * Review webinars, PDF guides, and interactive lessons covering core workflow areas.\n4. **Pass the Certification Exam:**\n   * The exam is untimed and open-book, but requires an 80% or higher score to pass.\n   * Once passed, you receive a digital badge and certificate.\n5. **Annual Recertification:**\n   * QuickBooks updates its features regularly, so ProAdvisors complete a short annual recertification to stay current.\n\n---\n\n### Why Hire a QuickBooks Certified Bookkeeper?\n\nIf you are a business owner looking for bookkeeping help:\n\n* **Fewer Errors:** They understand the nuances of automated bank rules, double-entry reconciliation, and sales tax setups.\n* **Tax-Ready Financials:** Certified bookkeepers ensure accounts are properly closed each month and categorized correctly for your CPA.\n* **Discounts on Software:** ProAdvisors often have access to wholesale pricing or client discounts on QuickBooks subscriptions.\n* **Where to Find One:** You can browse verified bookkeepers near you using Intuit’s free directory: [Find-a-ProAdvisor](https://proadvisor.intuit.com/find-a-proadvisor/).\n\n---\n\n***\n\n**Are you looking to earn the certification yourself, or are you searching for a certified bookkeeper to manage your company's books?**",
+              "thoughtSignature": "Er4WCrsWAVjVB3u74AzRga6TcwiUQJtzMoYs3WxzNlbVnJ9PbFvVmmhIWkUgkV5Cv/pDxn29hNN1RY2UtubfMoYLjC9MnCaGzdtW9zLt3ZFadDZH/BXzXJxUqYBt31U2ufcKzkYDCOBuUszZFSie+ONXQZDDWojEeCQLQ5KOeeTzGvnZ9UXbZA6Pmk4uOWBp5BqcUxc2id2V3eGGAaRyK+R1r3n41rfFx8ZxSNCUXU+5Fk36NKk52s1nH2xCtX1IQ90QvWuKZvXjyRGMJuFR1GSEApqGvKFlTc9NsDi1X2qJic+Ex8M/vKQArIjRNv4j0733n5D6ZylbGorrrjnlqxCb/KTEc8AC/No6eb3ipryObI6QYFM8CIE1FTOW5PGNVY5WLepLEDo9mRZ5jT+TXYPuvrMlrYGONXOGl/BByiRzIZBS/cmL/AVspt9kAx8MPhjOMRzuEDgxHYlIUJvRq1IDZUN1hDzsKDVs2q4QBK9rU7lAMTCdNmsRjwzPh60FQjcPhFKuKpxgGkD5ojCa3lq2ezN6BKfPiGC/JVT3KU84nANlszR/75fqh8CZp/teU+/ji13vI+6+80IkxCDu38yIp4s6rTY2c/9mcOq4qAUcZ/AR6Dco5TALb14XKrzvz6KDQ9a0FlA+YTjTO6jeA5t6w/mM/iGzLNNOYE+638BF/HH0iUhKS/241sDtkwh5tvg4BZqAAYbEC7P5E6437n8Sl23wk9yJ/OaJIuX3zN29joLRXGAdWW5SmVowfSZTeQsMLqsVMwU7KfJ4jcV5Z5gbGA36WBszn4XZFQ24AvaHrNp7HqKGAZa/gwixn1HnEZvmUyd4xJJF1ZnVMiEM3YstNF/JENTW+KiYTbUcNFz4BNcXr7x767Woxia2ZARuZpRPzq+nH7qzHqcM6x3Af2ZEgAosh3fOYhgRjk6vXpdf4eKthsvGFZLSMTk6R7da2GkURuABoCuvvWhkZK4sWXZpUIxGOdvoTyZWqJW/NGwlFUNJ85nfyidKcb2BhXrN77LmkhuV7Uhwo3AB4prgHyHEayWs7vwUuURcDaEKMTKl54COX+uYUTaF1FHolwPvkiMS1mzyGihRBOqCj6OldoXWR671k+n2Hqh3izHKtyyiLyruOBFZjW7PRf26JRJCFD0KZPt/wQS8yx1rx5XALvBYhQ4/AyYLwBBD4shOyeBG19jin/cH2PV9ieNPGLf2tRqkSbe2xIzLRsescl+GcrYnTdnbjr+W71OqVXf/46xNpCZgjTD1liGmiwmFPuaC4dk5A18fOlCF88Rb89oJWqwrLr2iQ3ztXx4wEB6mJ/ETwMmf/YBDuv+m8luyBJOXNr1C5lDaulya+BjH2dr3vcZmxroo+1quR7w33mi/i4A2s4/eQJkc21jIvERarmR8K383nvnEMsH0dRrTgYSM9H6Lb+WXGMAEoBEyYfxs1D1Q9S/ewbK8qGoZAfqWB1JdM1OOAKO+EMC+aFlGx4UxuXyJtswK1p5ZrtOkz0OH4/i6SD8wLkSIutsEbedePcJ32Bqfh+PXxCzLT/Xud4+2unm3y/7KaA2sMNdBuI3ZY/9jLjYsnJlX8XPX/derg7SiasQcIpv1HGw5Xa9lAVZhBD4Wp3WUGvigTN/ry5n977g49xIkmcNhRwQ2655odRLRTjMEy9NHCq3W6pQRJKTObyNNvQC8SAzpthBMafq2ZwEEDeHxrJpfisOSBvRKiVOeSuHimw+rFUHk/yTM6l2/YQfp2uP+e84y6AiYwEh72K2d8psMRD2XJv/kEKqed3zw034rX7bmOgWEd2QkZHDvfvKXbeA+pbMRABRuprifxvZgw/hDKcRmy2oEAb/s/efaL5oGlGrQoZgKsYqgsps0/RA6cPBjLdncsOAZXwKzdK385SnxVeIz52u9bKschWGwtzwS9+vnjvRkue+i5FfBumweq7FaZDBHK1DXUBTo56EeECLDQRK5K/lo9RJSsYt4gBewy3ZX6lRwtfDY8sWvmmodRQXoOB1JGDTs+Di0aIAukgj8km6v7aKYLGKTtatjyHU3JGtOUSMVexIOf3TL1zl4ZTwOfJgfYTw8Y3kLqdZ3XqBecCJ1yE7miwOpoRZpI3EthFdNqDUAIcLuLiqfeIkbS3aVUN63KHgLbINWPQeupfepjkarBcIh4OJrcXzoxptJctK+tAMXlyeiEXorilM4KY1EydRweZIVxnX0SOF6vZGok0ZQP+D6KAxDRTDB3UF5iDqu+7Vv1fxdr7RnQsIJGOetEY3AHk7594AwQP07V6N4ysXWpGBjobZjLpLpmtW+FiyfjgXbRDBJ45T1keWOfYgwemP/zl4j56xnSkW6dnaNIiKwegbHrJGXNhGExCBgsRt0cYIZD01acdH8ERPCUKHoAXGipS4hbv1ulXZROapZ/2kMxRjuFTTQcV9hjZnrTsNHswCbQZz1feStSbMAh6df8IutbXjWiMIGgxUjeJF4HLv1D9Cpd4GAwT8R7YrbWMCd3C1C3ORM6V97KTZdovtjLpFzavxQe44HzDwCu5a62tY2XnRubtyCSpDQoVFeEYZcBBOc1fUTHQZDCtQjsTxQ47638xJCxeJnGIWGl6gQU0n28J5olgL8pzGJyESjUE5uiNwKzu4NCRP0NQ/dmuosVNpBvJExfbHT0aNs8nw248ZS3Aof4kKaK1Atue4U3QpECl68pO+k18/qqRzBYoKZK7Eh/pLFK3xvWroIEOVIBqF5wk49hGuHAaiG/3o1dkMD3KXZ0UCN6EHzykYQzA4KHhGLXDoiwFelAS2gJNq8cT973dYB+cAtGb2xwiNizF5Jh+yZdJg9YE/RCZIxrKGHTtZCE3j5NnW7EpD4ImlMgmwwk04fD5hpnO/vPxRFS5KC+9LwnXQsMxPpAHLHudLnXrpat27P+4/DZFXGxCHQpco8nStO9QGAfUxwls8w9TWaxzajwWfHwRRanRa+tzU2Z6JgqmFVgB4UEthX3Y/BinC3fApLtC7PBrPv7B8M2lwLiRU+JAxObVAYRU8QeHCQmbgroKHRGzLSs0/tpOAZCq+nnleS6vi97T29enYSc3xwaDBrroSdTivklYkwLEYhp0ZaUJZmHyCUOb8DSaJNyxhBvvHziotO0QjI4rX/zm89mR7ufVwNwV84t/RJx7AC/fb1F/IAisCfNzU6rWsx1dy5Ce3PMDE2dGhhyVd3/6hendtqtRqIQ4MK9KFoWuOQRRfCJlcMPLPIZ8wUptKhm/I6hE4TLfOfHelOym/SyXPxVcES1UKFYZ7+UOSwrpPALmQplLPAoaJxVne3zFBIbtOsJrcSbM//py6s2pDjzT1yD7vNKGpG2b1hrJjARlQgyAORbnl5BpbAYcxoHuTd491j8O4MMLDziuAC6BHwjB/aKUKjPK1V8Kmx2u1K4jRSHO3L4iGWFAA1mRTSAj8EfdTZhRp49IMTb2lCagUnreFnSmrE/vH9Ixafzf02h4DvUdQcJTGZFNavqpSZBhTZAWqF/MBZIHb4M9loK+3GBuN2gusVPoyZcderhbsVu/yH+TlUSDdidStQWwgdaHVAPQYQdVcIZN1LwRMlX0C3CcRMvBwuhmpI2PAK1Z0tT+CZWwe8vRzk+Bl7ZaKF1UIKT8EHO+In+3ALbzV+0C7osT566f8Dm4mwW2unoa3mFDxwRjcTNfrIyxbWnk37TrXLrvtv2/ZlQ38zi2luLH55xijje6yI0iHfLW2HJp9SYViFYXRNjxg50d0pwVRWy9OA4BGCwRaq4RMvJrL91eW1BCVUW1S79kjXt4P4kLYe6+M01lCmGNwxC7wLe8rkattZQH2ykD6ZvSbvmBcWbw=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 6,
+      "candidatesTokenCount": 708,
+      "totalTokenCount": 1313,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 6
+        }
+      ],
+      "thoughtsTokenCount": 599,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "aEopa7q2Gvid_uMP77TGKA"
+  }
+}

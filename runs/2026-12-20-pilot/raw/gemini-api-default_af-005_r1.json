@@ -1,0 +1,347 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "how much does a cpa charge for small business taxes"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ]
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "For small business tax preparation, most Certified Public Accountants (CPAs) charge between **$500 and $2,500+** for the annual tax return. If billed hourly, CPAs typically charge between **$150 and $450 per hour**.\n\nThe exact fee depends heavily on your business’s legal entity type, the condition of your books, and the number of state filings required.\n\n---\n\n### 1. Cost by Business Entity Type (Flat Fee Estimates)\n\n* **Sole Proprietorship / Single-Member LLC (Schedule C on Form 1040)**\n  * **Cost:** **$400 – $1,200**\n  * **Details:** Filed alongside your personal tax return. The lower end covers a business with clean books and straightforward deductions; the higher end reflects multiple expense categories, home office deductions, inventory, or vehicle depreciation.\n* **Partnership / Multi-Member LLC (Form 1065)**\n  * **Cost:** **$900 – $2,500+**\n  * **Details:** Requires a separate entity return, partner capital account reconciliation, and issuing Schedule K-1s to each partner. More partners usually mean a higher fee.\n* **S-Corporation (Form 1120-S)**\n  * **Cost:** **$1,000 – $2,500+**\n  * **Details:** Includes balance sheet reconciliation (Schedule L), shareholder basis tracking, reasonable officer compensation verification, and issuing K-1s.\n* **C-Corporation (Form 1120)**\n  * **Cost:** **$1,200 – $3,000+**\n  * **Details:** Usually involves corporate income tax calculations, balance sheet schedules, retained earnings tracking, and state corporate franchise/excise returns.\n\n---\n\n### 2. Common Pricing Models\n\n* **Flat-Fee Per Return:** Most small business tax work is quoted as a flat fee based on the required tax forms and expected complexity. \n* **Hourly Billing:** When charged by the hour, typical CPA rates range from **$150 to $250/hour** in smaller communities/firms and **$300 to $450+/hour** in major metro areas or with senior partners.\n* **Monthly Packages (All-Inclusive):** Many modern CPAs bundle services into monthly subscriptions ranging from **$300 to $1,500/month**. This usually includes monthly bookkeeping, quarterly estimated tax calculations, year-round tax planning, and filing the annual returns.\n\n---\n\n### 3. Factors That Increase the Bill\n\n* **Messy or Incomplete Books:** The single biggest hidden cost is un-reconciled financial records. If a CPA has to categorize a year of bank transactions or untangle commingled personal and business funds, they will bill for **bookkeeping cleanup**, often adding **$500 to $2,500+** before the tax work starts.\n* **Multi-State Filing (Nexus):** If you operate, sell products, or have employees in multiple states, each additional state return typically adds **$100 to $300+**.\n* **Owner's Personal Return:** A business return quote often excludes the owner’s individual Form 1040. If bundled, expect an extra **$300 to $800** depending on personal complexity.\n* **1099-NEC Filings & Payroll Forms:** Having the CPA draft and submit year-end 1099s for your independent contractors is usually billed separately (often $15 to $50 per contractor).\n\n---\n\n### How to Keep CPA Fees Down\n1. **Reconcile monthly:** Hand over finalized profit & loss (P&L) statements and balance sheets directly from your accounting software (e.g., QuickBooks or Xero).\n2. **Keep business and personal expenses separated:** Commingling funds takes hours of manual CPA time to clean up.\n3. **File on time:** Requesting help at the last minute during peak tax season (late March to mid-April) may incur rush surcharges.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0,
+        "groundingMetadata": {
+          "searchEntryPoint": {
+            "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=how+much+does+a+cpa+charge+for+small+business+taxes&client=app-vertex-grounding&safesearch=active\">how much does a cpa charge for small business taxes</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=cpa+cost+for+small+business+tax+return+average&client=app-vertex-grounding&safesearch=active\">cpa cost for small business tax return average</a>\n  </div>\n</div>"
+          },
+          "groundingChunks": [
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrJYvgPAzWhJAnGUhKCIv9V3po2-WUfON_nRdsFBru8wOd-sl97-aVShJWSLery6iNB_IVnfYgo4NsO3CGANrH0tKojIcIeaMdt45iOLBKYGTQApSau-jMIwqmWFmmWx2oDCOVDPnVwjBFBXcskNH94BwXYXN3rxMMCAU=",
+                "title": "lendingvalley.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpKdhgONgKPk2crEXTFia3yCIMsmWvsOw4pzZnTH5mdYQaEAH0oc7ghV1n7M1FkzDAzwy-JmwlnQODi6zsItPM89KaSrdh3yBPi7WM5-KgjeBNdunlA_4nTkXmFH5clw5ScZubLv-BPDoQ_FDCQJD71w==",
+                "title": "nqd.ai"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfjcunojpBA_rGSttTyjPOipInUZt_zxMfWOUGOkEzeVh59eqkBzc8yVC5IKe-FynDav4Lbfbtjv3hGhDqwPymqtuOV9h1UAnKP7a9GrTH0-Sz4ohEd8-gjx5gFhxXsdr4SVF9pdvqOZdU",
+                "title": "timcpa.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOIPK2FI7tTBpnIw9n_0F8-BGnUPHvD2gIbFo8BnVEd58v_mSrX3Jdklk5tVNNQxHwipqzFFknMOM05AQtQXigph5CSOhfyF4P6WFY0yHrOx2MATUwbZRl3nBo4ibuRpKmsuY=",
+                "title": "fraimcpa.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHzyuWlDgm9xi_in8-jm4GlRnLymgKY4dZvN0LKPoydwij-JfXTtSQ41sFodUsziOGVlN0ATc6mmELAlclxXqpfPEkGO7hzu2N5Jx05NMwBpqloL3zdk-3Q3Tz2wfBk4S7eXlWl_Lc79epEjTU=",
+                "title": "taxstra.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFUq4x7T23m3wT0nm3KgtBdZ96phLgaZdng8E1CHuWw2roYyya05qYrS_KR0gWYFz-KNzarJrj_xcOEZ8x8kUT0I10VcIOxJeVxB-Ow08G6QIW1Aj95e-22B8hlmj0RvSs22EhBMsHfCtMv70pb2R9HrjwXddUfrEG8f7rx583cHbO1VAk=",
+                "title": "bluecloudcpa.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKw5G_8YI3SX5-_JG9K7FEifveRzvOg7C0by30qaFP8Kl48NA4cHjqOJDxxrCLou8LLmO8s6xcqvcfvgzlcstLW-HQdztW4KJUEGZWykxCfI1KHFIdMmWRapb63YLLEb5B30hB1VffuKH2",
+                "title": "usenino.com"
+              }
+            }
+          ],
+          "groundingSupports": [
+            {
+              "segment": {
+                "endIndex": 138,
+                "text": "For small business tax preparation, most Certified Public Accountants (CPAs) charge between **$500 and $2,500+** for the annual tax return"
+              },
+              "groundingChunkIndices": [
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 140,
+                "endIndex": 214,
+                "text": "If billed hourly, CPAs typically charge between **$150 and $450 per hour**"
+              },
+              "groundingChunkIndices": [
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 217,
+                "endIndex": 356,
+                "text": "The exact fee depends heavily on your business’s legal entity type, the condition of your books, and the number of state filings required"
+              },
+              "groundingChunkIndices": [
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 498,
+                "endIndex": 527,
+                "text": "**Cost:** **$400 – $1,200**"
+              },
+              "groundingChunkIndices": [
+                1,
+                2
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 587,
+                "endIndex": 779,
+                "text": "The lower end covers a business with clean books and straightforward deductions; the higher end reflects multiple expense categories, home office deductions, inventory, or vehicle depreciation"
+              },
+              "groundingChunkIndices": [
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 834,
+                "endIndex": 864,
+                "text": "**Cost:** **$900 – $2,500+**"
+              },
+              "groundingChunkIndices": [
+                1,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 869,
+                "endIndex": 998,
+                "text": "**Details:** Requires a separate entity return, partner capital account reconciliation, and issuing Schedule K-1s to each partner"
+              },
+              "groundingChunkIndices": [
+                1,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1000,
+                "endIndex": 1039,
+                "text": "More partners usually mean a higher fee"
+              },
+              "groundingChunkIndices": [
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1079,
+                "endIndex": 1111,
+                "text": "**Cost:** **$1,000 – $2,500+**"
+              },
+              "groundingChunkIndices": [
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1116,
+                "endIndex": 1271,
+                "text": "**Details:** Includes balance sheet reconciliation (Schedule L), shareholder basis tracking, reasonable officer compensation verification, and issuing K-1s"
+              },
+              "groundingChunkIndices": [
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1309,
+                "endIndex": 1341,
+                "text": "**Cost:** **$1,200 – $3,000+**"
+              },
+              "groundingChunkIndices": [
+                1,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1346,
+                "endIndex": 1508,
+                "text": "**Details:** Usually involves corporate income tax calculations, balance sheet schedules, retained earnings tracking, and state corporate franchise/excise returns"
+              },
+              "groundingChunkIndices": [
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1548,
+                "endIndex": 1681,
+                "text": "**Flat-Fee Per Return:** Most small business tax work is quoted as a flat fee based on the required tax forms and expected complexity"
+              },
+              "groundingChunkIndices": [
+                4,
+                5
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1686,
+                "endIndex": 1883,
+                "text": "**Hourly Billing:** When charged by the hour, typical CPA rates range from **$150 to $250/hour** in smaller communities/firms and **$300 to $450+/hour** in major metro areas or with senior partners"
+              },
+              "groundingChunkIndices": [
+                6,
+                0,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1887,
+                "endIndex": 2022,
+                "text": "**Monthly Packages (All-Inclusive):** Many modern CPAs bundle services into monthly subscriptions ranging from **$300 to $1,500/month**"
+              },
+              "groundingChunkIndices": [
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2024,
+                "endIndex": 2159,
+                "text": "This usually includes monthly bookkeeping, quarterly estimated tax calculations, year-round tax planning, and filing the annual returns"
+              },
+              "groundingChunkIndices": [
+                0,
+                2
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2208,
+                "endIndex": 2304,
+                "text": "**Messy or Incomplete Books:** The single biggest hidden cost is un-reconciled financial records"
+              },
+              "groundingChunkIndices": [
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2306,
+                "endIndex": 2516,
+                "text": "If a CPA has to categorize a year of bank transactions or untangle commingled personal and business funds, they will bill for **bookkeeping cleanup**, often adding **$500 to $2,500+** before the tax work starts"
+              },
+              "groundingChunkIndices": [
+                0,
+                2
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2520,
+                "endIndex": 2682,
+                "text": "**Multi-State Filing (Nexus):** If you operate, sell products, or have employees in multiple states, each additional state return typically adds **$100 to $300+**"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2686,
+                "endIndex": 2788,
+                "text": "**Owner's Personal Return:** A business return quote often excludes the owner’s individual Form 1040"
+              },
+              "groundingChunkIndices": [
+                1,
+                5
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2790,
+                "endIndex": 2867,
+                "text": "If bundled, expect an extra **$300 to $800** depending on personal complexity"
+              },
+              "groundingChunkIndices": [
+                6,
+                5
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2871,
+                "endIndex": 3051,
+                "text": "**1099-NEC Filings & Payroll Forms:** Having the CPA draft and submit year-end 1099s for your independent contractors is usually billed separately (often $15 to $50 per contractor)"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3092,
+                "endIndex": 3250,
+                "text": "**Reconcile monthly:** Hand over finalized profit & loss (P&L) statements and balance sheets directly from your accounting software (e.g., QuickBooks or Xero)"
+              },
+              "groundingChunkIndices": [
+                1,
+                2
+              ]
+            }
+          ],
+          "webSearchQueries": [
+            "how much does a cpa charge for small business taxes",
+            "cpa cost for small business tax return average"
+          ]
+        }
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 194,
+      "candidatesTokenCount": 1128,
+      "totalTokenCount": 2037,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 194
+        }
+      ],
+      "thoughtsTokenCount": 715,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "U0opa-39K4Xd39IPwd62wQk"
+  }
+}

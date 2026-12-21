@@ -1,0 +1,51 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "What credentials should a personal tax accountant have, and how can I verify them?"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ]
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "When hiring someone to prepare your personal taxes or represent you before the tax authorities, you should look for someone with formal credentials rather than just basic tax software experience. In the United States, anyone paid to prepare federal tax returns must have a **PTIN (Preparer Tax Identification Number)**, but a PTIN is merely an identification number, not a credential.\n\nHere are the primary credentials to look for, along with how to verify each one:\n\n---\n\n### 1. The Top Credentials to Look For\n\nProfessionals with \"unlimited representation rights\" can represent you before the IRS regarding audits, payment issues, and appeals—even if they did not prepare the return in question:\n\n* **Certified Public Accountant (CPA)**\n  * **What it is:** State-licensed accounting professionals who have passed the Uniform CPA Examination, completed university-level accounting curricula, and met strict experience requirements.\n  * **Best for:** Complex tax planning, business owners, multi-state filers, or people needing broader financial and accounting advice.\n* **Enrolled Agent (EA)**\n  * **What it is:** Federally licensed tax specialists authorized directly by the IRS. They must either pass a rigorous three-part IRS comprehensive exam on taxation or have at least five years of qualifying IRS employment, and they must complete regular continuing education.\n  * **Best for:** Tax preparation, routine to complex individual tax planning, and IRS dispute resolution. EAs focus purely on tax.\n* **Tax Attorney**\n  * **What it is:** Licensed lawyers with a law degree (J.D.) and state bar admission, often holding a Master of Laws (LL.M.) in taxation.\n  * **Best for:** Tax fraud allegations, serious IRS disputes, complex estate planning, or cases headed to U.S. Tax Court.\n\n#### Lower-Tier Credentials / Basic Preparers:\n* **Annual Filing Season Program (AFSP) Participant:** An unenrolled tax preparer who voluntarily completes annual continuing education courses through an IRS-approved program. They have **limited** representation rights (they can only represent you on returns they personally prepared and signed).\n\n---\n\n### 2. How to Verify Credentials\n\n#### Step 1: Use the IRS Searchable Directory (Best First Step)\nThe IRS maintains a public, searchable database called the **Directory of Federal Tax Return Preparers with Credentials and Select Qualifications**.\n* **What it shows:** Active CPAs, Enrolled Agents, Tax Attorneys, and AFSP participants who have registered their active PTIN.\n* **How to use it:** Visit `irs.gov/tax-professionals` and search by location (ZIP code) or last name.\n\n---\n\n#### Step 2: Verify Specifically by Credential Type\n\n* **To Verify a CPA:**\n  * **CPAverify.org:** Managed by NASBA (National Association of State Boards of Accountancy), this free tool lets you search CPA licenses across most U.S. states.\n  * **State Board of Accountancy:** If CPAverify does not cover your state or you want to see detailed disciplinary records, visit your state’s Board of Accountancy license lookup portal.\n\n* **To Verify an Enrolled Agent (EA):**\n  * Check the **IRS Directory** (mentioned above).\n  * If they are not listed there (which is optional for some), you can email the IRS Office of Enrollment at `epaoe@irs.gov` to confirm their active EA status.\n  * You can also check if they are a member of the **National Association of Enrolled Agents (NAEA)** via their “Find a Tax Pro” tool at `naea.org`.\n\n* **To Verify a Tax Attorney:**\n  * Check the **State Bar Association** website for the state in which they practice. Their online member directory will indicate whether the attorney’s license is active, in good standing, or subject to past or pending disciplinary actions.\n\n---\n\n### 3. Red Flags to Watch Out For\n\n* **Ghost Preparers:** Anyone who prepares your return must sign it and include their PTIN. If they ask you to sign as “Self-Prepared,” walk away.\n* **Refund-Based Fees:** Legitimate tax professionals charge a flat fee or an hourly rate. Avoid preparers who base their fees on a percentage of your refund, as they have an incentive to inflate deductions illegitimately.\n* **Directing Refunds to Their Account:** Your refund should always go directly to your personal bank account or arrive as a paper check in your name, never through the preparer's account.\n* **Refusing to Provide an Engagement Letter:** A qualified professional will outline their services, responsibilities, and fee structure in writing before starting work.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 17,
+      "candidatesTokenCount": 988,
+      "totalTokenCount": 1765,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 17
+        }
+      ],
+      "thoughtsTokenCount": 760,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "vEopa7HFOqTY_uMP9LHC2Qk"
+  }
+}

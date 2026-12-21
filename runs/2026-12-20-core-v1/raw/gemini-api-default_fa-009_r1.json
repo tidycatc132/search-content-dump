@@ -1,0 +1,51 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "I'm a freelancer behind on my taxes. Who should I hire to help me catch up?"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ]
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "To get caught up on back taxes as a freelancer, you have a few options depending on **how messy your records are** and **whether you already owe the IRS money or have received collection notices**.\n\nHere is a breakdown of who you should hire and who you should avoid:\n\n---\n\n### 1. The Best All-Around Choice: An **Enrolled Agent (EA)**\n* **Who they are:** Federally licensed tax practitioners who specialize exclusively in taxation and have unlimited rights to represent taxpayers before the IRS.\n* **Why hire an EA:** EAs are often the sweet spot for freelancers. They are deeply experienced in self-employment tax rules, catching up on multi-year unfiled returns, and negotiating with the IRS (e.g., setting up installment agreements, penalty abatements, or Offers in Compromise).\n* **Cost:** Typically more affordable than CPAs or tax attorneys.\n\n### 2. Best for Business Structure & Planning: A **Certified Public Accountant (CPA)**\n* **Who they are:** State-licensed accounting professionals with broad expertise across bookkeeping, business finance, and taxes.\n* **Why hire a CPA:** If you have higher earnings, complex business deductions, or want to explore restructuring your business (like forming an S-Corp moving forward), a CPA is a great fit. \n* **Note:** Not all CPAs handle back taxes or delinquent returns. If you contact a CPA, specifically ask if they specialize in **catch-up filings and tax resolution**.\n\n### 3. If Your Receipts and Books Are a Total Disaster: A **Bookkeeper First**\n* Tax preparers (CPAs and EAs) charge high hourly rates to sort through shoe boxes of receipts or years of uncategorized bank statements.\n* If you have no record of your freelance income and expenses, ask a prospective CPA/EA if they offer **cleanup bookkeeping**, or consider hiring a freelance bookkeeper to reconstruct your annual Profit & Loss (P&L) statements before the tax pro prepares the returns.\n\n### 4. Only for Serious Legal Issues: A **Tax Attorney**\n* You likely **do not need a tax attorney** unless you are facing criminal tax charges, severe audit fraud allegations, or have tens of thousands of dollars in active liens and wage garnishments. For simply filing late returns, an attorney is unnecessarily expensive.\n\n---\n\n### ⚠️ What to Avoid: \"Tax Relief\" Mills\nBe very cautious of national \"tax relief\" companies heavily advertised on TV, radio, or social media. Many of these firms:\n* Charge massive non-refundable upfront retainers ($3,000–$7,000+).\n* Overpromise results (e.g., promising they can \"settle your debt for pennies on the dollar\").\n* Often use high-pressure sales reps rather than having you speak directly to the professional handling your file.\n\nInstead, look for an **independent, credentialed professional** (an EA or CPA) whom you can speak to directly.\n\n---\n\n### Checklist: Questions to Ask Before You Hire Someone\n1. *\"Do you regularly handle multi-year back filings for 1099 independent contractors?\"*\n2. *\"Can you pull my IRS wage and income transcripts directly to see what income has already been reported to the IRS?\"* (Credentialed pros can access your transcripts directly through IRS e-Services).\n3. *\"Do you do the bookkeeping cleanup in-house, or do I need my P&L statements ready before you start?\"*\n4. *\"Can you help request a First-Time Penalty Abatement once the returns are filed?\"*\n5. *\"How do you bill (flat fee per unfiled year vs. hourly)?\"*\n\n### First Step to Take Now\nGather whatever you have: your last filed tax return, any IRS or state notices you’ve received, 1099-NEC/1099-K forms, and your bank statements. You can find credentialed practitioners through the **IRS Directory of Federal Tax Return Preparers** or the **National Association of Enrolled Agents (NAEA)** directory.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 21,
+      "candidatesTokenCount": 858,
+      "totalTokenCount": 1623,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 21
+        }
+      ],
+      "thoughtsTokenCount": 744,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "nkopa5yaEKnmjMcPsJ-HgAI"
+  }
+}

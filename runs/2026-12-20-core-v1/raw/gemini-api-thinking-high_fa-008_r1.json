@@ -1,0 +1,56 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "How do I choose an accountant to help with my personal taxes? What should I ask them?"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ],
+    "generationConfig": {
+      "thinkingConfig": {
+        "thinkingLevel": "high"
+      }
+    }
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "Choosing the right tax professional can save you money, protect you from costly mistakes, and eliminate tax-season stress. \n\nHere is a step-by-step guide to finding the right professional, along with the exact questions you should ask.\n\n---\n\n### Step 1: Understand the Types of Tax Professionals\nNot everyone who does taxes has the same qualifications or legal standing:\n\n* **Enrolled Agent (EA):** Federally licensed by the IRS. They specialize strictly in taxation and have unlimited representation rights before the IRS (meaning they can represent you in an audit even if you aren’t there). Often the best value for complex personal taxes.\n* **Certified Public Accountant (CPA):** State-licensed accounting professionals. They handle broad accounting, business finance, and taxes. Ideal if your personal taxes overlap with small business ownership, trust funds, or complex wealth planning.\n* **Tax Attorney:** Lawyers specializing in tax law. Best for legal disputes, unfiled back taxes, criminal investigations, or complex estate structures.\n* **Non-Credentialed Preparers (PTIN holders / AFSP):** Individuals who hold a Preparer Tax Identification Number (PTIN). Good for basic returns, but they have limited or no representation rights if the IRS audits you.\n\n---\n\n### Step 2: How to Find Qualified Candidates\n* **Word of mouth:** Ask friends, family, or colleagues who have financial situations similar to yours (e.g., fellow freelancers, landlords, or homeowners).\n* **Official directories:**\n  * **IRS Directory of Federal Tax Return Preparers:** Searchable by credentials and location.\n  * **NAEA Directory (naea.org):** To find Enrolled Agents.\n  * **Your State Board of Accountancy:** To verify a CPA’s active license and check for any disciplinary actions.\n\n---\n\n### Step 3: What to Ask Them (Interview Checklist)\n\nSchedule a short 10-to-15-minute consultation and ask the following:\n\n#### 1. Credentials & Experience\n* **“Are you a CPA, an Enrolled Agent, or a licensed tax attorney?”**\n* **“Do you have a current PTIN (Preparer Tax Identification Number)?”** *(Every paid preparer is legally required to have one.)*\n* **“How much experience do you have with my specific tax situation?”** *(Mention your specific factors: rental properties, freelance/1099 income, RSUs/equity compensation, crypto transactions, or multi-state filing.)*\n\n#### 2. Workflow & Process\n* **“Will you personally prepare my return, or will an associate or outsourced contractor do it?”** *(If someone else prepares it, ask who reviews and signs off on the final return.)*\n* **“How do we share documents?”** *(Look for secure, encrypted client portals. Avoid preparers who ask you to email Social Security numbers or W-2s via regular, unencrypted email.)*\n* **“What is your typical turnaround time once I submit all my documents?”**\n\n#### 3. Fees & Billing Structure\n* **“How do you structure your fees?”** *(Most charge a flat fee based on forms required, while some bill hourly. Avoid anyone whose fee is a percentage of your refund.)*\n* **“What could cause the fee to increase?”** *(e.g., missing forms, late submissions, or phone calls during the year.)*\n* **“Do you charge extra for filing state or local returns?”**\n\n#### 4. Year-Round Support & Audits\n* **“Are you available year-round, or only during tax season?”** *(You want someone accessible if you receive a letter from the IRS in October.)*\n* **“What happens if I get audited or receive an IRS notice?”** *(Ask whether audit support is included in their fee or billed separately, and whether they can represent you directly.)*\n\n---\n\n### Red Flags to Watch Out For\n\nWalk away immediately if a preparer:\n* **Bases their fee on the size of your refund** (this is an ethical and often legal violation).\n* **Guarantees a refund** before looking at your financial documents.\n* **Refuses to sign the return or enter their PTIN** (known as a “ghost preparer”—they prepare it, but have you sign it as \"self-prepared\").\n* **Asks you to sign a blank or incomplete tax return.**\n* **Does not offer e-filing** (the IRS mandates that any preparer filing more than 10 returns must e-file).",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 20,
+      "candidatesTokenCount": 965,
+      "totalTokenCount": 1893,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 20
+        }
+      ],
+      "thoughtsTokenCount": 908,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "i0spa9bRCKim1MkPy8mx8Ao"
+  }
+}

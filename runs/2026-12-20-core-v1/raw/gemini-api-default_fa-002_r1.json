@@ -1,0 +1,51 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "CPA vs tax preparer for individual tax return"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ]
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "When deciding between a **Certified Public Accountant (CPA)** and a general **tax preparer** for your individual tax return, the right choice depends on the complexity of your financial situation, your budget, and whether you need ongoing tax planning or audit representation.\n\n---\n\n### Quick Comparison\n\n| Feature | Tax Preparer | CPA (Certified Public Accountant) |\n| :--- | :--- | :--- |\n| **Licensing** | Must have an IRS Preparer Tax Identification Number (PTIN); may have no formal accounting degree or license. | State-licensed professional; completed 150 college credit hours, passed a rigorous 4-part exam, and meets annual CPE requirements. |\n| **Core Focus** | Preparing and filing current-year tax forms. | Year-round tax planning, strategic financial advice, complex tax law, and accounting. |\n| **IRS Representation** | **Limited or None:** Unenrolled preparers cannot represent you in audits or appeals before the IRS. | **Unlimited:** Can represent you in any matter (audits, appeals, collections) before the IRS, even if they didn’t prepare the return. |\n| **Cost** | Typically lower ($100 – $350 for most simple-to-moderate returns). | Typically higher ($300 – $1,000+ depending on forms, complexity, and location). |\n\n---\n\n### 1. Credentials & Oversight\n\n* **Tax Preparers:** \n  The term “tax preparer” is broad. Anyone can legally prepare tax returns for compensation as long as they register with the IRS for a **PTIN**. \n  * Some work seasonally for chain firms (e.g., H&R Block, Jackson Hewitt).\n  * Some participate in the IRS voluntary **Annual Filing Season Program (AFSP)** to show continuing education.\n  * *Note on Enrolled Agents (EAs):* EAs are federally credentialed tax specialists who focus specifically on tax law and, like CPAs, have unlimited IRS representation rights.\n* **CPAs:** \n  CPAs are licensed by state boards of accountancy. They are bound by strict ethical codes, rigorous continuing education mandates, and broad training in business, tax law, and auditing.\n\n---\n\n### 2. IRS Representation (Audit Protection)\n\n* **Tax Preparers:** If the IRS audits you or questions a deduction:\n  * An **unenrolled preparer** (someone with only a PTIN) cannot represent you before the IRS.\n  * An **AFSP participant** can only represent you on returns they personally prepared and signed, and only before revenue agents/customer service (not appeals or collections).\n* **CPAs:** A CPA has **unlimited representation rights**. They can speak directly to the IRS on your behalf, negotiate settlements, handle audits, and manage appeals—meaning you often won't have to talk to the IRS yourself.\n\n---\n\n### 3. When to Choose a Tax Preparer\n\nA standard tax preparer is usually sufficient and cost-effective if your financial life is relatively straightforward:\n\n* You earn primarily **W-2 wages**.\n* You take the **standard deduction** or basic itemized deductions (mortgage interest, property taxes, charitable donations).\n* You claim standard credits (Child Tax Credit, Earned Income Tax Credit, education credits).\n* You have basic bank interest or modest capital gains/dividends.\n* You just need someone to input your forms accurately and file on time.\n\n---\n\n### 4. When to Choose a CPA\n\nA CPA is worth the extra investment if your finances are intricate or if you want proactive tax strategy rather than simple compliance:\n\n* **Self-Employment or Small Business:** You have 1099 income, a sole proprietorship, an LLC, or an S-Corporation requiring pass-through entity returns (Form 1120-S).\n* **Complex Investments:** You deal with RSUs, stock options (ISOs/NSOs), K-1 distributions, crypto trading, or foreign financial accounts (FBAR).\n* **Real Estate:** You own rental properties, flipped real estate, or executed a 1031 exchange.\n* **Multi-State Filing:** You moved during the year, live in one state and work in another, or earn income across state lines.\n* **Major Life Changes:** You recently experienced a divorce involving asset division, inherited significant wealth/assets, or started a trust.\n* **Year-Round Strategy:** You want advice on how to legally minimize taxes over the next 3–5 years, not just report what happened last year.\n\n---\n\n### Summary Recommendation\n\n* **Go with a Tax Preparer (or Enrolled Agent)** if your return is straightforward and your primary goal is affordable, accurate data entry and filing.\n* **Go with a CPA** if you have business/investment complexity, multi-state issues, or need strategic planning and comprehensive audit representation.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 11,
+      "candidatesTokenCount": 1044,
+      "totalTokenCount": 1824,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 11
+        }
+      ],
+      "thoughtsTokenCount": 769,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "K0opa57YGqD1jrEPnKevgA8"
+  }
+}

@@ -3,7 +3,7 @@
 
 Usage:
   python3 scripts/capture_gemini.py --run 2026-12-20-pilot --industry accounting-finance \
-      [--model gemini-2.5-flash] [--thinking-budget -1] [--repeat 1] [--only af-001]
+      [--model gemini-flash-latest] [--thinking-level low] [--repeat 1] [--only af-001]
 
 Grounding metadata exposes the exact Google searches Gemini ran (webSearchQueries),
 which is the fan-out. Grounding links are vertexaisearch redirects; they are resolved
@@ -20,21 +20,24 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--run", required=True)
     ap.add_argument("--industry", required=True)
-    ap.add_argument("--model", default="gemini-2.5-flash")
-    ap.add_argument("--thinking-budget", type=int, default=-1, help="-1 = dynamic, 0 = off (Flash only), else tokens")
+    ap.add_argument("--model", default="gemini-flash-latest")
+    ap.add_argument("--thinking-level", default=None,
+                    help="Gemini 3+ thinking level (minimal, low, medium, high); omit for the model default")
     ap.add_argument("--repeat", type=int, default=1)
     ap.add_argument("--only", nargs="*")
+    ap.add_argument("--variant", default="default", help="label added to record ids when one run holds several Gemini settings")
     args = ap.parse_args()
 
     for p in load_prompts(args.industry, args.only):
         body = {
             "contents": [{"role": "user", "parts": [{"text": p["prompt_text"]}]}],
             "tools": [{"google_search": {}}],
-            "generationConfig": {"thinkingConfig": {"thinkingBudget": args.thinking_budget, "includeThoughts": False}},
         }
+        if args.thinking_level:
+            body["generationConfig"] = {"thinkingConfig": {"thinkingLevel": args.thinking_level}}
         captured_at = now_iso()
         resp = post_json(URL.format(model=args.model), body, {"x-goog-api-key": api_key("GEMINI_API_KEY")})
-        raw = save_raw(args.run, f"gemini-api_{p['prompt_id']}_r{args.repeat}.json", {"request": body, "response": resp})
+        raw = save_raw(args.run, f"gemini-api-{args.variant}_{p['prompt_id']}_r{args.repeat}.json", {"request": body, "response": resp})
 
         cand = (resp.get("candidates") or [{}])[0]
         text = "".join(part.get("text", "") for part in (cand.get("content") or {}).get("parts", []))
@@ -45,18 +48,21 @@ def main() -> None:
             if not web.get("uri"):
                 continue
             url = resolve_redirect(web["uri"])
-            citations.append({"position": len(citations) + 1, "url": url, "domain": domain(url),
-                              "title": web.get("title")})
+            resolved = "vertexaisearch" not in url
+            citations.append({"position": len(citations) + 1, "url": url,
+                              # Gemini's chunk title is the source domain; use it when the redirect can't be followed
+                              "domain": domain(url) if resolved else (web.get("title") or domain(url)),
+                              "title": web.get("title"), "resolved": resolved})
 
         append_record(args.run, {
-            "record_id": f"{args.run}/{p['prompt_id']}/gemini/{args.repeat}",
+            "record_id": f"{args.run}/{p['prompt_id']}/gemini-{args.variant}/{args.repeat}",
             "run_id": args.run, "prompt_id": p["prompt_id"], "prompt_text": p["prompt_text"],
             "platform": "gemini", "repeat": args.repeat, "captured_at": captured_at,
             "capture": {"method": "llm_api", "tool": "Gemini API + google_search grounding",
                         "tool_task_id": resp.get("responseId"), "raw_path": raw},
             "variables": {
                 "model": resp.get("modelVersion") or args.model, "model_mode": "api",
-                "thinking_level": f"budget={args.thinking_budget}", "web_search": "auto",
+                "thinking_level": args.thinking_level or "model default", "web_search": "auto",
                 "fan_out_queries": gm.get("webSearchQueries") or [], "logged_in": False, "account_label": "api",
                 "personalization": {"memory_on": False, "custom_instructions": False, "search_history_on": False,
                                     "prior_turns_in_chat": 0, "notes": "API call, no Gemini app personalization"},

@@ -1,0 +1,295 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "how much does a bookkeeper cost per month"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ],
+    "generationConfig": {
+      "thinkingConfig": {
+        "thinkingLevel": "high"
+      }
+    }
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "For most small businesses, hiring a bookkeeper typically costs between **$300 and $800 per month**. However, depending on the business's size, transaction volume, and hiring model, monthly costs can range from **$150 to over $2,500+ per month**.\n\n---\n\n### Monthly Cost by Hiring Model\n\n| Hiring Option | Typical Monthly Cost | Best For |\n| :--- | :--- | :--- |\n| **Virtual / Online Service** *(e.g., Bench, QuickBooks Live)* | **$150 – $500 / month** | Solopreneurs and micro-businesses with low transaction volume and simple cash accounting. |\n| **Freelance / Part-Time Bookkeeper** | **$300 – $900 / month** <br>*(or $30 – $70 / hour)* | Small businesses needing personalized attention, reconciliations, and occasional basic tasks. |\n| **Outsourced Bookkeeping / CPA Firm** | **$500 – $2,000+ / month** | Growing businesses needing accrual accounting, payroll support, accounts payable/receivable (AP/AR), and tax-ready reporting. |\n| **Full-Time In-House Bookkeeper** | **$3,500 – $5,500+ / month** <br>*(~$45,000–$65,000/year + benefits)* | Established businesses with continuous daily transactions, inventory management, or high daily billing volume. |\n\n---\n\n### Cost by Business Complexity\n\n* **Micro-Business / Freelancer (Low Volume):** **$150 – $300 / month**  \n  * 1–2 bank accounts, under 50–100 transactions per month, no inventory, no payroll.\n* **Average Small Business (Moderate Volume):** **$400 – $800 / month**  \n  * 2–4 accounts to reconcile, 100–400 transactions, monthly financial statements (P&L and Balance Sheet), basic payroll integration.\n* **Growing / Complex Business (High Volume):** **$900 – $2,500+ / month**  \n  * Multiple bank and credit accounts, high transaction volume, inventory tracking, bill paying (AP), invoicing (AR), or job costing.\n\n---\n\n### Key Factors That Drive the Cost\n\n1. **Transaction Volume:** The sheer number of bank, card, and sales transactions that need to be categorized and matched is the single biggest pricing driver.\n2. **Number of Accounts:** Each connected bank account, credit card, line of credit, or payment gateway (Stripe, PayPal, Shopify) adds reconciliation time.\n3. **Cash vs. Accrual Accounting:** Cash-basis bookkeeping is straightforward and cheaper. Accrual-basis accounting (tracking accounts payable, accounts receivable, and prepayments) takes more time and costs more.\n4. **Extra Services (Add-ons):** Running payroll, managing bill pay, sending client invoices, and filing 1099s usually add to the baseline monthly fee.\n5. **Catch-Up / Cleanup Fees:** If books are behind or disorganized, expect a **one-time cleanup fee** (typically **$500 to $3,000+**) before regular monthly service begins.\n\n---\n\n### Hidden / Additional Costs to Keep in Mind\n\n* **Accounting Software:** The monthly bookkeeping fee usually does not cover the software license. A subscription to **QuickBooks Online**, **Xero**, or similar tools typically costs **$30 to $100+ per month**.\n* **Tax Preparation:** Bookkeepers prepare the day-to-day books, but filing state and federal business tax returns is usually handled separately by a CPA or Enrolled Agent (EA), which typically costs **$1,000 to $3,000+ annually**.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0,
+        "groundingMetadata": {
+          "searchEntryPoint": {
+            "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=average+monthly+cost+bookkeeping+services&client=app-vertex-grounding&safesearch=active\">average monthly cost bookkeeping services</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=bookkeeper+cost+per+month+small+business&client=app-vertex-grounding&safesearch=active\">bookkeeper cost per month small business</a>\n  </div>\n</div>"
+          },
+          "groundingChunks": [
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtMGW9Q2rd_hV0kvUhvlb6CLuKj8MyXn7ylHkJp2ktKbkWyPeeyDcA_N0DTabddY62a4iYh9UIYHF-TjggQv6t9c8Duhu1LPwyR2WXe8nMeZmPhvp7EYWBLJy5UJWFAhVgYhvA54Xnen8MEvBU_9Y2D128ins88iNGoKgx3W6Kc4SA9c5N4zj1u8n6BRrV4IKM0p7A",
+                "title": "haraccounting.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIZurny-yBo9tc1X5cpBgdIq5qb_W9OygFwohsnBee1bpx0RrTK8xj7UyiZAPcwj98fSE9HYysrxDxE5vfX7nwIVEqj3XsKab_HZm7YWmXP_muTOTe",
+                "title": "misparbooks.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH2Zo5fNUs8t5zLtKRCVPU1qtT2nX9_Z7bbbuA4ev-mn3ZVoOlUSai8qxQuaNNDc86uK20C5qJW387MEWbOBmsy46GlHvNEvKrLT3M5E0-hxxY2c91kuaFdHhefS-oI8_xODieg5xSehUqltZcAVK3nHRmGwiuqmCAbvIs=",
+                "title": "cloudaccountantsllc.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQDwburccXmkpbrUMxJw85apPfzbJgeifb2nxzifLvIeqlguP08GDkd8nYPGz6yin5kWXXudjhRN3sUAQzzCEZA0gkfCAhox_4eqVxFOHNCKy1P-INbJjtBeFdsy8B4N7kSP7ODlAXjnl7XqusFhd3oPNQrx1gbJPsrDXu",
+                "title": "nerdwallet.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTeGkm4PH6T9mQaaKXWozUjRAil7lZzIZSC17vqy2Kt3cCtG3vdB7Lb3WMYEUkYZ3OaPsgZZQFgbg0kK9p2uISOB57dWme55Fwr-fHbTd2bkqGO3UUOvmq0ae5j8I3OMDXNPo9GeXTiuLweeKfBQ63UPq7tVArk4CNmbbSc0sTECBX_vs=",
+                "title": "ambersbookkeeping.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHazqi9ezhGkMd5HVDQYgLVKZyrUTc9C0DeXlovz8-NolyYxwD0mAWbwUbr67IMakwethVq0sMiPCw3M_IVodpG2D_Jp18r_c2Ir--ZwkqP0gcgh6WBy551UoLm6NWBWfj5qyRl9XIqraDU87Pg5DGyRkSHFy1oDwnkkQ==",
+                "title": "ibrabookkeepers.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGm-ekrcaQL5BmPxQHHzPX94GRj_FC0UHRDTvSxGUhj6NMrSLwSTebTvwrShLTvpFVzy1n5M9Qj_Z7HyY-l9b8wZjUMNMWgK2HJKSDVO3xKdlZBn8m7gUyo5gNIn622xm2R-DEZuvOf2THsoPlQpuPjIA==",
+                "title": "flowfi.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-pyOoOjG7xv7kfQ4J1p2ZjSZCnkEaa-6wFgexPCbxd-i-5TtAyaND5V6kuZu8OVyTbzwZ6_1qH9h4lROAWYkZSwqlg6J9v0L0sCr6yD2zB9iNTZSqgFL_6r9boVwNbafeMg0fcSmwQXxtFbMEFkE=",
+                "title": "tgg-accounting.com"
+              }
+            }
+          ],
+          "groundingSupports": [
+            {
+              "segment": {
+                "endIndex": 98,
+                "text": "For most small businesses, hiring a bookkeeper typically costs between **$300 and $800 per month**"
+              },
+              "groundingChunkIndices": [
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 100,
+                "endIndex": 244,
+                "text": "However, depending on the business's size, transaction volume, and hiring model, monthly costs can range from **$150 to over $2,500+ per month**"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 361,
+                "endIndex": 452,
+                "text": "| **Virtual / Online Service** *(e.g., Bench, QuickBooks Live)* | **$150 – $500 / month**"
+              },
+              "groundingChunkIndices": [
+                2,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 547,
+                "endIndex": 613,
+                "text": "| **Freelance / Part-Time Bookkeeper** | **$300 – $900 / month**"
+              },
+              "groundingChunkIndices": [
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 547,
+                "endIndex": 643,
+                "text": "| **Freelance / Part-Time Bookkeeper** | **$300 – $900 / month** <br>*(or $30 – $70 / hour)*"
+              },
+              "groundingChunkIndices": [
+                5,
+                6
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 742,
+                "endIndex": 812,
+                "text": "| **Outsourced Bookkeeping / CPA Firm** | **$500 – $2,000+ / month**"
+              },
+              "groundingChunkIndices": [
+                4,
+                6
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 943,
+                "endIndex": 1011,
+                "text": "| **Full-Time In-House Bookkeeper** | **$3,500 – $5,500+ / month**"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 943,
+                "endIndex": 1054,
+                "text": "| **Full-Time In-House Bookkeeper** | **$3,500 – $5,500+ / month** <br>*(~$45,000–$65,000/year + benefits)*"
+              },
+              "groundingChunkIndices": [
+                5
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1377,
+                "endIndex": 1448,
+                "text": "**Average Small Business (Moderate Volume):** **$400 – $800 / month**"
+              },
+              "groundingChunkIndices": [
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1455,
+                "endIndex": 1587,
+                "text": "2–4 accounts to reconcile, 100–400 transactions, monthly financial statements (P&L and Balance Sheet), basic payroll integration"
+              },
+              "groundingChunkIndices": [
+                5,
+                2,
+                7
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1672,
+                "endIndex": 1800,
+                "text": "Multiple bank and credit accounts, high transaction volume, inventory tracking, bill paying (AP), invoicing (AR), or job costing"
+              },
+              "groundingChunkIndices": [
+                5
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1848,
+                "endIndex": 2003,
+                "text": "**Transaction Volume:** The sheer number of bank, card, and sales transactions that need to be categorized and matched is the single biggest pricing driver"
+              },
+              "groundingChunkIndices": [
+                5,
+                2
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2008,
+                "endIndex": 2159,
+                "text": "**Number of Accounts:** Each connected bank account, credit card, line of credit, or payment gateway (Stripe, PayPal, Shopify) adds reconciliation time"
+              },
+              "groundingChunkIndices": [
+                5
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2252,
+                "endIndex": 2373,
+                "text": "Accrual-basis accounting (tracking accounts payable, accounts receivable, and prepayments) takes more time and costs more"
+              },
+              "groundingChunkIndices": [
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2378,
+                "endIndex": 2525,
+                "text": "**Extra Services (Add-ons):** Running payroll, managing bill pay, sending client invoices, and filing 1099s usually add to the baseline monthly fee"
+              },
+              "groundingChunkIndices": [
+                2,
+                7
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2530,
+                "endIndex": 2699,
+                "text": "**Catch-Up / Cleanup Fees:** If books are behind or disorganized, expect a **one-time cleanup fee** (typically **$500 to $3,000+**) before regular monthly service begins"
+              },
+              "groundingChunkIndices": [
+                4,
+                5,
+                6
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2968,
+                "endIndex": 3196,
+                "text": "**Tax Preparation:** Bookkeepers prepare the day-to-day books, but filing state and federal business tax returns is usually handled separately by a CPA or Enrolled Agent (EA), which typically costs **$1,000 to $3,000+ annually**"
+              },
+              "groundingChunkIndices": [
+                4
+              ]
+            }
+          ],
+          "webSearchQueries": [
+            "average monthly cost bookkeeping services",
+            "bookkeeper cost per month small business"
+          ]
+        }
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 214,
+      "candidatesTokenCount": 1020,
+      "totalTokenCount": 2000,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 214
+        }
+      ],
+      "thoughtsTokenCount": 766,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "EEspa7HrD6i1jMcPrOmIiAo"
+  }
+}

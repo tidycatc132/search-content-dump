@@ -1,0 +1,599 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "best outsourced bookkeeping services"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ],
+    "generationConfig": {
+      "thinkingConfig": {
+        "thinkingLevel": "high"
+      }
+    }
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "Because bookkeeping needs vary drastically based on business size, industry, and software preference, there is no single “best” outsourced bookkeeping service for everyone. \n\nBelow are the top outsourced bookkeeping providers categorized by what they do best, followed by a decision framework to help you choose the right partner.\n\n---\n\n### 1. The Top Outsourced Bookkeeping Services\n\n| Provider | Best For | Software Used | Pricing Model |\n| :--- | :--- | :--- | :--- |\n| **Bookkeeper360** | **Best Overall for Flexibility** | QuickBooks, Xero | Monthly plans or on-demand hourly |\n| **Bench** | **Best Hands-Off / Solopreneurs** | Proprietary platform | Flat monthly subscription |\n| **Pilot** | **Best for Startups & Scale-ups** | QuickBooks Online | Tiered by monthly expenses |\n| **QuickBooks Live** | **Best Native QBO Integration** | QuickBooks Online | Tiered by monthly revenue |\n| **Merritt Bookkeeping** | **Best Budget / Flat-Rate** | QuickBooks Online | Flat monthly fee |\n| **AccountingDepartment.com** | **Best Full Accounting Department** | QuickBooks, NetSuite | Custom monthly retainers |\n| **BELAY** | **Best Dedicated Virtual Bookkeeper** | Any (Client preference) | Hourly / monthly staffing retainer |\n\n---\n\n### Detailed Reviews of the Top Providers\n\n#### 1. **Bookkeeper360** — *Best Overall & Most Flexible*\n* **Who it’s for:** Small to mid-sized businesses looking for a tech-forward partner that works directly inside standard accounting tools.\n* **Strengths:** \n  * Works natively in QuickBooks Online and Xero (no proprietary software lock-in).\n  * Offers modular services: you can start with basic monthly bookkeeping and add payroll, tax filing, accounts payable/receivable, or fractional CFO advisory as you grow.\n  * Flexible engagement models, including on-demand hourly support or scheduled monthly closes.\n* **Watch out for:** Costs can increase quickly as you add specialized add-ons (advisory, payroll, custom reporting).\n\n#### 2. **Bench** — *Best for Small Businesses Wanting an All-in-One Dashboard*\n* **Who it’s for:** Solopreneurs, service providers, and small businesses that want a simple, completely managed bookkeeping and tax solution.\n* **Strengths:** \n  * Pairs you with a dedicated bookkeeper and delivers clean monthly financial statements via an intuitive visual dashboard.\n  * Offers seamless year-end tax prep and filing through their in-house tax advisors.\n  * Very easy onboarding for non-financial founders.\n* **Watch out for:** **Proprietary software.** Bench does not run on QuickBooks or Xero. If you ever leave Bench, exporting your historical data into standard accounting systems requires manual ledger transitions.\n\n#### 3. **Pilot** — *Best for Tech Startups & VC-Backed Companies*\n* **Who it’s for:** High-growth startups, SaaS companies, and venture-funded businesses.\n* **Strengths:**\n  * Uses **accrual accounting** by default (essential for investors, SaaS revenue recognition, and fundraising due diligence).\n  * Deep integrations with modern startup stacks (Stripe, Gusto, Brex, Ramp).\n  * In-house capabilities for R&D tax credits, budgeting, and fractional CFO advisory.\n* **Watch out for:** More expensive than entry-level services; typically overkill for simple brick-and-mortar or lifestyle businesses.\n\n#### 4. **QuickBooks Live Bookkeeping** — *Best for Existing QuickBooks Users*\n* **Who it’s for:** Businesses already running QuickBooks Online that just want a certified professional to reconcile transactions and perform month-end closes.\n* **Strengths:**\n  * Zero platform switching; live bookkeepers work directly inside your existing QBO file.\n  * Easy video appointments and screen sharing to review books.\n  * Predictable tier pricing based on your business’s monthly revenue.\n* **Watch out for:** Scope is strictly limited to transaction categorization and reconciliations. They generally will not handle invoicing, bill pay, inventory tracking, or tax advisory.\n\n#### 5. **Merritt Bookkeeping** — *Best Low-Cost, No-Nonsense Bookkeeping*\n* **Who it’s for:** Businesses with straightforward transactions that want accurate books without high monthly retainers.\n* **Strengths:**\n  * Straightforward flat-rate pricing (typically ~$250/month regardless of transaction spikes).\n  * Simple user interface layered over QuickBooks.\n  * Excellent for catch-up bookkeeping if you have fallen behind for several months or years.\n* **Watch out for:** Very basic scope. They do not handle invoicing, bill payments, payroll management, or tax filings.\n\n#### 6. **AccountingDepartment.com** — *Best for Established Mid-Market Businesses*\n* **Who it’s for:** Growing companies doing $2M–$50M+ in revenue that have outgrown basic bookkeepers and need an enterprise-grade back office.\n* **Strengths:**\n  * Provides a full dedicated pod: a bookkeeper, an accounting software specialist, and an accounting controller.\n  * Handles complex needs like job costing, multi-entity consolidations, inventory accounting, and NetSuite workflows.\n* **Watch out for:** Enterprise-level pricing and strict process onboarding.\n\n#### 7. **BELAY** — *Best for a 1-on-1 Dedicated Virtual Bookkeeper*\n* **Who it’s for:** Owners who prefer working with a single, dedicated fractional staff member rather than a generalized agency pool.\n* **Strengths:**\n  * Pre-vetted, US-based accounting professionals.\n  * Can adapt to your custom workflows, invoicing schedules, and communication channels (Slack, email, phone).\n* **Watch out for:** Uses an hourly contract model, which can be more expensive than algorithmic/hybrid services.\n\n---\n\n### How to Choose the Right Service (Checklist)\n\nBefore signing an engagement letter, evaluate providers against these four criteria:\n\n1. **Cash vs. Accrual Accounting:**\n   * If you are a freelancer or small retail shop, **cash-basis** accounting is usually sufficient.\n   * If you have inventory, recurring subscription revenue, or outside investors, you must have **accrual-basis** accounting (choose Pilot, Bookkeeper360, or AccountingDepartment.com).\n2. **Software Portability:**\n   * Standard tools like **QuickBooks Online** and **Xero** keep your data independent of the service provider.\n   * Proprietary tools (like Bench) mean you may face friction or conversion fees if you decide to change providers later.\n3. **Scope of Work (Bookkeeper vs. Controller vs. Tax):**\n   * Do you only need monthly bank account reconciliations? \n   * Or do you need **Accounts Payable (paying bills)**, **Accounts Receivable (invoicing)**, and **year-end tax filing**? Ensure the provider natively supports the administrative tasks you actually want off your plate.\n4. **Volume & Add-on Triggers:**\n   * Verify how price changes are calculated. Some providers charge based on monthly expense tiers, some based on revenue tiers, and others based on the raw count of connected bank accounts and transactions.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0,
+        "groundingMetadata": {
+          "searchEntryPoint": {
+            "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=top+outsourced+bookkeeping+services+comparison&client=app-vertex-grounding&safesearch=active\">top outsourced bookkeeping services comparison</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=best+outsourced+bookkeeping+services+small+business&client=app-vertex-grounding&safesearch=active\">best outsourced bookkeeping services small business</a>\n  </div>\n</div>"
+          },
+          "groundingChunks": [
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyLCYMyegJKhJ4ajAsbjjeirOW1-8DCAxGvJkrOMMizTbPgYZUIADgsKwbJmo3Zetc0lrLL_r21rnpQyt7fg9LjfUhFTl7jp0-XeLw_GaN5lukVTbdLC31blFTQX6puCbroZ8LdwAGFn1Evz1h3dTW2TqGgca7xw4baE26hHQXhAlytllRZ9V57Q==",
+                "title": "numetix.ai"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnMEbtZmgMYLrLxphuopm2yGp2yRRqT6Bh6icNbAgYyfD0ffDLD6DvClN5dOwbekEXbq3yvOoeZybst75AtXdSPHUkBAOZXFOpBSN9V0IHTAG1OVs9u-mYn2D0TwowGUUy9jWgsTTN7Wkxxnuby89mBe7KvfBnXxc=",
+                "title": "accountsly.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7UhEDdiIlgIzPFx2lEsknGoWvVVROEm9dejHOzoNwVc1CdMX9L-Pn459iZF8v7YRmrgMnH0TQH_dM31MINArSgSYOCtEC0-eSpwaWEXI6vhmdG0XbvfR0vE_sBl9ZLcNuPEvBNf4qj1bHfBv_X454ITxzBEB3ehRnZim9rzX5zDnf1iepu7Zt",
+                "title": "forbes.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFNMfQUvmh3CSapExzjo59yVM1f9zpkaY56POiQP3LY4KT5UoVlGtk04YQBLrOTtVWag7YkfHSdcybIahA0AhuEAYP1ibMmgoOphvlpRSc66ioBnxZBMjrSazrezHvIzpi65bcPBCxmhFC41407Mz5fHXZTNxgqIh5-m8zd-s67-vSGGl_CLppT5CN6G54=",
+                "title": "rework.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsZGgVDc88UjPy_yTBRVQNr7Iuntce5b6zAJdaMnqCO9y6-iuMjw6I-b3YIE92QXq9SX5Wd9i_ePsUe9rPGMc5vDyWlGVGMASSnigmjboBslmDZbKSOffbmexts_ymjyQ8Mr3bqbw-QAD2KE-M_hh5pJo3v4g=",
+                "title": "1840andco.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyajeFHFFazE_Rx9JQ-IIp7PWiGK0G48jJpSMlW5erlouVp3ZuXkgA3AuL8RFBo6jD1Qi2a6Z79ABT9rrSSWHtrKqxNvPddf2UwMRVR0NgHHxWb0mtiGmsLPXhfoG_njHiapHbfybxJiBC-ww5Rjp2jSXXlJXliyrcfWMdC4_WOKtCHlJ6uZUzNlFf9iNOwFnIY4g-_6-ohYQMAsxDYw==",
+                "title": "universalaccountingschool.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEbcF6YQg70nfhD9mqt03bL5xHH3fsGfbcBhJrXn3eqLrJ0KCAK1MKd_RyAdsPL_Xq07baIfnYtr7pVUKWRK8hVIkZLIexTg21Iywjn3B_Jo7qs8CZu-HBbOUUE0Uiu12sTYR5Un4e2A==",
+                "title": "g2.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHvGXFuC3VlIe-toKo4o9BBd2k5iGk7SOCwfszVWXaF41BxqhVFUIzrg5_0vZDE4t7ozLRxGdnhK0kuBe7xUL8dDrvyxAfFeK6PM-zxdZq7ha_SNGby1qjSFWZbtvZmX0STgUPyG0iCEWAEDQ16aMhIlPpL494CTSESJQsAjO0pv4gf",
+                "title": "imaarinternational.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNbkNHolV8SatkN4570DZeQELoKUwdbWimxMkASfOMcKTmLyYzuB591bP7NZmiO1XKJpoj30FSRc-pVvJ9RgWfN_QWRMlzMFw2DFtRARO8adoJma4RpR6zf__nnPcw5rmtNeUoR6M1qCq2pGs6Tmds_MGomjKbQ_yBeqIA7qUoil-aoDu0Ehmwc9PHcYJ632JwHjYAWt3j3w1iP2K6",
+                "title": "cypherfin.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDrXhrphi1y7A_N2l2_5TjgCDb2JEhdOn1tqFjdta4p7jbI41yYMkIAwx1ps3JkpmYhDqboMnTP0Cm4IBflgZCbC17BWh9qEMfhZkh6ybAlK6u4oYN38sCKEk7FwBu51sl9ym-1RFskS9enrcPu_bIZeK-JmfKsNs6PNHGlQPebyW2ek37Qkl0_VD8h18S3Wd_BXZYH6CDW1qc832WRnqf",
+                "title": "reddit.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmoumFAyZnIgkoQExtd6PlyJFZurc36R9zixGfOQ1I1QVRqRhqwvWofHohdDjzPvbishV22VIwwSwsIRel3123df4pBGjwh_GLuFDxmt-7jwz2pCk81srBGkEenqPEqA0yuf61",
+                "title": "optimaoffice.com"
+              }
+            }
+          ],
+          "groundingSupports": [
+            {
+              "segment": {
+                "endIndex": 175,
+                "text": "Because bookkeeping needs vary drastically based on business size, industry, and software preference, there is no single “best” outsourced bookkeeping service for everyone"
+              },
+              "groundingChunkIndices": [
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 475,
+                "endIndex": 494,
+                "text": "| **Bookkeeper360**"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 475,
+                "endIndex": 584,
+                "text": "| **Bookkeeper360** | **Best Overall for Flexibility** | QuickBooks, Xero | Monthly plans or on-demand hourly"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 587,
+                "endIndex": 598,
+                "text": "| **Bench**"
+              },
+              "groundingChunkIndices": [
+                2
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 587,
+                "endIndex": 657,
+                "text": "| **Bench** | **Best Hands-Off / Solopreneurs** | Proprietary platform"
+              },
+              "groundingChunkIndices": [
+                2
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 587,
+                "endIndex": 685,
+                "text": "| **Bench** | **Best Hands-Off / Solopreneurs** | Proprietary platform | Flat monthly subscription"
+              },
+              "groundingChunkIndices": [
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 688,
+                "endIndex": 699,
+                "text": "| **Pilot**"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 688,
+                "endIndex": 784,
+                "text": "| **Pilot** | **Best for Startups & Scale-ups** | QuickBooks Online | Tiered by monthly expenses"
+              },
+              "groundingChunkIndices": [
+                1,
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 787,
+                "endIndex": 808,
+                "text": "| **QuickBooks Live**"
+              },
+              "groundingChunkIndices": [
+                5
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 893,
+                "endIndex": 918,
+                "text": "| **Merritt Bookkeeping**"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 893,
+                "endIndex": 987,
+                "text": "| **Merritt Bookkeeping** | **Best Budget / Flat-Rate** | QuickBooks Online | Flat monthly fee"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 990,
+                "endIndex": 1020,
+                "text": "| **AccountingDepartment.com**"
+              },
+              "groundingChunkIndices": [
+                1,
+                6
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1111,
+                "endIndex": 1122,
+                "text": "| **BELAY**"
+              },
+              "groundingChunkIndices": [
+                5,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1285,
+                "endIndex": 1337,
+                "text": "**Bookkeeper360** — *Best Overall & Most Flexible*"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1340,
+                "endIndex": 1477,
+                "text": "**Who it’s for:** Small to mid-sized businesses looking for a tech-forward partner that works directly inside standard accounting tools"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1501,
+                "endIndex": 1579,
+                "text": "Works natively in QuickBooks Online and Xero (no proprietary software lock-in)"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1585,
+                "endIndex": 1751,
+                "text": "Offers modular services: you can start with basic monthly bookkeeping and add payroll, tax filing, accounts payable/receivable, or fractional CFO advisory as you grow"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1757,
+                "endIndex": 1847,
+                "text": "Flexible engagement models, including on-demand hourly support or scheduled monthly closes"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1976,
+                "endIndex": 2049,
+                "text": "**Bench** — *Best for Small Businesses Wanting an All-in-One Dashboard*"
+              },
+              "groundingChunkIndices": [
+                1,
+                2
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2052,
+                "endIndex": 2193,
+                "text": "**Who it’s for:** Solopreneurs, service providers, and small businesses that want a simple, completely managed bookkeeping and tax solution"
+              },
+              "groundingChunkIndices": [
+                1,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2217,
+                "endIndex": 2336,
+                "text": "Pairs you with a dedicated bookkeeper and delivers clean monthly financial statements via an intuitive visual dashboard"
+              },
+              "groundingChunkIndices": [
+                2,
+                7
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2524,
+                "endIndex": 2564,
+                "text": "Bench does not run on QuickBooks or Xero"
+              },
+              "groundingChunkIndices": [
+                2,
+                7
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2566,
+                "endIndex": 2689,
+                "text": "If you ever leave Bench, exporting your historical data into standard accounting systems requires manual ledger transitions"
+              },
+              "groundingChunkIndices": [
+                7
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2700,
+                "endIndex": 2760,
+                "text": "**Pilot** — *Best for Tech Startups & VC-Backed Companies*"
+              },
+              "groundingChunkIndices": [
+                1,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2763,
+                "endIndex": 2850,
+                "text": "**Who it’s for:** High-growth startups, SaaS companies, and venture-funded businesses"
+              },
+              "groundingChunkIndices": [
+                1,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2873,
+                "endIndex": 2994,
+                "text": "Uses **accrual accounting** by default (essential for investors, SaaS revenue recognition, and fundraising due diligence)"
+              },
+              "groundingChunkIndices": [
+                0,
+                8,
+                7
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3078,
+                "endIndex": 3159,
+                "text": "In-house capabilities for R&D tax credits, budgeting, and fractional CFO advisory"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3305,
+                "endIndex": 3377,
+                "text": "**QuickBooks Live Bookkeeping** — *Best for Existing QuickBooks Users*"
+              },
+              "groundingChunkIndices": [
+                5
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3982,
+                "endIndex": 4050,
+                "text": "**Merritt Bookkeeping** — *Best Low-Cost, No-Nonsense Bookkeeping*"
+              },
+              "groundingChunkIndices": [
+                1,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4053,
+                "endIndex": 4173,
+                "text": "**Who it’s for:** Businesses with straightforward transactions that want accurate books without high monthly retainers"
+              },
+              "groundingChunkIndices": [
+                0,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4196,
+                "endIndex": 4286,
+                "text": "Straightforward flat-rate pricing (typically ~$250/month regardless of transaction spikes)"
+              },
+              "groundingChunkIndices": [
+                1,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4472,
+                "endIndex": 4551,
+                "text": "They do not handle invoicing, bill payments, payroll management, or tax filings"
+              },
+              "groundingChunkIndices": [
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4562,
+                "endIndex": 4639,
+                "text": "**AccountingDepartment.com** — *Best for Established Mid-Market Businesses*"
+              },
+              "groundingChunkIndices": [
+                1,
+                6
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4642,
+                "endIndex": 4786,
+                "text": "**Who it’s for:** Growing companies doing $2M–$50M+ in revenue that have outgrown basic bookkeepers and need an enterprise-grade back office"
+              },
+              "groundingChunkIndices": [
+                1,
+                6
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5124,
+                "endIndex": 5186,
+                "text": "**BELAY** — *Best for a 1-on-1 Dedicated Virtual Bookkeeper*"
+              },
+              "groundingChunkIndices": [
+                5,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5189,
+                "endIndex": 5321,
+                "text": "**Who it’s for:** Owners who prefer working with a single, dedicated fractional staff member rather than a generalized agency pool"
+              },
+              "groundingChunkIndices": [
+                9,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5344,
+                "endIndex": 5389,
+                "text": "Pre-vetted, US-based accounting professionals"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5671,
+                "endIndex": 5754,
+                "text": "Before signing an engagement letter, evaluate providers against these four criteria"
+              },
+              "groundingChunkIndices": [
+                8,
+                7
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5898,
+                "endIndex": 6076,
+                "text": "If you have inventory, recurring subscription revenue, or outside investors, you must have **accrual-basis** accounting (choose Pilot, Bookkeeper360, or AccountingDepartment.com)"
+              },
+              "groundingChunkIndices": [
+                0,
+                8
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6224,
+                "endIndex": 6340,
+                "text": "Proprietary tools (like Bench) mean you may face friction or conversion fees if you decide to change providers later"
+              },
+              "groundingChunkIndices": [
+                7
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6405,
+                "endIndex": 6458,
+                "text": "Do you only need monthly bank account reconciliations"
+              },
+              "groundingChunkIndices": [
+                10,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6466,
+                "endIndex": 6582,
+                "text": "Or do you need **Accounts Payable (paying bills)**, **Accounts Receivable (invoicing)**, and **year-end tax filing**"
+              },
+              "groundingChunkIndices": [
+                0,
+                10,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6584,
+                "endIndex": 6679,
+                "text": "Ensure the provider natively supports the administrative tasks you actually want off your plate"
+              },
+              "groundingChunkIndices": [
+                0,
+                8
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6760,
+                "endIndex": 6812,
+                "text": "Some providers charge based on monthly expense tiers"
+              },
+              "groundingChunkIndices": [
+                1,
+                4
+              ]
+            }
+          ],
+          "webSearchQueries": [
+            "top outsourced bookkeeping services comparison",
+            "best outsourced bookkeeping services small business"
+          ]
+        }
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 396,
+      "candidatesTokenCount": 2032,
+      "totalTokenCount": 3776,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 396
+        }
+      ],
+      "thoughtsTokenCount": 1348,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "Ikspa5zEOq3b39IPhIm9uAY"
+  }
+}

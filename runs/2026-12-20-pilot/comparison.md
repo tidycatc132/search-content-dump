@@ -28,3 +28,9 @@ Captured: Google AI Overviews (10) and ChatGPT via the OpenAI API (gpt-5.5-2026-
 - **Answers are longer.** 247 to 1,059 words (auto) vs 340 to 465 for AI Overviews.
 - **Odd source to check:** af-001 forced cited `unmasked.goodfriends.workers.dev`, which looks like a proxy or scraped copy rather than an original publisher.
 - Auto and forced runs of the same prompt differ in search count and sources, so single runs understate variance; repeats are needed.
+
+## Gemini via Gemini API (gemini-3.8-flash, default and high thinking, run 2026-12-21)
+
+- Gemini searched on only 1 of the 10 pilot prompts (af-005, CPA cost for small business taxes), in both thinking modes. The other 9 were answered with no search and no sources.
+- For af-005 it cited small CPA firms and blogs (bluecloudcpa.com, fraimcpa.com, usenino.com, taxstra.com, timcpa.com, lendingvalley.com); taxstra.com and bpa.tax also appear in the AI Overview for this prompt.
+- Average answer length: 682 words (default), 736 (high thinking).

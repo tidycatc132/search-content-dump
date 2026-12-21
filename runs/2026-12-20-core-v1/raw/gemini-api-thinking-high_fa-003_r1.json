@@ -1,0 +1,353 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "how much does a CPA charge to do taxes"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ],
+    "generationConfig": {
+      "thinkingConfig": {
+        "thinkingLevel": "high"
+      }
+    }
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "The cost of hiring a Certified Public Accountant (CPA) to prepare your taxes varies based on the complexity of your financial situation, where you live, and how organized your records are. Most CPAs charge a **flat fee based on the required forms**, though some bill by the hour.\n\n---\n\n### Typical Cost by Return Type\n\nAccording to data from the National Association of Tax Professionals (NATP) and the National Society of Accountants (NSA), typical CPA fees fall into these realistic ranges:\n\n| Return Type | Description / Forms | Typical CPA Price Range |\n| :--- | :--- | :--- |\n| **Simple Individual** | Form 1040, W-2 income, standard deduction, 1 state | **$250 – $450** |\n| **Itemized Individual** | Form 1040 with Schedule A (mortgage, charity, state taxes) | **$350 – $650** |\n| **Investors / Capital Gains** | Form 1040 + Schedule D / Form 8949 (stocks, crypto, sales) | **$400 – $750+** |\n| **Freelancer / Sole Proprietor** | Form 1040 + Schedule C (1099 income, business expenses) | **$500 – $1,000+** |\n| **Landlords / Real Estate** | Form 1040 + Schedule E (rental properties) | **$600 – $1,200+** |\n| **Partnership / Multi-Member LLC** | Form 1065 (includes partner K-1s) | **$1,000 – $2,500+** |\n| **S-Corporation / C-Corporation** | Form 1120-S or Form 1120 | **$1,200 – $3,500+** |\n\n---\n\n### Hourly Rates (If Billed by Time)\n\nWhile the vast majority of firms quote flat or form-based fees, some CPAs bill hourly:\n* **Average hourly rate:** **$150 to $400+ per hour**.\n* National survey averages sit around **$180/hour**, but experienced CPAs in high-cost-of-living metropolitan areas frequently bill **$300 to $500+/hour**.\n* Hourly billing is most commonly applied to bookkeeping clean-up, tax resolution/audit defense, or strategic tax planning during the year.\n\n---\n\n### Common Add-Ons and Factors That Increase the Price\n\n1. **State Returns:**\n   * Most base quotes include only one state return. Additional states (due to a mid-year move, remote work, or multi-state business) usually cost an extra **$75 to $150+ per state**.\n2. **Messy or Disorganized Records:**\n   * CPAs are not bookkeepers by default. If you hand over a \"shoebox of receipts\" or an unreconciled bank feed, firms typically add a **disorganized-records surcharge of $150 to $300+**, or charge their standard hourly rate to clean up the records before filing.\n3. **Complex Tax Events:**\n   * **Equity Compensation:** Incentive Stock Options (ISOs), Restricted Stock Units (RSUs), or Employee Stock Purchase Plans (ESPPs) requiring basis adjustments.\n   * **Schedule K-1s:** Tracking partner/shareholder basis and passive activity losses.\n   * **Foreign Accounts:** Form 8938 or FBAR reporting (which can substantially increase compliance costs).\n4. **Filing Close to Deadlines:**\n   * Bringing your documents to a CPA in late March or early April often triggers an extension filing and potentially a **rush fee**.\n\n---\n\n### CPA vs. Enrolled Agent (EA) vs. Software\n\n* **Tax Software ($0 – $150):** Best if you have straightforward W-2 wages and standard deductions.\n* **Enrolled Agent (EA) ($200 – $600):** EAs are federally authorized tax practitioners who specialize purely in taxes (often charging 15%–30% less than CPAs). They are an excellent, cost-effective option for individual returns, rentals, and small businesses.\n* **CPA ($300 – $2,000+):** Best when you own a corporate entity, have complex investments or multi-state exposure, need audited financial statements, or require holistic, year-round tax and financial planning.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0,
+        "groundingMetadata": {
+          "searchEntryPoint": {
+            "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=average+CPA+cost+to+file+taxes+2024+2025&client=app-vertex-grounding&safesearch=active\">average CPA cost to file taxes 2024 2025</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=how+much+does+a+CPA+charge+to+prepare+taxes+cost+range&client=app-vertex-grounding&safesearch=active\">how much does a CPA charge to prepare taxes cost range</a>\n  </div>\n</div>"
+          },
+          "groundingChunks": [
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKFqQcSZGl3Jz9_CTDRG7rvHM6RB13kSBGb0lyjGzYDD1uzuKCgy5MlzIU86KBS-3QVeZBVfHnRjhG6aMIzWJvdbURBkw05KjKIil0dmC2jurfVahemNzSA0dcD_pyZpTWmiVUKtFip0MePJ_tY4n1dQPS-YqdlrUyBSLm",
+                "title": "bluecloudcpa.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEXmwFkV-bezBmnihFi-LbnxbplaposbMtvVWrUWVN3dh4iCFB2rosaEFqUnZNnyquMRyPqkVJ-PS-TnT4OYyU2C1PBkw-afAUYB8Vm9etH61sGeh-qY7brzZuAcAnK8Fo2rucTk55rFEQuVlwW-CVl",
+                "title": "countsure.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEC8bal46dxC4rpZwsopJq8s46k2QkcilDu98lEsO4PYy5qNzXHPvx9urGo0R8SmucjH5Tfy8agn8hcfESctQ_KGQc4xcZ57rwptTGa2xUhXU2bSyZQAg3vs3R3NWOKtiHJvQnJYEaf8hGixutzkq8aQvWxj5OEPHdNsMfBy7I5OBW2QLeL",
+                "title": "expertiseaccelerated.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG609isIJK3ayil2tpzhZGmA9ucVR0SOhW82FqCBXZjquDRtHUgTT_TYVjVMxXAYzMntGkiaJNt6mmw0fiL1MYuvXluzK1vQ4obom1IyiCY4_CifdGf0HEmI8Hs1QXSUHGLg-vAThvtaP32WA==",
+                "title": "usenino.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEI1M-GoBwCzYj0-OgwYr_3wd9jPc0IIr9h7xfnUBS6kbT6GZK6ar56ZhG4QkzN7r091Ou6z6qp6RhoXHdep2Jf6b7yT1JOubEDth9st3ZH0E0BzIvM-47ee-pKVdxGciXiABz1alKYfKu_DeyR",
+                "title": "taxstra.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFknkjWw18goum0wyD9H-3MnlUqNHADGVbHWDJfTQdxRFLghaiTKCev9m_oBXTq7-GQJeMv60zN0A8XVLJX5u9RucuE8oAQZONPEoFUSQFX3Xff3gESv89Smsvp-nd8sU3Bq7lVSJMQtE9cYdvgZ249gHQwzhAsfg==",
+                "title": "gatpsolutions.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFzUGF6nVJpYYlHiKSoV7Rkakql8TTrNQ1J-KZIqTeD1rUhEcQisRCCF2xRURDw689bmuyyiHdAVbfbnrav88ze3FfvzeQ4QFPHFrrmcRV9BUNdwE44aRd47MqWSP42fuK3sEs0",
+                "title": "fraimcpa.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKFqQcSZGl3Jz9_CTDRG7rvHM6RB13kSBGb0lyjGzYDD1uzuKCgy5MlzIU86KBS-3QVeZBVfHnRjhG6aMIzWJvdbURBkw05KjKIil0dmC2jurfVahemNzSA0dcD_pyZpTWmiVUKtFip0MePJ_tY4n1dQPS-YqdlrUyBSLm",
+                "title": "bluecloudcpa.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwHMD0P1cOD51QOa045XFLo2l8bzvZewJzxUqsK4KzcfSs1CXt03DId8Fsfm6WnoPROYp0wp-tkT3Rib3HYU9gPGk-5d2VpPNVDrRyif72jo5RnhJdaRZPHr_1_pSdJwwj0vyApigcCNuc27iJj0ONcYgsOI7s9Qg_oy71Nb36XGaIPqiGsMy4DuI=",
+                "title": "reddit.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsIQVarPvJ1_v_GN5Uoe5Jd455FG1P6brLovLSpJrH86kpIqt-a286rz-qVucpCX_2KZKzK6PmtmBxkphvhrBpp9KC0cmpX21GVubyYmPnf2itN_vc2_o4Tp_X1dSZ3lmrmVWO-rxytXwM1_N6rS9e7GJ6GMSQQ4sB8-x12e6dUCvSqUe1SWZ-E3gg",
+                "title": "outsourceaccelerator.com"
+              }
+            }
+          ],
+          "groundingSupports": [
+            {
+              "segment": {
+                "startIndex": 189,
+                "endIndex": 278,
+                "text": "Most CPAs charge a **flat fee based on the required forms**, though some bill by the hour"
+              },
+              "groundingChunkIndices": [
+                0,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 581,
+                "endIndex": 677,
+                "text": "| **Simple Individual** | Form 1040, W-2 income, standard deduction, 1 state | **$250 – $450**"
+              },
+              "groundingChunkIndices": [
+                2,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 680,
+                "endIndex": 786,
+                "text": "| **Itemized Individual** | Form 1040 with Schedule A (mortgage, charity, state taxes) | **$350 – $650**"
+              },
+              "groundingChunkIndices": [
+                3,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 789,
+                "endIndex": 902,
+                "text": "| **Investors / Capital Gains** | Form 1040 + Schedule D / Form 8949 (stocks, crypto, sales) | **$400 – $750+**"
+              },
+              "groundingChunkIndices": [
+                2
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 905,
+                "endIndex": 1020,
+                "text": "| **Freelancer / Sole Proprietor** | Form 1040 + Schedule C (1099 income, business expenses) | **$500 – $1,000+**"
+              },
+              "groundingChunkIndices": [
+                2,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1023,
+                "endIndex": 1120,
+                "text": "| **Landlords / Real Estate** | Form 1040 + Schedule E (rental properties) | **$600 – $1,200+**"
+              },
+              "groundingChunkIndices": [
+                2,
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1123,
+                "endIndex": 1220,
+                "text": "| **Partnership / Multi-Member LLC** | Form 1065 (includes partner K-1s) | **$1,000 – $2,500+**"
+              },
+              "groundingChunkIndices": [
+                2,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1223,
+                "endIndex": 1310,
+                "text": "| **S-Corporation / C-Corporation** | Form 1120-S or Form 1120 | **$1,200 – $3,500+**"
+              },
+              "groundingChunkIndices": [
+                5,
+                2,
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1357,
+                "endIndex": 1442,
+                "text": "While the vast majority of firms quote flat or form-based fees, some CPAs bill hourly"
+              },
+              "groundingChunkIndices": [
+                0,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1446,
+                "endIndex": 1497,
+                "text": "**Average hourly rate:** **$150 to $400+ per hour**"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1501,
+                "endIndex": 1653,
+                "text": "National survey averages sit around **$180/hour**, but experienced CPAs in high-cost-of-living metropolitan areas frequently bill **$300 to $500+/hour**"
+              },
+              "groundingChunkIndices": [
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1657,
+                "endIndex": 1793,
+                "text": "Hourly billing is most commonly applied to bookkeeping clean-up, tax resolution/audit defense, or strategic tax planning during the year"
+              },
+              "groundingChunkIndices": [
+                6
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1932,
+                "endIndex": 2061,
+                "text": "Additional states (due to a mid-year move, remote work, or multi-state business) usually cost an extra **$75 to $150+ per state**"
+              },
+              "groundingChunkIndices": [
+                0,
+                2
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2143,
+                "endIndex": 2363,
+                "text": "If you hand over a \"shoebox of receipts\" or an unreconciled bank feed, firms typically add a **disorganized-records surcharge of $150 to $300+**, or charge their standard hourly rate to clean up the records before filing"
+              },
+              "groundingChunkIndices": [
+                0,
+                6,
+                7
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2397,
+                "endIndex": 2553,
+                "text": "**Equity Compensation:** Incentive Stock Options (ISOs), Restricted Stock Units (RSUs), or Employee Stock Purchase Plans (ESPPs) requiring basis adjustments"
+              },
+              "groundingChunkIndices": [
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2560,
+                "endIndex": 2641,
+                "text": "**Schedule K-1s:** Tracking partner/shareholder basis and passive activity losses"
+              },
+              "groundingChunkIndices": [
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2648,
+                "endIndex": 2749,
+                "text": "**Foreign Accounts:** Form 8938 or FBAR reporting (which can substantially increase compliance costs)"
+              },
+              "groundingChunkIndices": [
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2790,
+                "endIndex": 2917,
+                "text": "Bringing your documents to a CPA in late March or early April often triggers an extension filing and potentially a **rush fee**"
+              },
+              "groundingChunkIndices": [
+                8
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2973,
+                "endIndex": 3071,
+                "text": "**Tax Software ($0 – $150):** Best if you have straightforward W-2 wages and standard deductions"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3075,
+                "endIndex": 3235,
+                "text": "**Enrolled Agent (EA) ($200 – $600):** EAs are federally authorized tax practitioners who specialize purely in taxes (often charging 15%–30% less than CPAs)"
+              },
+              "groundingChunkIndices": [
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3339,
+                "endIndex": 3548,
+                "text": "**CPA ($300 – $2,000+):** Best when you own a corporate entity, have complex investments or multi-state exposure, need audited financial statements, or require holistic, year-round tax and financial planning"
+              },
+              "groundingChunkIndices": [
+                6,
+                2,
+                9
+              ]
+            }
+          ],
+          "webSearchQueries": [
+            "average CPA cost to file taxes 2024 2025",
+            "how much does a CPA charge to prepare taxes cost range"
+          ]
+        }
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 211,
+      "candidatesTokenCount": 1226,
+      "totalTokenCount": 2623,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 211
+        }
+      ],
+      "thoughtsTokenCount": 1186,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "EEspa_WVBbnW_uMPh4_pqAQ"
+  }
+}

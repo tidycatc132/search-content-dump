@@ -1,0 +1,51 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "Recommend some reputable online services that connect individuals with a tax accountant."
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ]
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "Here are some of the most reputable online services and directories for connecting individuals with licensed tax accountants (CPAs and Enrolled Agents):\n\n---\n\n### 1. Dedicated On-Demand Tax Matching Platforms\nThese platforms are designed specifically to pair you with a vetted, licensed professional who prepares and files your return entirely online.\n\n* **Taxfyle**\n  * **How it works:** You submit your tax documents through their app or website, answer a few questions about your tax situation, and their algorithm matches you with an available licensed CPA or IRS Enrolled Agent (EA). \n  * **Best for:** Freelancers, gig workers, remote workers, or individuals with multi-state filing needs who want a modern, app-first experience with upfront quote estimates.\n  * **Key advantage:** Every preparer on their network is licensed (CPA or EA) and vetted.\n\n* **1-800Accountant**\n  * **How it works:** A large virtual accounting firm that pairs you with a dedicated tax professional. While heavily utilized by small businesses, they also handle complex personal returns, real estate investments, and sole proprietorships.\n  * **Best for:** Individuals with small business revenue (Schedule C), rental properties, or those looking for year-round tax advisory rather than just a one-time filing.\n\n---\n\n### 2. \"Full Service\" Tiers from Major Tax Software\nIf you prefer the backing of large, established tax companies but don’t want to do the taxes yourself, both major platforms offer white-glove matching services where a professional does the entire return for you.\n\n* **TurboTax Live Full Service**\n  * **How it works:** You upload your documents, and TurboTax matches you with a dedicated tax expert (CPA or EA) aligned with your specific situation (e.g., stock options, crypto, rental property). You can meet with them via one-way or two-way video chat before they sign and submit your return.\n  * **Best for:** People who want the convenience of an established ecosystem with audit-support guarantees and direct video communication with their assigned preparer.\n\n* **H&R Block Virtual (Tax Pro Review / Full Service)**\n  * **How it works:** Similar to TurboTax, you upload your documents online, and an H&R Block tax professional prepares the return, walks you through the details, and files on your behalf.\n  * **Best for:** Those who want a remote experience with the option of walking into a physical brick-and-mortar office if a complex issue arises.\n\n---\n\n### 3. Professional Directories (To Hire an Independent CPA or EA Directly)\nIf you prefer working directly with an independent, local, or boutique tax professional rather than going through a middleman platform, official credentialing directories are the safest route:\n\n* **NAEA “Find a Tax Expert” Directory** (*naea.org*)\n  * Connects you with members of the **National Association of Enrolled Agents (EA)**. \n  * *Why use this:* Enrolled Agents specialize exclusively in taxation and are authorized directly by the IRS to prepare taxes and represent taxpayers in audits across all 50 states.\n\n* **State Board of Accountancy / State CPA Society Directories**\n  * Most state CPA societies (e.g., CalCPA, NYSSCPA, TXCPA) feature a free \"Find a CPA\" tool allowing you to search by specialty (e.g., individual tax, expat, high net worth) and location.\n\n* **IRS Directory of Federal Tax Return Preparers with Credentials**\n  * An official IRS database that lets you verify credentials and find active CPAs, Enrolled Agents, and Annual Filing Season Program (AFSP) participants in your area.\n\n---\n\n### Key Things to Check Before Hiring:\n1. **Credentials:** Prioritize a **CPA** (Certified Public Accountant) or an **EA** (Enrolled Agent). Both carry unlimited representation rights before the IRS.\n2. **PTIN Requirement:** Ensure any paid preparer has a valid IRS Preparer Tax Identification Number (PTIN) and signs your return as the paid preparer.\n3. **Fee Structure:** Clarify upfront whether they charge a flat fee per schedule/complexity or an hourly rate, and ask what happens if you receive an IRS notice later.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 14,
+      "candidatesTokenCount": 909,
+      "totalTokenCount": 1611,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 14
+        }
+      ],
+      "thoughtsTokenCount": 688,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "rUopa4KGJL7f-sAPkqLcmAM"
+  }
+}

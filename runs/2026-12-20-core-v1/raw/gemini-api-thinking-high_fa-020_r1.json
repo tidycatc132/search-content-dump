@@ -1,0 +1,963 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "What are the best online bookkeeping services for small businesses, and how do they compare?"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ],
+    "generationConfig": {
+      "thinkingConfig": {
+        "thinkingLevel": "high"
+      }
+    }
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "Online bookkeeping services are “done-for-you” financial solutions. Unlike DIY accounting software (where you categorize transactions yourself), these services assign human bookkeepers—often paired with automated tools—to reconcile your accounts, close your books monthly, and deliver tax-ready financial statements.\n\nThe best online bookkeeping services for small businesses and their differences are outlined below.\n\n---\n\n### Top Online Bookkeeping Services\n\n#### 1. QuickBooks Live\n* **Best for:** Businesses already invested in the Intuit/QuickBooks ecosystem.\n* **How it works:** Connects you with certified QuickBooks ProAdvisors who work directly inside your existing QuickBooks Online (QBO) account to categorize transactions, reconcile accounts, and close your books each month.\n* **Pricing:** Tiered based on monthly business expenses (typically starting around **$200–$300/month**, plus the cost of your mandatory QuickBooks Online software subscription). One-time onboarding/cleanup fees usually apply for month one.\n* **Pros:**\n  * Zero software migration—works entirely inside your QBO account.\n  * Total data ownership; if you cancel the service, your ledger and data remain intact.\n* **Cons:**\n  * Does not include business tax filing.\n  * Limited to standard bookkeeping tasks (does not handle custom invoicing, bill payment, or inventory management).\n\n---\n\n#### 2. Pilot\n* **Best for:** High-growth startups, tech companies, and venture-backed businesses.\n* **How it works:** Specializes in accrual-basis accounting (GAAP-compliant) required by investors, accelerators, and lenders. They pair human accounting teams with custom-built software on a QuickBooks backbone.\n* **Pricing:** Offers an automated/AI cash-basis tier starting around **$99/month**, but their standard human-supported accrual accounting (Pilot Core) starts around **$499/month** (billed annually) and scales with monthly expenses.\n* **Pros:**\n  * Startup-specific financial expertise (runway tracking, burn rate, R&D tax credits).\n  * True accrual-basis accounting out of the box.\n  * Fractional CFO and specialized corporate tax add-ons.\n* **Cons:**\n  * Significantly more expensive than general SMB bookkeeping services.\n  * Overkill for local service providers, solopreneurs, or straightforward lifestyle businesses.\n\n---\n\n#### 3. Bookkeeper360\n* **Best for:** Scaling small-to-midsize businesses needing full-service back-office support.\n* **How it works:** Operates as a fractional finance department. They support both QuickBooks Online and Xero and provide monthly or weekly bookkeeping, payroll, tax filing, and advisory.\n* **Pricing:** On-demand pay-as-you-go hourly options (around **$125/hour**) or dedicated monthly plans starting around **$400/month**, scaling up for weekly closes and CFO services.\n* **Pros:**\n  * Highly flexible; offers hourly/on-demand models for businesses that do not need full monthly retainers.\n  * Full back-office scope: handles 1099s, sales tax, bill pay, payroll, and fractional CFO.\n  * Compatible with both QBO and Xero.\n* **Cons:**\n  * Can become costly quickly if you require weekly reconciliations or multi-layered services.\n\n---\n\n#### 4. Bench\n* **Best for:** Micro-businesses, solopreneurs, and freelancers who want an all-in-one platform.\n* **How it works:** Uses proprietary software rather than QBO or Xero. You get a dedicated team of bookkeepers and a clean, visual dashboard to track cash flow and financial health.\n* **Pricing:** Starts around **$199–$399/month** depending on business size and whether you bundle year-end tax filing.\n* **Pros:**\n  * Highly intuitive, proprietary dashboard with visual reporting.\n  * Direct messaging with a dedicated bookkeeping team.\n  * Available bundled tax advisory and filing packages.\n* **Cons:**\n  * **Proprietary software lock-in:** Because Bench does not run on standard QBO or Xero ledgers, leaving the service requires exporting data to spreadsheets and rebuilding your ledger elsewhere.\n  * Operates primarily on a cash basis (modified accrual is available only on higher tiers).\n\n---\n\n#### 5. Merritt Bookkeeping\n* **Best for:** Budget-conscious small businesses with simple, straightforward transactions.\n* **How it works:** A no-frills service focused exclusively on basic transaction categorization and bank reconciliations using QuickBooks Online.\n* **Pricing:** Flat rate of **$250/month**, regardless of revenue or transaction tier. Catch-up/historical bookkeeping is billed at a flat ~$200/month.\n* **Pros:**\n  * 100% predictable, flat-rate pricing with no sales tiers.\n  * Works inside your own QuickBooks file (data portability).\n  * 90-day money-back guarantee.\n* **Cons:**\n  * Purely transactional: no bill pay, invoicing, payroll processing, tax filing, or custom advisory.\n  * Not built for companies requiring accrual accounting or complex revenue recognition.\n\n---\n\n#### 6. 1-800Accountant\n* **Best for:** Business owners looking for an integrated \"one-stop shop\" for bookkeeping and business tax returns.\n* **How it works:** Focuses heavily on tax strategy alongside standard bookkeeping. You are paired with a dedicated accountant to review monthly books, optimize deductions, and prepare your annual business and personal returns.\n* **Pricing:** Bundled packages generally run between **$200 and $450+/month** (often billed annually).\n* **Pros:**\n  * Combines tax planning, tax filing, and ongoing bookkeeping under one roof.\n  * Proactive year-round tax advisory.\n* **Cons:**\n  * Reviews reflect variable customer service and turnaround times depending on your assigned representative.\n  * Less specialized in complex bookkeeping requirements (e.g., custom inventory or deep multi-entity consolidations).\n\n---\n\n### Side-by-Side Comparison\n\n| Service | Target Audience | Underlying Software | Accounting Basis | Starting Monthly Cost | Tax Preparation / Filing |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| **QuickBooks Live** | QBO users wanting basic peace of mind | QuickBooks Online | Cash / Modified Cash | ~$200–$300/mo (+ QBO sub) | ❌ (Prepares books for CPA) |\n| **Pilot** | Tech startups & high-growth SMBs | QBO / Pilot UI | Accrual (GAAP) | ~$499/mo (Core, annual) | Optional Add-on |\n| **Bookkeeper360** | Growing SMBs needing fractional finance | QBO & Xero | Cash & Accrual | ~$400/mo (or $125/hr on-demand) | Optional Add-on |\n| **Bench** | Solopreneurs & micro-businesses | Proprietary app | Primarily Cash | ~$199–$399/mo | Optional Add-on |\n| **Merritt Bookkeeping** | Simple SMBs wanting predictable costs | QuickBooks Online | Cash | $250/mo (Flat) | ❌ (Prepares books for CPA) |\n| **1-800Accountant** | Small business owners prioritizing tax deductions | Proprietary portal / QBO | Cash | ~$200–$469/mo | Included in core bundles |\n\n---\n\n### How to Choose the Right Service\n\n1. **Software Portability vs. All-in-One Ease:**\n   * If you want long-term control over your data, choose a service that works inside **QuickBooks Online or Xero** (QuickBooks Live, Bookkeeper360, Merritt). If you decide to cancel, your chart of accounts and transaction history stay in your own ledger.\n   * If you prioritize a simplified, user-friendly interface and do not mind export/migration hurdles later, a **proprietary platform** like Bench is built for ease of use.\n\n2. **Cash vs. Accrual Accounting:**\n   * Most solopreneurs and cash-flow-driven service businesses only require **cash-basis accounting** (Bench, Merritt, basic QuickBooks Live).\n   * If you hold physical inventory, have deferred revenue, or are pitching angel investors/venture capital, you must use **accrual-basis accounting** (Pilot, Bookkeeper360).\n\n3. **Scope of Needs (Transaction Entry vs. Full Back-Office):**\n   * If you only need someone to categorize receipts and reconcile checking accounts at month-end, low-touch providers like **Merritt** or **QuickBooks Live** are the most cost-effective.\n   * If you need bill payment, accounts receivable/invoicing follow-ups, payroll processing, or fractional CFO advisory, opt for a comprehensive provider like **Bookkeeper360**.\n\n4. **Catch-Up / Cleanup Requirements:**\n   * If you are several months (or years) behind on your books, factor in onboarding cleanup fees. Some providers charge high upfront fees ($500–$2,000+) to get historical files audit-ready, whereas flat-rate providers (like Merritt) charge a predictable monthly rate per backdated month.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0,
+        "groundingMetadata": {
+          "searchEntryPoint": {
+            "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=best+online+bookkeeping+services+small+business+comparison&client=app-vertex-grounding&safesearch=active\">best online bookkeeping services small business comparison</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=bench+vs+pilot+vs+quickbooks+live+vs+bookkeeper360&client=app-vertex-grounding&safesearch=active\">bench vs pilot vs quickbooks live vs bookkeeper360</a>\n  </div>\n</div>"
+          },
+          "groundingChunks": [
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrU2CY8pUPPOYbNEmFK53Ry7tpHawbVLGeSwDZ4NfeOw0aOqc4BBcrBIn3tvH8pEjBli-Vlm6AmDx-YmqcBw4aU6TezaLB-M_-9U_grJShiRwV69o-LkwsodD1DqJcqFY28gyD8D1LJEw7M7_lDgwlUb5tWZKU",
+                "title": "pelcro.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSQZY6g3Qrglq7BQkAhr_sVjTrI9-5K_MCBHhPFHsRT170ZHeay7JgwXv-iR6iSpi4Uc5224RMIsb-5he0obJpgFJWnojk-hX6nwZSICOyJtOQsJdYXarzdZQxHyRlBJb045p7aczaKnb7WY6OKEg=",
+                "title": "accountally.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEH85M5CjxmWWNNDfy3edSyaq1bsXL8iJm8eV1ql7_AKTbqq97J-sHHXvVcPI0p--uO7vI4UPccc-sbMIcWZpYhF0kQ8dAdP8tZD8ftWWWXIEzQ_JUagf1s7urRiVFvDCItBArsbvuqTAgGG1GhTgz58XkXc_OLCmFRi12-Zdftbfrbc4LsDTZWMVQ=",
+                "title": "theogonyfinancial.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE59Obenzuqk-gCVuSA8BfZEnwAS7n7ndfz9hqkzVM2ideXXtKPSJvdzNq2uZ4pabEimYOqyjx46VOoH4PUjudfNNDNDQLydxF4NQ7QX0XuGh6-ISToKwYfRSqRhjWEU8xJjFo6y-vygLunjBIKdK_qEw==",
+                "title": "medianfi.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEFn2TpQfFI-fRlXl562fmSYRPvtXCbZpWlREreHVwXpBwwuBKhBXSsIbYLc61JbgiyYx8lu3iTgiwrX2nZz15xW9S_NoiW_gNt_E-L6Q5veMx7CzBw1Tt-4XvbDxixgPeX6K8CwSslgfw7yK9CnaM=",
+                "title": "houseofbookkeepers.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGz29IvH2R5o7j-YUgeFWvwY8sor4y5mnC08J-ExyYnM61UxrdedAC_pNA34dWqguEd9Z3nfxbit_oqi45ZdQ97XS86zPUsoauRxYk5f5ZemCR8V-zqntNmMesPVCzvQfL9FmghOZ7j8PrhddPEg4S6531EJ1x8ZmsEvxX7kQ==",
+                "title": "xenett.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpO1W4vVhnXM6t9wDK2OzPtv6GzRv247nb8BdisqwRPYYz0yelrA279H4pILvwdYgoPEFJ3ydxlnm_stBSuG993mvvmMZ6o3Wj4qziJ8fUGz4DwWgyAcgWkM8vtp5W7yCLSQHqTFghlQ==",
+                "title": "abfiaccounting.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHm-NP66isP68pIJ0WoKttoT_apCftpDjYIJH2klgq0c50EcoOOCvq4AoTJ0v2Aopv81UynJdnKHB4HbwbXBOX485UtbUKFvEFWtAAHyAAF5ZWy0tFggWCLq-8eQk7PO1zqBY5NxUjPHzW6CY9jtMhyR-HyLswjy2RbFzsnGVRenhdjepQ=",
+                "title": "rosetalentsolutions.io"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJ_64RyIywX79s_iexRtEaNBbY1oQpeNsZ7TMBSo7SJq_wwQynwwMTAyzGU4UVQvOkz69sFCDRUz70adpWk2f5jWR7pkmxDiYk13PT2c_7hgu5CRXKgWXPj5xogX8V6K8z7Ilx",
+                "title": "veloag.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMOp0T-5Y0q8dod3ypdAfqT82qW8sPeszWOSLH1rq0VeHUOAJnl86gPnknzEPV7nY3fqYEB0sn6zCzCBuZ8IAWO-Nu63NXe7fxA30jHYVA1H8Fi1x64A9S3FJ7SwFUpEF1snxqhDifm63rMvf2eA5Jxl43MD9nQV3YZF0AA_zzEp0dfy5xOjFvzSGrAu0OXPd8y9uLz-UxKwF0",
+                "title": "bookkeeper360.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEmy_Fy2damoNhvu6rCgWKpXk9LJybBuSiK_n3SNAGY1TM2FyzJl_eB_FmrFPhucmDvFzoJCTmXi7nCNg6_GhxYUb3CnhmGU_3MKZJoI_Itb4WYDZ_iyat3mSNrxOFu8IgbKPd-VJs0UOaMM5bpBAOH",
+                "title": "stephsbooks.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfYNL1n5YWc-UWDminaoZ8zhMEpffmvZujLqkEnbmI_1QtEywzG9KvgNKClOZ4e6m0k6XFZ2rEX_tYsRBKJbe9DzPTshrnHiCoDGwJhqd9qICAsx5tL0FcED3IC9kBspca36pc0OJEnzNu37cRTZRMEKbMqjY9VwDOrI0TpzLCchPBGu9ss0mtF6AO4PzTbZdGOfcwlLU=",
+                "title": "rivertaxes.com"
+              }
+            }
+          ],
+          "groundingSupports": [
+            {
+              "segment": {
+                "endIndex": 70,
+                "text": "Online bookkeeping services are “done-for-you” financial solutions"
+              },
+              "groundingChunkIndices": [
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 72,
+                "endIndex": 147,
+                "text": "Unlike DIY accounting software (where you categorize transactions yourself)"
+              },
+              "groundingChunkIndices": [
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 72,
+                "endIndex": 323,
+                "text": "Unlike DIY accounting software (where you categorize transactions yourself), these services assign human bookkeepers—often paired with automated tools—to reconcile your accounts, close your books monthly, and deliver tax-ready financial statements"
+              },
+              "groundingChunkIndices": [
+                1,
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 495,
+                "endIndex": 571,
+                "text": "**Best for:** Businesses already invested in the Intuit/QuickBooks ecosystem"
+              },
+              "groundingChunkIndices": [
+                2
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 575,
+                "endIndex": 794,
+                "text": "**How it works:** Connects you with certified QuickBooks ProAdvisors who work directly inside your existing QuickBooks Online (QBO) account to categorize transactions, reconcile accounts, and close your books each month"
+              },
+              "groundingChunkIndices": [
+                2,
+                3,
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 798,
+                "endIndex": 975,
+                "text": "**Pricing:** Tiered based on monthly business expenses (typically starting around **$200–$300/month**, plus the cost of your mandatory QuickBooks Online software subscription)"
+              },
+              "groundingChunkIndices": [
+                3,
+                5,
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 977,
+                "endIndex": 1037,
+                "text": "One-time onboarding/cleanup fees usually apply for month one"
+              },
+              "groundingChunkIndices": [
+                3,
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1055,
+                "endIndex": 1119,
+                "text": "Zero software migration—works entirely inside your QBO account"
+              },
+              "groundingChunkIndices": [
+                2,
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1125,
+                "endIndex": 1208,
+                "text": "Total data ownership; if you cancel the service, your ledger and data remain intact"
+              },
+              "groundingChunkIndices": [
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1226,
+                "endIndex": 1262,
+                "text": "Does not include business tax filing"
+              },
+              "groundingChunkIndices": [
+                2,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1403,
+                "endIndex": 1484,
+                "text": "**Best for:** High-growth startups, tech companies, and venture-backed businesses"
+              },
+              "groundingChunkIndices": [
+                3,
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1488,
+                "endIndex": 1611,
+                "text": "**How it works:** Specializes in accrual-basis accounting (GAAP-compliant) required by investors, accelerators, and lenders"
+              },
+              "groundingChunkIndices": [
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1613,
+                "endIndex": 1697,
+                "text": "They pair human accounting teams with custom-built software on a QuickBooks backbone"
+              },
+              "groundingChunkIndices": [
+                6,
+                7
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1701,
+                "endIndex": 1930,
+                "text": "**Pricing:** Offers an automated/AI cash-basis tier starting around **$99/month**, but their standard human-supported accrual accounting (Pilot Core) starts around **$499/month** (billed annually) and scales with monthly expenses"
+              },
+              "groundingChunkIndices": [
+                3,
+                8,
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2156,
+                "endIndex": 2222,
+                "text": "Significantly more expensive than general SMB bookkeeping services"
+              },
+              "groundingChunkIndices": [
+                5
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2351,
+                "endIndex": 2441,
+                "text": "**Best for:** Scaling small-to-midsize businesses needing full-service back-office support"
+              },
+              "groundingChunkIndices": [
+                9
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2445,
+                "endIndex": 2506,
+                "text": "**How it works:** Operates as a fractional finance department"
+              },
+              "groundingChunkIndices": [
+                9
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2508,
+                "endIndex": 2629,
+                "text": "They support both QuickBooks Online and Xero and provide monthly or weekly bookkeeping, payroll, tax filing, and advisory"
+              },
+              "groundingChunkIndices": [
+                9
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2633,
+                "endIndex": 2812,
+                "text": "**Pricing:** On-demand pay-as-you-go hourly options (around **$125/hour**) or dedicated monthly plans starting around **$400/month**, scaling up for weekly closes and CFO services"
+              },
+              "groundingChunkIndices": [
+                8
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2938,
+                "endIndex": 3025,
+                "text": "Full back-office scope: handles 1099s, sales tax, bill pay, payroll, and fractional CFO"
+              },
+              "groundingChunkIndices": [
+                9
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3031,
+                "endIndex": 3064,
+                "text": "Compatible with both QBO and Xero"
+              },
+              "groundingChunkIndices": [
+                9
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3195,
+                "endIndex": 3288,
+                "text": "**Best for:** Micro-businesses, solopreneurs, and freelancers who want an all-in-one platform"
+              },
+              "groundingChunkIndices": [
+                2,
+                7
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3292,
+                "endIndex": 3359,
+                "text": "**How it works:** Uses proprietary software rather than QBO or Xero"
+              },
+              "groundingChunkIndices": [
+                4,
+                7
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3361,
+                "endIndex": 3470,
+                "text": "You get a dedicated team of bookkeepers and a clean, visual dashboard to track cash flow and financial health"
+              },
+              "groundingChunkIndices": [
+                2,
+                7
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3474,
+                "endIndex": 3592,
+                "text": "**Pricing:** Starts around **$199–$399/month** depending on business size and whether you bundle year-end tax filing"
+              },
+              "groundingChunkIndices": [
+                8,
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3610,
+                "endIndex": 3671,
+                "text": "Highly intuitive, proprietary dashboard with visual reporting"
+              },
+              "groundingChunkIndices": [
+                2
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3677,
+                "endIndex": 3727,
+                "text": "Direct messaging with a dedicated bookkeeping team"
+              },
+              "groundingChunkIndices": [
+                2,
+                7
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3733,
+                "endIndex": 3783,
+                "text": "Available bundled tax advisory and filing packages"
+              },
+              "groundingChunkIndices": [
+                5
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3801,
+                "endIndex": 3991,
+                "text": "**Proprietary software lock-in:** Because Bench does not run on standard QBO or Xero ledgers, leaving the service requires exporting data to spreadsheets and rebuilding your ledger elsewhere"
+              },
+              "groundingChunkIndices": [
+                6,
+                10
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3997,
+                "endIndex": 4084,
+                "text": "Operates primarily on a cash basis (modified accrual is available only on higher tiers)"
+              },
+              "groundingChunkIndices": [
+                7
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4122,
+                "endIndex": 4211,
+                "text": "**Best for:** Budget-conscious small businesses with simple, straightforward transactions"
+              },
+              "groundingChunkIndices": [
+                8
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4215,
+                "endIndex": 4357,
+                "text": "**How it works:** A no-frills service focused exclusively on basic transaction categorization and bank reconciliations using QuickBooks Online"
+              },
+              "groundingChunkIndices": [
+                8,
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4361,
+                "endIndex": 4444,
+                "text": "**Pricing:** Flat rate of **$250/month**, regardless of revenue or transaction tier"
+              },
+              "groundingChunkIndices": [
+                8,
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4446,
+                "endIndex": 4509,
+                "text": "Catch-up/historical bookkeeping is billed at a flat ~$200/month"
+              },
+              "groundingChunkIndices": [
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4527,
+                "endIndex": 4582,
+                "text": "100% predictable, flat-rate pricing with no sales tiers"
+              },
+              "groundingChunkIndices": [
+                8,
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4588,
+                "endIndex": 4644,
+                "text": "Works inside your own QuickBooks file (data portability)"
+              },
+              "groundingChunkIndices": [
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4914,
+                "endIndex": 5026,
+                "text": "**Best for:** Business owners looking for an integrated \"one-stop shop\" for bookkeeping and business tax returns"
+              },
+              "groundingChunkIndices": [
+                8,
+                10
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5030,
+                "endIndex": 5110,
+                "text": "**How it works:** Focuses heavily on tax strategy alongside standard bookkeeping"
+              },
+              "groundingChunkIndices": [
+                11
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5112,
+                "endIndex": 5254,
+                "text": "You are paired with a dedicated accountant to review monthly books, optimize deductions, and prepare your annual business and personal returns"
+              },
+              "groundingChunkIndices": [
+                8,
+                11
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5258,
+                "endIndex": 5358,
+                "text": "**Pricing:** Bundled packages generally run between **$200 and $450+/month** (often billed annually)"
+              },
+              "groundingChunkIndices": [
+                8,
+                10
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5376,
+                "endIndex": 5449,
+                "text": "Combines tax planning, tax filing, and ongoing bookkeeping under one roof"
+              },
+              "groundingChunkIndices": [
+                8
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5455,
+                "endIndex": 5488,
+                "text": "Proactive year-round tax advisory"
+              },
+              "groundingChunkIndices": [
+                11
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5932,
+                "endIndex": 5993,
+                "text": "| **QuickBooks Live** | QBO users wanting basic peace of mind"
+              },
+              "groundingChunkIndices": [
+                2,
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5932,
+                "endIndex": 6013,
+                "text": "| **QuickBooks Live** | QBO users wanting basic peace of mind | QuickBooks Online"
+              },
+              "groundingChunkIndices": [
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5932,
+                "endIndex": 6036,
+                "text": "| **QuickBooks Live** | QBO users wanting basic peace of mind | QuickBooks Online | Cash / Modified Cash"
+              },
+              "groundingChunkIndices": [
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5932,
+                "endIndex": 6066,
+                "text": "| **QuickBooks Live** | QBO users wanting basic peace of mind | QuickBooks Online | Cash / Modified Cash | ~$200–$300/mo (+ QBO sub)"
+              },
+              "groundingChunkIndices": [
+                3,
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5932,
+                "endIndex": 6097,
+                "text": "| **QuickBooks Live** | QBO users wanting basic peace of mind | QuickBooks Online | Cash / Modified Cash | ~$200–$300/mo (+ QBO sub) | ❌ (Prepares books for CPA)"
+              },
+              "groundingChunkIndices": [
+                2
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6100,
+                "endIndex": 6146,
+                "text": "| **Pilot** | Tech startups & high-growth SMBs"
+              },
+              "groundingChunkIndices": [
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6100,
+                "endIndex": 6163,
+                "text": "| **Pilot** | Tech startups & high-growth SMBs | QBO / Pilot UI"
+              },
+              "groundingChunkIndices": [
+                6,
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6100,
+                "endIndex": 6180,
+                "text": "| **Pilot** | Tech startups & high-growth SMBs | QBO / Pilot UI | Accrual (GAAP)"
+              },
+              "groundingChunkIndices": [
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6100,
+                "endIndex": 6206,
+                "text": "| **Pilot** | Tech startups & high-growth SMBs | QBO / Pilot UI | Accrual (GAAP) | ~$499/mo (Core, annual)"
+              },
+              "groundingChunkIndices": [
+                8
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6100,
+                "endIndex": 6224,
+                "text": "| **Pilot** | Tech startups & high-growth SMBs | QBO / Pilot UI | Accrual (GAAP) | ~$499/mo (Core, annual) | Optional Add-on"
+              },
+              "groundingChunkIndices": [
+                3,
+                10
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6227,
+                "endIndex": 6288,
+                "text": "| **Bookkeeper360** | Growing SMBs needing fractional finance"
+              },
+              "groundingChunkIndices": [
+                9
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6227,
+                "endIndex": 6301,
+                "text": "| **Bookkeeper360** | Growing SMBs needing fractional finance | QBO & Xero"
+              },
+              "groundingChunkIndices": [
+                9
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6227,
+                "endIndex": 6352,
+                "text": "| **Bookkeeper360** | Growing SMBs needing fractional finance | QBO & Xero | Cash & Accrual | ~$400/mo (or $125/hr on-demand)"
+              },
+              "groundingChunkIndices": [
+                8
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6227,
+                "endIndex": 6370,
+                "text": "| **Bookkeeper360** | Growing SMBs needing fractional finance | QBO & Xero | Cash & Accrual | ~$400/mo (or $125/hr on-demand) | Optional Add-on"
+              },
+              "groundingChunkIndices": [
+                9
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6373,
+                "endIndex": 6418,
+                "text": "| **Bench** | Solopreneurs & micro-businesses"
+              },
+              "groundingChunkIndices": [
+                2
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6373,
+                "endIndex": 6436,
+                "text": "| **Bench** | Solopreneurs & micro-businesses | Proprietary app"
+              },
+              "groundingChunkIndices": [
+                4,
+                7
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6373,
+                "endIndex": 6453,
+                "text": "| **Bench** | Solopreneurs & micro-businesses | Proprietary app | Primarily Cash"
+              },
+              "groundingChunkIndices": [
+                7
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6373,
+                "endIndex": 6471,
+                "text": "| **Bench** | Solopreneurs & micro-businesses | Proprietary app | Primarily Cash | ~$199–$399/mo"
+              },
+              "groundingChunkIndices": [
+                8,
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6373,
+                "endIndex": 6489,
+                "text": "| **Bench** | Solopreneurs & micro-businesses | Proprietary app | Primarily Cash | ~$199–$399/mo | Optional Add-on"
+              },
+              "groundingChunkIndices": [
+                2,
+                5
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6492,
+                "endIndex": 6557,
+                "text": "| **Merritt Bookkeeping** | Simple SMBs wanting predictable costs"
+              },
+              "groundingChunkIndices": [
+                8
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6492,
+                "endIndex": 6577,
+                "text": "| **Merritt Bookkeeping** | Simple SMBs wanting predictable costs | QuickBooks Online"
+              },
+              "groundingChunkIndices": [
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6492,
+                "endIndex": 6584,
+                "text": "| **Merritt Bookkeeping** | Simple SMBs wanting predictable costs | QuickBooks Online | Cash"
+              },
+              "groundingChunkIndices": [
+                8
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6492,
+                "endIndex": 6601,
+                "text": "| **Merritt Bookkeeping** | Simple SMBs wanting predictable costs | QuickBooks Online | Cash | $250/mo (Flat)"
+              },
+              "groundingChunkIndices": [
+                8,
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6635,
+                "endIndex": 6708,
+                "text": "| **1-800Accountant** | Small business owners prioritizing tax deductions"
+              },
+              "groundingChunkIndices": [
+                8,
+                11
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6635,
+                "endIndex": 6735,
+                "text": "| **1-800Accountant** | Small business owners prioritizing tax deductions | Proprietary portal / QBO"
+              },
+              "groundingChunkIndices": [
+                11
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6635,
+                "endIndex": 6760,
+                "text": "| **1-800Accountant** | Small business owners prioritizing tax deductions | Proprietary portal / QBO | Cash | ~$200–$469/mo"
+              },
+              "groundingChunkIndices": [
+                8,
+                10
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6635,
+                "endIndex": 6787,
+                "text": "| **1-800Accountant** | Small business owners prioritizing tax deductions | Proprietary portal / QBO | Cash | ~$200–$469/mo | Included in core bundles"
+              },
+              "groundingChunkIndices": [
+                8,
+                10
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6887,
+                "endIndex": 7039,
+                "text": "If you want long-term control over your data, choose a service that works inside **QuickBooks Online or Xero** (QuickBooks Live, Bookkeeper360, Merritt)"
+              },
+              "groundingChunkIndices": [
+                9,
+                4,
+                10
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 7041,
+                "endIndex": 7136,
+                "text": "If you decide to cancel, your chart of accounts and transaction history stay in your own ledger"
+              },
+              "groundingChunkIndices": [
+                6,
+                10
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 7143,
+                "endIndex": 7309,
+                "text": "If you prioritize a simplified, user-friendly interface and do not mind export/migration hurdles later, a **proprietary platform** like Bench is built for ease of use"
+              },
+              "groundingChunkIndices": [
+                2,
+                10
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 7353,
+                "endIndex": 7489,
+                "text": "Most solopreneurs and cash-flow-driven service businesses only require **cash-basis accounting** (Bench, Merritt, basic QuickBooks Live)"
+              },
+              "groundingChunkIndices": [
+                3,
+                7
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 7496,
+                "endIndex": 7664,
+                "text": "If you hold physical inventory, have deferred revenue, or are pitching angel investors/venture capital, you must use **accrual-basis accounting** (Pilot, Bookkeeper360)"
+              },
+              "groundingChunkIndices": [
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 7736,
+                "endIndex": 7917,
+                "text": "If you only need someone to categorize receipts and reconcile checking accounts at month-end, low-touch providers like **Merritt** or **QuickBooks Live** are the most cost-effective"
+              },
+              "groundingChunkIndices": [
+                5,
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 7924,
+                "endIndex": 8095,
+                "text": "If you need bill payment, accounts receivable/invoicing follow-ups, payroll processing, or fractional CFO advisory, opt for a comprehensive provider like **Bookkeeper360**"
+              },
+              "groundingChunkIndices": [
+                9
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 8143,
+                "endIndex": 8235,
+                "text": "If you are several months (or years) behind on your books, factor in onboarding cleanup fees"
+              },
+              "groundingChunkIndices": [
+                5,
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 8237,
+                "endIndex": 8427,
+                "text": "Some providers charge high upfront fees ($500–$2,000+) to get historical files audit-ready, whereas flat-rate providers (like Merritt) charge a predictable monthly rate per backdated month"
+              },
+              "groundingChunkIndices": [
+                3,
+                4
+              ]
+            }
+          ],
+          "webSearchQueries": [
+            "best online bookkeeping services small business comparison",
+            "bench vs pilot vs quickbooks live vs bookkeeper360"
+          ]
+        }
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 462,
+      "candidatesTokenCount": 2827,
+      "totalTokenCount": 5149,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 462
+        }
+      ],
+      "thoughtsTokenCount": 1860,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "eEspa-OYMsKb-8YP2d-SoQM"
+  }
+}

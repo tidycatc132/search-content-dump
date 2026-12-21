@@ -1,0 +1,51 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "how to prepare for an irs audit"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ]
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "Preparing for an IRS audit can feel intimidating, but taking a systematic, calm approach will make the process much smoother. Most audits are simply requests to verify specific numbers on a return, not accusations of wrongdoing.\n\nHere is a step-by-step guide to preparing for an IRS audit:\n\n---\n\n### 1. Read the Notice Carefully\n* **Confirm it is authentic:** The IRS **always** notifies taxpayers of an audit by official mail (via the U.S. Postal Service)—never by phone, text message, social media, or email. \n* **Identify the scope:** The letter will specify:\n  * The exact tax year(s) under review.\n  * Which items are being audited (e.g., charitable deductions, business expenses, home office deduction, unreported income).\n  * The deadline to respond (usually 30 days).\n* **Identify the audit type:**\n  * **Correspondence Audit (by mail):** The most common type. You simply mail or upload the requested receipts or explanations.\n  * **Office Audit:** You are asked to visit an IRS office with your documentation.\n  * **Field Audit:** An IRS revenue agent visits your home, place of business, or accountant’s office (typically reserved for businesses or complex, high-income returns).\n\n---\n\n### 2. Gather and Organize Your Documentation\nDo not send unorganized \"shoeboxes\" of receipts. Organize your files so they directly mirror the items being questioned.\n\n* **Match records to line items:** Group receipts, invoices, and bank statements by the specific tax form line item the IRS asked about.\n* **Acceptable proof includes:**\n  * Receipts, canceled checks, and bank/credit card statements.\n  * Mileage logs and appointment calendars (for vehicle/travel deductions).\n  * Closing statements (for real estate transactions).\n  * 1099s, W-2s, and brokerage statements.\n* **Keep your originals:** **Never send original documents** to the IRS. Make clear photocopies or digital scans to submit, and keep the originals safely in your records.\n\n---\n\n### 3. Review the Original Tax Return\n* Pull the complete tax return for the year in question.\n* Review how the numbers were calculated. If you used tax software or a preparer, check the worksheets to see which figures feed into the disputed lines.\n* Identify any errors yourself. If you realize an honest mistake was made, it is better to identify it in advance rather than being caught off guard.\n\n---\n\n### 4. Decide If You Need Professional Representation\nYou are allowed to represent yourself, but hiring a licensed tax professional is often worth the investment—especially for in-person or complex audits.\n\n* **Who can represent you:** An **Enrolled Agent (EA)**, **Certified Public Accountant (CPA)**, or **Tax Attorney**.\n* **Form 2848 (Power of Attorney):** Filing this allows your representative to communicate directly with the IRS on your behalf. In many cases, you won't even need to speak with or meet the IRS agent yourself.\n* **When to get help:**\n  * If the audit involves complex business expenses, foreign accounts, or large dollar amounts.\n  * If you suspect potential civil penalties or fraud concerns (in which case, hire a tax attorney for attorney-client privilege).\n  * If you are simply uncomfortable handling the IRS directly.\n\n---\n\n### 5. Best Practices During the Audit\nIf you handle the audit yourself:\n* **Only provide what is asked for:** Answer questions truthfully, but answer *only* what was asked. Do not volunteer extra tax years, unrequested bank accounts, or casual financial details. Extraneous information can cause the auditor to expand the scope of the audit.\n* **Never guess or fabricate:** If you don’t know an answer, say: *\"I will check my records and get back to you.\"*\n* **Be professional and courteous:** Keep interactions calm and businesslike. Auditors are human beings doing a job; being antagonistic or overly defensive only slows things down.\n* **Request an extension if needed:** If you need more time to locate documents, call the number on the notice before the deadline and request a 30-day extension. The IRS routinely grants initial extension requests.\n\n---\n\n### 6. Know Your Rights (Taxpayer Bill of Rights)\nAs a taxpayer, you have legal rights throughout the process:\n* **The Right to Representation:** You can stop an interview at any point to consult with an authorized representative.\n* **The Right to Appeal:** If the auditor proposes changes and you disagree with their conclusions, you do not have to sign the agreement. You have the right to take your case to the IRS Independent Office of Appeals, and ultimately to U.S. Tax Court, before paying any disputed tax.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 9,
+      "candidatesTokenCount": 1019,
+      "totalTokenCount": 1600,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 9
+        }
+      ],
+      "thoughtsTokenCount": 572,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "n0opa_e5OYPU_uMP3pGigAk"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "how to prepare for an irs audit"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ],
+    "generationConfig": {
+      "thinkingConfig": {
+        "thinkingLevel": "high"
+      }
+    }
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "Receiving an audit notice from the IRS can feel overwhelming, but preparation and organization are the best ways to resolve it smoothly. Here is a step-by-step guide on how to prepare:\n\n---\n\n### 1. Carefully Read the Notice (Do Not Ignore It)\n* **Check the deadlines:** The IRS typically gives you 30 days to respond. Ignoring the notice will result in the IRS automatically adjusting your return, disallowing deductions, and assessing penalties and interest.\n* **Identify the type of audit:**\n  * **Correspondence Audit (by mail):** The most common type. The IRS asks for proof (e.g., receipts, letters, canceled checks) regarding specific line items.\n  * **Office Audit:** You are asked to visit a local IRS office for an in-person interview.\n  * **Field Audit:** An IRS revenue agent visits your home, place of business, or accountant’s office (typically for complex individual or business returns).\n* **Identify what is being examined:** The notice will state the specific tax year(s) and the exact items in question (e.g., charitable donations, Schedule C business expenses, mileage logs, earned income credit).\n\n---\n\n### 2. Decide Whether to Hire Professional Representation\nYou are not required to handle the audit alone. Under the Taxpayer Bill of Rights, you have the right to retain authorized representation:\n* **Who qualifies:** An **Enrolled Agent (EA)**, a **Certified Public Accountant (CPA)**, or a **Tax Attorney**.\n* **Form 2848 (Power of Attorney):** Signing this form allows your representative to speak with the IRS, provide documents, and even attend the audit without you having to be present.\n* **When to hire someone:** If the audit is an Office or Field audit, involves a substantial amount of money, spans multiple years, or involves complex business deductions, professional representation is strongly recommended.\n\n---\n\n### 3. Gather and Organize the Records\nThe burden of proof falls on you to substantiate the numbers reported on your return.\n* **Pull the return:** Get a copy of the tax return for the year(s) under review, along with the supporting tax workpapers.\n* **Collect required substantiation:**\n  * **Receipts and invoices:** Credit card statements alone are often not sufficient; the IRS usually wants itemized receipts showing *what* was purchased.\n  * **Bank statements & canceled checks:** To prove payments were actually made.\n  * **Logs and calendars:** Especially crucial for vehicle mileage, travel, and entertainment expenses.\n  * **Forms 1099, W-2, or K-1:** Any income or investment reporting forms relevant to the line items.\n* **Organize systematically:** Group your documents by line item/category and arrange them chronologically. Label everything clearly with summaries or spreadsheets. A neat, organized binder makes the auditor’s job easier and establishes credibility.\n* **Keep copies:** **Never send your only original documents.** Send copies and keep the originals. If meeting in person, bring copies for the auditor to keep.\n\n---\n\n### 4. Know What *Not* to Do\n* **Do not volunteer extra information:** Provide only what the IRS specifically requested. Do not bring records for other tax years or offer unrequested financial documents. Doing so can open the door for the auditor to expand the scope of the examination.\n* **Do not guess or speculate:** If asked a question you don’t know the answer to, state that you need to check your records and get back to them.\n* **Do not be confrontational:** Treat the auditor with professional courtesy. Antagonizing the agent will not help your case.\n\n---\n\n### 5. Respond and Track Communications\n* **Send via certified mail:** If responding by mail, use USPS Certified Mail with Return Receipt Requested (or a designated private delivery service like FedEx/UPS) so you have proof of delivery date.\n* **Log all interactions:** Keep a dedicated file noting dates, times, names, and ID numbers of IRS agents you speak with, as well as summaries of what was discussed.\n* **Request an extension if needed:** If you need more time to locate missing records, contact the auditor or number listed on the notice *before* the deadline. The IRS routinely grants a 30-day extension for reasonable requests.\n\n---\n\n### 6. Understand the Potential Outcomes\nOnce the audit is completed, you will receive an audit report outlining one of three outcomes:\n1. **No Change:** The IRS accepts your return as filed.\n2. **Agreed:** The auditor proposes changes (additional tax owed or, rarely, a refund), and you agree. You sign the agreement and arrange payment or set up an installment plan.\n3. **Unagreed:** You disagree with all or part of the proposed changes. \n   * You have the right to request a conference with the auditor’s manager.\n   * You can appeal the decision through the **IRS Independent Office of Appeals**.\n   * If appeals cannot resolve the matter, you have the right to challenge the assessment in **U.S. Tax Court** before paying the tax.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 9,
+      "candidatesTokenCount": 1086,
+      "totalTokenCount": 1871,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 9
+        }
+      ],
+      "thoughtsTokenCount": 776,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "d0spa5mXEPuGjMcPtP-DuAw"
+  }
+}

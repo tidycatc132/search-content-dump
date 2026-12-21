@@ -1,0 +1,51 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "how to hire a bookkeeper for a small business"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ]
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "Hiring the right bookkeeper can transform your business by saving you hours of administrative work, keeping your financials tax-ready, and giving you an accurate picture of cash flow. \n\nHere is a step-by-step guide to hiring a bookkeeper for your small business:\n\n---\n\n### 1. Clarify What You Need Done\nBefore posting a job, distinguish between what a **bookkeeper** does versus an **accountant**:\n* **Bookkeeper:** Handles day-to-day transaction recording, bank reconciliations, accounts payable (paying bills), accounts receivable (invoicing clients), and payroll.\n* **Accountant / CPA:** Analyzes the data, prepares tax returns, provides tax strategy, and audits reports.\n\n**Define your scope:**\n* How many monthly transactions do you have?\n* Do you need payroll processing and sales tax filing?\n* Do you need invoicing/collections, or just bank reconciliation?\n* Is your current bookkeeping caught up, or will they need to perform a historical “clean-up”?\n\n---\n\n### 2. Choose the Right Hiring Model\nSmall businesses generally choose from three models:\n\n| Model | Best For | Typical Cost |\n| :--- | :--- | :--- |\n| **Freelancer / Independent Contractor** | Low-to-moderate volume (5–20 hrs/month) | $30–$75+/hr or fixed monthly retainer ($250–$800/mo) |\n| **Outsourced Bookkeeping Firm** | Businesses wanting a team with built-in review & continuity | $400–$1,500+/mo (tiered pricing) |\n| **In-House Part-Time / Full-Time** | High-volume daily transactions, inventory, or combined admin duties | Hourly wage or salary + payroll taxes & benefits |\n\n*Tip:* Most small businesses start with an **independent contractor or outsourced firm** on a monthly flat-fee retainer.\n\n---\n\n### 3. Identify Your Tech Stack\nYour bookkeeper must be proficient in the tools you already use (or plan to migrate to):\n* **Core Accounting:** QuickBooks Online, Xero, FreshBooks, or Wave.\n* **Payroll:** Gusto, ADP, Rippling, or QuickBooks Payroll.\n* **Receipts & Invoicing:** Dext, Bill.com, Expensify, or Stripe.\n\nIf you don't have a software preference yet, look for a candidate who specializes in **QuickBooks Online** or **Xero**, as these integrate best with CPAs and tax preparers.\n\n---\n\n### 4. Where to Find Qualified Candidates\n* **Ask Your CPA or Tax Preparer:** CPAs frequently know local, trusted bookkeepers whose clean books make tax season easy.\n* **Software Directories:**\n  * [Intuit Find-a-ProAdvisor](https://quickbooks.intuit.com/find-an-accountant/) (QuickBooks certified)\n  * [Xero Advisor Directory](https://www.xero.com/us/advisors/)\n* **Professional Associations:** \n  * American Institute of Professional Bookkeepers (AIPB)\n  * National Association of Certified Public Bookkeepers (NACPB)\n* **Freelance Platforms & Job Boards:** Upwork, LinkedIn, or Indeed (search for industry-specific experience, e.g., \"e-commerce bookkeeper\" or \"construction bookkeeper\").\n\n---\n\n### 5. What to Screen For in the Interview\nLook for experience in your **specific industry**—an e-commerce business with inventory and multi-state sales tax has completely different requirements than a service-based agency.\n\n#### Essential Interview Questions:\n1. **Industry Experience:** *\"Have you worked with businesses in [my industry] before? What nuances do you typically manage for them?\"*\n2. **Software Proficiency:** *\"What certifications do you hold in [QuickBooks / Xero]? Are you comfortable setting up integrations with our payment processors?\"*\n3. **Workflow & Turnaround:** *\"How do we exchange documents (receipts, bills)? By what day of the month do you typically deliver closed books?\"*\n4. **Error Handling:** *\"Walk me through how you handle an uncategorized transaction or an account that doesn’t reconcile.\"*\n5. **CPA Collaboration:** *\"Do you coordinate directly with my CPA at year-end, or do I need to mediate?\"*\n\n---\n\n### 6. Set Up Security and Access (Crucial Step)\nNever share master logins or give bookkeepers unrestricted control over your funds:\n* **Bank Logins:** Set up a dedicated **\"read-only\" / accountant bank login** if your bank offers it. Never give your personal credentials.\n* **Accounting Software:** Grant them standard \"Accountant\" or \"Standard User\" permissions—keep primary admin ownership to yourself.\n* **Bill Payments:** If they enter bills on your behalf, retain final approval/sign-off authority for outgoing wire transfers and ACH payments.\n* **Agreements:** Ensure they sign a standard Non-Disclosure Agreement (NDA) and a Contractor Agreement outlining data security standards.\n\n---\n\n### 7. Start with a Trial or Clean-Up Project\nBefore committing long-term:\n1. **Commission a Clean-Up or 30-Day Trial:** Have them reconcile the previous month or two.\n2. **Evaluate Communication:** Are they proactive? Do they ask smart questions about ambiguous transactions?\n3. **Review the Output with Your CPA:** Have your tax preparer take a quick look at their work after 30–60 days to confirm the reports follow proper accounting standards.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 11,
+      "candidatesTokenCount": 1193,
+      "totalTokenCount": 1881,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 11
+        }
+      ],
+      "thoughtsTokenCount": 677,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "HEopa7P9K56b-8YPz6erwAI"
+  }
+}

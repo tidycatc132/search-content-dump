@@ -1,0 +1,51 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "best accounting software for small business"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ]
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "The best accounting software for your small business depends largely on your industry, whether you have employees, how many people need access, and your budget. \n\nHere is a breakdown of the top platforms based on specific business needs:\n\n---\n\n### 1. **QuickBooks Online** — *Best Overall & Industry Standard*\n* **Best for:** Businesses that work closely with an outside accountant or bookkeeper, and those needing robust reporting.\n* **Pros:** \n  * Almost every accountant and CPA is familiar with it, making tax time seamless.\n  * Massive integration ecosystem (thousands of third-party apps).\n  * Advanced inventory tracking, job costing, and milestone invoicing (on higher tiers).\n* **Cons:** \n  * Frequent price increases; can become expensive quickly.\n  * Tier limits on the number of users (e.g., Simple Start only allows 1 user).\n  * Steep learning curve for non-accountants.\n\n### 2. **Xero** — *Best for Growing Teams & Collaboration*\n* **Best for:** Growing businesses that need multiple team members to access the books without paying per-seat fees.\n* **Pros:** \n  * **Unlimited users** on every plan.\n  * Clean, modern interface with excellent bank reconciliation tools.\n  * Strong inventory tracking and multi-currency capabilities on upper plans.\n* **Cons:** \n  * The starter plan is very restrictive (limits monthly invoices to 20).\n  * Customer support is primarily digital/ticket-based (no direct phone support).\n  * Expense claims and project tracking require higher-tier plans.\n\n### 3. **FreshBooks** — *Best for Service-Based Businesses & Freelancers*\n* **Best for:** Consultants, agencies, freelancers, and professional service providers who bill for their time.\n* **Pros:** \n  * Outstanding invoicing features (client retainers, automated late payment reminders, payment schedules).\n  * Built-in time tracking and project-based expense tracking.\n  * Very easy to use; requires zero accounting background.\n* **Cons:** \n  * Base plans limit the number of billable clients.\n  * Basic double-entry accounting tools are weaker than QuickBooks or Xero.\n  * Charges extra per additional team member.\n\n### 4. **Wave Accounting** — *Best Free / Low-Budget Option*\n* **Best for:** Solopreneurs, very small businesses, and side hustlers on a tight budget.\n* **Pros:** \n  * Core invoicing and accounting features are free (or very low-cost via their Starter/Pro models).\n  * Clean, straightforward interface for basic income and expense tracking.\n  * Unlimited invoicing and receipt scanning (basic).\n* **Cons:** \n  * Lacks advanced features like inventory tracking, purchase orders, or audit trails.\n  * No built-in third-party app marketplace.\n  * Pay-per-use processing fees for payments and payroll.\n\n### 5. **Zoho Books** — *Best Value & Automation*\n* **Best for:** Businesses wanting advanced workflow automation on a budget, especially those already using other Zoho products (Zoho CRM, Desk, etc.).\n* **Pros:** \n  * Excellent price-to-feature ratio, including a generous free tier for businesses earning under $50K/year.\n  * Powerful workflow automation (rules, email alerts, custom triggers).\n  * Top-tier mobile apps across iOS and Android.\n* **Cons:** \n  * Fewer external app integrations outside the Zoho ecosystem.\n  * Can feel overwhelming to configure due to deep customization options.\n  * Less universally adopted by external CPAs than QuickBooks.\n\n---\n\n### Quick Comparison Summary\n\n| Software | Starting Price (Approx.) | Best Feature | Best Suited For |\n| :--- | :--- | :--- | :--- |\n| **QuickBooks Online** | ~$35/mo | Universal CPA compatibility & deep reporting | Standard small-to-mid businesses |\n| **Xero** | ~$20/mo | Unlimited user seats | Growing teams & eCommerce |\n| **FreshBooks** | ~$19/mo | Time tracking & client billing | Agencies, freelancers, consultants |\n| **Wave** | Free (Pro ~$16/mo) | Zero monthly cost for basic accounting | Sole proprietors & micro-businesses |\n| **Zoho Books** | Free tier (Paid from ~$20/mo) | Automation & value | Tech-savvy teams & Zoho users |\n\n---\n\n### How to Decide:\n1. **Talk to your CPA first:** If you already have an accountant, ask what they prefer. If they only work with QuickBooks, using anything else may increase your year-end preparation fees.\n2. **Consider your billing model:** If you sell physical products, prioritize **QuickBooks** or **Xero** for inventory management. If you bill by the hour or project, choose **FreshBooks**.\n3. **Count your users:** If 3–5 people need to log in to create invoices, approve bills, or check numbers, **Xero** will save you substantial money over QuickBooks due to its unlimited user policy.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 7,
+      "candidatesTokenCount": 1101,
+      "totalTokenCount": 1716,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 7
+        }
+      ],
+      "thoughtsTokenCount": 608,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "HEopa_mUGdGN_uMPjbCJwA0"
+  }
+}

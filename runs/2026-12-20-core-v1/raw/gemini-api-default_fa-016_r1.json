@@ -1,0 +1,51 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "best outsourced bookkeeping services"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ]
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "The best outsourced bookkeeping service depends largely on your company’s size, business model (e.g., e-commerce, startup, local service), and whether you prefer standard accounting software (like QuickBooks or Xero) or an all-in-one proprietary platform. \n\nHere is a breakdown of the top outsourced bookkeeping services categorized by their strengths:\n\n---\n\n### 1. Pilot\n* **Best for:** Startups, tech companies, and venture-backed businesses\n* **Software:** QuickBooks Online\n* **Why it stands out:** Pilot specializes in high-growth companies and tech startups. They provide dedicated US-based account managers and support both **cash-basis and accrual accounting** (essential for raising capital or managing inventory). They also offer add-on services like R&D tax credit assistance, tax prep, and fractional CFO advisory.\n* **Drawback:** Higher price point compared to entry-level services; generally geared toward businesses with higher monthly expenses.\n\n### 2. Bench\n* **Best for:** Small business owners, solopreneurs, and micro-businesses\n* **Software:** Proprietary software (Bench platform)\n* **Why it stands out:** Bench pairs you with a dedicated bookkeeping team inside an intuitive, clean dashboard. It handles monthly reconciliations, cash-basis financial statements, and offers tax preparation packages.\n* **Drawback:** They use their own proprietary software rather than QuickBooks or Xero. If you ever leave Bench, transferring your historical books to standard software can require an export or data migration process.\n\n### 3. QuickBooks Live\n* **Best for:** Businesses already using (or wanting to stay on) QuickBooks Online\n* **Software:** QuickBooks Online (QBO)\n* **Why it stands out:** Provided directly by Intuit, this service assigns a certified QuickBooks ProAdvisor to review and reconcile your transactions monthly. Because it operates natively inside your existing QBO file, there is no vendor lock-in; your data remains standard and accessible at all times.\n* **Drawback:** The scope is strictly cleanup and monthly reconciliation. They do not handle invoicing, bill pay, payroll, or tax filing.\n\n### 4. Bookkeeper360\n* **Best for:** Scaling small-to-midsize businesses needing full-service finance\n* **Software:** QuickBooks Online, Xero\n* **Why it stands out:** Highly flexible and scalable. Bookkeeper360 offers weekly, bi-weekly, or monthly bookkeeping plans, along with advisory, tax filing, payroll processing, and fractional CFO support. They also offer on-demand hourly plans if you only need occasional support.\n* **Drawback:** Full-suite service tiers and frequent reconciliations can become expensive quickly.\n\n### 5. Merritt Bookkeeping\n* **Best for:** Straightforward bookkeeping on a strict budget\n* **Software:** QuickBooks Online\n* **Why it stands out:** Merritt offers one of the simplest and most transparent pricing models on the market (a flat rate per month, typically around $190–$250/mo, regardless of transaction count). They focus on basic, reliable monthly reconciliations and standard financial reports.\n* **Drawback:** No high-touch advisory, invoicing, bill pay, or customized accrual workflows. It is strictly fundamental bookkeeping.\n\n### 6. Finaloop\n* **Best for:** E-commerce and multichannel direct-to-consumer (DTC) brands\n* **Software:** Automated proprietary platform integrated with Shopify, Amazon, Stripe, etc.\n* **Why it stands out:** E-commerce accounting is notoriously complex due to inventory valuation, marketplace fees, returns, and payment processor lag. Finaloop automates these real-time reconciliations directly from platforms like Amazon, Walmart, and Shopify, supported by human bookkeepers.\n* **Drawback:** Primarily tailored to e-commerce and retail; less relevant for service-based or B2B companies.\n\n### 7. Paro\n* **Best for:** Complex needs, custom workflows, or enterprise-grade talent\n* **Software:** Platform-agnostic\n* **Why it stands out:** Instead of a standardized bookkeeping mill, Paro functions as a vetted marketplace matching businesses with elite freelance bookkeepers, controllers, and CPAs. It is ideal if you need someone to manage bespoke ERP systems (NetSuite, Sage) or handle specialized industry compliance.\n* **Drawback:** Pricing is custom and typically based on professional hourly rates, which are higher than flat-rate subscription services.\n\n---\n\n### How to Choose the Right One\n\nBefore signing a contract, evaluate providers based on these four criteria:\n\n1. **Software Portability:** Do you want your books inside an open ecosystem (QuickBooks Online, Xero) so you can easily change providers later, or are you comfortable with proprietary platforms (like Bench)?\n2. **Accounting Method (Cash vs. Accrual):** If you manage inventory, send invoices with 30-to-60-day terms, or plan to raise venture capital, ensure the service supports **accrual accounting** (e.g., Pilot, Bookkeeper360).\n3. **Scope of Work:** Determine whether you only need **reconciliation and financial reports** (Merritt, QuickBooks Live) or daily operations like **bill pay (AP), customer invoicing (AR), and payroll management** (Bookkeeper360, Pilot).\n4. **Tax Integration:** Decide whether you want a provider that handles your year-end federal/state tax filing under the same roof, or if you prefer keeping your existing CPA for taxes.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 5,
+      "candidatesTokenCount": 1158,
+      "totalTokenCount": 1833,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 5
+        }
+      ],
+      "thoughtsTokenCount": 670,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "S0opa4SjEvb2jrEPobnxyAs"
+  }
+}

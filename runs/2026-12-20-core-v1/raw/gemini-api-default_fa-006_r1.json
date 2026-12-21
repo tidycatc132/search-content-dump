@@ -1,0 +1,51 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "how to find a good tax accountant"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ]
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "Finding a qualified, reliable tax accountant involves knowing the right credentials to look for, where to search, and what questions to ask. \n\nHere is a step-by-step guide to finding the right tax professional for your needs:\n\n---\n\n### 1. Understand the Different Credentials\nNot all tax preparers have the same qualifications or legal rights to represent you:\n\n* **Certified Public Accountant (CPA):** Licensed by state boards of accountancy. CPAs specialize in accounting, tax planning, and financial analysis. Best for complex finances, high net worth, or small-business owners.\n* **Enrolled Agent (EA):** Federally licensed by the IRS. EAs specialize almost exclusively in taxation and tax law. They are often less expensive than CPAs while having deep tax expertise.\n* **Tax Attorney:** Lawyers specializing in tax law. Best for legal disputes, audits, back taxes, or complex estate planning.\n* **Annual Filing Season Program (AFSP) Preparers:** Unenrolled preparers who complete voluntary continuing education courses. Suitable for straightforward, wage-earning individual returns.\n\n*(Note: CPAs, EAs, and Attorneys have **unlimited representation rights**, meaning they can represent you before the IRS on audits, appeals, and payment issues.)*\n\n---\n\n### 2. Where to Look\n* **Referrals:** Ask people in financial situations similar to yours (e.g., fellow freelancers, business owners, or colleagues). Personal recommendations are usually the most reliable source.\n* **IRS Official Directory:** The IRS maintains a searchable [Directory of Federal Tax Return Preparers with Credentials and Select Qualifications](https://irs.treasury.gov/rpo/rpo.jsf).\n* **Professional Associations:**\n  * **EAs:** National Association of Enrolled Agents ([NAEA](https://www.naea.org)).\n  * **CPAs:** Your state’s Society of CPAs or the American Institute of CPAs ([AICPA](https://www.aicpa-cima.com)).\n\n---\n\n### 3. Match Their Specialty to Your Needs\nTax codes vary widely depending on your situation. Look for someone with specific experience in your niche:\n* **Small business / Sole proprietor / S-Corp:** Look for someone who handles entity structuring, bookkeeping integration, and quarterly estimated taxes.\n* **Freelancers / 1099 workers:** Look for someone familiar with home office deductions, expense tracking, and self-employment taxes.\n* **Real estate investors:** Look for an accountant experienced with depreciation, 1031 exchanges, and passive loss rules.\n* **Expats / Foreign income:** Look for specialists in foreign tax credits, FBAR, and FATCA.\n\n---\n\n### 4. Questions to Ask Before Hiring\nMost accountants offer a brief introductory consultation. Ask them:\n\n1. **\"What credentials do you hold, and what is your PTIN?\"** Anyone preparing returns for pay must have a Preparer Tax Identification Number (PTIN).\n2. **\"How do you charge?\"** Are fees flat-rate per form/complexity, or hourly? Avoid anyone who bases their fee on a percentage of your refund.\n3. **\"Are you available year-round?\"** You want someone you can contact in July if you receive an IRS notice or need mid-year tax planning, not a seasonal pop-up.\n4. **\"How do we exchange documents?\"** Look for a secure, encrypted client portal rather than unencrypted email.\n5. **\"What happens if I get audited?\"** Will they assist in responding to IRS letters? Will they attend audits on your behalf, and does that incur extra hourly fees?\n\n---\n\n### 5. Red Flags to Avoid\nWalk away immediately if a tax preparer:\n* **Bases fees on a percentage of your refund:** This incentivizes aggressive or fraudulent deductions.\n* **Promises a huge refund before reviewing your documents:** Legitimate preparers cannot guarantee a refund without reviewing your numbers.\n* **Refuses to sign the return (\"Ghost Preparers\"):** By law, preparers must sign the return and include their PTIN. If they ask you to file it as \"Self-Prepared,\" they are avoiding accountability.\n* **Asks you to sign a blank or incomplete tax return.**\n* **Refuses to provide a copy of your filed return.**",
+              "thoughtSignature": "EtYPCtMPAVjVB3sVEvUQ/pZr9jFI1BmjslcwenGRsqEBGvEoWTp/a7MNdRYo2TshVWjvaI1byQOSK74d+Zgc5yyhCI90v/GDpq+A7yxBEYV3rnXgjDAmp3XG9FRAIoK9VGn4tFeOKGus00+HZm1kxb+7/Q1Txnmtah071kNMWnC2YR/DzRUs3/nYvfpLVuH+9N4QXEToup/0Z8jw5eM95TNPIEpGhyfTV1nPp8D8H1Eoe+7CP2BOiu05USvLDM01CQKyuA/En2P2Mivo90HEPai6vze0uvgNsO9992ojnbfiHR/5QxTfTqYiuHmBvau5dTKdy3vmDALiNtQk7gBLlr6ciKNnCGBregXkpe5CneY+j3P6nCNz9pvopalLdPkw2hxq5l6JFq9b5Gj//HEdHs25U32mNPFhTajyciTUQBTXl1nIiWfvbsNsPzPvq8OgfKUeLuG42W3wDFT6NtP9NVhvJRXoNDoBeeLgJAg0fXI9oM7nvS7OieIWUKFEw4Iq0K36JuESz/ec7P1NIgFSN2tXOR76lVmq6wrCa5czT7lHuMOM+GOM6eNvuTwKZR7Y7knkrRwaXClRQlHHzI4N6nUpik2ObFtOEAKqCVPdFTyN1ZkHnh4bPmcNVT/7gm34+PZnmTM0O+sF3Rz80gzmDD5pFBaiaIqzwZTpomfqaDMDwRRHXaUqyot32+w7GiYwkV7sgpEcpLuy/URA7dXlMubQCLgPfqtME0xVx8YQCmtZHdl69MM0XJmYmr7ofBE9FclnRCwW0gcusxALp8aAwtWlY8lFMNuNAaIUqgdZKZF73ccf7JnQlbARMIJ1sevsYp4oRdXy9O8/Oo0yucmkdazFbSePt3h0nCtYzXITloZx+NGprQYHEuY1ZYYLW2+zrfcwdn5s4quYcFOCtBhioEZz5IGYKJvq8lozeu1JROEuxaByMmZoScg3hQp+R3lMsrjWHrOYlM4GbUolgNHnYYy6dCTMsGGs6XCzHCSH/sgvJHQ1I2s3xPOBH5hIM034mUMh56xeh7PREbMZm0LXCUscVMwEhfOHHsTcWmlVt/vditjSUZLnFD5AjouPYW/7PKaMz6UU0+rMeT9t+M292sWV6Vl6xb4Au+bHfjJaZfMymF1yeZOHn0NGZxZL0RCHVbeGj1v9vPM3ND8L/tAsMEbI9qdWiQXban5JH+t/9pRY8prrT18+pi26RTLQhZCgw4n33HzRdF36zIs3FmPSxkvTpsPJ2yF9mAQNfHU5VfQy9UKPhySMIc/JS52J9C88AjqsxTwq0pWRz+rpn0qMMdNUHcmtQS1pwYIHSw4R8XAme7R1HKYXHWnZ5xSyazaOnsVETA2yDz4+iA9VLMGsW/VcHY9xkzMC6WFYFCDfC7KGxhLYwp2Vh8WGxav10m3KlrDxENk4c5r53zmyiD/tGFP2voic15B6eQf3dHoU9mjMGM5MrVsT91Mj0aZCV+2GNj7dR9A7JTbmOzVkY0R95eu2KcVYUlkL7QhJFoALWaxy0Bm7VokCDfptVSPWN0SnCfgD+2RBVKLrOgH6wWrdyUnpKrDtcfbpJHJtzjkCrGn3h0hOaMfWR7beTLx3C8DDs4A7WsOowHP/uDIl4isJpL2jigZ5guGZDPgZoAz1gVBODbO2GeHxk/ubsraSK5Hf4EVutkgjori6HRSjB6beUFR57xkp2awQ4cxzDDq4TYaA3hmORfioCtUvtQANImaOlxbTa51/jvnjQUVFAGfY7geWlwuRzV7yNrHu+8baOt8lh1SqVg3P/WvONVpV9HrIQFA9bjH6XfEXeGsJCeiUMbyVXtShnTb+SNa4ESU7ueq0WYRh6Hqn+PE6PfhSS10WusYpfYv93Ufw2ntNYrFaSsZVyfRhziJSUuFc39Z/5hY/8OMt+Jj7fRGZsFLGonYNLrrCqZZzXP+bgVeVcOotjJEiOGmrDaHCl8EswgedX3G3YevLqx109iXx3YklCs6jVG4ggaT09ZVW24EQnaJcLhTV0vPGQQfScBJn7edHSBtMgxNsBg1zZa4NUE0UpyIwA3gVyym2wBcIsElZbs29QsBvh3+npV6Kup+8TrrmEs4YXA6RshctFSEc44v6J5I1zO1qg0N+FNVfa8QeblWdhETE46E3vwSvoOfQJv+HXCdlHGNxfUX+OtOGBcYNUhJIGbN15LeNcsFmXe2Keu+IwrjqNWWE21AFY3Rd5cTmAi8IDVG/LW99QEWp7Mvj6J3uI440xA4sVjLEPHOzVVoqiPVB0gfCx86n2n5Xz39bbF2JABvFGpLLV3CaGc01bnXAt5ARW2qs3H57U3RpO1pwM+PNwEXnWrEXG2fpSPZ12u43vgoRIbvgfVG1UrC6A71b0alKpf383PSZB2E+nQSIVTo9bonI2LFoitP1aiM09RDGh9hybXGjMp1/b/OFlqBKAU9bFr2GCUO+wsrOxLHI/qh0hEpzVThETudnqyxjMDoUOqgB1tP6iJc1/hh//ZbfkFDa47XF4GobZtaF5v/RkFs4jMvMDjojT2Zic8GIw2UDQ2yXTVxrTW7+LZkXrcanhsrmYkRwQb0l82AE2t2y38aoMXiPDMuapuOAfmrSqR+ZpGkNc9nL9saVQnoxkGL/sDGJSvZaoaSDdNU/yzR7SG/oexAJuOxGn94MA3Yh1Ezn+GfvpixSgRE="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 8,
+      "candidatesTokenCount": 916,
+      "totalTokenCount": 1367,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 8
+        }
+      ],
+      "thoughtsTokenCount": 443,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "cUopa5rIPOKR_uMP_rvCkAE"
+  }
+}

@@ -1,0 +1,501 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "best online tax accountant"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ],
+    "generationConfig": {
+      "thinkingConfig": {
+        "thinkingLevel": "high"
+      }
+    }
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "Because the “best” online tax accountant depends heavily on your specific tax situation—such as whether you need an individual return filed, year-round bookkeeping for a business, or complex multi-state planning—the top options fall into distinct categories.\n\n---\n\n### 1. Best Overall for Individuals & Families: **TurboTax Live Full Service**\n* **Best for:** W-2 employees, homeowners, investors (stocks/crypto), and rental property owners who want to hand off their taxes completely.\n* **How it works:** You upload your tax forms through the mobile app or web portal. TurboTax matches you with a dedicated, licensed tax expert (a CPA or Enrolled Agent) who prepares, signs, and files your return. You review the return together over video or screen share before filing.\n* **Pros:** Highly intuitive interface, robust audit protection, and you get a dedicated tax pro matched to your specific state and tax situation.\n* **Cons:** More expensive than standard DIY software; prices scale based on forms needed.\n\n---\n\n### 2. Best Value & Hybrid Virtual/Local Backup: **H&R Block Virtual (Tax Pro Go / Block Advisors)**\n* **Best for:** Individuals, freelancers, and small business owners who want professional tax prep at a slightly lower rate than TurboTax—with the option of physical in-office help if needed.\n* **How it works:** Similar to TurboTax, you securely upload your documents online, and a tax professional completes the filing. H&R Block also offers **Block Advisors**, which focuses specifically on Schedule C, partnerships, and S-Corps.\n* **Pros:** More transparent upfront pricing than many competitors; physical branch access across the country if you need in-person audit support.\n* **Cons:** Customer experience can vary depending on the assigned individual preparer.\n\n---\n\n### 3. Best On-Demand CPA Marketplace: **Taxfyle**\n* **Best for:** Individuals and small businesses looking for an upfront, flat-rate quote from a vetted, licensed CPA or EA.\n* **How it works:** Often described as the \"Uber for CPAs,\" you answer a brief questionnaire about your income, write-offs, and state filings. Taxfyle provides an upfront, binding quote and automatically matches you to an independent licensed CPA in their network.\n* **Pros:** Flat-rate upfront pricing with no hidden upgrades; chat and document sharing are handled inside an encrypted app; all preparers are licensed CPAs or EAs.\n* **Cons:** Less ongoing relationship continuity (you might get a different CPA next year unless you specifically re-engage them).\n\n---\n\n### 4. Best for Solopreneurs, Freelancers & S-Corps: **Collective**\n* **Best for:** High-earning 1099 contractors, consultants, and single-member LLC owners who want to form or maintain an **S-Corporation** to save on self-employment taxes.\n* **How it works:** Collective is a full-service back-office membership. They handle LLC formation, S-Corp election, monthly bookkeeping, payroll (including reasonable salary calculations), and prepare both your business (Form 1120-S) and personal (Form 1040) tax returns.\n* **Pros:** Built entirely around maximizing S-Corp tax savings; includes year-round advisory and dedicated accountants.\n* **Cons:** Subscription model (billed monthly), making it cost-prohibitive for casual side-hustlers earning under ~$70,000–$80,000.\n\n---\n\n### 5. Best for Small Business Bookkeeping + Taxes: **Bench (Bench Tax) & 1-800Accountant**\n* **Best for:** Small to mid-sized businesses that want clean monthly books seamlessly translated into end-of-year tax returns.\n* **Bench:** Pairs proprietary bookkeeping software with an assigned bookkeeper and a licensed tax partner who reviews your clean ledger to file your returns. Great for business owners who want an all-in-one financial dashboard.\n* **1-800Accountant:** A virtual CPA firm operating on flat-rate pricing. They assign you a dedicated CPA who handles compliance, year-round tax advisory, quarterly estimates, and annual filings.\n* **Pros:** Eliminates the tax-season scramble of organizing receipts, since bookkeeping is maintained month-to-month.\n* **Cons:** Annual or monthly subscriptions represent a recurring business cost.\n\n---\n\n### 6. Best for High Net Worth, Real Estate, & Complex Portfolios: **Boutique Virtual CPA Firms**\n* **Best for:** Real estate investors (1031 exchanges, depreciation schedules, short-term rentals), multi-state business owners, and tech workers with complex equity compensation (RSUs, ISOs).\n* **Top Options:**\n  * **Taxstra / WCG Inc. / Sagacity Tax:** Fully remote, licensed boutique CPA firms operating across all 50 states via secure client portals.\n  * **Paro.ai:** Matches businesses with elite, fractional freelance CPAs and CFOs for advanced financial modeling and enterprise tax work.\n* **Pros:** Strategic, forward-looking tax planning (how to legally minimize taxes next year), rather than just retrospective filing.\n* **Cons:** High engagement fees (often starting at $1,500–$5,000+ depending on entity complexity).\n\n---\n\n### Summary Checklist: How to Choose\n\n| If your situation is... | Your best option is... |\n| :--- | :--- |\n| **Personal (W-2, investments, standard deductions)** | **TurboTax Live Full Service** or **H&R Block Virtual** |\n| **Simple hand-off with a flat, upfront fee** | **Taxfyle** |\n| **Solo LLC / Freelancer electing S-Corp** | **Collective** |\n| **Small Business needing monthly books + tax filing** | **Bench** or **1-800Accountant** |\n| **Multi-state, rental properties, high net worth** | **Independent Virtual CPA Firm** (e.g., WCG, Taxstra) |\n\n**Important Questions Before You Sign:**\n1. **Credentials:** Is the person filing your return a licensed **CPA** or **Enrolled Agent (EA)** (authorized to represent you before the IRS)?\n2. **Year-round Availability:** Will they be reachable in July if the IRS sends you an unexpected CP2000 notice, or are they only available January to April?\n3. **Audit Support:** Does the fee include representation, or do you have to pay extra if your return is examined?",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0,
+        "groundingMetadata": {
+          "searchEntryPoint": {
+            "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=best+online+CPA+services+for+taxes&client=app-vertex-grounding&safesearch=active\">best online CPA services for taxes</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=best+online+tax+accountant+services+virtual+CPA&client=app-vertex-grounding&safesearch=active\">best online tax accountant services virtual CPA</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=turbotax+live+full+service+vs+hr+block+virtual+tax+pro+go&client=app-vertex-grounding&safesearch=active\">turbotax live full service vs hr block virtual tax pro go</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=%22best+online+tax%22+cpa+services+reviews+individual+small+business&client=app-vertex-grounding&safesearch=active\">&quot;best online tax&quot; cpa services reviews individual small business</a>\n  </div>\n</div>"
+          },
+          "groundingChunks": [
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEbdp8M8w92jBTTKoy9sIONQeMT67zVWl14e3jftiTSmTmbhgmASbbZ_hk1N0FlfaJCIBZmzBS6SsMMPBj-_jdzWatU1veqbaEBo6WiP1ALmgpu6xUTLoUmIynkygc=",
+                "title": "gitnux.org"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGo5dY8Y3Qy-1wVskuNv1Gl0wdRsHh0Oert7S2yUZ-7F3aE9SA24NaCG15tbej5-PCI0zLaAG3uUnAsdUGp6o6LtgRS1kWQwallutP41YRfso7Iyx7dyb9qDhyuBtej7aawlW-G0oj_",
+                "title": "smartasset.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEImO62GflKVZ5lOWsMUetMIqdvvF-priZG0kN6w12POf3sju0H5ScoA44M89wv0BTbZXMEvZVrx6B1hO4PgGp3ruTWq4LHRXiBOVqg6VyrdTnlhKbIyxTZk8ynJDe8M2Zp5LNzi3nD9qDcOsg=",
+                "title": "tomsguide.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwBk-QYYrqEyXQfg_SyqQfq_LsE9WHLscwqMXqQ2xfbdLHa_guEfd-1KnJoyZwDKdsJd1UOyZGFA5lvAMJoi51yl5CgO0hYIxnpMWFZR0R7ttQns_cqk1SKGMi35CphWevO3wdbDYDiSwtQZ-swM2Kz-qSuQ==",
+                "title": "slateridgefinance.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHj5tSKTLg6PaKJPtsSVLtLD89SAJTjVZPUcHfdd68xtUzQRXj0qOAF4X-QyU8hPVJPlZzsF5wg7ObOdzdR2VP8V1b2DyQ4y08vbGp3gM7Wy2rWVTo_lFo9na3AQm5UODk0mKMYbAVfXNiLxfHT",
+                "title": "intuit.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEu7FdRTsmBiSr17X0u2pjPlnqSVKe1DdgUosaMPuc6vDPiyghgqDzGTHxeHthkwx-c02I45MDGyOERIrvJXuxjWvUj0gcS1o6OpP8lAwD0wWQQ73oVSsG0GOmyPQv3pSwCm8XVrTqCsY12FA==",
+                "title": "1800accountant.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFJXUXW3naS7b50Q_mVNehRXb7JOjVGoAJPm0D1wXWZkhVEN7dr4aRAs_F0_wK6-JAQWNxvSBUNQUNIX8EMHTQwimxVZHpYRcD5j2_oIjkiH-90U2oBPUA0m3wtFR4HrZ-fr4FzOqcTriVGdoM=",
+                "title": "pcmag.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-J5U5mewzu3hIOpVMvZjxvDeSd4e0vQNSV7PQB1byyHDH4vNV_2bL6XdOXO_k9Ydg44u2Qlwc4uLi-ObLr3NVUnC2OX-u2A0qMWoqyF4ZGs_M_R9BxLr_zeVTA_gvIzOkjzLkkWR124Ieo7uMGXO6w88nSx_Ho85DqDP3",
+                "title": "forbes.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPSaYVM19-Po42x0UMyrujytAlG5N3hLNN6XMvUJsEJJ1cPdy7IFlhk5dNAAXA7Ia-5yVRwPGvs4jdx-shPYyCQjDE3D-8Od2YIlOU8_UAPLRiWXdUfRJcjOkfTuYfETvK9jkJZHIqGuxQLRFyn0sALKdsU7yALywtZc5czSUgEzI=",
+                "title": "fitsmallbusiness.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERmVgBIR14QYGXgf6N5mQf5HP2keQc9EGIiA2XGGp2fSCwxSpxpfb4drPs4jnCxgvPvbuHb5gEsW1qApyrvs6zh4oPQWWUJYoh_RbC29w6o4lhfPH0nqcO4KD6Yb7G2Ei1coV7aZot4IPcbLMTSqDO_nB-N9pttA==",
+                "title": "bizbrokersnetwork.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-NnNe7fvP85bV7G-1KA57xsCpwYBswzYdnIV3R9ZvK01BCFXy0NhXYpkEEUTq-fmJo2SAUEepDjSWDwwmO1rsIvuwYbkvIiKLGDPH9uB4G-LmKe272reZaKUvs0OCgwrd98r_9lStPUY9epbP",
+                "title": "taxestoday.net"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFsU1H1yfLNfW0poQTScFVF3Y1Bukv0aeue8_xCp_YYpubpSSh_WVxIqnumUsMcV70g95x4YQF9oTtFQFDI7fXe2_oYtoYH7u6uJdavAb_-QlLyHYW-Lr0fzy0W-z9iHBe2snbfvk37z_3Vi7_xuWReSawbILPpEpO2-z_Elw==",
+                "title": "cnet.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8JF-6WnCrWysGYx1_5tBM-fDa4oDSwBAeOmci0xfvqi1-31AGfQfjtwP49_A_dmmlxw5DMHTYU3ksl-RUCVKJ-v3PG4NR_XIX39DUcRMAE8reWsPPC4Aow6e7-GxTkwElPYJrjTtHC6Fmu3eoZouEY98NOKdiELhcCJOkFiqfT_fyPLpMighWFQKd_Qv8f7hs9ASgCyWijtkrKbRadH4=",
+                "title": "reddit.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrrOyzTF6hR_AU3sQWjCuPsoYmx-isWu0MDpbj0eWmFKh8VpIYHHOBHC7mcs3h4O4edc1hhedPfuCQYwqLJbQUZFbA0hHGMzhnvDAfRtr0A5w1z_z7lA==",
+                "title": "taxstra.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHD3zosCaeTMD5HbLFMq9HiG861QGN5wLezVFvcU8p41T_frCldNmwIgIf4FdpQeG3yT64wrwXQXqN0t69qV8DXNH3Plu5eO3C6IxBeSd89qDKVgBqYHS3evvDNxrft6bsBXBaIzRiCiIGI2GkbIP3o2Wc=",
+                "title": "sagacitycpa.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrqHRh8Byx_CWGcqJG2uIL6TvZlLxjdgW_Jk75fsBt9JiYyROIx6UY55798lGfzsz3pFxrYhxk_XU_70tU5_Y0HGAlvjA4eTghYSV0u_RrhXfuq90_M8Y5mw1C68I15aebm-SP",
+                "title": "wcginc.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqXec_stVDK_iVf5pTenjooVDfFxW2f_LYT-MgtrqjRCjNHZWrufLFV_NeEZF7FdS8IsCTgo65Ees23TFxwy1oWRU37rnRSpasAXB4_b662ZA619tYnA-gtlWJW8GScI4C5ApzYcFzq9Ls8g2Gbpqc8WkvT6s=",
+                "title": "taxestoday.net"
+              }
+            }
+          ],
+          "groundingSupports": [
+            {
+              "segment": {
+                "startIndex": 354,
+                "endIndex": 492,
+                "text": "**Best for:** W-2 employees, homeowners, investors (stocks/crypto), and rental property owners who want to hand off their taxes completely"
+              },
+              "groundingChunkIndices": [
+                0,
+                1,
+                2
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 578,
+                "endIndex": 705,
+                "text": "TurboTax matches you with a dedicated, licensed tax expert (a CPA or Enrolled Agent) who prepares, signs, and files your return"
+              },
+              "groundingChunkIndices": [
+                3,
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 707,
+                "endIndex": 778,
+                "text": "You review the return together over video or screen share before filing"
+              },
+              "groundingChunkIndices": [
+                2
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 782,
+                "endIndex": 925,
+                "text": "**Pros:** Highly intuitive interface, robust audit protection, and you get a dedicated tax pro matched to your specific state and tax situation"
+              },
+              "groundingChunkIndices": [
+                5,
+                6
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 929,
+                "endIndex": 1016,
+                "text": "**Cons:** More expensive than standard DIY software; prices scale based on forms needed"
+              },
+              "groundingChunkIndices": [
+                7,
+                2
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1127,
+                "endIndex": 1317,
+                "text": "**Best for:** Individuals, freelancers, and small business owners who want professional tax prep at a slightly lower rate than TurboTax—with the option of physical in-office help if needed"
+              },
+              "groundingChunkIndices": [
+                8,
+                2,
+                9
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1321,
+                "endIndex": 1446,
+                "text": "**How it works:** Similar to TurboTax, you securely upload your documents online, and a tax professional completes the filing"
+              },
+              "groundingChunkIndices": [
+                3,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1448,
+                "endIndex": 1557,
+                "text": "H&R Block also offers **Block Advisors**, which focuses specifically on Schedule C, partnerships, and S-Corps"
+              },
+              "groundingChunkIndices": [
+                5,
+                8
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1561,
+                "endIndex": 1704,
+                "text": "**Pros:** More transparent upfront pricing than many competitors; physical branch access across the country if you need in-person audit support"
+              },
+              "groundingChunkIndices": [
+                10,
+                11,
+                2
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1708,
+                "endIndex": 1792,
+                "text": "**Cons:** Customer experience can vary depending on the assigned individual preparer"
+              },
+              "groundingChunkIndices": [
+                0,
+                10
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1853,
+                "endIndex": 1973,
+                "text": "**Best for:** Individuals and small businesses looking for an upfront, flat-rate quote from a vetted, licensed CPA or EA"
+              },
+              "groundingChunkIndices": [
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2613,
+                "endIndex": 2782,
+                "text": "**Best for:** High-earning 1099 contractors, consultants, and single-member LLC owners who want to form or maintain an **S-Corporation** to save on self-employment taxes"
+              },
+              "groundingChunkIndices": [
+                12
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3413,
+                "endIndex": 3537,
+                "text": "**Best for:** Small to mid-sized businesses that want clean monthly books seamlessly translated into end-of-year tax returns"
+              },
+              "groundingChunkIndices": [
+                0,
+                5
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3541,
+                "endIndex": 3696,
+                "text": "**Bench:** Pairs proprietary bookkeeping software with an assigned bookkeeper and a licensed tax partner who reviews your clean ledger to file your returns"
+              },
+              "groundingChunkIndices": [
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3770,
+                "endIndex": 3840,
+                "text": "**1-800Accountant:** A virtual CPA firm operating on flat-rate pricing"
+              },
+              "groundingChunkIndices": [
+                5
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3842,
+                "endIndex": 3962,
+                "text": "They assign you a dedicated CPA who handles compliance, year-round tax advisory, quarterly estimates, and annual filings"
+              },
+              "groundingChunkIndices": [
+                5
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3966,
+                "endIndex": 4081,
+                "text": "**Pros:** Eliminates the tax-season scramble of organizing receipts, since bookkeeping is maintained month-to-month"
+              },
+              "groundingChunkIndices": [
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4270,
+                "endIndex": 4459,
+                "text": "**Best for:** Real estate investors (1031 exchanges, depreciation schedules, short-term rentals), multi-state business owners, and tech workers with complex equity compensation (RSUs, ISOs)"
+              },
+              "groundingChunkIndices": [
+                13,
+                14
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4505,
+                "endIndex": 4621,
+                "text": "/ Sagacity Tax:** Fully remote, licensed boutique CPA firms operating across all 50 states via secure client portals"
+              },
+              "groundingChunkIndices": [
+                13,
+                14,
+                15
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4765,
+                "endIndex": 4895,
+                "text": "**Pros:** Strategic, forward-looking tax planning (how to legally minimize taxes next year), rather than just retrospective filing"
+              },
+              "groundingChunkIndices": [
+                13,
+                14
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4899,
+                "endIndex": 4997,
+                "text": "**Cons:** High engagement fees (often starting at $1,500–$5,000+ depending on entity complexity)"
+              },
+              "groundingChunkIndices": [
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5112,
+                "endIndex": 5199,
+                "text": "| **Personal (W-2, investments, standard deductions)** | **TurboTax Live Full Service**"
+              },
+              "groundingChunkIndices": [
+                0,
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5112,
+                "endIndex": 5224,
+                "text": "| **Personal (W-2, investments, standard deductions)** | **TurboTax Live Full Service** or **H&R Block Virtual**"
+              },
+              "groundingChunkIndices": [
+                0,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5290,
+                "endIndex": 5350,
+                "text": "| **Solo LLC / Freelancer electing S-Corp** | **Collective**"
+              },
+              "groundingChunkIndices": [
+                12
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5353,
+                "endIndex": 5420,
+                "text": "| **Small Business needing monthly books + tax filing** | **Bench**"
+              },
+              "groundingChunkIndices": [
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5353,
+                "endIndex": 5443,
+                "text": "| **Small Business needing monthly books + tax filing** | **Bench** or **1-800Accountant**"
+              },
+              "groundingChunkIndices": [
+                5
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5446,
+                "endIndex": 5554,
+                "text": "| **Multi-state, rental properties, high net worth** | **Independent Virtual CPA Firm** (e.g., WCG, Taxstra)"
+              },
+              "groundingChunkIndices": [
+                13,
+                15
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5602,
+                "endIndex": 5743,
+                "text": "**Credentials:** Is the person filing your return a licensed **CPA** or **Enrolled Agent (EA)** (authorized to represent you before the IRS)?"
+              },
+              "groundingChunkIndices": [
+                3,
+                16
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5747,
+                "endIndex": 5901,
+                "text": "**Year-round Availability:** Will they be reachable in July if the IRS sends you an unexpected CP2000 notice, or are they only available January to April?"
+              },
+              "groundingChunkIndices": [
+                5
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5905,
+                "endIndex": 6015,
+                "text": "**Audit Support:** Does the fee include representation, or do you have to pay extra if your return is examined"
+              },
+              "groundingChunkIndices": [
+                7
+              ]
+            }
+          ],
+          "webSearchQueries": [
+            "best online CPA services for taxes",
+            "best online tax accountant services virtual CPA",
+            "turbotax live full service vs hr block virtual tax pro go",
+            "\"best online tax\" cpa services reviews individual small business"
+          ]
+        }
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 730,
+      "candidatesTokenCount": 1744,
+      "totalTokenCount": 4027,
+      "cachedContentTokenCount": 228,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 730
+        }
+      ],
+      "cacheTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 228
+        }
+      ],
+      "thoughtsTokenCount": 1553,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "K0spa_ozoeH-4w-F5OHxDQ"
+  }
+}

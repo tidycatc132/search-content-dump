@@ -1,0 +1,395 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "how much does a CPA charge to do taxes"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ]
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "On average, hiring a Certified Public Accountant (CPA) to prepare your taxes ranges from **$250 to $500 for a straightforward personal return** and **$1,000 to $3,000+ for small business returns**. \n\nBecause CPAs price primarily based on the complexity of your financial situation, the number of required forms, and whether records are organized, costs vary significantly by filing type.\n\n---\n\n### Average CPA Costs by Return Type\n\n| Return Type | Description / Forms Included | Typical Cost Range |\n| :--- | :--- | :--- |\n| **Basic Individual** | W-2 income, standard deduction (Form 1040) + 1 state | **$200 – $400** (average ~$280) |\n| **Itemized Individual** | Form 1040 + Schedule A (medical expenses, mortgage interest, donations) | **$350 – $600** |\n| **Individual with Investments** | Capital gains, stock sales, or crypto (Schedules D & 8949) | **$400 – $750** |\n| **Self-Employed / Freelance** | 1099 income, Sole Proprietorship, Single-Member LLC (Schedule C) | **$500 – $1,200** |\n| **Rental Property Owners** | Landlords reporting rental income/depreciation (Schedule E) | **$600 – $1,200** |\n| **S-Corporation / Partnership** | Multi-member entities requiring Form 1120-S or Form 1065 (includes K-1s) | **$1,000 – $2,500+** |\n| **C-Corporation** | Standalone corporate tax return (Form 1120) | **$1,200 – $3,500+** |\n\n---\n\n### Flat Fee vs. Hourly Rate\n* **Flat Rate:** Most CPAs quote a flat fee based on your expected schedules and prior year’s return.\n* **Hourly Billing:** When returns have unpredictable complexity (e.g., messy books, audit assistance, extensive equity compensation), CPAs typically bill between **$175 and $450 per hour**, depending on geographic region and whether a staff accountant or partner handles the work.\n\n---\n\n### Factors That Increase Your Bill\n\n1. **Disorganized Records (The “Shoebox Fee”):** Most CPA firms add a surcharge (often $100 to $300+) or switch to hourly billing if they have to sift through unorganized receipts or do catch-up bookkeeping before filing.\n2. **Multi-State Filings:** If you lived in multiple states, worked remotely across state lines, or own property in another state, CPAs typically charge an additional **$75 to $150 per state return**.\n3. **Complex Assets:** Things like Incentive Stock Options (ISOs), Employee Stock Purchase Plans (ESPPs), foreign bank accounts (FBAR), and high-volume cryptocurrency trades require extra time and documentation.\n4. **Filing Close to Deadlines:** Waiting until the week before the April 15 deadline may result in rush fees, or your CPA may require filing an automatic extension.\n\n---\n\n### Tips to Lower the Cost\n* **Ask for a Quote Upfront:** Send a PDF copy of your previous year’s tax return and ask for an itemized estimate.\n* **Clean Up Your Books First:** Handing over a clean Profit & Loss (P&L) statement and digital summaries rather than raw receipts saves your CPA time and cuts your bill.\n* **Consider an Enrolled Agent (EA):** If you need professional tax preparation and IRS representation but don't need audited financial statements or complex corporate consulting, an **Enrolled Agent** is federally licensed and typically charges 15% to 25% less than a CPA.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0,
+        "groundingMetadata": {
+          "searchEntryPoint": {
+            "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=average+cost+CPA+tax+preparation+fees+2024+2025&client=app-vertex-grounding&safesearch=active\">average cost CPA tax preparation fees 2024 2025</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=how+much+does+a+CPA+charge+to+do+taxes+average+cost&client=app-vertex-grounding&safesearch=active\">how much does a CPA charge to do taxes average cost</a>\n  </div>\n</div>"
+          },
+          "groundingChunks": [
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYHDhTPYEIs3SULzo60Llba6tZeZdyblXG1W8E8zyQrY3tcJfY2noYtzoBSXKPe_q8t_6lk3dWhMdW7SzPUauk2ApTaZxEVd_ovcpVY9jOcMAIxjTi5SMkyh7uBQZuesYjraIa",
+                "title": "fraimcpa.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHj5wFy_KzFcMdM7oOF5huJI8ukCDaElDrnisUyReheRF6h6oN6rXXrxm7oRAqBM739xBVtFOcnaC0VVIXCTZWAaf1bugJjnuRj6Lb6eO3ndVHgqkxTfi31PUIMJtVxNg5KMqBqxZnK_gfa6BVBNUIYODx__u_9rWYSzt0UD7kfc2lMkeeF",
+                "title": "expertiseaccelerated.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPgojeOQuZlb7OZMW-P2yqkjiBGpSWGNkelUA3TFuMGcHoCQcmloxco2nmGIq9WVB6rzypoV9Csgf8PjrJeD_nh1ZmcyPlq4IOMTyJGQ_AWIy2w90PD_GHZYBxuMkF27c01KpUJE_1S6rfkgvVCo14IoLSqrKOOqbkTolw",
+                "title": "bluecloudcpa.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPZEhzmfNl9480_vny2rQuJIrJoUfXZK0hrUmULtfvDkMouFWZKJ2iCs87s2V3Qjo3LiC96oejmj1BNqEfZgcIyYZB_V1Q_cdrT6iddg8Z4gJA60Atw-QqPu8_TDy6ETMcOa-X056p_WaYUfRm_QTryXyIgw==",
+                "title": "bpa.tax"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJfUCg7nYZRA1_aVzKkrh3Zbsqi8sC2TS_EoJ3MdMO3jUYCjq2Aw7hu47BahWg9oOOJy_vWRaczYLagy7rm1NoEVlQMHPEvqZc1S2p8KV7obDgqV77dvUY1RzJqt2uBVC1AusjoM1gaSlqbVmB9D4B4R98KZc=",
+                "title": "getholdings.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGl32ZbMByRO_TuVPWcaSbInsM1EQZhDYb2AvMPYKMuG_pNCet4k4CPKYaqYSAMQCbUKTF7_LAvdIrZy-Sk3-4wyKrVS6CcOgXwcNEpqB1L257NuTih_Sv2nXWmRM0ONmThbemRK9mG7Z_hEw==",
+                "title": "usenino.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHX6baSeCGwZqdVFQY4C75ZSVjTAq4siNSqdFi_gYeCHCO2W0gbm960HZGachLCaFxFieZgjyCQOeZcJcX4neBdsAjQrF_KChtQxh-SjWJCaIX_UfqRzsrfULvPb9FEz3BcTKI15YsUlLIF8GPi",
+                "title": "taxstra.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGuxU6U7wJj_jiuioMP3MvqfDwDaDn1m-bYOw6mPDg7ptgcQTGyF--nW8sZ3GtNBYg3vrEEBAjbLoBI4uxdAm9gl4Zi0glfKCdDUMGVgUgpNsqpwEkSwr0Znv6hprGGEReYpn1tuXylKru5hIjyjc-n",
+                "title": "countsure.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEPgojeOQuZlb7OZMW-P2yqkjiBGpSWGNkelUA3TFuMGcHoCQcmloxco2nmGIq9WVB6rzypoV9Csgf8PjrJeD_nh1ZmcyPlq4IOMTyJGQ_AWIy2w90PD_GHZYBxuMkF27c01KpUJE_1S6rfkgvVCo14IoLSqrKOOqbkTolw",
+                "title": "bluecloudcpa.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYHDhTPYEIs3SULzo60Llba6tZeZdyblXG1W8E8zyQrY3tcJfY2noYtzoBSXKPe_q8t_6lk3dWhMdW7SzPUauk2ApTaZxEVd_ovcpVY9jOcMAIxjTi5SMkyh7uBQZuesYjraIa",
+                "title": "fraimcpa.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEGG6qf-f5dbDSIuZmS_C1xM6bDGGaBSfHnf_x43sTE6WDhWryDmxRrUb9HI06xwhQzJ5kjXO9IzVNdwpU3rgeBp4khXVqySSS5Sb_zRdmHP9OYcT2VlW6wGxVNaP-odsW0UIg3zzXtaRQ5",
+                "title": "jupid.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOhG20XqOuG0tuv2n9PdbvvSFKs8ii2FE6VOVD9lfK4fnVGN1WVKRFp-0X3al_2HS3CgUpZQyVfkH9urFbUYBwgHo_AAeTB9QcUt5ydrr5JC03srZPgy5uvDBKnKtP0-kmZKNu6vgyjeY2ZjSa6NyDs2o=",
+                "title": "dimovtax.com"
+              }
+            }
+          ],
+          "groundingSupports": [
+            {
+              "segment": {
+                "endIndex": 196,
+                "text": "On average, hiring a Certified Public Accountant (CPA) to prepare your taxes ranges from **$250 to $500 for a straightforward personal return** and **$1,000 to $3,000+ for small business returns**"
+              },
+              "groundingChunkIndices": [
+                0,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 200,
+                "endIndex": 386,
+                "text": "Because CPAs price primarily based on the complexity of your financial situation, the number of required forms, and whether records are organized, costs vary significantly by filing type"
+              },
+              "groundingChunkIndices": [
+                2,
+                0,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 523,
+                "endIndex": 600,
+                "text": "| **Basic Individual** | W-2 income, standard deduction (Form 1040) + 1 state"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 523,
+                "endIndex": 636,
+                "text": "| **Basic Individual** | W-2 income, standard deduction (Form 1040) + 1 state | **$200 – $400** (average ~$280)"
+              },
+              "groundingChunkIndices": [
+                2,
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 639,
+                "endIndex": 738,
+                "text": "| **Itemized Individual** | Form 1040 + Schedule A (medical expenses, mortgage interest, donations)"
+              },
+              "groundingChunkIndices": [
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 639,
+                "endIndex": 758,
+                "text": "| **Itemized Individual** | Form 1040 + Schedule A (medical expenses, mortgage interest, donations) | **$350 – $600**"
+              },
+              "groundingChunkIndices": [
+                2,
+                5
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 761,
+                "endIndex": 855,
+                "text": "| **Individual with Investments** | Capital gains, stock sales, or crypto (Schedules D & 8949)"
+              },
+              "groundingChunkIndices": [
+                5
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 761,
+                "endIndex": 875,
+                "text": "| **Individual with Investments** | Capital gains, stock sales, or crypto (Schedules D & 8949) | **$400 – $750**"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 878,
+                "endIndex": 976,
+                "text": "| **Self-Employed / Freelance** | 1099 income, Sole Proprietorship, Single-Member LLC (Schedule C)"
+              },
+              "groundingChunkIndices": [
+                0,
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 878,
+                "endIndex": 998,
+                "text": "| **Self-Employed / Freelance** | 1099 income, Sole Proprietorship, Single-Member LLC (Schedule C) | **$500 – $1,200**"
+              },
+              "groundingChunkIndices": [
+                0,
+                6
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1001,
+                "endIndex": 1091,
+                "text": "| **Rental Property Owners** | Landlords reporting rental income/depreciation (Schedule E)"
+              },
+              "groundingChunkIndices": [
+                2,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1001,
+                "endIndex": 1113,
+                "text": "| **Rental Property Owners** | Landlords reporting rental income/depreciation (Schedule E) | **$600 – $1,200**"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1116,
+                "endIndex": 1224,
+                "text": "| **S-Corporation / Partnership** | Multi-member entities requiring Form 1120-S or Form 1065 (includes K-1s)"
+              },
+              "groundingChunkIndices": [
+                2,
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1116,
+                "endIndex": 1249,
+                "text": "| **S-Corporation / Partnership** | Multi-member entities requiring Form 1120-S or Form 1065 (includes K-1s) | **$1,000 – $2,500+**"
+              },
+              "groundingChunkIndices": [
+                0,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1252,
+                "endIndex": 1317,
+                "text": "| **C-Corporation** | Standalone corporate tax return (Form 1120)"
+              },
+              "groundingChunkIndices": [
+                2,
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1252,
+                "endIndex": 1342,
+                "text": "| **C-Corporation** | Standalone corporate tax return (Form 1120) | **$1,200 – $3,500+**"
+              },
+              "groundingChunkIndices": [
+                0,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1382,
+                "endIndex": 1482,
+                "text": "**Flat Rate:** Most CPAs quote a flat fee based on your expected schedules and prior year’s return"
+              },
+              "groundingChunkIndices": [
+                7,
+                8,
+                9
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1486,
+                "endIndex": 1764,
+                "text": "**Hourly Billing:** When returns have unpredictable complexity (e.g., messy books, audit assistance, extensive equity compensation), CPAs typically bill between **$175 and $450 per hour**, depending on geographic region and whether a staff accountant or partner handles the work"
+              },
+              "groundingChunkIndices": [
+                0,
+                10,
+                9
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1812,
+                "endIndex": 2033,
+                "text": "**Disorganized Records (The “Shoebox Fee”):** Most CPA firms add a surcharge (often $100 to $300+) or switch to hourly billing if they have to sift through unorganized receipts or do catch-up bookkeeping before filing"
+              },
+              "groundingChunkIndices": [
+                2,
+                7,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2038,
+                "endIndex": 2234,
+                "text": "**Multi-State Filings:** If you lived in multiple states, worked remotely across state lines, or own property in another state, CPAs typically charge an additional **$75 to $150 per state return**"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2239,
+                "endIndex": 2446,
+                "text": "**Complex Assets:** Things like Incentive Stock Options (ISOs), Employee Stock Purchase Plans (ESPPs), foreign bank accounts (FBAR), and high-volume cryptocurrency trades require extra time and documentation"
+              },
+              "groundingChunkIndices": [
+                5
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2649,
+                "endIndex": 2763,
+                "text": "**Ask for a Quote Upfront:** Send a PDF copy of your previous year’s tax return and ask for an itemized estimate"
+              },
+              "groundingChunkIndices": [
+                8
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2767,
+                "endIndex": 2934,
+                "text": "**Clean Up Your Books First:** Handing over a clean Profit & Loss (P&L) statement and digital summaries rather than raw receipts saves your CPA time and cuts your bill"
+              },
+              "groundingChunkIndices": [
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2938,
+                "endIndex": 3208,
+                "text": "**Consider an Enrolled Agent (EA):** If you need professional tax preparation and IRS representation but don't need audited financial statements or complex corporate consulting, an **Enrolled Agent** is federally licensed and typically charges 15% to 25% less than a CPA"
+              },
+              "groundingChunkIndices": [
+                2,
+                10,
+                11
+              ]
+            }
+          ],
+          "webSearchQueries": [
+            "average cost CPA tax preparation fees 2024 2025",
+            "how much does a CPA charge to do taxes average cost"
+          ]
+        }
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 175,
+      "candidatesTokenCount": 1156,
+      "totalTokenCount": 1925,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 175
+        }
+      ],
+      "thoughtsTokenCount": 594,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "Pkopa8GICr7V_uMPyIHnsA0"
+  }
+}

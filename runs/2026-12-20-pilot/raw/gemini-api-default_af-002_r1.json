@@ -1,0 +1,51 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "how to calculate quarterly estimated taxes for self-employed"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ]
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "Calculating quarterly estimated taxes involves figuring out two separate federal taxes: **Self-Employment Tax** (Social Security and Medicare) and **Federal Income Tax**. \n\nHere is a step-by-step guide to calculating your quarterly payments, along with a shortcut to avoid penalties.\n\n---\n\n### Step 1: Estimate Your Annual Net Profit\nFirst, project your business income and deductible expenses for the entire year:\n$$\\text{Gross Business Revenue} - \\text{Business Expenses} = \\text{Estimated Net Profit}$$\n\n---\n\n### Step 2: Calculate Self-Employment (SE) Tax\nSelf-employed individuals pay **15.3%** in SE taxes (12.4% for Social Security and 2.9% for Medicare). \n\n1. Calculate your taxable self-employment earnings (the IRS applies tax to 92.35% of your net profit):\n   $$\\text{Net Profit} \\times 0.9235 = \\text{Taxable SE Earnings}$$\n2. Multiply that amount by 15.3%:\n   $$\\text{Taxable SE Earnings} \\times 0.153 = \\text{Total SE Tax}$$\n   *(Note: The 12.4% Social Security portion only applies up to the annual Social Security wage cap, and an Additional Medicare Tax of 0.9% applies to earnings above $200,000 for single filers or $250,000 for married couples filing jointly).*\n\n---\n\n### Step 3: Calculate Your Federal Income Tax\nFederal income tax is calculated on your **taxable income**, not your total revenue. \n\n1. **Deduct half of your SE tax:** The IRS allows you to deduct 50% of your SE tax from your income before calculating income tax:\n   $$\\text{Adjusted Profit} = \\text{Net Profit} - (0.50 \\times \\text{SE Tax})$$\n2. **Add other income:** Include any other income you (or a spouse, if filing jointly) expect to receive (e.g., W-2 wages, dividends, interest).\n3. **Subtract deductions:**\n   * Subtract the standard deduction (or itemized deductions).\n   * Subtract the Qualified Business Income (QBI) deduction (up to 20% of net business income, if eligible).\n4. **Apply income tax brackets:** Look up your estimated taxable income in the IRS tax brackets to estimate your income tax.\n\n---\n\n### Step 4: Add SE Tax and Income Tax Together\nCombine your estimated SE tax and estimated income tax to find your total annual federal liability:\n$$\\text{Total Federal Tax} = \\text{SE Tax} + \\text{Federal Income Tax}$$\n\nIf you have a W-2 job (or a spouse with one) that already withholds federal taxes, subtract that expected withholding from this total:\n$$\\text{Remaining Tax to Pay} = \\text{Total Federal Tax} - \\text{Expected Withholding}$$\n\n---\n\n### Step 5: Divide by 4\nDivide the remaining balance by four to determine your quarterly estimated payment:\n$$\\text{Quarterly Payment} = \\frac{\\text{Remaining Tax to Pay}}{4}$$\n\n---\n\n### The Safe Harbor Shortcut (To Avoid Underpayment Penalties)\nIf estimating your future income is difficult because your revenue fluctuates, you can use the IRS **Safe Harbor Rule**. You will avoid penalties if your total payments (withholding + estimated taxes) equal at least:\n\n* **100% of your previous year’s total tax liability** (look at line 24 on your prior-year Form 1040), OR\n* **110% of your previous year’s tax liability** if your prior-year Adjusted Gross Income (AGI) was over $150,000 ($75,000 if married filing separately).\n\nSimply take your prior year’s total tax, multiply by 1.0 (or 1.1), subtract any W-2 withholding you expect this year, and divide the remainder by 4.\n\n---\n\n### Quarterly Due Dates\nUnless a date falls on a weekend or federal holiday, quarterly payments are due on:\n* **Q1 (Jan 1 – Mar 31):** April 15\n* **Q2 (Apr 1 – May 31):** June 15\n* **Q3 (Jun 1 – Aug 31):** September 15\n* **Q4 (Sep 1 – Dec 31):** January 15 of the following year\n\n---\n\n### Additional Tips\n* **Use IRS Form 1040-ES:** The IRS provides a dedicated worksheet in the [Form 1040-ES](https://www.irs.gov/forms-pubs/about-form-1040-es) packet that walks through these calculations line-by-line.\n* **Don't Forget State Taxes:** If you live in a state with personal income tax, you likely need to make separate state quarterly estimated payments through your state’s Department of Revenue.\n* **Pay Online:** You can make federal payments directly online via the **IRS Direct Pay** tool or the **Electronic Federal Tax Payment System (EFTPS)**.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 11,
+      "candidatesTokenCount": 1132,
+      "totalTokenCount": 1843,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 11
+        }
+      ],
+      "thoughtsTokenCount": 700,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "K0opa-fAAZ6b-8YPz6erwAI"
+  }
+}

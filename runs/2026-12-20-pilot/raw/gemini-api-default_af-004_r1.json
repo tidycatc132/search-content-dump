@@ -1,0 +1,51 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "what is ebitda and how is it calculated"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ]
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "**EBITDA** stands for **Earnings Before Interest, Taxes, Depreciation, and Amortization**. \n\nIt is a widely used financial metric that measures a company's core operating profitability. By stripping out non-operating expenses (interest and taxes) and non-cash accounting charges (depreciation and amortization), EBITDA provides a clearer picture of how well a business generates cash from its day-to-day operations.\n\n---\n\n### How EBITDA is Calculated\n\nEBITDA is calculated using information found on a company’s **Income Statement** (and sometimes the **Cash Flow Statement** for depreciation and amortization). \n\nThere are two common ways to calculate it:\n\n#### 1. The Bottom-Up Approach (Starting from Net Income)\nThis is the most common method. You start with the bottom-line net profit and add back the excluded items:\n\n$$\\text{EBITDA} = \\text{Net Income} + \\text{Interest Expense} + \\text{Taxes} + \\text{Depreciation} + \\text{Amortization}$$\n\n#### 2. The Top-Down Approach (Starting from Operating Profit / EBIT)\nIf you already know the Operating Income (or EBIT — Earnings Before Interest and Taxes), you only need to add back the non-cash expenses:\n\n$$\\text{EBITDA} = \\text{Operating Income (EBIT)} + \\text{Depreciation} + \\text{Amortization}$$\n\n---\n\n### Step-by-Step Example\n\nSuppose a manufacturing company reports the following numbers on its annual income statement:\n\n* **Revenue:** $1,000,000\n* **Cost of Goods Sold (COGS):** -$500,000\n* **Operating Expenses (SG&A):** -$200,000\n* **Depreciation & Amortization:** -$50,000\n* **Operating Profit (EBIT):** $250,000\n* **Interest Expense:** -$30,000\n* **Taxes:** -$40,000\n* **Net Income:** $180,000\n\n#### Using the Bottom-Up Method:\n$$\\text{EBITDA} = \\$180,000 \\text{ (Net Income)} + \\$40,000 \\text{ (Taxes)} + \\$30,000 \\text{ (Interest)} + \\$50,000 \\text{ (D&A)} = \\mathbf{\\$300,000}$$\n\n#### Using the Top-Down Method:\n$$\\text{EBITDA} = \\$250,000 \\text{ (Operating Income)} + \\$50,000 \\text{ (D&A)} = \\mathbf{\\$300,000}$$\n\n---\n\n### What Each Component Means\n\n* **Interest:** Removing interest strips away the impact of how a company finances its business (e.g., heavily funded by debt vs. funded entirely by equity/cash).\n* **Taxes:** Removing taxes normalizes differences caused by local tax jurisdictions, deductions, and tax rates.\n* **Depreciation:** The gradual write-down of tangible assets (like machinery, equipment, or vehicles) over their useful lives.\n* **Amortization:** The gradual write-down of intangible assets (like patents, trademarks, or software).\n\n---\n\n### Why EBITDA is Used\n\n1. **Cross-Company Comparison:** It allows investors to compare companies within the same industry regardless of their tax status, debt levels, or accounting depreciation methods.\n2. **Business Valuation:** Multiples like **EV/EBITDA** (Enterprise Value to EBITDA) are among the most common valuation tools in private equity, mergers, and acquisitions.\n3. **Rough Proxy for Cash Generation:** While not identical to free cash flow, it indicates how much cash the core business operations generate before structural obligations are paid.\n\n---\n\n### Limitations of EBITDA\n\n* **Ignores Capital Expenditures (CapEx):** EBITDA does not account for the cash required to replace aging equipment or invest in new physical assets. (Famed investor Warren Buffett famously asked, *\"Does management think the tooth fairy pays for capital expenditures?\"*)\n* **Not a GAAP Metric:** EBITDA is not recognized under GAAP (Generally Accepted Accounting Principles) or IFRS. Companies often report \"Adjusted EBITDA,\" which allows management some leeway to add back other expenses (like stock-based compensation or restructuring costs), sometimes making results look better than they are.\n* **Ignores Working Capital:** It does not account for changes in inventory, accounts receivable, or accounts payable, which significantly impact actual cash in the bank.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 11,
+      "candidatesTokenCount": 994,
+      "totalTokenCount": 1619,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 11
+        }
+      ],
+      "thoughtsTokenCount": 614,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "Rkopa73RGcnUjMcP5YeLkQM"
+  }
+}

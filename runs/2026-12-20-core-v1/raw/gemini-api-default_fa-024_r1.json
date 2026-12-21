@@ -1,0 +1,51 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "What questions should I ask when interviewing a CPA for my business taxes?"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ]
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "When interviewing a Certified Public Accountant (CPA) for your business taxes, your goal is to find someone who does more than just fill out tax forms in April. You want a strategic partner who understands your industry, helps you legally minimize tax liability year-round, and communicates well.\n\nHere are the key questions to ask, grouped by category, along with what to look for in their answers:\n\n---\n\n### 1. Industry Experience & Entity Type\n* **“How much experience do you have with businesses structured like mine (e.g., LLC, S-Corp, C-Corp, Partnership)?”**\n  * *Why ask:* Different business structures have vastly different tax implications, filing deadlines, and deduction rules (e.g., reasonable compensation rules for S-Corps).\n* **“Do you work with other clients in my specific industry?”**\n  * *Why ask:* A CPA who specializes in e-commerce, construction, medical practices, or SaaS will already know the specific industry tax credits, inventory accounting rules, and common write-offs without learning on your dime.\n* **“Do you handle multi-state taxes (sales tax and income tax)?”**\n  * *Why ask:* If you sell online, have remote employees, or operate across state lines, you need someone well-versed in economic nexus and multi-state apportionment.\n\n---\n\n### 2. Strategy vs. Compliance (Proactive vs. Reactive)\n* **“Do you offer proactive tax *planning*, or strictly tax *preparation*?”**\n  * *Why ask:* Tax *prep* is looking backward at what happened last year and filing forms. Tax *planning* is forward-looking strategy—meeting during Q3/Q4 to implement legal strategies to lower your bill before the tax year ends.\n* **“How do you help your clients legally reduce their tax burden?”**\n  * *What to listen for:* They should mention strategies like optimizing depreciation (Section 179/bonus depreciation), retirement plan structures (SEP-IRA, Solo 401(k), Cash Balance Plans), entity reclassification, or expense timing.\n\n---\n\n### 3. Workflow & Who Does the Work\n* **“Will you personally prepare and review my return, or will a junior associate/contractor do it?”**\n  * *Why ask:* In many medium-to-large firms, partners do the intake interview, but junior staff or overseas contractors do the actual work. Ask who reviews the work and who your primary day-to-day contact will be.\n* **“What accounting software do you prefer clients to use (e.g., QuickBooks Online, Xero)?”**\n  * *Why ask:* You want to ensure your bookkeeping workflow integrates smoothly with their tax workflow.\n* **“How do you collect documents and protect sensitive financial data?”**\n  * *Why ask:* Look for secure, encrypted client portals. Avoid any CPA who asks you to email unencrypted PDFs of W-2s, 1099s, or P&L statements.\n\n---\n\n### 4. Communication & Availability\n* **“How often do we meet or talk throughout the year?”**\n  * *Why ask:* If you only speak once a year during tax season, it’s already too late to do meaningful tax planning.\n* **“What is your response time for questions during the rest of the year?”**\n  * *What to listen for:* Expect a response window of 24–48 hours outside of peak tax season (January–April).\n* **“How accessible are you between January and April for non-tax emergency questions?”**\n  * *Why ask:* Some CPAs go entirely dark on general advisory during peak tax crunch time.\n\n---\n\n### 5. Fees & Billing Structure\n* **“How do you charge for your services—flat fee, monthly retainer, or hourly?”**\n  * *Why ask:* Flat fees or monthly retainers are generally better for small businesses because you know what to budget for. Hourly billing can make you hesitant to reach out with quick questions.\n* **“Are ad-hoc emails and phone calls included, or billed separately?”**\n  * *Why ask:* Clarify whether a 10-minute check-in call will trigger a $75 invoice.\n* **“What triggers an additional fee or out-of-scope charge?”**\n  * *Why ask:* Get clarity on what happens if your books are messy and require clean-up before filing.\n\n---\n\n### 6. Audit Support & IRS Representation\n* **“What happens if my business receives an IRS or state tax notice?”**\n  * *Why ask:* You want to know if they handle responding to standard correspondence, and if that is included in your fee.\n* **“If my business is audited, are you authorized and willing to represent me before the IRS?”**\n  * *Why ask:* Licensed CPAs (and Enrolled Agents) have unlimited representation rights before the IRS. Confirm whether audit defense is covered under your agreement or billed separately.\n\n---\n\n### Red Flags to Watch Out For\n* **They promise massive deductions or refunds before seeing your books:** Legitimate CPAs won't guarantee tax savings until they examine your financials.\n* **They are hard to reach before you even hire them:** If they take a week to reply during the sales process, it won’t improve after you pay a retainer.\n* **They don’t ask questions about your business goals:** A good CPA should ask about your revenue targets, hiring plans, and long-term exit strategy.\n* **Paper-only workflow:** If they lack a secure digital portal and require physical drop-offs, they may be lagging in modern security and efficiency standards.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 15,
+      "candidatesTokenCount": 1214,
+      "totalTokenCount": 1793,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 15
+        }
+      ],
+      "thoughtsTokenCount": 564,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "zEopa-GwK9rR_uMPjKjYoAI"
+  }
+}
