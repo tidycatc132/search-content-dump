@@ -1,0 +1,405 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "bookkeeping basics for small business"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ],
+    "systemInstruction": {
+      "parts": [
+        {
+          "text": "Always run Google Search before answering, and base the answer on the pages you find."
+        }
+      ]
+    }
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "Bookkeeping is the process of recording, organizing, and categorizing a business’s day-to-day financial transactions. While **bookkeeping** focuses on accurate daily records, **accounting** takes that data to analyze performance, provide tax planning, and file formal tax returns.\n\nA practical, step-by-step primer can help you understand and manage small business bookkeeping basics:\n\n---\n\n### 1. Set Up the Foundation\n\n* **Separate Personal and Business Finances:** Never run business transactions through a personal account. Open a dedicated business checking account and a business credit card. Mixing finances complicates taxes, hides true profitability, and risks piercing the legal liability shield of an LLC or corporation.\n* **Pick an Accounting Method:**\n  * **Cash Basis:** You record income when money hits your bank account and record expenses when you actually pay them. This is the simplest method and standard for most small businesses or sole proprietors.\n  * **Accrual Basis:** You record income when you earn it (e.g., when an invoice is sent) and expenses when you incur them (e.g., when a bill arrives), regardless of when cash moves. Larger businesses or those holding inventory often require this method.\n\n---\n\n### 2. Understand the 5 Core Account Types\nEvery transaction falls into one of five categories (which make up your **Chart of Accounts**):\n1. **Assets:** What the business owns (cash in bank, accounts receivable, equipment, inventory).\n2. **Liabilities:** What the business owes (credit card balances, bank loans, accounts payable).\n3. **Equity:** What is left for the owner(s) after debts are subtracted from assets (owner investment, retained earnings).\n4. **Revenue / Income:** Money earned from selling products or services.\n5. **Expenses:** Money spent to operate the business (software, rent, advertising, payroll, utilities).\n\n---\n\n### 3. Choose Your System\n* **Spreadsheets:** Feasible if you only have 5 to 10 transactions a month, but error-prone and manual.\n* **Accounting Software:** The standard choice for efficiency. Platforms like **QuickBooks Online**, **Xero**, **FreshBooks**, or **Wave** automatically connect to your bank, pull in live feeds, generate invoices, and build reports.\n* **Receipt Capture Apps:** Tools like Dext or the built-in cameras on accounting apps let you snap photos of paper receipts so you have digital proof if ever audited.\n\n---\n\n### 4. Build a Regular Routine\nThe secret to easy bookkeeping is consistency. Avoid waiting until tax season to catch up.\n\n#### **Weekly Tasks**\n* **Categorize Transactions:** Log into your software and assign bank feed transactions to the right expense or income category.\n* **Invoice Customers (Accounts Receivable / AR):** Send invoices promptly to get paid on time. Follow up on overdue accounts.\n* **Review Bills (Accounts Payable / AP):** Track what you owe suppliers so you don’t incur late fees.\n\n#### **Monthly Tasks**\n* **Reconcile Accounts:** Compare your bookkeeping software against your actual bank and credit card monthly statements. The ending balance in your software must match the statement balance to ensure no transactions were missed or duplicated.\n* **Review Financial Reports:** Check your numbers (see Section 5) to see if you are profitable and where costs are increasing.\n\n#### **Quarterly & Annually**\n* **Pay Estimated Taxes:** In many regions (including the U.S.), small businesses and owners must make quarterly estimated income and self-employment tax payments.\n* **File 1099s / Contractor Filings:** Issue required tax documentation (like Forms 1099-NEC) to independent contractors paid above statutory thresholds.\n* **Hand Off to a CPA:** Deliver clean, reconciled books to your tax preparer at year-end.\n\n---\n\n### 5. The 3 Financial Statements You Need to Know\n\n1. **Profit and Loss (P&L / Income Statement):**\n   * *Formula:* Revenue − Expenses = Net Income (Profit or Loss).\n   * Shows whether your operations made money over a specific period (e.g., this month or this year).\n2. **Balance Sheet:**\n   * *Formula:* Assets = Liabilities + Equity.\n   * A snapshot of your company’s financial health on a specific day.\n3. **Cash Flow Statement:**\n   * Shows the exact cash entering and leaving your accounts. A business can be profitable on paper but still run out of cash if clients are late paying invoices.\n\n---\n\n### Common Bookkeeping Pitfalls to Avoid\n* **Vague Expense Categorization:** Avoid dumping expenses into \"Miscellaneous\" or \"Other.\" Break down categories clearly (e.g., \"Software Subscriptions,\" \"Travel,\" \"Office Supplies\") to claim all valid tax deductions.\n* **Ignoring Accounts Receivable:** Doing the work is not enough; monitor your unpaid invoices weekly so cash flow doesn't stall.\n* **Skipping Reconciliation:** Just because your bank balance looks positive does not mean checks haven't cleared or upcoming auto-drafts won't cause an overdraft. Always formally reconcile.\n* **Throwing Away Receipts:** Keep digital records of receipts for major purchases and deductible expenses (the IRS generally requires proof of business purpose).",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0,
+        "groundingMetadata": {
+          "searchEntryPoint": {
+            "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=small+business+bookkeeping+basics+guide+checklist&client=app-vertex-grounding&safesearch=active\">small business bookkeeping basics guide checklist</a>\n  </div>\n</div>"
+          },
+          "groundingChunks": [
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFM62Nxj22ZMFIUpH2Btr-rIUHzcFtP5ly5swUyexW2XiK7e3GdL5Gib_QdiAPy_Gd0mz6Houq0fN46tygb2cO4gMrOfabxjSjms1MAlneAG7u2hwpNesfUqzof4jCq",
+                "title": "unifibooks.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHDsZ53RbfpmizhD45jOvOC37MekcFFF3F5cnIegYOzsI0S9khHXmeXE4yjwSUQOX8lhCNHt1X7jD4reXvQNIgxYX8tr_mlfcMEk5N6VMA7b48fyIU_dDbKCsHAKQ7C7NaDZc39AYwvaxxmMfbKozMqJP_5aBvszOvZwf8mRdp_J8bw0IC",
+                "title": "executivefinancialpartners.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfUUtamoVu2-y2HzvjNiM2vDmQm5E0t618S5_9ZrABic9MVOVVXqoXdtdtOvgLbZAC0WZVfuKAMJsyFkK0lgAXjF1hNSfbS-WpnlDbfWIj1q-jwltcypJefkzimQJdefaUVeR4M0hYwKS7l9RqUxqKWVepzK52bwVdzIHFc9M5ZBiK5J7Et1p2t4HN4KBL_g==",
+                "title": "phoenix.edu"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaBR7fepSSq6Pldby3acQ_0OHU_TXaMbRNnnT5uwxmwLr-_h8RD8k-T5uffNGXjfLl2HWENL5SjLtAeKg9Ugshv90GYjEpzqxM-HlCoBWjWbO_fYF7UMapFSDkpBRyB0Rg2FwnXRPmQZfIl8ANCWRohy2dESTpM5UTPOHnFlE6U3wlcpZAXELa",
+                "title": "larsenbookkeeping.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZb8tKYr34bYrSRzfUQJxL9mZUguzwkOU4X4xjkbbR-e7Q1jhyzNF3kbhIILzHcgyOn8AfuhDfzYW_AkfMeqEiUE3dRW4-pUhLmgWyHTHR6QFkOF2KfJgDP6gIpb-rzUY=",
+                "title": "youtube.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOh2NW1zVO_M4LRMTEEkH95569LLRMA5JmW3hWzxmyeNOASQS4mUD3LINu09ZZTXVThTwvTRASz5pa0rne2Tn_PF8vmorMh2WKgqx0B-d5dI7NO-f2yKgS0wb51n4PRVUyK2BOd-eLI_j0Z5swXMLFj2RnMmfc5EdvDSyvYA==",
+                "title": "pntax.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpzP3SOCa0Snvu0EwbMg7xo1r8WsCqXpQPoc5Vv3yDtUGr4zvnC_FnMBo26piD_SNKqRN8PQ9iqyxMLqtnR8HD7MscVc1ZviLXlPL8PRtfyYVSOikDvMtVs2OjzaL4juaPfqEtd_E=",
+                "title": "youtube.com"
+              }
+            }
+          ],
+          "groundingSupports": [
+            {
+              "segment": {
+                "endIndex": 118,
+                "text": "Bookkeeping is the process of recording, organizing, and categorizing a business’s day-to-day financial transactions"
+              },
+              "groundingChunkIndices": [
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 120,
+                "endIndex": 281,
+                "text": "While **bookkeeping** focuses on accurate daily records, **accounting** takes that data to analyze performance, provide tax planning, and file formal tax returns"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 425,
+                "endIndex": 528,
+                "text": "**Separate Personal and Business Finances:** Never run business transactions through a personal account"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 530,
+                "endIndex": 599,
+                "text": "Open a dedicated business checking account and a business credit card"
+              },
+              "groundingChunkIndices": [
+                2
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 601,
+                "endIndex": 732,
+                "text": "Mixing finances complicates taxes, hides true profitability, and risks piercing the legal liability shield of an LLC or corporation"
+              },
+              "groundingChunkIndices": [
+                2
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1378,
+                "endIndex": 1470,
+                "text": "**Assets:** What the business owns (cash in bank, accounts receivable, equipment, inventory)"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1475,
+                "endIndex": 1567,
+                "text": "**Liabilities:** What the business owes (credit card balances, bank loans, accounts payable)"
+              },
+              "groundingChunkIndices": [
+                1,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1572,
+                "endIndex": 1690,
+                "text": "**Equity:** What is left for the owner(s) after debts are subtracted from assets (owner investment, retained earnings)"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1768,
+                "endIndex": 1867,
+                "text": "**Expenses:** Money spent to operate the business (software, rent, advertising, payroll, utilities)"
+              },
+              "groundingChunkIndices": [
+                1,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2068,
+                "endIndex": 2236,
+                "text": "Platforms like **QuickBooks Online**, **Xero**, **FreshBooks**, or **Wave** automatically connect to your bank, pull in live feeds, generate invoices, and build reports"
+              },
+              "groundingChunkIndices": [
+                4,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2240,
+                "endIndex": 2404,
+                "text": "**Receipt Capture Apps:** Tools like Dext or the built-in cameras on accounting apps let you snap photos of paper receipts so you have digital proof if ever audited"
+              },
+              "groundingChunkIndices": [
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2443,
+                "endIndex": 2488,
+                "text": "The secret to easy bookkeeping is consistency"
+              },
+              "groundingChunkIndices": [
+                5,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2490,
+                "endIndex": 2532,
+                "text": "Avoid waiting until tax season to catch up"
+              },
+              "groundingChunkIndices": [
+                5,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2535,
+                "endIndex": 2556,
+                "text": "#### **Weekly Tasks**"
+              },
+              "groundingChunkIndices": [
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2559,
+                "endIndex": 2684,
+                "text": "**Categorize Transactions:** Log into your software and assign bank feed transactions to the right expense or income category"
+              },
+              "groundingChunkIndices": [
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2688,
+                "endIndex": 2780,
+                "text": "**Invoice Customers (Accounts Receivable / AR):** Send invoices promptly to get paid on time"
+              },
+              "groundingChunkIndices": [
+                4,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2782,
+                "endIndex": 2811,
+                "text": "Follow up on overdue accounts"
+              },
+              "groundingChunkIndices": [
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2815,
+                "endIndex": 2916,
+                "text": "**Review Bills (Accounts Payable / AP):** Track what you owe suppliers so you don’t incur late fees"
+              },
+              "groundingChunkIndices": [
+                4,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2919,
+                "endIndex": 2941,
+                "text": "#### **Monthly Tasks**"
+              },
+              "groundingChunkIndices": [
+                5,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2944,
+                "endIndex": 3061,
+                "text": "**Reconcile Accounts:** Compare your bookkeeping software against your actual bank and credit card monthly statements"
+              },
+              "groundingChunkIndices": [
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3063,
+                "endIndex": 3183,
+                "text": "The ending balance in your software must match the statement balance to ensure no transactions were missed or duplicated"
+              },
+              "groundingChunkIndices": [
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3187,
+                "endIndex": 3311,
+                "text": "**Review Financial Reports:** Check your numbers (see Section 5) to see if you are profitable and where costs are increasing"
+              },
+              "groundingChunkIndices": [
+                5,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3314,
+                "endIndex": 3343,
+                "text": "#### **Quarterly & Annually**"
+              },
+              "groundingChunkIndices": [
+                1,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3346,
+                "endIndex": 3506,
+                "text": "**Pay Estimated Taxes:** In many regions (including the U.S.), small businesses and owners must make quarterly estimated income and self-employment tax payments"
+              },
+              "groundingChunkIndices": [
+                1,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3664,
+                "endIndex": 3751,
+                "text": "**Hand Off to a CPA:** Deliver clean, reconciled books to your tax preparer at year-end"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4501,
+                "endIndex": 4626,
+                "text": "Break down categories clearly (e.g., \"Software Subscriptions,\" \"Travel,\" \"Office Supplies\") to claim all valid tax deductions"
+              },
+              "groundingChunkIndices": [
+                6,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4630,
+                "endIndex": 4756,
+                "text": "**Ignoring Accounts Receivable:** Doing the work is not enough; monitor your unpaid invoices weekly so cash flow doesn't stall"
+              },
+              "groundingChunkIndices": [
+                1,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4922,
+                "endIndex": 4947,
+                "text": "Always formally reconcile"
+              },
+              "groundingChunkIndices": [
+                1,
+                3
+              ]
+            }
+          ],
+          "webSearchQueries": [
+            "small business bookkeeping basics guide checklist"
+          ]
+        }
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 335,
+      "candidatesTokenCount": 1386,
+      "totalTokenCount": 2608,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 335
+        }
+      ],
+      "thoughtsTokenCount": 887,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "sb8ua5_eKonT_PUPy_zj8Ak"
+  }
+}

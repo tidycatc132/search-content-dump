@@ -1,0 +1,215 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "what do investment bankers do",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_01d152add9b35466006b2ebf25cb8c87d1a71536991a6c0040",
+    "object": "response",
+    "created_at": 1798225701,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1798225708,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "ws_01d152add9b35466006b2ebf268ab887d1be2878387a1da3dc",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "investment banking overview what do investment bankers do"
+          ],
+          "query": "investment banking overview what do investment bankers do",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://apnews.com/article/63f72f88299f32a39278ca4db9e6df96"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/investing/stocks/upcoming-ipos"
+            },
+            {
+              "type": "url",
+              "url": "https://www.cfainstitute.org/programs/cfa-program/careers/investment-banker"
+            },
+            {
+              "type": "url",
+              "url": "https://www.jpmorgan.com/insights/banking/investment-banking"
+            },
+            {
+              "type": "url",
+              "url": "https://www.schweser.com/cfa/blog/career-information/what-do-investment-bankers-do"
+            },
+            {
+              "type": "url",
+              "url": "https://cdo.som.yale.edu/blog/2025/06/03/investment-banking-what-it-is-how-it-works/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.instituteforfinance.com/investmentbanking.php"
+            },
+            {
+              "type": "url",
+              "url": "https://corporatefinanceinstitute.com/resources/career/investment-banking-overview/"
+            },
+            {
+              "type": "url",
+              "url": "https://careers.newark.rutgers.edu/blog/2026/10/19/is-investment-banking-a-good-career-path-degree-overview/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.wallstreetprep.com/knowledge/investment-banking/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.cfainstitute.org/sites/default/files/docs/discover/cfa-institute-career-guide.pdf#page=11"
+            },
+            {
+              "type": "url",
+              "url": "https://www.snhu.edu/about-us/newsroom/business/how-to-become-an-investment-banker"
+            },
+            {
+              "type": "url",
+              "url": "https://iconnect.isenberg.umass.edu/blog/2024/05/30/what-is-investment-banking/"
+            },
+            {
+              "type": "url",
+              "url": "https://career.rady.ucsd.edu/blog/2024/04/29/how-to-prepare-for-a-career-in-investment-banking/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.theforage.com/blog/careers/investment-banker"
+            }
+          ]
+        }
+      },
+      {
+        "id": "msg_01d152add9b35466006b2ebf27d2e887d1ae2797701177cc6c",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "Investment bankers help **companies, governments, and institutions make big financial moves**—especially raising money and buying/selling companies.\n\nIn plain English, they mainly do three things:\n\n1. **Help companies raise money**\n   - Example: A company wants $500 million to expand.\n   - Investment bankers help it issue **stock**, sell **bonds**, or do an **IPO**.\n   - They help price the deal, find investors, and manage the process.\n\n2. **Advise on mergers and acquisitions**\n   - Example: Company A wants to buy Company B.\n   - Bankers help value the company, negotiate terms, structure the deal, and convince boards/investors it makes sense.\n   - This is called **M&A advisory**.\n\n3. **Create financial analysis and pitch ideas**\n   - Junior bankers spend a lot of time in Excel and PowerPoint:\n     - building financial models\n     - valuing companies\n     - making pitch decks\n     - researching industries\n     - preparing materials for clients\n\nA simple example:\n\n> If a fast-growing tech company wants to go public, investment bankers help decide how much the company is worth, prepare the IPO documents, market the stock to investors, and execute the listing.\n\nInvestment banking is different from regular banking. A regular bank helps individuals with checking accounts, savings accounts, mortgages, and loans. Investment banks focus on **large corporate and institutional transactions**.\n\nTypical clients include:\n- large companies\n- private equity firms\n- governments\n- hedge funds\n- institutional investors\n\nThe job is known for **high pay, long hours, intense deadlines, and high-pressure deal work**. Senior bankers spend more time winning clients and negotiating deals; junior bankers spend more time doing analysis and preparing materials."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 8553,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 391,
+      "output_tokens_details": {
+        "reasoning_tokens": 31
+      },
+      "total_tokens": 8944
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

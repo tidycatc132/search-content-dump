@@ -1,0 +1,215 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "what does corporate treasury do",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_061388cfd917945e006b2ebf4db3b487d183477f3c222d41ab",
+    "object": "response",
+    "created_at": 1798225741,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1798225749,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "ws_061388cfd917945e006b2ebf4e783887d19d3bdb056ac03dc4",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "corporate treasury responsibilities cash liquidity risk management"
+          ],
+          "query": "corporate treasury responsibilities cash liquidity risk management",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/retirement-planning/is-your-retirement-cash-working-hard-enough"
+            },
+            {
+              "type": "url",
+              "url": "https://treasury.ripple.com/posts/what-is-corporate-treasury-management"
+            },
+            {
+              "type": "url",
+              "url": "https://www.bill.com/blog/treasury-function"
+            },
+            {
+              "type": "url",
+              "url": "https://treasuryspring.com/en-us/insights/what-does-a-corporate-treasurer-do"
+            },
+            {
+              "type": "url",
+              "url": "https://stripe.com/resources/more/corporate-treasury-management-101-what-it-is-how-it-works-and-why-it-matters"
+            },
+            {
+              "type": "url",
+              "url": "https://insights.tispayments.com/hubfs/Content%20Files/EN%20pdf/00%20New%20Content%20Library/2023/Whitepapers/13%204%20Things%20Every%20CFO%20Should%20Know%20About%20Treasury/Four%20Things%20Every%20CFO%20Should%20Know%20About%20Treasury%2011-4-23.pdf#page=3"
+            },
+            {
+              "type": "url",
+              "url": "https://prioritycommerce.com/resource-center/what-is-corporate-treasury/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.heywarren.com/blog/corporation-treasurer"
+            },
+            {
+              "type": "url",
+              "url": "https://www.eurobank.gr/-/media/eurobank/business/business-academy/pdf/corporate-treasury-hat.pdf#page=14"
+            },
+            {
+              "type": "url",
+              "url": "https://www.concourse.ai/insights/corporate-treasury"
+            },
+            {
+              "type": "url",
+              "url": "https://cdn.treasury-management.com/wp-content/uploads/2021/04/PrinciplesofCorporatesupportingDoc.pdf#page=3"
+            },
+            {
+              "type": "url",
+              "url": "https://www.brex.com/spend-trends/business-banking/corporate-treasury-management"
+            },
+            {
+              "type": "url",
+              "url": "https://treasury-management.com/wp-content/uploads/2021/04/PrinciplesofCorporatesupportingDoc.pdf#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://stripe.com/ie/resources/more/corporate-treasury-management-101-what-it-is-how-it-works-and-why-it-matters"
+            },
+            {
+              "type": "url",
+              "url": "https://cdn.treasury-management.com/wp-content/uploads/2021/04/PrinciplesofCorporatesupportingDoc.pdf#page=6"
+            }
+          ]
+        }
+      },
+      {
+        "id": "msg_061388cfd917945e006b2ebf4fc63487d1ac18affc6b564407",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [],
+            "logprobs": [],
+            "text": "**Corporate treasury** is the part of a company’s finance function that makes sure the business has **enough cash, in the right place, at the right time, and at acceptable risk**.\n\nIn plain English: **treasury manages the company’s money and financial risk.**\n\nTypical responsibilities include:\n\n1. **Cash management**\n   - Track how much cash the company has across bank accounts.\n   - Move cash between accounts, countries, or entities.\n   - Make sure payroll, suppliers, taxes, debt payments, and other obligations can be paid.\n\n2. **Liquidity planning**\n   - Forecast future cash inflows and outflows.\n   - Ensure the company does not run short of cash.\n   - Decide how much cash to keep on hand versus invest or use elsewhere.\n\n3. **Funding and debt**\n   - Arrange loans, credit lines, bonds, or other financing.\n   - Manage debt repayments and interest costs.\n   - Help decide the company’s capital structure — debt vs. equity.\n\n4. **Investing surplus cash**\n   - Put excess cash into safe, liquid investments such as bank deposits, money market funds, or Treasury bills.\n   - Usually the priority is **safety and liquidity first**, return second.\n\n5. **Financial risk management**\n   - Manage risks from foreign exchange, interest rates, commodities, and sometimes inflation.\n   - Use hedging tools like forwards, swaps, or options when appropriate.\n\n6. **Bank relationships**\n   - Choose and manage banking partners.\n   - Negotiate fees, credit facilities, payment services, and account structures.\n\n7. **Payments and controls**\n   - Oversee payment processes and fraud controls.\n   - Set rules for who can approve payments and transfers.\n   - Ensure treasury activities follow company policy and regulations.\n\n8. **Strategic support**\n   - Advise the CFO and leadership on cash, funding, acquisitions, dividends, share buybacks, and major investments.\n\nA simple example:  \nIf a company sells products in Europe, pays suppliers in Asia, has debt in the U.S., and keeps cash in multiple currencies, treasury helps decide **where cash should sit, what currency risk to hedge, how much borrowing is needed, and how to keep the company liquid**.\n\n**Treasury vs. accounting:**  \nAccounting records what happened. Treasury manages cash and financial risk in real time and plans for what the company will need next."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 8508,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 520,
+      "output_tokens_details": {
+        "reasoning_tokens": 31
+      },
+      "total_tokens": 9028
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

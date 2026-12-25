@@ -1,0 +1,51 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "what is a financial statement audit"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ]
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "A **financial statement audit** is an independent, objective examination of an organization’s financial statements and accompanying disclosures by a certified public accountant (CPA) or independent external auditor.\n\nThe primary objective of an audit is to provide **reasonable assurance** to stakeholders that the financial statements are presented fairly, in all material respects, in accordance with an established financial reporting framework, such as:\n* **GAAP** (Generally Accepted Accounting Principles)\n* **IFRS** (International Financial Reporting Standards)\n\n---\n\n### What Does an Audit Cover?\nAuditors examine the complete set of financial statements, which typically includes:\n* **Balance Sheet:** Verifying assets, liabilities, and equity at a specific point in time.\n* **Income Statement:** Verifying revenues, expenses, and net profit over a reporting period.\n* **Statement of Cash Flows:** Reviewing operating, investing, and financing cash movements.\n* **Statement of Shareholders’ Equity:** Tracking changes in equity ownership.\n* **Notes to the Financial Statements:** Ensuring that mandatory footnote disclosures (e.g., accounting policies, debt covenants, contingent liabilities) are complete and accurate.\n\n---\n\n### How the Audit Process Works\nAn audit typically follows four main phases:\n\n1. **Planning and Risk Assessment:**  \n   Auditors study the business, industry, and economic environment to identify areas with a high risk of material misstatement (whether due to error or fraud).\n\n2. **Internal Control Evaluation:**  \n   Auditors evaluate and test the company’s internal accounting controls (e.g., segregation of duties, approval limits) to determine how reliable they are.\n\n3. **Substantive Testing:**  \n   Auditors gather evidence by:\n   * Inspecting invoices, contracts, and bank records.\n   * Sending third-party confirmations (e.g., asking banks to verify account balances or customers to verify amounts owed).\n   * Observing physical inventory counts.\n   * Performing analytical procedures to detect unusual fluctuations.\n\n4. **Reporting:**  \n   The auditor writes an audit report containing their professional opinion.\n\n---\n\n### Types of Audit Opinions\nThe outcome of an audit is summarized in the **Auditor's Report**, which provides one of four opinions:\n\n* **Unqualified Opinion (\"Clean Report\"):** The statements are presented fairly and follow accounting standards without material misstatements.\n* **Qualified Opinion:** Most of the statements are fair, but there is a specific, limited issue or limitation in scope that could not be fully verified.\n* **Adverse Opinion:** The financial statements are materially misstated or do not adhere to accounting standards, making them unreliable.\n* **Disclaimer of Opinion:** The auditor was unable to complete the audit or obtain sufficient evidence (e.g., due to severe lack of records or management obstruction), meaning no opinion can be rendered.\n\n---\n\n### Why Are Audits Important?\n* **Credibility with Lenders and Investors:** Banks often require audited statements before issuing loans, and investors rely on them to make capital allocation decisions.\n* **Regulatory Compliance:** Publicly traded companies are legally required (e.g., by the SEC in the United States) to submit audited financial statements.\n* **Error and Fraud Detection:** While not designed primarily as a fraud investigation, the audit process helps uncover accounting inaccuracies and operational weaknesses.\n\n*Note: An audit provides **reasonable assurance**, not an absolute guarantee. Auditors rely on sampling and testing rather than reviewing every single transaction, meaning immaterial errors or sophisticated collusive fraud can occasionally go undetected.*",
+              "thoughtSignature": "EqoRCqcRAVjVB3u0wfskojYBkRSy6sUQiRmnHtykVx2xm9QbJ4Y1E0ASZtusGec8D3vLAyWZbgLFokp28MzHtQ8pJ77lqyYMwvWjJ/czJudp7tgFpVdDvYZwg4GWV+T5YZRwqCVb9/BvAlbXvD/QNJ1QH/KLvsbSKLYF1ER9FRy7cJBVx1/KfUiQz+ZU9w8WdueKSS2Dk+ooMHOucKvZA0Jmaor4qAEzuNzCiT29bKYE/+e2gKyWxE+g4jWftitQ/unQDmXEK2zfveBKyZ2JX4BrVICcjnV1peCMtz9yum0lIImgXpvQvUDs0rHVMTvV4QkHZZjgPlP+mCscp5WnQ4a7kVNj2DKxwOUBFi0lZ3XuHAlnUPypjraZQE5hHYK2feduoEk6XZtjgGjyuTJaGk2KhpopFNp07h3GyNVT1HVNJT2Qr7ofOFzv4y3mw09qMuVUrN2TX1Z1EguCjAMuNrekv+SZd2ClEI1ZqvdKo2ZShqROYkBfR1kxuo7erc5HWI85A83aZ7VqqBKrrus6ldoKcWVM2O36ktAjHN8txUFGf1Q2kxEiuVeRODzYpdrJAodX5qp9GoMbQYi2nUesfu34Ig0+WshZ+Nv7fJEn+s4Og5NQM2sDonmWVs6nx+/6dPB+EhYvEvLBUP/OMgEUmnok2LZt7sCLhU0saZPjp0K77xFHULvAPrT3hBMJity1tT3/tJ3NqYcFw5aiHB9Wg8IOsQXyrcApsZP4BwS9GL0pODeOT3Uvey0Y4XVezG1YQt9A5x3Iyhs5xqeIEVdkBhf4veNTuwJutoLBMvDDdMrwjG4DGIWrBXUo1eaYOVWWyY5JnCEEKNUH13ibhokuApUn6JSDebBBULqSl3d2B0eRAd9I4C3tlLjSLC7kvLa0U2Vg8nqFmjWDZ+llTwtVfA9DDy6cfodO6fLu8rABj8P14GVyopFEfjxCaX1i/V9x9RLPWKMeyquOjhdBzRw5sFAfbAsTZgZoviBFhskd0H1aId08RfqVxvLNpMFNMLkO5fvD5CoZkP+7meXJ5+8z+2VUc5sreLqQDmVUlvnfHFgdzdtizaBiUwP+91wj7qJkxm+xlSd2BQLeI0hR69FVuoeJq7/IlBSTBe7O7jgJit8d71IxBmqE2xglrUUu97Uuad3yvDgs0QC+WfzvtJrAGLpW4cKOPrNhGic5BmlGumUADl7auSw3jhWe2Nb6MVgioxWDi+Cl43wh3FHgtcFfZVtBtsNNNJ9YLDgR+4QKuudHoNspy9HnUzOWSb7UZR/LcCXAV4h2kvSFXc7lymI8wcd3QFxIOytGIqfwFYomgZzMNANrc9OBNvEYOGWlfWL4x8hZHpQetw1UHPFq1Euaqi3G2BrOH3044xfvQtxo9SSqJdk1/jtMSCRMWaZGMLhXwL7Gcjg1Vq867wIBqKRmJQdei33zgeTNOhdSnqq5CtBTQJNKdOXbr7AtX+4MvEX+cru5CZ8lzikvJ/9xIlhyMrnCoU3Rz/OPvcAA2m0X8wckYEKy4Sa3Bg3vQVYVJiAEnfeqdEhJF0ygCA7ssUHf5DYHguYX+7yihPqu8AOhYlSXUA1gEox2l3fcnrTdzwO3jzZjte4N5Vcw83Vupi3wfeuMpQnJjNcU5XExRVR0m08Fyp14uf6vQtM8S3trZKA+nYoVWmIfKYyp8X4OFqZag4k7Ke+4f3y53r1dRg20oeMjcODmeHyEtdAOZOxr2lsyC+QmV0dG1YV+VEMFRtbjv9fBZrGFxSsWA7RIE2hMpfN9P6kBACnocaC5a860FGOB554I9xWAEMVDx0mdo3VhYBI/KMJQvejU1IHrLCvE0XyTdsp/8TaP6By7J3UIMln+eHslejw2Zzrj5Z+RFL0tDE4zIrBAVCazDnmI9GcTnYVNA/89db0Qmnvl4/b817ZHSBaKz6uizf7TyoSjjtMMPZ7Ui6OCRJ1T8kmV0Z5lI8P1d6qrRivZAByWGm8pT7HkjIubPQoc4Byb94AB5L1qGrFv3RqYNYxVZfVXVecdynlgDpti082d9/KZyRCEGHejHiSINTD+bOlTs86Ez6GDC8JJseqoZ9qe/ul+rpwsC5ncchG6t4kb//Q+HN/yxxvuTD00LOVauBxSKJNwZ8tKp/irYA5MUuD21au5LkEMLkg11p05EnjCIy+vWvjwV7QZwghFnT3+bgLtROZveAwFEL+roeJUBkRspK1adi0TSb6PkbCk67Azp1lDTFnN8XIs2CSCFklQhd0AzuFbS62wz8m2siymdtaFm3IL94iXKrxUDsEFi5+rH53g8iEJC+UyVT3bQ5cOH3aZiQAgXASH8HofSBAtX5AiCchP+NNIOMWEKkQilFakdY89f5QOK7xbejvOpkStDdvJM8JoQ+vRiPEv8GJ602xXsNxWyLa4m5pLUk5/yRrjzqhgcW+OtQXGG4B68ufmGe7luNAGc1pUJR6KXwP1HKTgx90fTal9Zrszcowk+CNCu73ETsVDHt/vcqYqCirlRwboCBEjSokAoKDvPJqLzr+UAzqzoGsvGN26UXpY1HxvVr3E6QySg6IEU+/aSNa/e//T9tM5/fgV4WMkzB1lxQEDAKVW8oNVyCkoVdiWOo9Q1iq8hsphmlrp8rQ0543cC+G9Mi2r1OHgX9kEhEjFN9sDp5UYwps9I2K0qhNSIYC0hij6gLB0bdTY/0yPuqx7b7ND7F4JRZbtm3aeuafsJ+50fAgBRLbbky+vNrR5GXVvZjBwH9KPuiG98+0VAuhdM4n1KfZR8Bsyax5fDBMab5Uc/gjyBrEbMIy/xOXFA9s4bLofcVGlyAXZkwCItGUiftKQCjabca8HlWyIz6ZyhWmHDe6WMS+tZOKXk44Af2UThfd67tTe1f6zYqXR36GgmdL8QS7A/FuSBaONjyq7y8nRc/5Q8Xrodyf3Pc1YbQR1dBkcefIOXW7mmQI59aUh1K69Yuql3w=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 7,
+      "candidatesTokenCount": 730,
+      "totalTokenCount": 1190,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 7
+        }
+      ],
+      "thoughtsTokenCount": 453,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "Er8ua-CrI-PA39IPzJrK8Ak"
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "topic": "bookkeeping",
+  "category": "financial_planning_accounting",
+  "model": "gpt-5.5-2026-04-23",
+  "captured_at": "2026-12-25T19:10:41+00:00",
+  "pages": [
+    {
+      "url": "https://pilot.com/blog/bookkeeping-basics-small-business-guide",
+      "title": "Simple Bookkeeping for Small Business: The Starter Guide",
+      "author": "",
+      "credentials": "",
+      "organization": "Pilot",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.accountingcoach.com/accounting-Basics/explanation",
+      "title": "Accounting Basics: In-Depth Explanation with Real-World Examples",
+      "author": "Harold Averkamp",
+      "credentials": "CPA, MBA",
+      "organization": "AccountingCoach",
+      "expert_type": "practitioner",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.keepertax.com/posts/bookkeeping-basics",
+      "title": "A Beginner's Guide to Bookkeeping Basics",
+      "author": "Jesus Morales-Grace",
+      "credentials": "EA",
+      "organization": "Keeper Tax",
+      "expert_type": "practitioner",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.pcfdetroit.com/resources/how-to-do-bookkeeping-for-small-business",
+      "title": "How To Do Bookkeeping for Small Business: Best Tips and Tools",
+      "author": "",
+      "credentials": "",
+      "organization": "Primary Care Financial",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.uschamber.com/co/start/strategy/small-business-accounting-setup",
+      "title": "Small Business Accounting Setup: The Ultimate Guide to Managing Your Finances",
+      "author": "Jessica Elliott",
+      "credentials": "",
+      "organization": "U.S. Chamber of Commerce / CO—",
+      "expert_type": "professional_body",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://milestone.inc/blog/bookkeeping-basics-small-business",
+      "title": "Small Business Bookkeeping Basics: A 2026 Guide",
+      "author": "",
+      "credentials": "",
+      "organization": "Milestone",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://accountingplay.com/bookkeeping-tips-cpa/",
+      "title": "Bookkeeping Tips from a CPA",
+      "author": "",
+      "credentials": "CPA",
+      "organization": "Accounting Play",
+      "expert_type": "practitioner",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.sdocpa.com/how-to-do-bookkeeping-article/",
+      "title": "How to Do Bookkeeping for Your Small Business",
+      "author": "",
+      "credentials": "",
+      "organization": "SDO CPA",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.sscpaorg.net/resources/ultimate-bookkeeping-guide-small-businesses",
+      "title": "The Ultimate Bookkeeping Guide for Small Businesses",
+      "author": "Selim Hanna",
+      "credentials": "CPA",
+      "organization": "S&S CPA Inc.",
+      "expert_type": "practitioner",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.xero.com/us/guides/small-business-bookkeeping/",
+      "title": "Small business bookkeeping: a beginner’s guide and tips",
+      "author": "",
+      "credentials": "",
+      "organization": "Xero",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.score.org/articles/10-bookkeeping-basics-you-cant-afford-ignore/",
+      "title": "10 Bookkeeping Basics You Can’t Afford to Ignore",
+      "author": "Joshua Adamson-Pickett",
+      "credentials": "",
+      "organization": "SCORE",
+      "expert_type": "professional_body",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.score.org/ca/san-luis-obispo/e-guides/basics-business-8-accounting-your-business/",
+      "title": "Basics of Business 8: Accounting for Your Business",
+      "author": "",
+      "credentials": "",
+      "organization": "SCORE",
+      "expert_type": "professional_body",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.lecpa.co/blog/chart-of-accounts-setup-guide",
+      "title": "Chart of Accounts Setup Guide: The Foundation of Clean Books",
+      "author": "Krystal Le",
+      "credentials": "CPA",
+      "organization": "LeCPA",
+      "expert_type": "practitioner",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://wcginc.com/kb/accounting-method/",
+      "title": "Small Business Accounting Method - Cash versus Accrual",
+      "author": "",
+      "credentials": "",
+      "organization": "WCG CPAs & Advisors",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://extension.psu.edu/simplify-your-financial-records-process",
+      "title": "Simplify Your Financial Records Process",
+      "author": "",
+      "credentials": "",
+      "organization": "Penn State Extension",
+      "expert_type": "academic",
+      "in_search_sources": true
+    }
+  ]
+}

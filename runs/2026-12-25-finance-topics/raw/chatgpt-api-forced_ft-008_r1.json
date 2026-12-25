@@ -1,0 +1,235 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "internal audit vs external audit",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_03a1998532be7c98006b2ebf0650f487d1ae9855065c364aeb",
+    "object": "response",
+    "created_at": 1798225670,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1798225677,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "ws_03a1998532be7c98006b2ebf076e8087d1a1b363f8f08f391b",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "IIA internal auditing definition external audit internal vs external audit differences"
+          ],
+          "query": "IIA internal auditing definition external audit internal vs external audit differences",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.theiia.org/globalassets/site/about-us/advocacy/landing-page/iia-lobby-packet-global-english.pdf#page=4"
+            },
+            {
+              "type": "url",
+              "url": "https://www.theiia.org/en/standards/what-are-the-standards/definition-of-internal-audit/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.iia.nl/publicaties/gpi-internal-audit-and-external-audit"
+            },
+            {
+              "type": "url",
+              "url": "https://www.theiia.org/globalassets/site/about-us/advocacy/landing-page/iia-lobby-packet-global-english.pdf#page=5"
+            },
+            {
+              "type": "url",
+              "url": "https://www.theiia.org/globalassets/site/about-us/advocacy/landing-page/caribbean-iia-lobby-packet-english.pdf#page=5"
+            },
+            {
+              "type": "url",
+              "url": "https://www.theiia.org/globalassets/site/about-us/advocacy/ca-advocacy/canada-iia-lobby-packet-english.pdf#page=6"
+            },
+            {
+              "type": "url",
+              "url": "https://www.theiia.org/globalassets/site/about-us/advocacy/landing-page/south-asia-iia-lobby-packet-global-english.pdf#page=5"
+            },
+            {
+              "type": "url",
+              "url": "https://webarchive-beta.loc.gov/playback-services/general/20240224010919mp_/https%3A/www.theiia.org/en/about-us/advocacy/about-the-profession/faq/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.accaw.com/accounting_qa/difference-internal-audit-external-audit.php"
+            },
+            {
+              "type": "url",
+              "url": "https://www.theiia.org/globalassets/site/about-us/advocacy/us-advocacy/usa-iia-lobby-packet.pdf#page=5"
+            },
+            {
+              "type": "url",
+              "url": "https://www.theiia.org/en/standards/what-are-the-standards/mandatory-guidance/code-of-ethics"
+            },
+            {
+              "type": "url",
+              "url": "https://oiigc.uncg.edu/internal-audit/frequently-asked-questions-faq/"
+            },
+            {
+              "type": "url",
+              "url": "https://conference.iianz.org.nz/Site/faq.aspx"
+            },
+            {
+              "type": "url",
+              "url": "https://www.theiia.org/en/standards/what-are-the-standards/mandatory-guidance/standards/standards-glossary/"
+            },
+            {
+              "type": "url",
+              "url": "https://trustedinstitute.com/concept/cia-part-1/foundations-of-internal-auditing/internal-audit-versus-external-audit/"
+            },
+            {
+              "type": "url",
+              "url": "https://studylib.net/doc/28306581/auditing-and-assurance-services---17th-edition"
+            },
+            {
+              "type": "url",
+              "url": "https://online.hilbert.edu/blog/external-audit-vs-internal-audit/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.theiia.org/en/standards/what-are-the-standards/definition-of-internal-audit/?utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "msg_03a1998532be7c98006b2ebf098c1c87d1bafbb57f1b8da6dc",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 1844,
+                "start_index": 1722,
+                "title": "Definition of Internal Audit | The IIA",
+                "url": "https://www.theiia.org/en/standards/what-are-the-standards/definition-of-internal-audit/?utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "Here’s a simple comparison of **internal audit vs external audit**:\n\n| Area | Internal Audit | External Audit |\n|---|---|---|\n| **Purpose** | Improves operations, risk management, controls, compliance, and governance | Gives an independent opinion on whether financial statements are fairly presented |\n| **Who performs it?** | Employees of the organization or outsourced internal auditors | Independent outside audit firm |\n| **Reports to** | Management and/or audit committee/board | Shareholders, regulators, lenders, or board |\n| **Scope** | Broad: operations, compliance, IT, fraud risk, efficiency, internal controls, governance | Usually narrower: financial statements and financial reporting controls |\n| **Frequency** | Ongoing throughout the year | Usually annually |\n| **Focus** | Future-oriented: improving processes and preventing problems | Historical: verifying past financial results |\n| **Independence** | Independent from the activities they audit, but still part of or hired by the organization | Independent from the organization being audited |\n| **Output** | Detailed findings and recommendations for improvement | Audit opinion/report on financial statements |\n| **Required by law?** | Not always; depends on company, industry, governance requirements | Often required for public companies, many regulated entities, and some larger organizations |\n\n**In short:**  \n**Internal audit** helps the organization improve from the inside. **External audit** provides assurance to outside stakeholders that the financial statements are reliable.\n\nInternal auditing is generally broader and focuses on risk, control, and governance, while external auditing is mainly focused on financial reporting accuracy. ([theiia.org](https://www.theiia.org/en/standards/what-are-the-standards/definition-of-internal-audit/?utm_source=openai))"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 8460,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 381,
+      "output_tokens_details": {
+        "reasoning_tokens": 35
+      },
+      "total_tokens": 8841
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

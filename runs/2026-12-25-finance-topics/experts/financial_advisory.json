@@ -1,0 +1,143 @@
+{
+  "topic": "financial_advisory",
+  "category": "financial_planning_accounting",
+  "model": "gpt-5.5-2026-04-23",
+  "captured_at": "2026-12-25T19:10:41+00:00",
+  "pages": [
+    {
+      "url": "https://www.calcpa.org/whats-happening/california-cpa-magazine/cpas-and-financial-planning",
+      "title": "CPAs and Financial Planning",
+      "author": "",
+      "credentials": "",
+      "organization": "CalCPA",
+      "expert_type": "professional_body",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.financialplanningassociation.org/learning/publications/journal/APR26-beyond-referrals-advice-application-through-adviser-cpa-collaboration-OPEN",
+      "title": "Beyond Referrals: From Advice to Application Through Adviser–CPA Collaboration",
+      "author": "",
+      "credentials": "",
+      "organization": "Financial Planning Association",
+      "expert_type": "professional_body",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.cpajournal.com/2019/08/05/getting-started-with-financial-planning/",
+      "title": "Getting Started with Financial Planning",
+      "author": "",
+      "credentials": "",
+      "organization": "The CPA Journal",
+      "expert_type": "professional_body",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.cpajournal.com/2019/05/21/evaluating-the-financial-planning-services-business-model/",
+      "title": "Evaluating the Financial Planning Services Business Model",
+      "author": "",
+      "credentials": "",
+      "organization": "The CPA Journal",
+      "expert_type": "professional_body",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.journalofaccountancy.com/issues/2026/sep/how-cpas-can-expand-from-tax-into-personal-financial-planning/",
+      "title": "How CPAs can expand from tax into personal financial planning",
+      "author": "",
+      "credentials": "",
+      "organization": "Journal of Accountancy",
+      "expert_type": "professional_body",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.journalofaccountancy.com/issues/2020/mar/financial-planning-risks/",
+      "title": "Financial planning: Remember to plan for risk",
+      "author": "",
+      "credentials": "",
+      "organization": "Journal of Accountancy",
+      "expert_type": "professional_body",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.thetaxadviser.com/issues/2023/dec/the-financial-planning-process-a-distinct-opportunity/",
+      "title": "The financial planning process: A distinct opportunity",
+      "author": "Susan M. Tillery; Theodore J. Sarenski",
+      "credentials": "CPA/PFS; CPA/PFS, CFP",
+      "organization": "The Tax Adviser",
+      "expert_type": "practitioner",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.cfp.net/ethics/compliance-resources/2022/01/guide-to-the-financial-planning-process",
+      "title": "Guide to the Financial Planning Process",
+      "author": "",
+      "credentials": "",
+      "organization": "CFP Board",
+      "expert_type": "professional_body",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.cfp.net/why-get-certified/a-career-in-financial-planning/what-is-financial-planning",
+      "title": "What Is Financial Planning?",
+      "author": "",
+      "credentials": "",
+      "organization": "CFP Board",
+      "expert_type": "professional_body",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.kitces.com/blog/tax-advice-liability-risk-advisor-tax-planning-value-add-value-strategy-financial-planning-clients/",
+      "title": "Liability Of Inadvertent Tax Advice (And How To Avoid It)",
+      "author": "",
+      "credentials": "",
+      "organization": "Kitces.com",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.kitces.com/wp-content/uploads/2017/10/Kitces-Report-Volume-3-2015-Evaluating-Financial-Planning-Strategies-And-Quantifying-Their-Economic-Impact.pdf#page=1",
+      "title": "Evaluating Financial Planning Strategies And Quantifying Their Economic Impact",
+      "author": "Michael E. Kitces",
+      "credentials": "MSFS, MTAX, CFP, CLU, ChFC, RHU, REBC, CASL",
+      "organization": "Kitces.com",
+      "expert_type": "practitioner",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.morningstar.com/financial-advisors/is-backdoor-roth-ira-worth-trouble",
+      "title": "Is the Backdoor Roth IRA Worth the Trouble?",
+      "author": "Steven Jarvis; Matthew Jarvis",
+      "credentials": "CPA, MBA; CFP",
+      "organization": "Morningstar / Kitces.com",
+      "expert_type": "practitioner",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.morningstar.com/financial-advisors/adding-project-based-planning-your-advisory-business",
+      "title": "Adding Project-Based Planning to Your Advisory Business",
+      "author": "",
+      "credentials": "",
+      "organization": "Morningstar",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://corporate.vanguard.com/content/dam/corp/research/pdf/fundamentals_of_tax_planning_beyond_the_basics.pdf#page=1",
+      "title": "Fundamentals of tax planning: Going beyond the basics",
+      "author": "",
+      "credentials": "",
+      "organization": "Vanguard",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.schwab.com/learn/story/when-do-you-need-wealth-advisor",
+      "title": "When Do You Need a Wealth Advisor?",
+      "author": "",
+      "credentials": "",
+      "organization": "Charles Schwab",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    }
+  ]
+}

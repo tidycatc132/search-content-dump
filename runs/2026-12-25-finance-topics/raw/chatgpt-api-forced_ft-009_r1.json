@@ -1,0 +1,323 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "How should a private company prepare for its first financial statement audit?",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_04c3ec1c58e66d8e006b2ebf0d412087d1a62b4702ec9d18f0",
+    "object": "response",
+    "created_at": 1798225677,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1798225718,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "ws_04c3ec1c58e66d8e006b2ebf0e08e887d1abb7782bca35be9d",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "AICPA private company first audit preparation financial statements audit readiness guide",
+            "PCAOB AS 2110 identifying and assessing risks of material misstatement audit preparation",
+            "AICPA audit preparation private companies first financial statement audit"
+          ],
+          "query": "AICPA private company first audit preparation financial statements audit readiness guide",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://assets.pcaobus.org/pcaob-dev/docs/default-source/standards/documents/auditing_standards_audits_fybeginning_on_or_after_december_15_2025.pdf#page=131"
+            },
+            {
+              "type": "url",
+              "url": "https://pcaobus.org/oversight/standards/auditing-standards/details/AS2110"
+            },
+            {
+              "type": "url",
+              "url": "https://www2.deloitte.com/content/dam/Deloitte/us/Documents/audit/us-preparing-for-your-first-time-audit.pdf#page=3"
+            },
+            {
+              "type": "url",
+              "url": "https://www.deloitte.com/us/en/services/audit/services/audit-readiness-services.html"
+            },
+            {
+              "type": "url",
+              "url": "https://www2.deloitte.com/content/dam/Deloitte/us/Documents/audit/preparing-for-your-first-time-audit.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://assets.pcaobus.org/pcaob-dev/docs/default-source/standards/auditing/documents/auditing_standards_audits_fybeginning_on_or_after_december_15_2024.pdf#page=113"
+            },
+            {
+              "type": "url",
+              "url": "https://www.wolfandco.com/resources/insights/audit-readiness-checklist-how-life-science-companies-can-prepare/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.deloitte.com/us/en/services/audit/articles/preparing-first-time-audit.html"
+            },
+            {
+              "type": "url",
+              "url": "https://news.bloombergtax.com/tax-insights-and-commentary/first-year-financial-statement-audits-warrant-careful-preparation"
+            },
+            {
+              "type": "url",
+              "url": "https://www.dualentry.com/blog/audit-readiness"
+            },
+            {
+              "type": "url",
+              "url": "https://www.johnwhalloran.com/services/audit-readiness/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.bakertilly.com/insights/preparing-for-your-first-aicpa-audit"
+            },
+            {
+              "type": "url",
+              "url": "https://www.cohnreznick.com/insights/pcaob-audit-readiness-for-ipo-and-de-spac-success"
+            },
+            {
+              "type": "url",
+              "url": "https://schneiderdowns.com/our-thoughts-on/your-first-audit-doesnt-have-to-be-intimidating/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.cohenco.com/knowledge-center/insights/november-2024/first-financial-statement-audit-here-is-what-your-company-can-expect"
+            },
+            {
+              "type": "url",
+              "url": "https://www.deloitte.com/us/en/services/audit/services/audit-readiness-services.html?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.cohnreznick.com/insights/pcaob-audit-readiness-for-ipo-and-de-spac-success?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.wolfandco.com/resources/insights/audit-readiness-checklist-how-life-science-companies-can-prepare/?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://pcaobus.org/oversight/standards/auditing-standards/details/AS2110?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://news.bloombergtax.com/tax-insights-and-commentary/first-year-financial-statement-audits-warrant-careful-preparation?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.bakertilly.com/insights/preparing-for-your-first-aicpa-audit?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.cohenco.com/knowledge-center/insights/november-2024/first-financial-statement-audit-here-is-what-your-company-can-expect?utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_04c3ec1c58e66d8e006b2ebf0ff17c87d1b440d8ad32337205",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrLr82jMy4sDjOKb-co0vGAGmFFhSW8XrvkYi9nA5jIMvS1cFjep9Cq3FOpi6e6q2HC90qHJ11emA-zyReif4t1LaofDn9CPhgHetSqgUguY_FOWUvp4FDkX28QKFbV6lybA6nmunHGmnbtKU4JXTFiXOP5MUpyJZf3ohFlkXXW3biY2Uilu7lqdkQw_IQvgOqLh8xdx57O2df7v9-fHDYHWDRD9pfUCG7AUPuBkS_L-AWEKknDva-wgvON-kW3pTbdR_zUGfIGEPrJA-3AxricZorV-SiMgGLfhYouD58Nu8NdiOA1GKSfz3x355uGQGKeWWuDhPJnrYT6TtEEl3GD9zR2pFzc4-aCvOWyNGWCQKnsFKjrRWNI45FyhL761g_LmqgJ_jbcGxvxErdiw9Q4UXTqcugVtc2qGN4vkvsIPLFDQOFxi4k3ggoa07wh2daA28skCG_c9ft8Qvb_HSd8cz4Tfcs55_482JS3TP1GDISpDtP5RKFzYjBKSHciiJZvjoufc26EtPazQGcAvqmq_HS8yDxOm5yon_fExIiNx6KN2GugskfCGyFEKCQ6ERznldFKvUr4ANPT-xZC2LMD2ODJP-0lVJqtR63m2OYA2cqoxjUtSCi_XbKqIgrRqs7Za3y44tfQt-QqJoSgbLn4snDobptCfTUNIqV6eCMIhz5aZkcL3u5RIluhHx8xM7q7wSfuUSjTrsEtaQzjvm2PfoUSQGTqnAoW2grgQzc9gD9ZZdDElrp_I7O6CjZaqRUHxicJI7bE1-wvrLL_7cPF91Ai4XVjIBGyn9Qbc-Vp4BDEKW6ZegPY5vhQRPu0L5ve7EDrxQMnPxo0Iu_kgyhP3364wb35yKD8aByl0NwCMo5G58ISOXesXUktUexmlF7hCwODAIkq1cWS19EfR0xUhUnt1YpkkaMF7924Nd8ZDZvqzV8aT95SirxLQW_1L6gFnGeeO6C1AZVM7TO0V8iYCWoYP9ZJ7V0TlgkMstT5gDbDT9f7HadRWBErj0QvZ-kPR9sKTKnmrxYXlLWTGrnWV6yLgCWMhjG7vs3TJaof6avHWQoajmolRpDkqWtdeHDyqoXomtceVMQcGC9_tyw-90o8xY0SwXBBVCRdeVkNKXQTadQDt3Bg2bUNjkTRIaYzGwBjja7mwn32gjYbkglVLv3SkArtUWQCxckovgFNkb_qyAcfNBAisYbEEjE-F66YPrT5u61VZ4eGTciMbd0HkmYh1OqJKLhQPUmOREKbnFaUdTe0Lu8gOwnjtv42byzSndo-bLdMfjo_MoyFsav9dMDjWLnkTDEnQfvh8xq_ENDhpC6tVMJEah7nG90Zv9IPP_IedxfhJ570mORkWZVea78bEJ1aftMpcHSPc0joknEhPiSQt4fbK4pZvkwUx9tz6cMKw5xB60Pb44eOO9B8-uiIIpBP5i-hqmjTM-fn57aZrcuRrc2ubqaZddVMD80y8K5d0pK5Y5ogmOwBTjKT0gEGnKaNB1-ly40Bwy5awms1LLz8WJsM7nXclVJ6B_-BlZb9P4zWRWNGl4Bi1JiC878xUTsVWNSV1UMc6LmoSF2kOzh0xjTjwOfrROVbIMXDkI7hhNhLLDa3BBQpawSQpwFhyPkT5Lq9LtZsaT-SL0dsKk63Q_Ux1JdgtG9wLmVaAz8om3hQdMwgBRXvPw77uLG2iB-Pvi8OzBC1RHGEBz4GIagl3LW9gTVuiQtC_EYcjjgm1J_HszVZWGOPAwOQfW6NBUKQvYzERgmrg2Roaw-KN4dZrX4jg1SmhN0epFM5O1eTu1y9Tp0sqhXOFHXlSW3c-C59rzInB3LV19-OAMBztYkm-oeQjPVR4Fb8Bp1f6TrS___22sPY8Q05w0pCZYCebZrD1F6S05DglFTMVnkPyBF-I4batDfymEwdj7yVRj4NvrNSE7b6ofrSIugDY0KtTaGgobSotPvgWfdGqD--fNH6iTlCs7qF6XTli3MTHjM5H1gswuhYVJMr8wl6zo6D4GqBxRbKEJfKkPc4BOmWT0gixbsou4A6j1hXHr15RwnQw6xLjTnDc1FCAfRuRKH9aHAhBW5a7VVfBbHfFhZkDsbqcdgpQpkcWF-2Ap0P1txptWTw9wXfujSkJcyPyMmFTTA6jiYapaAThl0_ggcgpLNXXgWPrS9nxYPiENoEG-V1zkTHJUsLnweDJavLlyKcfbcS2jgND6YdQqDGNYM7Br9yPqTgAV-IVnm5Py9lZm_wE3kF2Qtc7Nos6rzV7c68HP4J5gke6UgLzhkpay3ROdH7S8qozoYkmjoi__vnL4Jcp5DnEYnZe7jtHKM2qLwReIQTPNEyX_9qxYhkkBWKdBiVtkj7tXtyHY_tn4bAXXbxKxZRlUS7Uz7-Sz6yH0XjPNijk5kYyV-1ObK2JR9JsXuI15P1eSbdvtAzvw9wbs1M2f33Y66GBkvXLnJkQJHU6uM8gDtemJUJi85fFotVL1t1iWvyE6bUPY4vt19FwwqJycUdrIA3eVGF1l3VIQ91WdTZO-HYDt8_XXDfPxfP0iaeDTpNlwP0kVGeQkJHydKfRCdGI-nT14_CP-IOmZ1guLyk9y1xxtsAHQuwNHqGObgpOm8p5VWEWvgxIO_4AjhQPIepz9Q9_6l0aTRlsWzDTpfCLkPrHvkgXMxsaMGbfZq8efQQ8GKgkU1UiDEmA_fepjqCHOJcBEpt4GbDBB1QRKv2n8LBPL06qkowkBP6TErZrahLqWit1yTTWZFyBhggrqQHcr2hcqDDiU-AK__RMXZdEhYkwkBWdB6NmLOPC4WqWcC_F5tzdEnPQDGe3_oxV6a4sXVmMkNemXmOJW3ix74aDWwnE4MZUkrbZ72s8p7SQfKY54XXBfpuLxInhTJXU8M2vr1O-JEVk86PmmLnll2PyYqGgDHWYU_KrazbCzskg5Y9BqPjfI0gEywN4-mNP3ZdFoRJwmd4DPiLIiVTvNrjrTCL5Bmi1Ua4kb6rA_3EpBd-eMsft_TGgYNJcXctJc1THYaqSdFd2weQaqY-SABJxW4K2eZlR7-zpfN4TgR6o6B_OZx_K8bw5urTmcr6pZcaZVTExct7QsQippXwzjZsqqK7UV-wTjXukWiGUXA9fY_HeJpPTsK1e9ZO-lgryO92KCmAuPJVzcvCNFXWQ==",
+        "summary": []
+      },
+      {
+        "id": "msg_04c3ec1c58e66d8e006b2ebf1085d487d18b54b39eb02af6bc",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 1545,
+                "start_index": 1425,
+                "title": "Audit Readiness Services | Deloitte US",
+                "url": "https://www.deloitte.com/us/en/services/audit/services/audit-readiness-services.html?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2511,
+                "start_index": 2386,
+                "title": "PCAOB Audit Readiness for IPO and de-SPAC Succ - CohnReznick",
+                "url": "https://www.cohnreznick.com/insights/pcaob-audit-readiness-for-ipo-and-de-spac-success?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 3161,
+                "start_index": 3041,
+                "title": "Audit Readiness Services | Deloitte US",
+                "url": "https://www.deloitte.com/us/en/services/audit/services/audit-readiness-services.html?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 4423,
+                "start_index": 4303,
+                "title": "Audit Readiness Services | Deloitte US",
+                "url": "https://www.deloitte.com/us/en/services/audit/services/audit-readiness-services.html?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 6454,
+                "start_index": 6307,
+                "title": "Audit Readiness Checklist: How Life Science Companies Can Prepare - Wolf & Company",
+                "url": "https://www.wolfandco.com/resources/insights/audit-readiness-checklist-how-life-science-companies-can-prepare/?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 7608,
+                "start_index": 7500,
+                "title": "AS 2110: Identifying and Assessing Risks of Material Misstatement | PCAOB",
+                "url": "https://pcaobus.org/oversight/standards/auditing-standards/details/AS2110?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 8591,
+                "start_index": 8423,
+                "title": "First-Year Financial Statement Audits Warrant Careful Preparation",
+                "url": "https://news.bloombergtax.com/tax-insights-and-commentary/first-year-financial-statement-audits-warrant-careful-preparation?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 11640,
+                "start_index": 11520,
+                "title": "Audit Readiness Services | Deloitte US",
+                "url": "https://www.deloitte.com/us/en/services/audit/services/audit-readiness-services.html?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 12429,
+                "start_index": 12319,
+                "title": "Preparing for your first AICPA audit | Baker Tilly",
+                "url": "https://www.bakertilly.com/insights/preparing-for-your-first-aicpa-audit?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 13001,
+                "start_index": 12834,
+                "title": "First Financial Statement Audit? What to Expect | Cohen & Co",
+                "url": "https://www.cohenco.com/knowledge-center/insights/november-2024/first-financial-statement-audit-here-is-what-your-company-can-expect?utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "A private company should treat its first financial statement audit as a **project**, not just an accounting exercise. The biggest success factors are: clean books, documented support, management ownership, early auditor involvement, and enough time.\n\nBelow is a practical preparation plan.\n\n---\n\n## 1. Clarify the audit objective, basis of accounting, and deadline\n\nStart by confirming:\n\n- **Why the audit is required** — lender covenant, investor request, sale process, board requirement, grant/compliance requirement, or IPO-readiness.\n- **Which reporting framework applies** — usually U.S. GAAP for U.S. private companies, but sometimes tax basis, cash basis, IFRS, or another special-purpose framework.\n- **Which auditing standards apply** — many U.S. private-company audits are performed under AICPA standards; PCAOB standards may become relevant for public-company, IPO, or certain regulatory contexts.\n- **Which periods must be audited** — one year, two years, comparative statements, or opening balance sheet.\n- **When the audited statements are due**.\n\nAudits can take longer than management expects, especially first-year audits, because the auditors need to understand the business, accounting systems, internal controls, significant transactions, and prior-period opening balances. Audit-readiness advisers commonly warn that many companies underestimate the time and records needed to support the audit process. ([deloitte.com](https://www.deloitte.com/us/en/services/audit/services/audit-readiness-services.html?utm_source=openai))\n\n---\n\n## 2. Select the auditor early\n\nEngage an independent CPA firm as early as possible. Before signing, discuss:\n\n- Industry experience.\n- Experience with companies at your stage and size.\n- Independence requirements.\n- Whether they can meet your timeline.\n- Expected audit approach and communication style.\n- Preliminary “prepared by client” — or **PBC** — request list.\n- Whether you need a review, compilation, or audit; not every stakeholder requires a full audit.\n\nThe auditor will perform client acceptance procedures and will need time to understand the company before fieldwork begins. For companies preparing for more complex transactions, such as IPO or de-SPAC readiness, first-time audit preparation can take anywhere from a few months to much longer depending on the state of the books, records, and transaction complexity. ([cohnreznick.com](https://www.cohnreznick.com/insights/pcaob-audit-readiness-for-ipo-and-de-spac-success?utm_source=openai))\n\n---\n\n## 3. Assign an internal audit-readiness owner\n\nDesignate one person — often the controller, CFO, or finance lead — to own the audit process.\n\nThat person should:\n\n- Coordinate auditor requests.\n- Maintain the PBC tracker.\n- Assign request owners and due dates.\n- Review schedules before they go to the auditors.\n- Escalate delays quickly.\n- Keep management informed.\n\nA first audit can overwhelm a lean finance team because audit requests come on top of normal close, reporting, payroll, tax, AP, AR, and operations work. ([deloitte.com](https://www.deloitte.com/us/en/services/audit/services/audit-readiness-services.html?utm_source=openai))\n\n---\n\n## 4. Clean up the trial balance and general ledger\n\nBefore the auditors arrive, make sure the trial balance is audit-ready.\n\nFor each balance sheet account, prepare a reconciliation that ties to the general ledger and underlying support. Common accounts include:\n\n- Cash and bank accounts.\n- Accounts receivable.\n- Inventory.\n- Prepaids and deposits.\n- Fixed assets and depreciation.\n- Right-of-use assets and lease liabilities, if applicable.\n- Accounts payable and accrued expenses.\n- Debt and interest.\n- Deferred revenue.\n- Payroll liabilities.\n- Equity accounts.\n- Intercompany balances.\n- Tax accounts.\n\nEach reconciliation should show:\n\n1. General ledger balance.\n2. Supporting detail.\n3. Reconciling items.\n4. Explanation of unusual or old items.\n5. Preparer and reviewer sign-off.\n\nA common first-year audit issue is that companies have recorded numbers but cannot produce timely support showing how those numbers were calculated or why they are appropriate. Deloitte’s audit-readiness guidance specifically emphasizes reconciling records to the trial balance and ensuring sufficient evidence supports recorded transactions. ([deloitte.com](https://www.deloitte.com/us/en/services/audit/services/audit-readiness-services.html?utm_source=openai))\n\n---\n\n## 5. Prepare core audit schedules\n\nTypical first-audit schedules include:\n\n- Trial balance by month.\n- General ledger detail.\n- Bank reconciliations.\n- AR aging and allowance analysis.\n- Inventory rollforward and costing support.\n- Fixed asset rollforward.\n- Debt schedule and loan agreements.\n- Equity rollforward and capitalization table.\n- Revenue detail by customer, contract, product, or service line.\n- Deferred revenue rollforward.\n- Accounts payable aging.\n- Accrued expense detail.\n- Payroll registers.\n- Lease schedules.\n- Related-party transaction summary.\n- Legal claims and contingencies summary.\n- Tax provision or tax-basis support.\n- Subsequent-events memo.\n- Board minutes and major agreements.\n\nIf you already have the auditor’s PBC list, build a tracker with columns for request number, description, owner, due date, status, date submitted, auditor follow-up, and final resolution.\n\n---\n\n## 6. Identify complex accounting areas early\n\nDo not wait until fieldwork to resolve technical accounting issues. Identify and document areas such as:\n\n- Revenue recognition.\n- Stock-based compensation.\n- Warrants, options, SAFEs, convertible notes, or preferred stock.\n- Business combinations.\n- Goodwill and intangible assets.\n- Impairment.\n- Leases.\n- Inventory costing and reserves.\n- Capitalized software development costs.\n- Debt modifications or extinguishments.\n- Variable interest entities.\n- Related-party transactions.\n- Income taxes.\n- Going-concern issues.\n\nFor significant or unusual matters, prepare a short accounting memo that includes:\n\n- Background facts.\n- Relevant accounting guidance.\n- Management’s conclusion.\n- Calculation support.\n- Financial statement impact.\n- Disclosure impact.\n\nFirst-year audit preparation guidance often emphasizes reviewing significant transactions and preparing technical accounting analyses before the audit begins. ([wolfandco.com](https://www.wolfandco.com/resources/insights/audit-readiness-checklist-how-life-science-companies-can-prepare/?utm_source=openai))\n\n---\n\n## 7. Document internal controls and key processes\n\nEven if the company is not subject to public-company internal control reporting, auditors still need to understand the company’s control environment and business processes to assess audit risk.\n\nDocument the major transaction cycles:\n\n- Cash receipts and disbursements.\n- Revenue and billing.\n- Purchasing and accounts payable.\n- Payroll.\n- Inventory.\n- Financial close and reporting.\n- IT systems and access.\n- Debt and equity transactions.\n- Journal entries.\n\nFor each process, document:\n\n- Who initiates transactions.\n- Who approves them.\n- Which systems are used.\n- What reports are generated.\n- Who reviews reconciliations.\n- How errors are identified and corrected.\n- Whether duties are appropriately segregated.\n\nAuditing standards require auditors to perform risk assessment procedures sufficient to identify and assess risks of material misstatement, including risks related to the company’s activities, financial reporting processes, systems, and internal control environment. ([pcaobus.org](https://pcaobus.org/oversight/standards/auditing-standards/details/AS2110?utm_source=openai))\n\n---\n\n## 8. Prepare financial statements and footnotes early\n\nDo not assume the auditors will prepare the financial statements for you. Management is responsible for the financial statements, even if an outside accountant assists.\n\nPrepare a full draft including:\n\n- Balance sheet.\n- Income statement.\n- Statement of cash flows.\n- Statement of stockholders’ equity or members’ equity.\n- Notes to the financial statements.\n- Significant accounting policies.\n- Subsequent-events disclosure.\n- Commitments and contingencies.\n- Debt disclosures.\n- Lease disclosures.\n- Revenue recognition disclosures.\n- Related-party disclosures.\n- Income tax disclosures.\n\nCommon first-year audit problems include classification errors, incomplete statement of cash flows, missing footnote data, and insufficient disclosure support. ([news.bloombergtax.com](https://news.bloombergtax.com/tax-insights-and-commentary/first-year-financial-statement-audits-warrant-careful-preparation?utm_source=openai))\n\n---\n\n## 9. Gather legal, tax, banking, and corporate records\n\nCreate a central folder for:\n\n- Articles of incorporation or organization.\n- Operating agreement, bylaws, and amendments.\n- Board and shareholder minutes.\n- Loan agreements.\n- Investor agreements.\n- Customer and vendor contracts.\n- Lease agreements.\n- Insurance policies.\n- Tax returns.\n- Sales tax filings.\n- Payroll tax filings.\n- Bank statements.\n- Legal correspondence.\n- Litigation or claims documentation.\n- Cap table and equity award agreements.\n\nAuditors will often request confirmations from banks, lenders, attorneys, customers, or vendors, so make sure contact information is current and management is ready to authorize confirmations.\n\n---\n\n## 10. Review revenue carefully\n\nRevenue is often one of the highest-risk areas in a first audit.\n\nPrepare:\n\n- Revenue recognition policy.\n- Customer contract listing.\n- Sample contracts.\n- Billing detail.\n- Deferred revenue rollforward.\n- Evidence of delivery or performance obligations satisfied.\n- Refund, rebate, discount, and credit memo support.\n- Cutoff analysis around year-end.\n\nIf the company uses subscription, SaaS, milestone, percentage-of-completion, multi-element, or long-term contract revenue models, address the accounting treatment before fieldwork.\n\n---\n\n## 11. Reconcile cash and prove cutoff\n\nCash is usually straightforward, but it is central to audit testing.\n\nPrepare:\n\n- All bank statements.\n- Bank reconciliations.\n- Outstanding check listings.\n- Deposits in transit.\n- Bank confirmation information.\n- Debt confirmation information.\n- Cash cutoff support around year-end.\n\nMake sure there are no unexplained reconciling items, stale checks, unidentified deposits, or off-book accounts.\n\n---\n\n## 12. Prepare for opening balance testing\n\nFor a first audit, the auditors may need to obtain comfort over beginning balances, not just current-year activity.\n\nThis can involve support for:\n\n- Prior-year ending cash.\n- AR and inventory at beginning of year.\n- Fixed assets acquired in prior years.\n- Historical equity transactions.\n- Debt balances.\n- Deferred revenue.\n- Prior tax positions.\n- Accumulated depreciation or amortization.\n- Beginning retained earnings.\n\nIf records are incomplete, discuss this early with the auditor. Opening balance issues can delay the audit or affect the audit opinion.\n\n---\n\n## 13. Evaluate whether outside specialists are needed\n\nYou may need external help for:\n\n- Valuations.\n- Stock-based compensation.\n- Complex debt or equity instruments.\n- Purchase accounting.\n- Tax provision.\n- Inventory costing.\n- Lease accounting.\n- Technical GAAP memos.\n- Financial statement preparation.\n- Audit project management.\n\nFor first-time audits, third-party specialists can help management prepare technical analyses, financial statements, reconciliations, and supporting documentation; however, management still owns the books, judgments, and financial statements. ([deloitte.com](https://www.deloitte.com/us/en/services/audit/services/audit-readiness-services.html?utm_source=openai))\n\n---\n\n## 14. Run a pre-audit close review\n\nBefore sending information to the auditor, perform an internal review:\n\n- Do all balance sheet accounts reconcile?\n- Are old reconciling items explained?\n- Do schedules tie to the trial balance?\n- Are significant variances explained?\n- Are journal entries approved and supported?\n- Are estimates documented?\n- Are unusual transactions supported by contracts or memos?\n- Are related-party transactions identified?\n- Are disclosures complete?\n- Does the cash flow statement tie out?\n- Are subsequent events reviewed through the audit report date?\n\nA mock audit or internal review can help identify gaps before the external audit begins. ([bakertilly.com](https://www.bakertilly.com/insights/preparing-for-your-first-aicpa-audit?utm_source=openai))\n\n---\n\n## 15. Set expectations with management\n\nManagement should understand that an audit provides **reasonable assurance**, not absolute assurance, that the financial statements are free of material misstatement. It is not designed to detect every error or fraud. Cohen & Co.’s first-audit guidance describes this distinction and notes that auditors focus on areas susceptible to material misstatement. ([cohenco.com](https://www.cohenco.com/knowledge-center/insights/november-2024/first-financial-statement-audit-here-is-what-your-company-can-expect?utm_source=openai))\n\nManagement should also be ready to:\n\n- Answer auditor inquiries.\n- Review and sign representation letters.\n- Evaluate proposed audit adjustments.\n- Approve final financial statements.\n- Discuss internal control observations.\n- Support significant estimates and judgments.\n\n---\n\n## Suggested first-audit timeline\n\n**3–6+ months before deadline**\n\n- Select auditor.\n- Confirm reporting framework and audit scope.\n- Perform readiness assessment.\n- Identify technical accounting issues.\n- Begin cleanup of reconciliations.\n- Request preliminary PBC list.\n\n**2–3 months before fieldwork**\n\n- Prepare financial statement draft.\n- Complete account reconciliations.\n- Prepare accounting memos.\n- Document processes and controls.\n- Gather contracts and corporate records.\n- Resolve known accounting issues.\n\n**1 month before fieldwork**\n\n- Finalize PBC package.\n- Review all schedules for tie-outs.\n- Prepare variance explanations.\n- Confirm legal, bank, and debt contacts.\n- Hold planning meeting with auditor.\n\n**During fieldwork**\n\n- Track requests daily.\n- Respond quickly to follow-ups.\n- Keep one version-controlled support file.\n- Escalate issues early.\n- Review proposed adjustments promptly.\n\n**After fieldwork**\n\n- Review audit adjustments.\n- Finalize disclosures.\n- Obtain management representation letter.\n- Review internal control comments.\n- Conduct post-audit lessons learned.\n\n---\n\n## Practical checklist\n\nA private company preparing for its first audit should have:\n\n- [ ] Signed engagement letter.\n- [ ] Audit timeline and request tracker.\n- [ ] Clean trial balance.\n- [ ] Monthly financial statements.\n- [ ] Reconciliations for all balance sheet accounts.\n- [ ] General ledger detail.\n- [ ] Bank statements and reconciliations.\n- [ ] AR and AP aging.\n- [ ] Inventory support, if applicable.\n- [ ] Fixed asset rollforward.\n- [ ] Debt and interest schedules.\n- [ ] Equity rollforward and cap table.\n- [ ] Revenue recognition documentation.\n- [ ] Deferred revenue support.\n- [ ] Payroll support.\n- [ ] Lease accounting support.\n- [ ] Tax returns and tax provision support.\n- [ ] Major contracts.\n- [ ] Board minutes.\n- [ ] Related-party transaction listing.\n- [ ] Legal claims summary.\n- [ ] Subsequent-events memo.\n- [ ] Draft financial statements and footnotes.\n- [ ] Accounting memos for complex transactions.\n- [ ] Documented close process.\n- [ ] Documented key controls.\n- [ ] Management review and approval evidence.\n\n---\n\n## Bottom line\n\nThe company should prepare by making its books **reconciled, supportable, documented, and GAAP-ready** before the auditors begin fieldwork. The first audit is usually the hardest because the auditor must learn the business, test opening balances, assess accounting policies, and evaluate the control environment for the first time. Strong preparation can reduce audit delays, avoid surprise adjustments, and create a repeatable process for future audits."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 8537,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 3140,
+      "output_tokens_details": {
+        "reasoning_tokens": 120
+      },
+      "total_tokens": 11677
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

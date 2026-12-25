@@ -1,0 +1,350 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "what does corporate treasury do"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ],
+    "systemInstruction": {
+      "parts": [
+        {
+          "text": "Always run Google Search before answering, and base the answer on the pages you find."
+        }
+      ]
+    }
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "**Corporate treasury** is the finance department responsible for managing a company’s financial assets, liquidity, and financial risks. Its primary mission is often summarized as: **ensuring the company has the right amount of cash, in the right currency, in the right place, at the right time—while minimizing financial risk and capital costs.**\n\nWhile **accounting** focuses on recording past financial transactions and **FP&A (Financial Planning & Analysis)** builds budgets and forecasts operating profits, **treasury** focuses on the actual movement, safety, and financing of cash.\n\n---\n\n### Core Responsibilities of Corporate Treasury\n\n#### 1. Cash and Liquidity Management\nThis is the foundational role of treasury:\n* **Daily Cash Positioning:** Tracking bank balances globally to ensure each subsidiary has enough cash to cover operational expenses (payroll, supplier bills).\n* **Cash Flow Forecasting:** Projecting daily, monthly, and yearly cash flows to avoid shortages or unnecessary borrowing.\n* **Cash Pooling and Sweeping:** Concentrating cash from various legal entities and subsidiaries into central accounts to eliminate trapped cash and reduce overdraft fees.\n\n#### 2. Financial Risk Management\nTreasury protects the company’s balance sheet and margins from volatile financial markets:\n* **Foreign Exchange (FX) Risk:** If a company sells products in Euros but pays expenses in U.S. Dollars, treasury uses derivative instruments (forward contracts, swaps, options) to hedge against currency swings.\n* **Interest Rate Risk:** Managing exposure to floating vs. fixed interest rates on debt obligations.\n* **Counterparty Risk:** Monitoring the financial health of the banks and financial institutions holding the company’s cash to prevent losses in the event of a bank failure.\n* **Commodity Risk:** For airlines, manufacturers, or energy firms, treasury often hedges against price volatility in raw materials (e.g., jet fuel or steel).\n\n#### 3. Capital Structure and Funding\nTreasury determines how the business funds its growth and ongoing operations:\n* **Debt Financing:** Sourcing and issuing commercial paper, corporate bonds, or bank loans.\n* **Credit Facilities:** Negotiating and maintaining revolving credit lines with banks to ensure backstop liquidity during emergencies.\n* **Capital Allocation Support:** Collaborating with executive leadership on debt repayments, share buybacks, and dividend payments.\n\n#### 4. Short-Term Investment Management\nCompanies often hold substantial cash reserves (e.g., Apple, Microsoft):\n* Treasury invests excess liquidity according to the hierarchy of **SLY: Security (Safety), Liquidity, and Yield**.\n* Investments are typically made in low-risk, short-term instruments like Treasury bills, money market funds, and certificates of deposit (CDs) to earn a return without risking the principal.\n\n#### 5. Bank Relationship Management\nTreasury is the corporate interface to the financial services industry:\n* Selecting and maintaining relationships with commercial and investment banks.\n* Negotiating banking fees, transaction costs, and credit agreements.\n* Managing corporate bank account administration (opening/closing accounts and assigning authorized signers).\n\n#### 6. Treasury Operations, Technology & Governance\n* **Payment Approvals & Fraud Prevention:** Setting up dual-authorization controls to prevent wire fraud, phishing scams, and unauthorized money movement.\n* **Treasury Management Systems (TMS):** Implementing software (e.g., Kyriba, FIS, SAP Treasury) integrated with SWIFT to automate global payments, balance reporting, and accounting entries.\n* **Compliance:** Ensuring the firm adheres to regulations such as anti-money laundering (AML), sanctions screening, transfer pricing rules on intercompany loans, and SOX internal controls.\n\n---\n\n### Why It Matters\nA profitable company can still go bankrupt if it runs out of cash. By safeguarding solvency, optimizing working capital, and protecting earnings from market volatility, corporate treasury acts as the financial anchor that keeps a company operational during both normal business cycles and severe crises.",
+              "thoughtSignature": "EqYHCqMHAVjVB3uQ7rBVrk8247KkgPqqrArwAvb7PYXbxnxSbksiUEeXD79uw02Mg7++ka19wDW32LIdmgF2mjY9+mKTaw2CaccZVjJJDGA6QzRUOzPecGMSjxrUMkJyT+9pJWlGaST3wJUHxv9vNxYk0tsZO6+wh5zhJw5KDPAjoH27bNdxbJ+uQm5v6iy/WexS9EDGmK2GSJFfjIq9z1gserzLF/6zaSSLALc5cl8fo4wBzLREQcOZThMOvBaDAwzcdqomtSyYdFGZY7VtZleccpPTI9wJP4UnHrUOGGkYfeCf3VqYK4QmusC8SLVLiwRnQg31DRvpeGlZSDyQ//gdcuZBMO10nYI5GtynhdBS9i8WpilkPewB3sG+nKn+ynd16qnbxqRbcculJuEX+YlLxqM4kF6vojOH77Hv8yn0nvSVR62G4ciL7fTVJyYfyef3W8t+73xkyxpBFLHPDJAD0whyBxSoTj8ZXETL2fYtLIijZNQbqpxRgs4eimxlCwhjwoHZGXwtH0vKM61vhZ5+Sjsk6/5gXZ02OiPRyqkNtLA7v2OGxub5b6WumtitS6Occ/LTVF+yvt4CqQngMNAq8IG0dGYNzF8fB8+w8NWAc263csaYQ6sjEAndTLbqS+t8xBqhvINBF5p0aEmToRDjxNRKzudWNalxjcTbOC+0cqJSUm4BtRzPitIn4MqIHvSFu14J5n+6h6VvkQUSoLuUCUVacqQSZjQ6j3EoacqGgxh7b2M/dWKtRkwtG2mK9p5aa9w7bNfFeEU6yracH49YxlZFafQA3CA5W6e30emUjFMW+moszpzW1PaYqeot4JW+hPZwB1j0skqyEA2dToLU6jpTedG1fV6B1TheBDl11ZZsgouzYhEWrNHps0v2gJ1CehezHjVBgnzIZ2/qU2cqzQMvKFIMr+WuvGz2JYvPpdYfT5L6nS7WWTHsVuzEtHWY8DzG6JaWMT7xUk0mK98vvpQcdtExnq1EPUsNuvANlvc1VZYLTcsZsdAVnGanxydG35sSlNssiTzdRUhhryP7SpB9T4gMxO54igz/rEYwAOyc3hxn4v23uuf6IUl2TY80Pu1r03VAVETHO1RdHAod4RJralt1Alr75kvPJOU8DZMycyMHI+1v57Lm4VWm/o2sI9TGAjnO8vGTuq6C7+VnDGbZhv6HoCSMfCHqlABRspJ9zIUWDyDA1FTi2tZTTDq9JmtIy3a7mXxk8di62wyFlicOQ6t5jA=="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0,
+        "groundingMetadata": {
+          "searchEntryPoint": {
+            "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=corporate+treasury+responsibilities+key+functions&client=app-vertex-grounding&safesearch=active\">corporate treasury responsibilities key functions</a>\n  </div>\n</div>"
+          },
+          "groundingChunks": [
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELgoZTgIoTAD67-D4sW7g8O0oVo0nKagw1f6CPCvAIFNH_xkaBtchXUcKwvcNaZbTdbBBD_exz0wqxpe7vS7Qd32Lx-8CW1UeeQxAzKtkLM22S6sSJb4RFVvFfoxqKuxkB0bHmtjEZtQlMbJRZ_dIHvnwXN-eSCKUfcp0IB4Ft16o=",
+                "title": "treasuryspring.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELT0p5llVU-zQzsxaQ3Hwl7ox3DTfmeUAHsmdu6G2XqBkq_kmes2M0jowVR-QXZRu1GjbBN0dioFZZJd0RF_5KuydSf8buXeEIFwX8tcviVmMn7WGMgC4VYqreGv_2sOKjwENb",
+                "title": "pacera.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMISgnfe9pOrqUSp2jhl5s8r8vfaMBfj_7IoatVtAG__QsJV3Z0Mht5MJ0g5kJnrHe-fHo_Vwhk85Wq0bE1trE_pXwWXXXkR8KKhcYKpueeQD9Dnlg5FF1R0OrXehcZ9PBlfECgjG2bosJwKfpfePPZ0PJCfwHXKVAe9cYMXbZeN64-lw=",
+                "title": "controllerscouncil.org"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPFUsvUyR2m0glEZf9X2zrrsrmdjK5-jP077HyPbA8r2KqAhYYTKlHzpo2OXvxa6dWOV7hMq9IFgmf6cwRZS7xiLroDTDNuBH2QjHj8IsWxn0xYQx4fWwNMt28fGrZ8EDK5c4-8aXam9SEpaG7hrCJQopDOi6trnhH8nxS",
+                "title": "ripple.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbrGfjWRIeQI3AD6hiHc-AcmFPlNDBzGgSoGAZNQMXK5DfrWiEIwO1s3rhsSagQo8aB2QZeZeHHoxkz5QrkPuRKy1bQpLDQUQNG2yu8l_wZ6mYk2mHFe6PC6QgaL1JOCOjOfIzehoyYR2RDw7MXS14",
+                "title": "wisdomcircle.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTY0d-HpZG_Dl18sVkYeO9WUSzmFyY_7o2LylPO7_pzW6JnodGxGEbxtbVqrGV1A4Cw_-ySUya24jVGmZtHsvRyPH0UJka9tDUOfwLskn3jVyfckT3EeYslpmQMbG0tAc=",
+                "title": "youtube.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhKs7j8dPS8Ngp4uGmjj4WyeaOCXMZq_87vrolX7UhUVGT0G91yWBMRRaV-gAUsMrIZrULB2bQdnZiUg7SEtUauHwWYaGbAauhtZ3pjvhenXZFcnjQIKHvgnTnUsQMMJI=",
+                "title": "youtube.com"
+              }
+            }
+          ],
+          "groundingSupports": [
+            {
+              "segment": {
+                "endIndex": 136,
+                "text": "**Corporate treasury** is the finance department responsible for managing a company’s financial assets, liquidity, and financial risks"
+              },
+              "groundingChunkIndices": [
+                0,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 138,
+                "endIndex": 347,
+                "text": "Its primary mission is often summarized as: **ensuring the company has the right amount of cash, in the right currency, in the right place, at the right time—while minimizing financial risk and capital costs"
+              },
+              "groundingChunkIndices": [
+                2,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 352,
+                "endIndex": 589,
+                "text": "While **accounting** focuses on recording past financial transactions and **FP&A (Financial Planning & Analysis)** builds budgets and forecasts operating profits, **treasury** focuses on the actual movement, safety, and financing of cash"
+              },
+              "groundingChunkIndices": [
+                0,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 684,
+                "endIndex": 725,
+                "text": "This is the foundational role of treasury"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 729,
+                "endIndex": 886,
+                "text": "**Daily Cash Positioning:** Tracking bank balances globally to ensure each subsidiary has enough cash to cover operational expenses (payroll, supplier bills)"
+              },
+              "groundingChunkIndices": [
+                3,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 890,
+                "endIndex": 1009,
+                "text": "**Cash Flow Forecasting:** Projecting daily, monthly, and yearly cash flows to avoid shortages or unnecessary borrowing"
+              },
+              "groundingChunkIndices": [
+                4,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1218,
+                "endIndex": 1309,
+                "text": "Treasury protects the company’s balance sheet and margins from volatile financial markets"
+              },
+              "groundingChunkIndices": [
+                0,
+                2
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1313,
+                "endIndex": 1522,
+                "text": "**Foreign Exchange (FX) Risk:** If a company sells products in Euros but pays expenses in U.S. Dollars, treasury uses derivative instruments (forward contracts, swaps, options) to hedge against currency swings"
+              },
+              "groundingChunkIndices": [
+                5,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1526,
+                "endIndex": 1624,
+                "text": "**Interest Rate Risk:** Managing exposure to floating vs. fixed interest rates on debt obligations"
+              },
+              "groundingChunkIndices": [
+                6,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1628,
+                "endIndex": 1800,
+                "text": "**Counterparty Risk:** Monitoring the financial health of the banks and financial institutions holding the company’s cash to prevent losses in the event of a bank failure"
+              },
+              "groundingChunkIndices": [
+                0,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2000,
+                "endIndex": 2076,
+                "text": "Treasury determines how the business funds its growth and ongoing operations"
+              },
+              "groundingChunkIndices": [
+                6,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2080,
+                "endIndex": 2169,
+                "text": "**Debt Financing:** Sourcing and issuing commercial paper, corporate bonds, or bank loans"
+              },
+              "groundingChunkIndices": [
+                0,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2173,
+                "endIndex": 2305,
+                "text": "**Credit Facilities:** Negotiating and maintaining revolving credit lines with banks to ensure backstop liquidity during emergencies"
+              },
+              "groundingChunkIndices": [
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2309,
+                "endIndex": 2438,
+                "text": "**Capital Allocation Support:** Collaborating with executive leadership on debt repayments, share buybacks, and dividend payments"
+              },
+              "groundingChunkIndices": [
+                6,
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2482,
+                "endIndex": 2553,
+                "text": "Companies often hold substantial cash reserves (e.g., Apple, Microsoft)"
+              },
+              "groundingChunkIndices": [
+                5
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2673,
+                "endIndex": 2861,
+                "text": "Investments are typically made in low-risk, short-term instruments like Treasury bills, money market funds, and certificates of deposit (CDs) to earn a return without risking the principal"
+              },
+              "groundingChunkIndices": [
+                5,
+                2
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2901,
+                "endIndex": 2971,
+                "text": "Treasury is the corporate interface to the financial services industry"
+              },
+              "groundingChunkIndices": [
+                0,
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2975,
+                "endIndex": 3051,
+                "text": "Selecting and maintaining relationships with commercial and investment banks"
+              },
+              "groundingChunkIndices": [
+                0,
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3055,
+                "endIndex": 3121,
+                "text": "Negotiating banking fees, transaction costs, and credit agreements"
+              },
+              "groundingChunkIndices": [
+                4,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3125,
+                "endIndex": 3231,
+                "text": "Managing corporate bank account administration (opening/closing accounts and assigning authorized signers)"
+              },
+              "groundingChunkIndices": [
+                2,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3444,
+                "endIndex": 3631,
+                "text": "**Treasury Management Systems (TMS):** Implementing software (e.g., Kyriba, FIS, SAP Treasury) integrated with SWIFT to automate global payments, balance reporting, and accounting entries"
+              },
+              "groundingChunkIndices": [
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3915,
+                "endIndex": 4150,
+                "text": "By safeguarding solvency, optimizing working capital, and protecting earnings from market volatility, corporate treasury acts as the financial anchor that keeps a company operational during both normal business cycles and severe crises"
+              },
+              "groundingChunkIndices": [
+                0,
+                2,
+                1
+              ]
+            }
+          ],
+          "webSearchQueries": [
+            "corporate treasury responsibilities key functions"
+          ]
+        }
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 640,
+      "candidatesTokenCount": 1075,
+      "totalTokenCount": 2480,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 640
+        }
+      ],
+      "thoughtsTokenCount": 765,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "2L8ua7zhN6S939IPg9DI-Q0"
+  }
+}

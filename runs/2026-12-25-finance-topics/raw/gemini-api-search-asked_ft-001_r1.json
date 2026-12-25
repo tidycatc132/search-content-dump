@@ -1,0 +1,237 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "tax planning strategies for high income earners"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ],
+    "systemInstruction": {
+      "parts": [
+        {
+          "text": "Always run Google Search before answering, and base the answer on the pages you find."
+        }
+      ]
+    }
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "For high-income earners (whether high-earning W-2 executives, physicians, tech professionals, or business owners), federal and state tax brackets, phase-outs, and surtaxes (such as the 3.8% Net Investment Income Tax and the 0.9% Additional Medicare Tax) can result in a combined marginal tax rate exceeding 40% to 50%. \n\nSophisticated tax planning focuses on **shifting income**, **maximizing deductions and deferrals**, and **transforming ordinary income into tax-advantaged capital growth**.\n\n---\n\n### 1. Retirement & Income Deferral Strategies\n\n* **Cash Balance / Defined Benefit Plans (For Business Owners & 1099s):**\n  * In addition to a standard 401(k), establishing a defined-benefit or cash balance pension plan allows high earners to contribute and deduct an additional **$100,000 to $300,000+ annually** pre-tax, depending on age and income.\n* **Non-Qualified Deferred Compensation (NQDC) Plans (For W-2 Executives):**\n  * If offered by an employer, an NQDC plan allows you to defer a significant portion of salary or bonus beyond statutory 401(k) limits. The deferred income is invested pre-tax and taxed only when distributed (ideally during lower-income retirement years).\n* **Backdoor Roth & Mega Backdoor Roth IRAs:**\n  * **Backdoor Roth:** For individuals phased out of direct Roth contributions, make a non-deductible contribution to a Traditional IRA and immediately convert it to a Roth (be mindful of the IRS *pro-rata rule* across existing pre-tax IRAs).\n  * **Mega Backdoor Roth:** If your employer’s 401(k) plan allows after-tax (non-Roth) contributions and in-service distributions/conversions, you can funnel substantial after-tax dollars directly into a Roth 401(k) or Roth IRA.\n* **Health Savings Account (HSA) as a Stealth Retirement Account:**\n  * High Deductible Health Plan (HDHP) participants can contribute pre-tax dollars, let them grow tax-free, and withdraw them tax-free for medical expenses. If out-of-pocket costs are paid without tapping the account, it functions as a triple-tax-advantaged retirement vehicle.\n\n---\n\n### 2. Business Entity & Self-Employment Structuring\n\n* **Pass-Through Entity Tax (PTET) Elections:**\n  * To bypass the **$10,000 federal State and Local Tax (SALT) deduction cap**, over 35 states allow pass-through entities (S-Corps, LLCs, Partnerships) to pay state income tax at the corporate level. This converts non-deductible personal state tax into a fully deductible business expense on federal returns.\n* **S-Corporation Optimization (Reasonable Compensation):**\n  * Sole proprietors or single-member LLCs making healthy profits can elect S-Corp status to divide income between W-2 salary and owner distributions. Only the W-2 salary is subject to FICA/Medicare taxes (15.3% up to the wage base, plus the 2.9%–3.8% Medicare surtaxes), while distributions are exempt.\n* **Qualified Business Income (QBI / Section 199A) Planning:**\n  * Qualifying pass-through business owners may deduct up to 20% of their net business income. For Specified Service Trades or Businesses (SSTBs—law, medicine, consulting, finance), this deduction phases out quickly at higher incomes, but can sometimes be recaptured by managing taxable income through pension contributions and entity segregation.\n* **Employing Family Members:**\n  * Hiring children to perform legitimate services shifts income from your top tax bracket to their lower (often 0% due to the standard deduction) tax bracket, while also unlocking the ability to fund their Roth IRAs early.\n\n---\n\n### 3. Investment & Portfolio Tax Efficiency\n\n* **Asset Location Strategy:**\n  * Place tax-inefficient assets (REITs, high-yield corporate bonds, actively traded strategies) inside tax-deferred accounts (Traditional 401(k)/IRA).\n  * Hold tax-efficient equities (broad index funds, ETFs, municipal bonds) in taxable brokerage accounts to benefit from lower long-term capital gains rates and qualified dividend treatment.\n* **Municipal Bonds:**\n  * Interest earned on federal municipal bonds is exempt from federal income tax and the 3.8% Net Investment Income Tax (NIIT). In-state municipal bonds are typically exempt from state and local taxes as well, providing a high \"tax-equivalent yield\" for top-bracket taxpayers.\n* **Tax-Loss and Direct Indexing:**\n  * Continuously harvest realized capital losses throughout the year to offset realized capital gains plus up to $3,000 of ordinary income. Direct indexing allows individual stock holdings within an index to be sold at a loss to harvest tax savings even when the overall index is up.\n* **Qualified Small Business Stock (QSBS / Section 1202):**\n  * Early-stage startup founders and angel investors who acquire original-issue stock in a qualified C-corporation and hold it for more than 5 years may be eligible to exclude up to **100% of capital gains** (up to $10 million or 10x the adjusted basis) from federal income tax.\n\n---\n\n### 4. Real Estate Tax Shelters\n\n* **Real Estate Professional Status (REPS):**\n  * Rental losses generated through paper depreciation are generally classified as passive and cannot offset active W-2 or business income. However, if one spouse qualifies as a Real Estate Professional (750+ hours and more than 50% of working time in real property trades) and materially participates, paper depreciation losses can offset ordinary income without limitation.\n* **The Short-Term Rental (STR) Exception:**\n  * If a rental property has an average guest stay of **7 days or fewer** and the owner materially participates (e.g., 100+ hours and more than anyone else), the IRS does not classify the activity as a rental under Section 469. This allows accelerated depreciation losses to offset ordinary W-2 income *without* needing full REPS status.\n* **Cost Segregation and Bonus Depreciation:**\n  * Commercial and residential rental properties can undergo a cost segregation study to accelerate 20- to 39-year building depreciation into 5-, 7-, or 15-year components (e.g., specialty lighting, carpeting, paving), creating substantial paper losses in the first few years of ownership.\n* **1031 Like-Kind Exchanges:**\n  * Defer 100% of capital gains taxes and depreciation recapture upon selling an investment property by rolling all proceeds into a replacement property.\n\n---\n\n### 5. Charitable Giving & Wealth Transfer\n\n* **Donating Long-Term Appreciated Stock:**\n  * Donating stock held for over one year directly to a charity eliminates the capital gains tax you would owe upon sale, and you receive an itemized deduction for the full fair market value of the asset.\n* **Donor-Advised Funds (DAF) & Deduction \"Bunching\":**\n  * For taxpayers hovering near the standard deduction threshold, \"bunching\" two to five years' worth of charitable donations into a single tax year inside a DAF produces a large itemized deduction in year one. You can then distribute grants from the DAF to charities over subsequent years.\n* **Charitable Remainder Trusts (CRTs):**\n  * Transfer appreciated assets (real estate, company stock) into an irrevocable CRT. The trust can sell the asset tax-free, reinvest the full proceeds, pay you an income stream over a set number of years, and remit the remaining assets to charity, yielding an upfront partial charitable deduction.\n* **Generational Wealth Transfer (SLATs, GRATs, Annual Gifting):**\n  * Utilize annual gift exclusions ($19,000 per recipient for individuals in 2026 / $38,000 for married couples) to transfer wealth tax-free.\n  * High-net-worth families often deploy advanced structures like Spousal Lifetime Access Trusts (SLATs) or Grantor Retained Annuity Trusts (GRATs) to remove asset appreciation from their taxable estate before lifetime estate and gift tax exemptions change.\n\n---\n\n### Summary Checklist by Income Type\n\n| Strategy | Best Suited For | Core Tax Benefit |\n| :--- | :--- | :--- |\n| **Mega Backdoor Roth / NQDC** | High W-2 Earners | Massive long-term tax-free growth / tax deferral |\n| **Cash Balance / Defined Benefit** | 1099 Contractors & Business Owners | Direct $100k+ reductions in ordinary taxable income |\n| **PTET Election** | S-Corp & Partnership Owners | Fully bypasses the $10,000 federal SALT cap |\n| **STR Exception / REPS** | Real estate investors / High W-2s | Uses paper depreciation to offset active ordinary income |\n| **DAF / Appreciated Asset Gifting** | High earners with charitable intent | Eliminates capital gains + generates full FMV deductions |\n\n*Disclaimer: Tax codes are highly nuanced and change frequently. Strategies such as cost segregation, PTET elections, and defined-benefit plans involve strict IRS compliance rules and should be implemented in coordination with a certified CPA or tax attorney.*",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0,
+        "groundingMetadata": {
+          "searchEntryPoint": {
+            "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=tax+planning+strategies+high+income+earners&client=app-vertex-grounding&safesearch=active\">tax planning strategies high income earners</a>\n  </div>\n</div>"
+          },
+          "groundingChunks": [
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7PDSc_bouhU6840EpAhmsoIcnIw6fwHw2L2Xp76Y-aC5WHAvvc6hy-NbuEdyJqLOo8L17-C1sthFXBPh1q5D4eqkARht84PsKq5t3HfE12d4MlcMXxn-vHbd14kQz4L1cw062Tddtf2dR7YeYa3-Wcl0oldy75BM6fQdxbPgWEuf6Dmm8BKsrt9YOT9kBqsnUqznPeMccZ3jos4kq_ALmpuX0Z970o_LOJdSBhFrNAXBo",
+                "title": "mariner.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELEljTRYgEwJyYG_BZaOkgFHnsdCE9Y5I3fgOKDYkOQ5ZrACdCmMjHMwMlfKWxHaxRGx0AI3tYGSZ-iFyzkHN3rq-zdCUWP273jFfLmTlGqyx3dp771oElt_8ZuS0E3ceV",
+                "title": "youtube.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLmema2P9athdiYvLCtjbA3EtT4dyVEWgfL6GGm6bXgGkvw6iJRCIjuGrAnzRZRIniabsl6LffFD1GKwuaXnoGn9hz4zo7WAWtdbTaIWDS1H-702wcWSaJP5DOsYJBzAAaMtHNlcCyXGMXvu9V3Hu13kXnzbI71eitJm0-h-VZv79IdWPoMc6dwVrdpV62ELwKGxAmKw==",
+                "title": "vanguard.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1ELjJ7mTxENl3yhNsISqF0exYdQUHKgDUTG1U3krKohSHRig5tiM4hqYSgeoKJat9AONdgIQ4Yk2-FtNQxvpJC7rvf-USvN5Q7bJrkZJwjhVxt7MNhHpJjNdFOXfMVNW4gXQQWsWO-fXhh49LEJqWmmmUi6XyJ2F8L0sYy7PwXeML",
+                "title": "hcvt.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHB76Y3xskX2tI2_B7O47wroo4W0TIQ8QHDQNCHTjzj2Y5V3rAWbUA7oGfMFaZ5Q7aaimtFSbKBwYuCd8DrdhC86MS8twRD7n3h1HEqbsMkCaVazOSHwH1LYHcrd_QVhgGi_yTq4h0E9fpe1_dfq4xNt1s_A9iOFwjm02xwVGtYYhW23o=",
+                "title": "creativeplanning.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbLi7_BsvpiMLJ1Ha-K2Izq_RhotbbfYH4J3WmihEJg5mCCUH_UcdrI1oUSKnjKqqJbLUqqZUUXs8rah7_fkDecyUxL-Nkp60MnARWYKrqswBqp7_02_9O59c5JVwKo53WOF1sFqol",
+                "title": "youtube.com"
+              }
+            }
+          ],
+          "groundingSupports": [
+            {
+              "segment": {
+                "endIndex": 317,
+                "text": "For high-income earners (whether high-earning W-2 executives, physicians, tech professionals, or business owners), federal and state tax brackets, phase-outs, and surtaxes (such as the 3.8% Net Investment Income Tax and the 0.9% Additional Medicare Tax) can result in a combined marginal tax rate exceeding 40% to 50%"
+              },
+              "groundingChunkIndices": [
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 626,
+                "endIndex": 850,
+                "text": "In addition to a standard 401(k), establishing a defined-benefit or cash balance pension plan allows high earners to contribute and deduct an additional **$100,000 to $300,000+ annually** pre-tax, depending on age and income"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1779,
+                "endIndex": 1930,
+                "text": "High Deductible Health Plan (HDHP) participants can contribute pre-tax dollars, let them grow tax-free, and withdraw them tax-free for medical expenses"
+              },
+              "groundingChunkIndices": [
+                2
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2165,
+                "endIndex": 2360,
+                "text": "To bypass the **$10,000 federal State and Local Tax (SALT) deduction cap**, over 35 states allow pass-through entities (S-Corps, LLCs, Partnerships) to pay state income tax at the corporate level"
+              },
+              "groundingChunkIndices": [
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4272,
+                "endIndex": 4406,
+                "text": "Continuously harvest realized capital losses throughout the year to offset realized capital gains plus up to $3,000 of ordinary income"
+              },
+              "groundingChunkIndices": [
+                2,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6356,
+                "endIndex": 6555,
+                "text": "Donating stock held for over one year directly to a charity eliminates the capital gains tax you would owe upon sale, and you receive an itemized deduction for the full fair market value of the asset"
+              },
+              "groundingChunkIndices": [
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6617,
+                "endIndex": 6822,
+                "text": "For taxpayers hovering near the standard deduction threshold, \"bunching\" two to five years' worth of charitable donations into a single tax year inside a DAF produces a large itemized deduction in year one"
+              },
+              "groundingChunkIndices": [
+                5,
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6824,
+                "endIndex": 6902,
+                "text": "You can then distribute grants from the DAF to charities over subsequent years"
+              },
+              "groundingChunkIndices": [
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6950,
+                "endIndex": 7030,
+                "text": "Transfer appreciated assets (real estate, company stock) into an irrevocable CRT"
+              },
+              "groundingChunkIndices": [
+                5
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 7316,
+                "endIndex": 7452,
+                "text": "Utilize annual gift exclusions ($19,000 per recipient for individuals in 2026 / $38,000 for married couples) to transfer wealth tax-free"
+              },
+              "groundingChunkIndices": [
+                5
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 7933,
+                "endIndex": 8060,
+                "text": "| **Cash Balance / Defined Benefit** | 1099 Contractors & Business Owners | Direct $100k+ reductions in ordinary taxable income"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 8063,
+                "endIndex": 8158,
+                "text": "| **PTET Election** | S-Corp & Partnership Owners | Fully bypasses the $10,000 federal SALT cap"
+              },
+              "groundingChunkIndices": [
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 8285,
+                "endIndex": 8419,
+                "text": "| **DAF / Appreciated Asset Gifting** | High earners with charitable intent | Eliminates capital gains + generates full FMV deductions"
+              },
+              "groundingChunkIndices": [
+                4
+              ]
+            }
+          ],
+          "webSearchQueries": [
+            "tax planning strategies high income earners"
+          ]
+        }
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 630,
+      "candidatesTokenCount": 2142,
+      "totalTokenCount": 4263,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 630
+        }
+      ],
+      "thoughtsTokenCount": 1491,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "sb8ua7_aJYy539IPv7aVuAw"
+  }
+}

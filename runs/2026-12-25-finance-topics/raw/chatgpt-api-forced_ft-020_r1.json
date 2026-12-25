@@ -1,0 +1,288 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "m&a due diligence checklist",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_0b5dc3a8fd7e2f41006b2ebf2ee1ec87d185857230a3bae8b5",
+    "object": "response",
+    "created_at": 1798225710,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1798225767,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "ws_0b5dc3a8fd7e2f41006b2ebf2fb16c87d1817bf95cb42f3baa",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "M&A due diligence checklist legal financial tax commercial operations ESG cybersecurity 2026"
+          ],
+          "query": "M&A due diligence checklist legal financial tax commercial operations ESG cybersecurity 2026",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.wolterskluwer.com/en/expert-insights/creating-an-ma-due-diligence-checklist"
+            },
+            {
+              "type": "url",
+              "url": "https://www.businessinitiative.org/mergers-and-acquisitions/due-diligence/checklist/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.bdemerson.com/article/m-a-due-diligence-checklist"
+            },
+            {
+              "type": "url",
+              "url": "https://www.riskeducation.org/wp-content/uploads/2024/10/SRSA_Sample_Due_Diligence_Checklist_.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.venable.com/-/media/files/publications/2026/03/due-diligence-in-corporate-transactions-final-pdf.pdf#page=39"
+            },
+            {
+              "type": "url",
+              "url": "https://blog.acquire.com/due-diligence-checklist-for-buying-a-business/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.bdemerson.com/article/private-equity-due-diligence"
+            },
+            {
+              "type": "url",
+              "url": "https://legal.thomsonreuters.com/blog/mergers-and-acquisitions-due-diligence-guide/"
+            },
+            {
+              "type": "url",
+              "url": "https://duedilio.com/ma-due-diligence-checklist-a-step-by-step-guide/"
+            },
+            {
+              "type": "url",
+              "url": "https://molfar.com/news-posts/m-a-due-diligence-checklist"
+            },
+            {
+              "type": "url",
+              "url": "https://tcmglaw.com/assets/pdfs/M%26ADueDiligenceChecklist.pdf?_rsc=q8a1z#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.diligent.com/resources/blog/mergers-acquisitions-due-diligence-checklist"
+            },
+            {
+              "type": "url",
+              "url": "https://www.aliasintelligence.com/blogs/red-flags-missed-in-pre-deal-due-diligence"
+            },
+            {
+              "type": "url",
+              "url": "https://www.papermark.com/blog/m-and-a-due-diligence-checklist"
+            },
+            {
+              "type": "url",
+              "url": "https://www.wolterskluwer.com/en/expert-insights/creating-an-ma-due-diligence-checklist?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://blog.acquire.com/due-diligence-checklist-for-buying-a-business/?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://legal.thomsonreuters.com/blog/mergers-and-acquisitions-due-diligence-guide/?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://duedilio.com/ma-due-diligence-checklist-a-step-by-step-guide/?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.diligent.com/resources/blog/mergers-acquisitions-due-diligence-checklist?utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0b5dc3a8fd7e2f41006b2ebf3145dc87d197ab940bd050be1b",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrLr9nWSlmWG_oONkBc1_JxcQ9IQ38mSjNhI2IlwuJLeMiJu7NYUDxgXqLb-5eduYuaFgUUWkAs8zE5en95_hzIkGbR_cMA5f3fKUSGVreOr3E7LhZa0Migy9ECcvZupHBqZLJpiwID8dUkgjNSAYZo5pP0twSJKD0OgREkVpm4nq82bcYguEu1vjxh7wEq4F9iDDZ6a4_-2XcIqos1zTmugY7G_U7gWw4HausiobPkOKdQvULPAes8289-JJ-VQSzdNUAxFK9SoowrQbZXZwm_R5ECLXMj4b10C7jM_CSoBPVLlGQjILyhRaHQNZeruBZ6vUZ9wQpQhI-mFCaSVaXqncaSj6hIf0c2z7KqdIQtfLWnN9IUSO8Rb0vyNPCIT-jgNjqQKBco3-SqBaokYWqTfe3Cp4bYYUV3bnBylsIdvTxBdgtZ2IXVdR3Wvc0L-IvG3k72nZa0uqqFXZhRqhiMgrrzoVLRAGzyaYpkdddZKCRVr-lFM8NDga5uvPBdVpiBRm9_4G-lbSIhJjzF5N5f1gFL17B57ghUrNZGWesdprznWSUoiKerqJutBd3vIGMUdF7Y0V7DXCfoiCccicI3oGyi0xFylx2X2h3dLiqXpaJecAznRCvpNE55bZfOMGDnkr3UOBiwp2VnSc1ad4LypA73i8md9Iq7VjaBnYwQkWZYh69piLQ8A5cjiGdWZlVaj-o-dA0qK0ZumMbpHdWZj7e5fjgUj7IE_DHVF_1cBM4f06DAzlx7thI-MzwvOoEqieT7wbO176qmaDfjBO_fQbZXlFBklbGJHtmdvSMT043dy1Ckx_1m2hYSn9ShuoaJGQvGeCDoGgcSbIIX1ROMPrdZshUJgOcemEzg2eSCrSjoPV8c7ZI5lS_Os-y4VsBcw77F6awpUb0sbULYUmSSjixAmomntl6UQZCW6soxEYN4cUtiyid83PBaOSwUxtuNBdYl7FaM3wym3NRshQsglP0IRHGL_OOqg-WowRTwALuUYwewcqJ5-94y33vwlyjD9WUd0_fpaF74luTW67W35hDOgDEFieTtxBYAJgHEGMT4vbiTiri5sOlaNiSFm0NOSpXcdqAsR8IhM3LDGHm36Ynqvxx8D9J_Z9HHDOrw4h0F8RE-7J9hLBYuhSklMbwuim8q07Nr3WmPTk5GE77llx4VxNoGFAlnXHYgmPq88o1ZjGCou58hX_gmTUjJ8wQb1VUyC-DW3kiRX0uUMjyPfBRPOfd5xT8s14mvbed3OHXq0corbJW5OLFdoSiw4ez96RmyG-nKjJ9lJ2SbCAU70my0LUahSllFozHmZ7mU0BvLlDlDQg55CgOgRw2bDQj-W7ILgj1F_JlfNWn6JmfbQMLn9Jv9XEwtLEib7jwPnALSf9WjCkGYioYIEE4389rXWbiSaX6gQIhLoNpYkaNMUQQgOhtoeh9CWwNE4bBdzQPMoh91ZbCJkYJXz-ShokRFk3HgVYn6kEdYly_H0frsZgYdHjGZ_-3GgP0Y6uUPaKCuX-iUyUuTK6ZC7o5ylBwOKI7V8uTINH5F_Jpr4kB8OaWbQTJuKt2a9jz0R1FKVulK5-JRhwton0KkQCQy19-YH_46XQFv4pMrLdwkGxx9u_yvf8NFqJWyGnnIo0cE74u_7Ax_SFPWPRhBc3OvrGtoRTagKXyF_NAzwdVQjGy3WllmMPFJjl7H3gEYyPS54kKcInv3a7sv4DPmZ0vZDcH0COF10knkpZGustqZkw4AE36QPewLwIwGW1XCKTgfET24ghMWFpYO433dQg-B4XBYh1Ue9t8DoG9qVoRAHoN2HQ7crkLDotWsYdidGsFsx08b8jNPt9dYlfurnclPWP71EemZPec26fxByGf6zeMAMdAztXORk8hDZHJjsqtmwMAfZKftm8dtiM8BDKTwwe00H8LysTA3Iawl1GrbiLbY-2fEWRQzFgapwhghV7NPxYkxnGvyONf2_qzNhvYIOfNyfWKCCdlU3RrU_4a-FfwOc3Iasr7Q_olc1JrB8CUHhyuRJySp_46_c4tAVoQSvIXvFXzijbr0DHxxxoylepgK30GtpYOuRn_XsWLnkYtowxoGb5X0rp25kiZzl54Erglj-P_lJ4ck64PTbReGdF3D_OLxqhs_45zBjAObAMNV5Zt9bfPrvhC7F8JZdPOZ_tzXhVHEulRREzHfI9qZ03J9WgkFqjnd0pYoMbw7bLsExxcRbZvKdJwN3-Z2Zk1E39Ymq4ZEYz3OPPQfXuDF53TeaxOPgODN4ch6QhHb-JYV_CHj412F1SODO1hngVj3H5SScaXoIgAlinABxPRFbmuRK8i8CsjR5hjEQ7QFH-rTOwQio6IQ38AksgK5vCJW05gCzp7fTve5cmCpVQOtoCfj8XUJl5IyOgR8jpNDgESIYTrxSTYOprFwK12tUOg3IAuGCbl6rpvaw8X3RzUOA6X_qOYZ1lmVjsd80EKjrBFrD47_Bkttbe6YrR0KGhWdkwsAmTf0sLb3NmGIKVwCkhXeLZTEByjYdpgBgMpYK99jNKSAoZB2BN5fyTV90-0izPU11NUFv7xhVsAY4cbd3M-SFONzpecreFOZQWGIlCax-as3nd1p13HHpfmGJqcB42ZR7luATzQp7RnyWCs4NaIX8tKFtqcrD83sK4ve9DDbKyqh5Kakf14HLI5MTuJ3asVUQ2ONTmKcCbgS5nsZ-DbSdYcvXBDs-U00VbpSBpvpfQsZxmLDlCBAkpuROPdUnQU0yS0PuMfGVs8RDGvNkKCl6DDx9dIhHJYEa6QRcwtigW-bFU3Tls9WYHK-OkZc3qc01q_VBr6z0FEo2794QEDDwkddEXrG7YtaQzeI78VjxG-KGxgXwjk-6JLPzAiNoxOpHpu-sZ7PRgDd5NwGIRO4ImM51trGTaZavF0R74L3IfW3U6xNRWgRTzLkcMRDBV4kh2AH-EKC4qx54TlOXMS-zwTg4UA_UJj-tJkV0L_iRmF3b0iSZYsDofUWrcTDM9iyDRL",
+        "summary": []
+      },
+      {
+        "id": "msg_0b5dc3a8fd7e2f41006b2ebf31cf5487d1b5fd15c8aafef23a",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 657,
+                "start_index": 529,
+                "title": "M&A checklist to navigate due diligence  | Wolters Kluwer",
+                "url": "https://www.wolterskluwer.com/en/expert-insights/creating-an-ma-due-diligence-checklist?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2833,
+                "start_index": 2722,
+                "title": "Due Diligence Checklist for Buying a Business: What Really Matters",
+                "url": "https://blog.acquire.com/due-diligence-checklist-for-buying-a-business/?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 5467,
+                "start_index": 5336,
+                "title": "Legal due diligence guide for public and private deals",
+                "url": "https://legal.thomsonreuters.com/blog/mergers-and-acquisitions-due-diligence-guide/?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 6659,
+                "start_index": 6554,
+                "title": "M&A Due Diligence Checklist: Workstreams & Documents",
+                "url": "https://duedilio.com/ma-due-diligence-checklist-a-step-by-step-guide/?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 7922,
+                "start_index": 7794,
+                "title": "M&A checklist to navigate due diligence  | Wolters Kluwer",
+                "url": "https://www.wolterskluwer.com/en/expert-insights/creating-an-ma-due-diligence-checklist?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 11332,
+                "start_index": 11212,
+                "title": "A comprehensive guide to M&A due diligence with a 20-point checklist",
+                "url": "https://www.diligent.com/resources/blog/mergers-acquisitions-due-diligence-checklist?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 14124,
+                "start_index": 14019,
+                "title": "M&A Due Diligence Checklist: Workstreams & Documents",
+                "url": "https://duedilio.com/ma-due-diligence-checklist-a-step-by-step-guide/?utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "Below is a **practical M&A due diligence checklist** you can use for a buy-side acquisition review. Tailor it by industry, deal structure — stock purchase, asset purchase, merger — and target size. A good checklist should cover legal, financial, tax, operational, commercial, HR, technology/cybersecurity, regulatory, ESG/environmental, insurance, and integration risks. Recent M&A diligence guides emphasize tailoring the checklist to the target’s industry, ownership structure, transaction type, and buyer’s investment thesis. ([wolterskluwer.com](https://www.wolterskluwer.com/en/expert-insights/creating-an-ma-due-diligence-checklist?utm_source=openai))\n\n---\n\n# M&A Due Diligence Checklist\n\n## 1. Corporate / Organizational\n\n- Articles or certificate of incorporation / organization  \n- Bylaws, operating agreement, partnership agreement  \n- Shareholder agreements, investor rights agreements, voting agreements  \n- Capitalization table  \n- List of shareholders, members, option holders, warrant holders  \n- Board and shareholder minutes / written consents  \n- Good standing certificates  \n- Foreign qualification registrations  \n- Subsidiaries and ownership structure  \n- Prior M&A, divestitures, reorganizations, or recapitalizations  \n- Required approvals for transaction  \n- Related-party transactions  \n- Powers of attorney  \n- Organizational chart  \n\n**Key diligence questions:**\n\n- Does the seller have clear authority to sell?\n- Are there minority holders or consent rights that could block closing?\n- Are there outstanding options, warrants, SAFEs, convertibles, or phantom equity?\n- Are all subsidiaries properly formed and in good standing?\n\n---\n\n## 2. Financial Due Diligence\n\n- Audited financial statements, if available  \n- Unaudited monthly financial statements for last 24–36 months  \n- Trial balances  \n- General ledger detail  \n- Quality of earnings report  \n- Revenue by product, customer, geography, and channel  \n- Gross margin analysis  \n- EBITDA adjustments / add-backs  \n- Balance sheets  \n- Cash flow statements  \n- Budget vs. actual results  \n- Financial projections and assumptions  \n- Accounts receivable aging  \n- Accounts payable aging  \n- Inventory detail and valuation  \n- Working capital analysis  \n- Debt schedule  \n- Off-balance-sheet liabilities  \n- Capital expenditure history  \n- Fixed asset register  \n- Bank statements  \n- Internal control procedures  \n- Auditor letters / management letters  \n- Accounting policies  \n- Revenue recognition policy  \n- Customer refunds, credits, chargebacks, and rebates  \n\nFinancial diligence should verify performance, liabilities, working capital needs, and whether management’s stated EBITDA and growth story are supported by actual records. ([blog.acquire.com](https://blog.acquire.com/due-diligence-checklist-for-buying-a-business/?utm_source=openai))\n\n**Key diligence questions:**\n\n- Is revenue recurring, project-based, seasonal, or one-time?\n- Are EBITDA add-backs legitimate?\n- Are margins sustainable?\n- Is working capital sufficient post-closing?\n- Are there hidden liabilities or aggressive accounting policies?\n- Are projections supported by contracts, backlog, pipeline, or market data?\n\n---\n\n## 3. Tax Due Diligence\n\n- Federal, state, local, and foreign tax returns  \n- Sales and use tax filings  \n- Payroll tax filings  \n- VAT / GST filings, if applicable  \n- Tax audits, notices, disputes, settlements  \n- Net operating losses and limitations  \n- Transfer pricing documentation  \n- Tax sharing or tax indemnity agreements  \n- Employment tax classification issues  \n- Independent contractor classifications  \n- Nexus analysis by jurisdiction  \n- Property tax filings  \n- R&D tax credit documentation  \n- Tax elections  \n- Deferred tax assets and liabilities  \n- Unpaid tax liabilities  \n- Transaction tax consequences  \n\n**Key diligence questions:**\n\n- Has the target filed all required tax returns?\n- Are there unpaid taxes, penalties, or interest?\n- Does the target have sales tax nexus in jurisdictions where it has not filed?\n- Are contractors potentially misclassified as employees?\n- Are NOLs usable after the transaction?\n- Will the structure create transfer taxes, withholding taxes, or successor liability?\n\n---\n\n## 4. Legal Due Diligence\n\n- Material contracts  \n- Customer agreements  \n- Supplier agreements  \n- Distribution / reseller agreements  \n- Joint venture agreements  \n- Partnership agreements  \n- Franchise agreements  \n- Licensing agreements  \n- Loan agreements  \n- Security agreements  \n- Guarantees  \n- Leases  \n- Purchase orders  \n- Standard terms and conditions  \n- Change-of-control clauses  \n- Anti-assignment clauses  \n- Exclusivity obligations  \n- Most-favored-nation clauses  \n- Non-compete / non-solicit obligations  \n- Confidentiality agreements  \n- Indemnification obligations  \n- Termination rights  \n- Litigation history  \n- Threatened claims  \n- Settlement agreements  \n- Government investigations  \n- Compliance policies  \n- Permits and licenses  \n- Regulatory correspondence  \n\nLegal diligence focuses on identifying hidden liabilities, contract restrictions, litigation exposure, regulatory problems, and consents required for closing. Change-of-control and anti-assignment provisions are especially important because they can affect whether key contracts transfer or remain valid after the transaction. ([legal.thomsonreuters.com](https://legal.thomsonreuters.com/blog/mergers-and-acquisitions-due-diligence-guide/?utm_source=openai))\n\n**Key diligence questions:**\n\n- Which contracts require consent before closing?\n- Can major customers or suppliers terminate because of the deal?\n- Are there pending or threatened lawsuits?\n- Are indemnity obligations capped or uncapped?\n- Are permits transferable?\n- Are there regulatory approvals required?\n\n---\n\n## 5. Commercial Due Diligence\n\n- Market size and growth analysis  \n- Competitive landscape  \n- Customer segmentation  \n- Customer concentration  \n- Customer retention and churn  \n- Revenue by customer  \n- Top customer contracts  \n- Customer satisfaction / NPS data  \n- Win-loss analysis  \n- Sales pipeline  \n- Backlog  \n- Pricing model  \n- Discounting practices  \n- Renewal rates  \n- Sales cycle length  \n- Sales productivity  \n- Channel partner performance  \n- Competitive differentiation  \n- Product roadmap  \n- Market share  \n- Brand reputation  \n- Customer interviews  \n- Lost customer analysis  \n\nCommercial diligence tests the buyer’s investment thesis, including market demand, customer quality, competitive position, and whether forecasted growth is realistic. ([duedilio.com](https://duedilio.com/ma-due-diligence-checklist-a-step-by-step-guide/?utm_source=openai))\n\n**Key diligence questions:**\n\n- Are customers loyal or easily replaceable?\n- Is revenue concentrated in a few customers?\n- Is growth driven by market demand or temporary factors?\n- Are prices sustainable?\n- Are projections backed by signed contracts or speculative pipeline?\n- How vulnerable is the company to competitors?\n\n---\n\n## 6. Operations Due Diligence\n\n- Business process documentation  \n- Key operating metrics / KPIs  \n- Manufacturing processes  \n- Capacity utilization  \n- Facilities  \n- Equipment  \n- Maintenance records  \n- Supply chain structure  \n- Key suppliers  \n- Supplier concentration  \n- Vendor contracts  \n- Logistics and distribution  \n- Inventory management  \n- Quality control procedures  \n- Product returns  \n- Warranty claims  \n- Procurement practices  \n- Outsourced operations  \n- Business continuity plans  \n- Disaster recovery plans  \n- Operational bottlenecks  \n- Scalability assessment  \n- Integration requirements  \n\nOperational diligence evaluates whether the business can continue delivering after closing and whether its processes, systems, suppliers, and facilities can support the buyer’s plan. ([wolterskluwer.com](https://www.wolterskluwer.com/en/expert-insights/creating-an-ma-due-diligence-checklist?utm_source=openai))\n\n**Key diligence questions:**\n\n- Can operations scale?\n- Are there single-source suppliers?\n- Are facilities adequate?\n- Are key processes documented or dependent on specific individuals?\n- Are there quality, warranty, or return problems?\n- What operational investments are needed post-closing?\n\n---\n\n## 7. Human Resources / Employee Matters\n\n- Employee census  \n- Organizational chart  \n- Employment agreements  \n- Offer letters  \n- Independent contractor agreements  \n- Compensation schedules  \n- Bonus plans  \n- Commission plans  \n- Equity incentive plans  \n- Severance arrangements  \n- Change-in-control payments  \n- Retention agreements  \n- Employee handbook  \n- HR policies  \n- Benefits plans  \n- Retirement plans  \n- Health and welfare plans  \n- PTO / vacation liabilities  \n- Labor union agreements  \n- Works council issues, if applicable  \n- Immigration / work authorization documentation  \n- Employee claims or disputes  \n- Harassment / discrimination claims  \n- Misclassification risks  \n- Key employee dependency  \n- Management assessment  \n- Culture assessment  \n\n**Key diligence questions:**\n\n- Who are the key employees?\n- Will they stay after closing?\n- Are there change-in-control bonuses or severance obligations?\n- Are contractors properly classified?\n- Are compensation and benefits competitive?\n- Are there unresolved employee claims?\n\n---\n\n## 8. Intellectual Property\n\n- Patents  \n- Patent applications  \n- Trademarks  \n- Trademark applications  \n- Copyrights  \n- Trade secrets  \n- Domain names  \n- Social media accounts  \n- Software code ownership  \n- Invention assignment agreements  \n- Employee IP assignment agreements  \n- Contractor IP assignment agreements  \n- Open-source software usage  \n- IP licenses in  \n- IP licenses out  \n- Joint development agreements  \n- R&D agreements  \n- Confidentiality agreements  \n- IP disputes  \n- Freedom-to-operate analysis  \n- Data ownership rights  \n- AI model / training data rights, if relevant  \n\n**Key diligence questions:**\n\n- Does the company own the IP it uses?\n- Did all employees and contractors assign inventions?\n- Are there open-source license risks?\n- Are there restrictions on commercializing the IP?\n- Is core technology licensed from third parties?\n- Are there pending IP disputes?\n\n---\n\n## 9. Technology / Cybersecurity / Data Privacy\n\n- IT systems inventory  \n- Software applications  \n- Cloud infrastructure  \n- Source code repositories  \n- System architecture diagrams  \n- Cybersecurity policies  \n- Access control policies  \n- Identity and access management  \n- Privileged account controls  \n- Security audits  \n- Penetration tests  \n- Vulnerability scans  \n- Incident response plans  \n- Past security incidents  \n- Data breach history  \n- Backup procedures  \n- Disaster recovery plans  \n- Encryption practices  \n- Logging and monitoring  \n- Vendor security reviews  \n- Data processing agreements  \n- Privacy policies  \n- GDPR / CCPA / state privacy compliance, if applicable  \n- Data retention policies  \n- Customer data handling practices  \n- AI governance policies, if applicable  \n\nCybersecurity diligence is now a standard M&A workstream and usually includes review of data protection practices, breach history, vulnerability management, identity controls, backups, and incident response readiness. ([diligent.com](https://www.diligent.com/resources/blog/mergers-acquisitions-due-diligence-checklist?utm_source=openai))\n\n**Key diligence questions:**\n\n- Has the company suffered a data breach?\n- Are systems secure and scalable?\n- Does the company comply with applicable privacy laws?\n- Are backups reliable and tested?\n- Are critical systems dependent on unsupported software?\n- Could cyber risks affect valuation or require special indemnities?\n\n---\n\n## 10. Regulatory / Compliance\n\n- Industry licenses  \n- Permits  \n- Certifications  \n- Regulatory filings  \n- Compliance policies  \n- Code of conduct  \n- Anti-bribery / anti-corruption policies  \n- FCPA / UK Bribery Act compliance, if applicable  \n- Sanctions screening procedures  \n- Export control compliance  \n- Import compliance  \n- Government contracts  \n- Healthcare, financial services, insurance, telecom, defense, or energy regulations, if applicable  \n- Product safety compliance  \n- Consumer protection compliance  \n- Advertising and marketing compliance  \n- Environmental compliance  \n- Data protection compliance  \n- Whistleblower complaints  \n- Internal investigations  \n- Government inquiries  \n- Consent decrees or settlement orders  \n\n**Key diligence questions:**\n\n- Is the target properly licensed?\n- Has it received regulatory warnings or fines?\n- Are there industry-specific approvals required?\n- Does the deal require antitrust or foreign investment review?\n- Are compliance policies actually followed?\n\n---\n\n## 11. Real Estate\n\n- Owned real property  \n- Leased real property  \n- Lease agreements  \n- Amendments and side letters  \n- Landlord consents  \n- Title reports  \n- Surveys  \n- Zoning compliance  \n- Easements  \n- Environmental reports  \n- Property tax records  \n- Maintenance obligations  \n- Subleases  \n- Security deposits  \n- Renewal options  \n- Purchase options  \n- Liens or encumbrances  \n\n**Key diligence questions:**\n\n- Are leases assignable?\n- Are facilities sufficient for post-closing operations?\n- Are there environmental issues?\n- Are there major deferred maintenance obligations?\n- Are landlord consents needed?\n\n---\n\n## 12. Environmental / ESG\n\n- Environmental permits  \n- Environmental audits  \n- Phase I / Phase II environmental reports  \n- Hazardous materials records  \n- Waste disposal records  \n- Emissions records  \n- Remediation obligations  \n- Environmental claims  \n- OSHA / workplace safety records  \n- Sustainability reports  \n- ESG policies  \n- Supplier ESG compliance  \n- Human rights / forced labor policies  \n- Conflict minerals compliance, if applicable  \n- Climate-related risks  \n- Community impact issues  \n\nEnvironmental diligence is especially important when the target owns or operates real property, manufactures products, handles hazardous materials, or operates in regulated industries. ([duedilio.com](https://duedilio.com/ma-due-diligence-checklist-a-step-by-step-guide/?utm_source=openai))\n\n**Key diligence questions:**\n\n- Are there contamination or remediation liabilities?\n- Are environmental permits current?\n- Are there workplace safety violations?\n- Are ESG claims accurate and supportable?\n- Could environmental liabilities survive closing?\n\n---\n\n## 13. Insurance\n\n- Insurance policies  \n- D&O coverage  \n- General liability  \n- Product liability  \n- Cyber insurance  \n- E&O / professional liability  \n- Property insurance  \n- Workers’ compensation  \n- Employment practices liability  \n- Auto / fleet coverage  \n- Claims history  \n- Loss runs  \n- Policy exclusions  \n- Coverage limits  \n- Deductibles / self-insured retentions  \n- Tail coverage requirements  \n- R&W insurance considerations  \n\n**Key diligence questions:**\n\n- Are insurance limits adequate?\n- Are there exclusions that matter to the transaction?\n- Are there uncovered claims?\n- Is tail coverage needed?\n- Will reps and warranties insurance exclude known risks?\n\n---\n\n## 14. Debt, Liens, and Financing\n\n- Debt agreements  \n- Loan documents  \n- Security agreements  \n- Guarantees  \n- Intercreditor agreements  \n- Promissory notes  \n- Convertible notes  \n- Lines of credit  \n- Equipment financing  \n- Capital leases  \n- UCC filings  \n- Liens  \n- Covenant compliance  \n- Defaults or waivers  \n- Payoff letters  \n- Consent requirements  \n- Change-of-control provisions  \n\n**Key diligence questions:**\n\n- What debt must be repaid at closing?\n- Are there liens on assets?\n- Are there covenant defaults?\n- Are lender consents required?\n- Are guarantees or security interests released at closing?\n\n---\n\n## 15. Customers, Suppliers, and Third Parties\n\n- Top customer list  \n- Top supplier list  \n- Customer concentration analysis  \n- Supplier concentration analysis  \n- Customer contracts  \n- Supplier contracts  \n- Service-level agreements  \n- Purchase orders  \n- Vendor onboarding policies  \n- Termination rights  \n- Pricing terms  \n- Rebates and discounts  \n- Disputes  \n- Renewal history  \n- Customer credit risk  \n- Supplier reliability  \n- Channel partner agreements  \n\n**Key diligence questions:**\n\n- What percentage of revenue comes from the top 5 or 10 customers?\n- Can key customers terminate after closing?\n- Are supplier relationships stable?\n- Are there pricing concessions or margin pressure?\n- Are any relationships informal or undocumented?\n\n---\n\n## 16. Products and Services\n\n- Product list  \n- Service descriptions  \n- Product roadmap  \n- Product profitability  \n- Warranty terms  \n- Product liability claims  \n- Product recalls  \n- Customer complaints  \n- Regulatory approvals  \n- Certifications  \n- Development pipeline  \n- End-of-life products  \n- R&D spend  \n- Maintenance obligations  \n- Support obligations  \n\n**Key diligence questions:**\n\n- Which products drive profitability?\n- Are there warranty or recall risks?\n- Are products compliant with applicable standards?\n- Is the roadmap credible?\n- Are support obligations properly reserved?\n\n---\n\n## 17. Litigation and Disputes\n\n- Pending litigation  \n- Threatened litigation  \n- Arbitration matters  \n- Mediation matters  \n- Demand letters  \n- Settlement agreements  \n- Judgments  \n- Injunctions  \n- Government investigations  \n- Employee claims  \n- Customer disputes  \n- Supplier disputes  \n- IP disputes  \n- Tax disputes  \n- Product liability claims  \n- Insurance claims  \n\n**Key diligence questions:**\n\n- What is the realistic exposure?\n- Are reserves adequate?\n- Are there recurring types of claims?\n- Could litigation affect closing or valuation?\n- Should special indemnities or escrows be required?\n\n---\n\n## 18. Antitrust / Competition / Foreign Investment\n\n- Competitor relationships  \n- Market share data  \n- Pricing practices  \n- Exclusivity arrangements  \n- Non-compete provisions  \n- Non-solicit provisions  \n- Distribution restrictions  \n- HSR analysis, if U.S. transaction  \n- Foreign investment review, if applicable  \n- CFIUS analysis, if U.S. national security implications  \n- Gun-jumping protocols  \n- Clean team requirements  \n\n**Key diligence questions:**\n\n- Does the transaction trigger antitrust filings?\n- Are there problematic exclusivity or pricing arrangements?\n- Are buyer and seller competitors?\n- Are clean team procedures needed?\n- Are foreign investment approvals required?\n\n---\n\n## 19. Transaction-Specific Issues\n\n- Asset vs. stock deal implications  \n- Required consents  \n- Closing conditions  \n- Regulatory approvals  \n- Purchase price adjustments  \n- Working capital peg  \n- Earnout terms  \n- Escrow / holdback  \n- Indemnity caps and baskets  \n- Special indemnities  \n- Representation and warranty insurance  \n- Transition services agreement  \n- Non-compete agreement  \n- Non-solicit agreement  \n- Employment / consulting agreements with sellers  \n- Rollover equity terms  \n- Financing conditions  \n- Closing deliverables  \n\n**Key diligence questions:**\n\n- What issues affect purchase price?\n- What risks need indemnity protection?\n- What consents are closing conditions?\n- Is an escrow or purchase price adjustment needed?\n- What post-closing transition support is required?\n\n---\n\n## 20. Integration Planning\n\n- Day-one readiness plan  \n- Integration team  \n- Communication plan  \n- Customer communication strategy  \n- Employee communication strategy  \n- Systems integration plan  \n- Finance integration plan  \n- HR integration plan  \n- Legal entity rationalization  \n- Vendor consolidation  \n- Branding plan  \n- Cultural integration  \n- Synergy plan  \n- Cost savings assumptions  \n- Revenue synergy assumptions  \n- TSA requirements  \n- Integration budget  \n- 30/60/90-day plan  \n\n**Key diligence questions:**\n\n- What must be ready on day one?\n- Which systems need to be integrated?\n- Which employees are critical to retain?\n- Are synergy assumptions realistic?\n- Are there stranded costs?\n- Is a transition services agreement needed?\n\n---\n\n# Red Flags to Watch For\n\n- Customer concentration above acceptable threshold  \n- Missing financial statements or inconsistent accounting  \n- Aggressive revenue recognition  \n- Unexplained EBITDA add-backs  \n- Undisclosed debt or liens  \n- Weak internal controls  \n- Material contracts with anti-assignment or change-of-control restrictions  \n- Unresolved tax liabilities  \n- Sales tax nexus exposure  \n- Pending litigation or regulatory investigations  \n- Poor IP assignment documentation  \n- Heavy reliance on founders or a few key employees  \n- Uninsured or underinsured risks  \n- Data privacy or cybersecurity gaps  \n- Unsupported forecasts  \n- High employee turnover  \n- Supplier concentration  \n- Expiring permits or licenses  \n- Environmental liabilities  \n- Unclear ownership of software, data, or technology  \n- Related-party transactions on non-market terms  \n\n---\n\n# Suggested Data Room Structure\n\n1. Corporate  \n2. Financial  \n3. Tax  \n4. Legal / Contracts  \n5. Customers / Sales  \n6. Suppliers / Vendors  \n7. HR / Benefits  \n8. IP / Technology  \n9. Cybersecurity / Privacy  \n10. Real Estate  \n11. Regulatory / Compliance  \n12. Environmental / ESG  \n13. Insurance  \n14. Debt / Liens  \n15. Litigation  \n16. Operations  \n17. Products / Services  \n18. Integration / TSA  \n19. Transaction Documents  \n20. Management Q&A / Diligence Tracker  \n\n---\n\n# Short Form: Core M&A Diligence Checklist\n\nIf you only need the essentials, focus on:\n\n- Corporate authority and cap table  \n- Three years of financial statements  \n- Quality of earnings  \n- Debt, liens, and working capital  \n- Tax filings and exposures  \n- Material contracts  \n- Customer concentration  \n- Supplier concentration  \n- Litigation  \n- Regulatory compliance  \n- IP ownership  \n- Technology and cybersecurity  \n- Employee and benefit obligations  \n- Real estate and environmental exposure  \n- Insurance coverage  \n- Required consents  \n- Integration risks  \n- Purchase price adjustments and indemnities  \n\nThis is a general checklist, not legal, tax, or accounting advice. For an actual transaction, have M&A counsel, tax advisors, accountants, and subject-matter specialists tailor the list to the target and deal structure."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 8360,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 4362,
+      "output_tokens_details": {
+        "reasoning_tokens": 74
+      },
+      "total_tokens": 12722
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

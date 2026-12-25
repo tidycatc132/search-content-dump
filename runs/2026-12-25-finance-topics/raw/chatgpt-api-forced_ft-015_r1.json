@@ -1,0 +1,251 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "How do financial advisory services help individuals and business owners, and how are advisors paid?",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_07b4069ebebe5a4c006b2ebf24333c87d19fbeaf6625c5b226",
+    "object": "response",
+    "created_at": 1798225700,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1798225721,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "ws_07b4069ebebe5a4c006b2ebf2548e087d194a58cc8a3f1aab2",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "SEC investor bulletin how investment advisers are paid fees commissions fiduciary"
+          ],
+          "query": "SEC investor bulletin how investment advisers are paid fees commissions fiduciary",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-planning/roth-conversions-for-high-income-earners"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/investing/wealth-management/charitable-giving-strategies-for-overnight-millionaires"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/estate-planning/estate-planning-steps-every-us-expat-parent-should-take"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/401ks/check-your-401k-before-the-new-year"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-planning/essential-year-end-wealth-moves-for-uncertain-times"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/personal-finance/charity/how-to-make-charitable-giving-more-meaningful"
+            },
+            {
+              "type": "url",
+              "url": "https://www.investor.gov/introduction-investing/getting-started/working-investment-professional/investment-advisers"
+            },
+            {
+              "type": "url",
+              "url": "https://reports.adviserinfo.sec.gov/crs/crs_300139.pdf#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://reports.adviserinfo.sec.gov/crs/crs_330289.pdf#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/relationship-summaries-form-crs-or-form-adv-part-3-investor-bulletin"
+            },
+            {
+              "type": "url",
+              "url": "https://reports.adviserinfo.sec.gov/crs/crs_170674.pdf#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/newsroom/speeches-statements/speech-clayton-2018-05-02"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/comments/s7-07-18/s70718-4185450-172630.pdf#page=11"
+            },
+            {
+              "type": "url",
+              "url": "https://www.investor.gov/introduction-investing/getting-started/working-investment-professional/investment-advisers?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/newsroom/speeches-statements/speech-clayton-2018-05-02?utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_07b4069ebebe5a4c006b2ebf26a76487d198f7bc3b10c33b8f",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrLr85pn-qLGGI2r35noXNmaC61Ux51O9JnY6WKD42r8Mp-pHtGYXr0MOz-R_3-EyN_Z9BrIQLK6svJUjerv2IO6DcL5FtXvNYJOGEr9go4Oj-i_VmL-0XQMA6tQmwyde7_CG_8x5DWKfgEx1Iz5JVwU6HuFe7kknzL3VoKvETkdXUsguGC_0SHdxw-NjKSbug5Je50i6Ji_RyW-EDVN01k8Z5U54Vg8BqNQATwXGkcrOCBy4S8BoJSYVxDSOpe2NjVp50PsiidJrWpJMerT8ExUqdnDA2bhIL6lOIEBBn1yo1Kuzfign0cmKC5vE66g70nMJ9C6a_yIvOwEEG2K6Yebn1RJSWLM0Aa-Fi-0yh7dLHEQKd_K5qmm-8BPPh-6T2i6gSEc61sJ9BmJTL7gmyXirn9DX6aNCCEu3N_s39kZH5G9y2cn4u59OrfAEJGcLEOrsJeJoCQvJD-Pj0Sx_vAPs1Tx0TPcq__SxxVxzxEOC-EjlIN7DyVFtdIXMlOnDGCTYC5BMUsTTXrrJTbRlFGJdnwp3-4Ejx-y3Ck5cGu9kzKMkq1oFMg4s84BBZDWLSNPmaDdjsIL-yf-DX8sPJDg3E_htcUQPlnywWRZU-6suye8xPP9YLx0R9xJ7mk_IroY4RpFdtn-tgNJvX_tfKvGn6VtKsav-fV8SjhUEEyMl_YMGnoqiJeidzqI-BwCXrtlvdglc3UMfchpbbN7dz769olemoYaKDRAoDaZEj5P0v5-tmgF8VM7yj-6zv_Js9SLjtS_SRTNYqf5R4zr7XHvsL_4HPjOkOEBCIBAPvh88DXd7zFrRA98_F71CGdBrLhpVvAbZ6gVmHc-uftLqBcQOHaEBU4z-8mHw60t0dqFjcydKGQptnS8WeBlMJwKaePY_ljHLq3UZQclRG_IUgejEDWYS9hhZqp0lar5Ozl_8EssygJ1jyjEqMgQhuUZsNz64OfjFytEahcriSsrTP7jhGBRa3sXDwyKL5SEsvetjJO9AfEutvbRTNzbPHbU1O4-1c8MQxgM7dcb6L3e9PMuK9zeER01cOgCzJkbgCmmXU26KhCSV_yUYZFpMP2YSSpEsNJ_oeRV20MZMa8lOwa_p1NhZpIHWp_NJnmDax0IO2XoTfVFFTBhY9gJNO6W9JeZFFz1VfxTsc7kIu962QjgqhED2MEvWpd6588GV9Tef5bS5tUWwkjAyYVZBf-c4SnuiX11AK9bsb9nnxfGZWzzBvP12xRfwQw3qvYnyUh3a7xS9x9HdlV_QuOtj0mFcUvQipH3JW05pvD-9TUQVWQDMrpQBWcjrAJGTrRhTK9gmZKnstfzkcaHaHRA1TyzEWElFvJ9PB3NsTRBQUawbgb6KlS8EyZ8hxqwphSk__MqnVVVHWGZCGKLIeQVkAAHKUpoALzrmBXJBwc5Gc_Ft7GlbxKXddk97UCq-nd6wkS5oNFZvZ-njmBs7qlYntESQhYRhXMA9p2nS_maEh1tnjLIwkZuz2Hhx46zq1EUaprwrST2x25ui28-9ZoeOvPTtoad1B1pmamxqsPmQIDSORO6KjY_68T6klLZKMZfY0nDUylW01TbS_6mRF_4M2GZVHDqP8uZWuDTFtixSGh4ynYRjQ781qmZhRLmA60CVswWgxWV33WNy-b2vo6SxURixyQjoGJW200ls8Y-YvNv9pM9CbBN-DVEyJeOpRfYYE5nMd6uIzV32CNcrcxiM5tyNpyJlhodRwrlpJ-yXmRRLtJ0Dj43WQ9VZXgPhPFm1Muv9jyRrDoTlOpMyZKemDtPHqHjzBeJY9ZcDwOUZqgYqENOki5Cq9E9xp2-mCMVE0mfunUpS4HyDSPHJDyyTTn92QyVMBjlTOm_G3s-Sfm2-vR0WzxBZHXKtJLLk67LZUaCucC8o7I0Kt45orsVXHZe4ddzE3TAfOoAd_8kCy7-y4QnUvSr-khyR7Otlpr4uhk7S8jBQnIUGIeCH0wmEoRd-gSt7e82yMcJW_YzhEo2lOIU0Br8SM9nFPbi7e_5rz1BxdGjzffbiV_7dvYxvRqN2LjLHo749FUmzndiTQB5OfpAZdvhYp-xLD-MbQW6tdgPjaWFe3ft2PE1UeMa1GhQfVjzB5Fh-nLGGc1MdUQ_HOAvnSBHq-qLmVeNR5xzyVBVeXtK5svtn_zJRY9oPjtNlobTPYZblTV9lgDe3hJt8BruVxhJhjR_VrRneFwTHA8IWAPQjhk3DcfdiaevpMsjUBJ8ACGqJqDvhq389_97rpLRyp8PjaOthQrjDbk156nsWy8oYu66kohkcwK8S3dQ_EEg5FJ2Qi_-wBQ7Kf_xvCwUqgC_M-SNJQYXZNTS5YA8gH-yvXvcmBoP-OP6JZZpru1_QmtpwbyqC5eUBa_CA96-VQLvfa_D_7WGWEsyXi8K2ciMfR5E9onzXMo9UUz6e1YnMXR1XiIBus8psAe3pw45wiNFWWB8Zh7aIb35HDVm3biPNMdjBQV2gOqxDJEqkCujpng4qAJrt3SNjV5nKTpvqVShrzRLMBL8hWIKENSBE9fFq-v0OXS6IfWPgVSevHaWn9WOya48IPW_5Y1rU7e2SrY_2XqyLwNxZelSr20ehUhTax2nLLDxcmnYV6-rL-i4VCwgHghrMUXbnS98-lYf6Ikcitqi9ubt528hRwfX8OA9dXZYxbv-CABJ9WxRyNroaXtk-FcBJ9OasiAUxnxGORvkSgzXtFNHoF-wmifr5UbnEPhLLdPFZYGIq4BnnNG1TuBeZN1RD6MfSV4gTq832cVDdzNd_CAlxJMXlQiwuv-jL7C_xa6L4rEu0guaKpyYXIwxHNnA5JnvQBUjj1kAyyAUN1ycFkmV-p6N5VPsCj7WxfFmekB0cBDAbgRBjG8HTE4z6kzLYhIku84FqGjL8dFSl5wBx6fU5IvBRTtyRc4Yp0NCL-iSnWwuUGTJIoe8QfRTtkFXCwrSFDOUP34lmPwdow8hi3SvZNS3s3hBcGRYAsuS11CQy8nK-RTbLIRbprUXC-y6ToUvMNwTSvYBARwubPrnHJCR_agUQ3s2r69siKTLN_Iuuq__XNgS8dYXTBUgk-vvVchMsKU8tmpz4Zn57ktT0r0VVvpzLfFHmYTKZuTDFPv7PhGhwztdjaceBhYj6xazIKA--BtvZB89Y9AsHX2bq0LCV5jQX3_h__ZNE=",
+        "summary": []
+      },
+      {
+        "id": "msg_07b4069ebebe5a4c006b2ebf2727dc87d1a6284551b7892a6f",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 1595,
+                "start_index": 1444,
+                "title": "Investment Advisers | Investor.gov",
+                "url": "https://www.investor.gov/introduction-investing/getting-started/working-investment-professional/investment-advisers?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 3614,
+                "start_index": 3463,
+                "title": "Investment Advisers | Investor.gov",
+                "url": "https://www.investor.gov/introduction-investing/getting-started/working-investment-professional/investment-advisers?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 5078,
+                "start_index": 4973,
+                "title": "SEC.gov | The Evolving Market for Retail Investment Services and Forward-Looking Regulation — Adding Clarity and Investor Protection while Ensuring Access and Choice",
+                "url": "https://www.sec.gov/newsroom/speeches-statements/speech-clayton-2018-05-02?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 6790,
+                "start_index": 6639,
+                "title": "Investment Advisers | Investor.gov",
+                "url": "https://www.investor.gov/introduction-investing/getting-started/working-investment-professional/investment-advisers?utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "Financial advisory services help people make coordinated decisions about **money, investments, taxes, risk, retirement, and legacy planning**. For business owners, they often add a second layer: coordinating the owner’s **personal finances** with the needs, risks, and value of the business.\n\n## How advisors help individuals\n\nA financial advisor may help with:\n\n- **Goal setting and financial planning:** turning goals like buying a home, retiring, paying for college, or supporting family into a plan.\n- **Investment management:** building and maintaining portfolios aligned with risk tolerance, time horizon, tax situation, and cash-flow needs.\n- **Retirement planning:** estimating retirement income needs, Social Security timing, pension decisions, IRA/401(k) strategy, and withdrawal planning.\n- **Tax-aware planning:** coordinating investment choices, account types, charitable giving, capital gains, and retirement distributions with a tax professional.\n- **Insurance and risk management:** reviewing life, disability, long-term care, property/casualty, and liability coverage.\n- **Estate and legacy planning:** coordinating with attorneys on wills, trusts, beneficiary designations, and wealth transfer.\n- **Behavioral coaching:** helping clients avoid emotional decisions during market volatility.\n\nInvestment advisers are generally required to act in the client’s best interest and not put their own interests ahead of the client’s. ([investor.gov](https://www.investor.gov/introduction-investing/getting-started/working-investment-professional/investment-advisers?utm_source=openai))\n\n## How advisors help business owners\n\nBusiness owners often have more complex planning needs because their wealth, income, taxes, and risk may be concentrated in the business. Advisors may help with:\n\n- **Cash-flow planning:** separating personal and business cash needs.\n- **Retirement plans for the business:** evaluating SEP IRAs, SIMPLE IRAs, solo 401(k)s, 401(k) plans, profit-sharing plans, or cash balance plans.\n- **Tax coordination:** working with CPAs on entity structure, owner compensation, deductions, retirement contributions, and timing of income.\n- **Business succession planning:** preparing for sale, transfer to family, key employee buyout, or management transition.\n- **Business valuation and exit planning:** helping estimate how much the business needs to be worth to support the owner’s personal financial goals.\n- **Key-person and buy-sell planning:** coordinating insurance and agreements to protect owners, partners, and families.\n- **Concentration risk management:** planning around the fact that much of the owner’s net worth may be tied to one illiquid asset—the business.\n- **Employee benefits:** helping design retirement plans, executive benefits, insurance benefits, and financial wellness programs.\n\n## How financial advisors are paid\n\nAdvisors can be paid in several ways. The payment model matters because it can create different incentives and conflicts of interest.\n\n### 1. Assets under management fee — “AUM”\n\nThis is one of the most common models. The advisor charges a percentage of the assets they manage for you, often billed quarterly. For example, if an advisor charges 1% annually on a $1,000,000 portfolio, the annual advisory fee would be $10,000.\n\nThe SEC notes that advisory fees are often based on the value of assets held in the account, though clients may also pay other account, trading, or product-level costs. ([investor.gov](https://www.investor.gov/introduction-investing/getting-started/working-investment-professional/investment-advisers?utm_source=openai))\n\n**Potential conflict:** The advisor earns more as managed assets increase, which may influence advice about paying down debt, buying real estate, or keeping money outside the advisory account.\n\n### 2. Flat fee or retainer\n\nThe advisor charges a fixed amount, such as $3,000, $7,500, or $15,000 per year, depending on complexity.\n\n**Good for:** clients who want planning help but may not want investment management tied to account size.\n\n**Potential conflict:** The advisor may have an incentive to standardize service or retain clients even when fewer services are needed.\n\n### 3. Hourly fee\n\nThe advisor charges by the hour, similar to an attorney or CPA.\n\n**Good for:** one-time questions, second opinions, or DIY investors.\n\n**Potential conflict:** The advisor may have an incentive to spend more time, though this is usually transparent.\n\n### 4. Project-based fee\n\nThe advisor charges a fixed fee for a defined project, such as a retirement plan, business sale analysis, equity compensation review, or estate-planning coordination.\n\n**Good for:** people who need targeted advice rather than ongoing management.\n\n### 5. Commissions\n\nSome financial professionals are paid when they sell a product, such as insurance, annuities, mutual funds, or certain investment products. Broker-dealers often receive compensation through transaction-based commissions. ([sec.gov](https://www.sec.gov/newsroom/speeches-statements/speech-clayton-2018-05-02?utm_source=openai))\n\n**Potential conflict:** The advisor may have an incentive to recommend products that pay higher commissions.\n\n### 6. Fee-based\n\n“Fee-based” usually means the advisor can receive both client-paid fees and commissions. This is different from “fee-only.”\n\n**Potential conflict:** There may be multiple compensation sources, so it is important to ask exactly how the advisor is paid.\n\n### 7. Fee-only\n\n“Fee-only” generally means the advisor is paid only by the client—not by commissions from product sales.\n\n**Potential benefit:** This can reduce product-sales conflicts, though it does not eliminate all conflicts.\n\n## Important questions to ask an advisor\n\nBefore hiring an advisor, ask:\n\n1. **Are you a fiduciary at all times?**\n2. **How are you paid—AUM, flat fee, hourly, commission, or a combination?**\n3. **Do you receive commissions, referral fees, revenue sharing, or incentives from third parties?**\n4. **What services are included in the fee?**\n5. **What additional costs will I pay—fund expenses, custodian fees, trading costs, insurance charges, or platform fees?**\n6. **Do you specialize in people like me—business owners, retirees, executives, physicians, young families, etc.?**\n7. **Will you coordinate with my CPA and attorney?**\n8. **Where can I review your regulatory record?**\n\nInvestors can review an advisor’s registration and disciplinary history using SEC and FINRA-related tools, and firms offering services to retail investors generally provide a relationship summary describing services, fees, conflicts, and disciplinary information. ([investor.gov](https://www.investor.gov/introduction-investing/getting-started/working-investment-professional/investment-advisers?utm_source=openai))\n\n## Bottom line\n\nA good financial advisor helps individuals and business owners make better, more coordinated financial decisions. The best fit depends on your complexity, assets, business situation, and whether you need investment management, planning, tax coordination, exit planning, or all of the above. Just as important as the services is understanding **how the advisor is paid**, because compensation affects incentives."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 8427,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 1480,
+      "output_tokens_details": {
+        "reasoning_tokens": 83
+      },
+      "total_tokens": 9907
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

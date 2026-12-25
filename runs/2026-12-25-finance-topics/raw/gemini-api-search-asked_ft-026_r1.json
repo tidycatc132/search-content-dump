@@ -1,0 +1,382 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "enterprise risk management framework"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ],
+    "systemInstruction": {
+      "parts": [
+        {
+          "text": "Always run Google Search before answering, and base the answer on the pages you find."
+        }
+      ]
+    }
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "An **Enterprise Risk Management (ERM) framework** is a structured, organization-wide approach used to identify, assess, manage, and monitor risks and opportunities. Unlike traditional risk management—which often handles risks in isolated \"silos\" (e.g., finance handling credit risk, IT handling cyber risk)—ERM provides a unified language and methodology to evaluate how interconnected risks affect strategic business objectives.\n\n---\n\n### 1. Core Components of an ERM Framework\n\nMost modern ERM systems are organized around five foundational pillars:\n\n1. **Governance & Culture**\n   * **Tone from the Top:** Establishes executive and board-level oversight of risk.\n   * **Roles and Responsibilities:** Often organized using the **Three Lines Model**:\n     * *1st Line (Operations/Business units):* Own and manage day-to-day risks.\n     * *2nd Line (Risk & Compliance functions):* Oversee, design frameworks, and challenge risk assessments.\n     * *3rd Line (Internal Audit):* Provides independent assurance to the board.\n   * **Risk Culture:** Encourages transparency, ethical conduct, and prompt escalation of issues.\n\n2. **Strategy & Objective-Setting (Risk Appetite)**\n   * **Risk Appetite:** Formally articulates how much and what types of risk an organization is willing to accept to pursue its strategic goals.\n   * **Strategic Alignment:** Ensures risk discussions happen during business planning, rather than as an afterthought.\n\n3. **Risk Identification & Assessment**\n   * **Identification:** Discovering emerging threats and vulnerabilities across operational, financial, cyber, geopolitical, legal, and reputational domains.\n   * **Evaluation & Scoring:** Assessing both **likelihood** (probability) and **impact** (severity).\n   * **Inherent vs. Residual Risk:** Measuring the risk level *before* any controls are applied (inherent) versus the risk level remaining *after* controls and mitigations are in place (residual).\n\n4. **Risk Response & Treatment**\n   Organizations decide how to handle each evaluated risk based on cost, appetite, and capability:\n   * **Mitigate (Reduce):** Implement controls, processes, or technologies to lower likelihood or impact.\n   * **Avoid:** Terminate or decline activities that exceed tolerable risk levels.\n   * **Transfer (Share):** Shift the financial burden through insurance, hedging, or third-party contracts.\n   * **Accept (Tolerate):** Acknowledge the risk and retain it when mitigation costs outweigh the benefits.\n\n5. **Monitoring, Reporting & Continuous Review**\n   * **Risk Registers:** Central repositories tracking identified risks, their scores, assigned owners, and action plans.\n   * **Key Risk Indicators (KRIs):** Leading metrics monitored regularly to warn of approaching risk thresholds.\n   * **Board & Executive Dashboards:** Providing timely, consolidated risk profiles for executive decision-making.\n\n---\n\n### 2. Leading Industry ERM Standards\n\nOrganizations rarely build an ERM framework from scratch; they typically adopt or adapt established global models:\n\n| Framework | Origin / Primary Focus | Key Characteristics |\n| :--- | :--- | :--- |\n| **COSO ERM** *(2017: Integrating with Strategy and Performance)* | US-based (Committee of Sponsoring Organizations) | Organized into 5 components and 20 principles. Deeply ties risk management directly to business strategy, performance, and board governance. Widely adopted by public corporations, financial institutions, and internal audit groups. |\n| **ISO 31000:2018** *(Risk management — Guidelines)* | International Organization for Standardization (Global) | Built around **Principles**, a **Framework** (leadership, design, implementation, evaluation), and a **Process**. Highly versatile, scalable, and practical across private, public, and non-profit sectors globally. |\n| **NIST RMF** *(SP 800-37)* | US National Institute of Standards and Technology | Specialized for managing information security, privacy, and technology supply-chain risks. Often embedded within the broader enterprise framework for tech governance. |\n\n*(Note: Organizations commonly use **ISO 31000** for the operational workflow/process and **COSO** for board-level strategic alignment and internal controls).*\n\n---\n\n### 3. The Continuous ERM Lifecycle\n\nA functional ERM program operates on a continuous feedback loop:\n\n```\n  ┌────────────────────────────────────────────────────────┐\n  │                                                        │\n  ▼                                                        │\n[1. Context & Objectives] ──► [2. Identify Risks]          │\n                                      │                    │\n                                      ▼                    │\n[4. Response / Treatment] ◄── [3. Assess & Quantify]       │\n        │                                                  │\n        ▼                                                  │\n[5. Monitor, Report & Improve] ────────────────────────────┘\n```\n\n1. **Context & Scope:** Understand internal capabilities, external market conditions, and regulatory environments.\n2. **Identification:** Surface events that could jeopardize strategic objectives.\n3. **Assessment:** Quantify risks via standard risk matrices or quantitative models (e.g., Monte Carlo simulations, Value at Risk).\n4. **Action:** Apply treatments and assign accountable risk owners.\n5. **Review:** Track changes in risk posture and feed learnings back into future planning.\n\n---\n\n### 4. Key Benefits of Implementing ERM\n\n* **Eliminates Silos:** Establishes a common risk vocabulary across disparate divisions (e.g., HR, Engineering, Treasury).\n* **Better Capital and Resource Allocation:** Prioritizes investment toward areas of greatest strategic vulnerability or highest return on risk.\n* **Proactive Resilience:** Shifts corporate culture from \"firefighting\" unexpected events to anticipating and preparing for market, operational, or cyber shocks.\n* **Stakeholder & Regulatory Confidence:** Delivers structured evidence to regulators, investors, credit rating agencies, and board committees that leadership actively manages uncertainty.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0,
+        "groundingMetadata": {
+          "searchEntryPoint": {
+            "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=enterprise+risk+management+framework+components+coso+iso+31000&client=app-vertex-grounding&safesearch=active\">enterprise risk management framework components coso iso 31000</a>\n  </div>\n</div>"
+          },
+          "groundingChunks": [
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFijXkQgW_1HSVTrPmZDYg8OUxU3dH2BflpeBvazkDvA1j2kdwiOaqTPaQHtvHt3s285ReUtMa0tBShGBDM7T0OkYlrUMf3YVbg_nZL3saQTGAek9MkJ8_TPOpgJ1E3nzh4hwW-fzx6Tl9-03zMbzvM9cI3Oj1t4IDxcCrSqylUhi8OelPO5Uz5U6FXpibo3RZl8lt5gPo=",
+                "title": "goremy.ai"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVSfqvunhUTwgHVo9Rigcr3HKPp-5Ln9AnhKLgCbso3P3Jkp4Y-g-znAO_kcFrNUk-8JyxkaQh4NwbbnEy6j70n-e3c_sPMxLblpX23eJYHjxuS2ErAZ63nsY5NA0OKeTm4UXG2ptNkSu5b59HYqYD9Z8vJG0vGOCv",
+                "title": "managetax.ie"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDOH6GunPsnxO6C3EcxBwUcpY8byvYA8-jM6B4FrYFvZdK8qT0pNxM3Maj6prbI-M9gK1N-hrn7JraRxPygPzHi4ChpCL6Upd2GvZaw40UecAZPwPOBid3pjmo4HNYW_OiJAf7dbDtSXr60kf3oTbkkxKMyIN3L0nUL8PyzxDLVezkn3pd9rFdKzT9UwXh_jGUATo=",
+                "title": "techtarget.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcOT17WGvh5Ni1uF-0VhhzLIrLTiN73ANSanmJqczJCYTPvZfhRTnxNs59p1e-Xn8SJ6KHChTKr-pFX0-8aqIBXF5rkfZdJnyBD4a_8H8EOYETdJ-UMYeL_ZuBAHtLcgVEQmD9BlOTgfiBbvnO_jYD",
+                "title": "aexantis.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHkiZPghQBSd0d1ur6B0Hy5KoRlO25NSL0DG7PYlqRt08NMs-i7mlZXHHQeBCMSTE4cSf3Bc89PsFu598qwbBg97K7tu-sLuEuft1K0oPIyaIBByA3sg3uOOicy7IPYK7a6078RqrYqAULWA20AW_PlCw5Ox6HZrBfC",
+                "title": "cdgtraining.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEAbicq6YKj8UaBsuvIep4rS4G3JZok-6ZtQFEc7HKHh5T-Zu5ZNk12y33VBw5qsQHR0f2Er3j9br70GN5N75Bo5qe_-SxFTyyRncM56yod97zKUR7vez6N-Wv0_3fpudh",
+                "title": "youtube.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHI5b0skFl8YdYBuYBk_45UcfexTapkoN2pwMMovoKhF65YOt5f8KwcwFps2DPFh60VnP9GM7sYcU4yjfimQMhV_epm-oQVFXL2Uorf8MLiyXKPgYrDBGDy3wbdpqOT61VK",
+                "title": "clew.io"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGn8Up4hg11jjniQE3fsx297tcl0oQwkdH-e1GTUKckaJf4wjy2-LFwXfn7fz88zpFPYIg5pZ8Dp764-58ApGhvAM7VULU76naPmVOmxdpfjQhhZtq7rRa0N5HvfvLwxWmU",
+                "title": "youtube.com"
+              }
+            }
+          ],
+          "groundingSupports": [
+            {
+              "segment": {
+                "endIndex": 163,
+                "text": "An **Enterprise Risk Management (ERM) framework** is a structured, organization-wide approach used to identify, assess, manage, and monitor risks and opportunities"
+              },
+              "groundingChunkIndices": [
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 165,
+                "endIndex": 432,
+                "text": "Unlike traditional risk management—which often handles risks in isolated \"silos\" (e.g., finance handling credit risk, IT handling cyber risk)—ERM provides a unified language and methodology to evaluate how interconnected risks affect strategic business objectives"
+              },
+              "groundingChunkIndices": [
+                0,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 590,
+                "endIndex": 668,
+                "text": "**Tone from the Top:** Establishes executive and board-level oversight of risk"
+              },
+              "groundingChunkIndices": [
+                2
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1182,
+                "endIndex": 1320,
+                "text": "**Risk Appetite:** Formally articulates how much and what types of risk an organization is willing to accept to pursue its strategic goals"
+              },
+              "groundingChunkIndices": [
+                0,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1327,
+                "endIndex": 1440,
+                "text": "**Strategic Alignment:** Ensures risk discussions happen during business planning, rather than as an afterthought"
+              },
+              "groundingChunkIndices": [
+                0,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1488,
+                "endIndex": 1640,
+                "text": "**Identification:** Discovering emerging threats and vulnerabilities across operational, financial, cyber, geopolitical, legal, and reputational domains"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1647,
+                "endIndex": 1742,
+                "text": "**Evaluation & Scoring:** Assessing both **likelihood** (probability) and **impact** (severity)"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2534,
+                "endIndex": 2649,
+                "text": "**Risk Registers:** Central repositories tracking identified risks, their scores, assigned owners, and action plans"
+              },
+              "groundingChunkIndices": [
+                0,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2769,
+                "endIndex": 2877,
+                "text": "**Board & Executive Dashboards:** Providing timely, consolidated risk profiles for executive decision-making"
+              },
+              "groundingChunkIndices": [
+                0,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2924,
+                "endIndex": 3037,
+                "text": "Organizations rarely build an ERM framework from scratch; they typically adopt or adapt established global models"
+              },
+              "groundingChunkIndices": [
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3124,
+                "endIndex": 3241,
+                "text": "| **COSO ERM** *(2017: Integrating with Strategy and Performance)* | US-based (Committee of Sponsoring Organizations)"
+              },
+              "groundingChunkIndices": [
+                0,
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3124,
+                "endIndex": 3289,
+                "text": "| **COSO ERM** *(2017: Integrating with Strategy and Performance)* | US-based (Committee of Sponsoring Organizations) | Organized into 5 components and 20 principles"
+              },
+              "groundingChunkIndices": [
+                0,
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3291,
+                "endIndex": 3383,
+                "text": "Deeply ties risk management directly to business strategy, performance, and board governance"
+              },
+              "groundingChunkIndices": [
+                0,
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3385,
+                "endIndex": 3473,
+                "text": "Widely adopted by public corporations, financial institutions, and internal audit groups"
+              },
+              "groundingChunkIndices": [
+                5,
+                0,
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3477,
+                "endIndex": 3590,
+                "text": "| **ISO 31000:2018** *(Risk management — Guidelines)* | International Organization for Standardization (Global)"
+              },
+              "groundingChunkIndices": [
+                0,
+                6
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3477,
+                "endIndex": 3705,
+                "text": "| **ISO 31000:2018** *(Risk management — Guidelines)* | International Organization for Standardization (Global) | Built around **Principles**, a **Framework** (leadership, design, implementation, evaluation), and a **Process**"
+              },
+              "groundingChunkIndices": [
+                7,
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3707,
+                "endIndex": 3804,
+                "text": "Highly versatile, scalable, and practical across private, public, and non-profit sectors globally"
+              },
+              "groundingChunkIndices": [
+                0,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4061,
+                "endIndex": 4217,
+                "text": "*(Note: Organizations commonly use **ISO 31000** for the operational workflow/process and **COSO** for board-level strategic alignment and internal controls"
+              },
+              "groundingChunkIndices": [
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4264,
+                "endIndex": 4327,
+                "text": "A functional ERM program operates on a continuous feedback loop"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5166,
+                "endIndex": 5276,
+                "text": "**Context & Scope:** Understand internal capabilities, external market conditions, and regulatory environments"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5281,
+                "endIndex": 5358,
+                "text": "**Identification:** Surface events that could jeopardize strategic objectives"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5363,
+                "endIndex": 5490,
+                "text": "**Assessment:** Quantify risks via standard risk matrices or quantitative models (e.g., Monte Carlo simulations, Value at Risk)"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5495,
+                "endIndex": 5558,
+                "text": "**Action:** Apply treatments and assign accountable risk owners"
+              },
+              "groundingChunkIndices": [
+                0,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5563,
+                "endIndex": 5649,
+                "text": "**Review:** Track changes in risk posture and feed learnings back into future planning"
+              },
+              "groundingChunkIndices": [
+                7,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5700,
+                "endIndex": 5819,
+                "text": "**Eliminates Silos:** Establishes a common risk vocabulary across disparate divisions (e.g., HR, Engineering, Treasury)"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            }
+          ],
+          "webSearchQueries": [
+            "enterprise risk management framework components coso iso 31000"
+          ]
+        }
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 488,
+      "candidatesTokenCount": 1519,
+      "totalTokenCount": 2977,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 488
+        }
+      ],
+      "thoughtsTokenCount": 970,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "1r8ua9W-Fq7M_PUP1cnV6Ak"
+  }
+}

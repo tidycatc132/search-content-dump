@@ -1,0 +1,58 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "How does an IPO work and what role does the investment bank play at each stage?"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ],
+    "systemInstruction": {
+      "parts": [
+        {
+          "text": "Always run Google Search before answering, and base the answer on the pages you find."
+        }
+      ]
+    }
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "An **Initial Public Offering (IPO)** is the process through which a private company offers shares to the public for the first time, transitioning into a publicly traded company on a stock exchange (such as the NYSE or Nasdaq). \n\nBecause the regulatory, financial, and marketing hurdles are massive, companies hire **investment banks** (often organized into a \"syndicate\" led by one or more lead underwriters or \"bookrunners\") to shepherd them through the process.\n\nHere is a step-by-step breakdown of how an IPO works and the specific role the investment bank plays at each stage:\n\n---\n\n### Stage 1: The \"Bake-Off\" (Selecting the Underwriters)\nBefore the process begins, the company’s board of directors invites several investment banks to pitch their services. This competitive presentation is known in Wall Street parlance as a **bake-off** or **beauty contest**.\n\n* **Role of the Investment Bank:**\n  * **Presents the Pitch:** Banks pitch their proposed valuation of the company, target timeline, fee structure (typically 3%–7% of the total capital raised), research analyst capabilities, and expertise in the company's sector.\n  * **Structures the Syndicate:** The winning bank becomes the **lead underwriter** (or \"lead-left bookrunner\"), while other banks are selected as co-managers to form an underwriting syndicate to help distribute the shares.\n  * **Chooses Underwriting Structure:** The bank and issuer agree on the deal type, most commonly a **Firm Commitment** (where the bank commits to buying all the shares from the company and reselling them to investors, taking on the inventory risk) or, rarely for major deals, a **Best Efforts** agreement (where the bank only sells what it can without risk).\n\n---\n\n### Stage 2: Due Diligence & Regulatory Filing\nOnce selected, the investment bank works alongside corporate attorneys, auditors, and company executives to assemble the legal and financial disclosures required by market regulators (such as the U.S. Securities and Exchange Commission, or SEC).\n\n* **Role of the Investment Bank:**\n  * **Conducts Due Diligence:** The bank investigates the company’s financials, operations, legal history, competitive landscape, and risks to ensure the information provided to the public is accurate and to protect themselves from liability.\n  * **Drafts the Prospectus (Form S-1):** The bank helps write the registration statement (the **S-1** in the U.S.), which details the company’s business model, financial metrics, risk factors, governance, and how it plans to use the proceeds.\n  * **Submits Confidentially:** In many jurisdictions, banks help file drafts confidentially first, allowing the company to address regulatory comments and fine-tune figures away from public scrutiny.\n\n---\n\n### Stage 3: The Roadshow & Bookbuilding\nOnce regulatory clearance is granted and the preliminary prospectus (the \"Red Herring\") is issued, the company begins actively marketing the deal to prospective investors.\n\n* **Role of the Investment Bank:**\n  * **Organizes the Roadshow:** The bank schedules and coordinates meetings (both in-person and virtual) where the company’s executive management pitches the investment thesis to institutional investors (e.g., mutual funds, hedge funds, sovereign wealth funds, and pension funds).\n  * **Conducts Bookbuilding:** This is one of the bank’s most critical roles. The bank acts as the **bookrunner**, recording non-binding orders from institutions stating how many shares they are willing to buy and at what price.\n  * **Gauges Market Demand:** By analyzing the \"order book,\" the bank determines whether the deal is oversubscribed (demand exceeds supply) or undersubscribed, helping refine the target price range.\n\n---\n\n### Stage 4: Pricing & Allocation\nThe night before the stock begins trading, the company and the investment bank finalize the offer price and determine who gets shares.\n\n* **Role of the Investment Bank:**\n  * **Recommends the Offer Price:** Balancing the issuer's desire to raise the maximum amount of capital with the investors' desire for an attractive return, the bank sets the final share price. They often aim for an intentional modest \"IPO pop\" (a 10%–15% increase on day one) to reward early investors without shortchanging the company too much.\n  * **Allocates Shares:** The bank decides which institutional clients receive allocations. They typically prioritize long-term \"buy-and-hold\" investors (like large mutual funds) over short-term hedge funds that might quickly flip the stock for a profit. A small portion may also be routed to retail brokerages.\n\n---\n\n### Stage 5: Listing Day & Aftermarket Support\nThe morning of the IPO, shares debut on the public exchange and begin secondary trading among the broader investing public.\n\n* **Role of the Investment Bank:**\n  * **Market Making & Liquidity:** The bank acts as a market maker, facilitating buy and sell orders to ensure smooth and orderly trading during the initial hours.\n  * **Price Stabilization (The Greenshoe Option):** If selling pressure drives the share price below the initial offer price, the investment bank can step in to buy shares on the open market to support the price. They do this using the **overallotment option** (or \"Greenshoe\" option), which allows the bank to sell up to an additional 15% more shares than originally planned.\n  * **Managing Lock-up Expirations:** Most IPOs include a **lock-up agreement** prohibiting insiders, founders, and early venture investors from selling their shares for a set period (usually 90 to 180 days). The bank monitors and helps structure orderly sales once this period ends.\n  * **Initiating Research Coverage:** After an SEC-mandated \"quiet period\" expires (typically 10 to 25 days post-IPO), the investment bank’s equity research analysts begin publishing detailed research reports, ratings, and price targets on the newly listed company.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 35,
+      "candidatesTokenCount": 1265,
+      "totalTokenCount": 2008,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 35
+        }
+      ],
+      "thoughtsTokenCount": 708,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "x78ua-XKIe-wjMcPw8Op8QQ"
+  }
+}

@@ -1,0 +1,143 @@
+{
+  "topic": "tax_planning",
+  "category": "financial_planning_accounting",
+  "model": "gpt-5.5-2026-04-23",
+  "captured_at": "2026-12-25T19:10:41+00:00",
+  "pages": [
+    {
+      "url": "https://accountants.sva.com/2025-2026-tax-planning-guide",
+      "title": "2025-2026 Tax Planning Guide",
+      "author": "",
+      "credentials": "",
+      "organization": "SVA CPA",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.journalofaccountancy.com/issues/2026/sep/how-cpas-can-expand-from-tax-into-personal-financial-planning/",
+      "title": "How CPAs can expand from tax into personal financial planning",
+      "author": "",
+      "credentials": "",
+      "organization": "Journal of Accountancy / AICPA & CIMA",
+      "expert_type": "professional_body",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.thetaxadviser.com/issues/2023/dec/the-financial-planning-process-a-distinct-opportunity/",
+      "title": "The financial planning process: A distinct opportunity",
+      "author": "",
+      "credentials": "",
+      "organization": "The Tax Adviser / AICPA",
+      "expert_type": "professional_body",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://corporate.vanguard.com/content/dam/corp/research/pdf/fundamentals_of_tax_planning_beyond_the_basics.pdf#page=1",
+      "title": "Fundamentals of tax planning: Going beyond the basics",
+      "author": "",
+      "credentials": "",
+      "organization": "Vanguard",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.cfp.net/ethics/compliance-resources/2022/01/guide-to-the-financial-planning-process",
+      "title": "Guide to the Financial Planning Process",
+      "author": "",
+      "credentials": "",
+      "organization": "CFP Board",
+      "expert_type": "professional_body",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://smartasset.com/financial-advisor/tax-planning",
+      "title": "Comprehensive Guide to Tax Planning Strategies",
+      "author": "",
+      "credentials": "",
+      "organization": "SmartAsset",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.cpaattorney.com/blog/comprehensive-guide-to-tax-planning-strategies",
+      "title": "Tax Planning Strategies For Individuals And Businesses",
+      "author": "",
+      "credentials": "",
+      "organization": "Wiggam Law",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://beardenstroup.com/business-tax-strategy/what-is-tax-planning/",
+      "title": "What is Tax Planning?",
+      "author": "",
+      "credentials": "",
+      "organization": "Bearden, Stroup & Associates, CPAs",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://tscpatax.com/topics/tax-planning-strategies",
+      "title": "Tax Planning Strategies: Year-End & Deferral Moves",
+      "author": "",
+      "credentials": "",
+      "organization": "TS CPA",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://cpa-fire.com/blog/tax-planning-guide",
+      "title": "Tax Planning 101: A Year-Round Plan to Lower Your Tax Bill",
+      "author": "",
+      "credentials": "",
+      "organization": "CPA FIRE",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.daperiscpa.com/articles/year-end-tax-planning-checklist/",
+      "title": "The Year-End Tax Planning Checklist for Business Owners and Individuals",
+      "author": "",
+      "credentials": "",
+      "organization": "Daperis CPA",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.cainwatters.com/digitalblogs/2026-year-end-tax-planning/",
+      "title": "Year-End Tax Planning Considerations for 2026",
+      "author": "",
+      "credentials": "",
+      "organization": "Cain Watters CPAs",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://blog.cmp.cpa/year-end-tax-planning/",
+      "title": "12 Year-End Tax Planning Tips That Can Save You Thousands",
+      "author": "",
+      "credentials": "",
+      "organization": "CMP",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://accountants.intuit.com/taxprocenter/client-relationships/taking-a-holistic-approach-to-tax-planning/",
+      "title": "Taking a holistic approach to tax planning",
+      "author": "Ami Shah",
+      "credentials": "CPA",
+      "organization": "Intuit Accountants",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://accountants.intuit.com/taxprocenter/advisory-services/strategies-for-income-shifting-and-entity-planning/",
+      "title": "Income Shifting and Entity Planning",
+      "author": "",
+      "credentials": "",
+      "organization": "Intuit Accountants",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    }
+  ]
+}

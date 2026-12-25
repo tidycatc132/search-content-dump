@@ -1,0 +1,199 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "what does a financial advisor do"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ],
+    "systemInstruction": {
+      "parts": [
+        {
+          "text": "Always run Google Search before answering, and base the answer on the pages you find."
+        }
+      ]
+    }
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "A **financial advisor** is a professional who helps individuals and families manage their finances, build wealth, and navigate major monetary decisions. Rather than just picking investments, a comprehensive financial advisor evaluates your entire financial life to create a cohesive strategy for both short- and long-term goals.\n\n---\n\n### Key Services and Responsibilities\n\n1. **Holistic Financial Planning**\n   * Evaluates your current income, expenses, debt, and net worth.\n   * Helps define realistic goals—such as buying a home, saving for a child’s education, starting a business, or retiring.\n   * Creates a roadmap outlining how much you need to save and where to allocate your money each month.\n\n2. **Investment Management**\n   * Determines your risk tolerance, time horizon, and liquidity needs.\n   * Designs and builds a diversified investment portfolio (stocks, bonds, ETFs, mutual funds).\n   * Monitors performance and periodically **rebalances** your portfolio to maintain your target asset allocation.\n\n3. **Retirement Planning**\n   * Calculates how much money you will need to live comfortably in retirement.\n   * Advises on which retirement vehicles to use (e.g., 401(k), Traditional IRA, Roth IRA, SEP-IRA).\n   * Designs a **decumulation strategy**—determining which accounts to withdraw from first in retirement to minimize taxes and make your savings last.\n\n4. **Tax Planning & Efficiency**\n   * Identifies opportunities to legally lower your tax burden (e.g., tax-loss harvesting, asset location, Roth conversions).\n   * Coordinates with your CPA or tax preparer to ensure investment moves align with your broader tax picture.\n\n5. **Risk Management & Insurance**\n   * Reviews your exposure to financial catastrophe (job loss, disability, premature death, long-term illness).\n   * Evaluates whether you need life insurance, disability insurance, umbrella policies, or long-term care coverage.\n\n6. **Estate Planning Coordination**\n   * Helps ensure your assets will pass to heirs or charities smoothly, often collaborating with an estate attorney.\n   * Reviews beneficiary designations, wills, healthcare directives, and trusts.\n\n7. **Behavioral Coaching & Guidance**\n   * Acts as a sounding board during turbulent market cycles, preventing emotional decisions (like panic-selling during a downturn).\n   * Provides advice during major life transitions, such as marriage, divorce, inheriting wealth, or changing careers.\n\n---\n\n### How Financial Advisors Work With You\n\n1. **Discovery:** They collect your financial documents, discuss your lifestyle, and identify your goals and concerns.\n2. **Analysis:** They run projections and stress-test scenarios (e.g., market downturns, inflation, unexpected medical costs).\n3. **Recommendation:** They present a customized written financial plan.\n4. **Execution:** Depending on their role, they either execute the plan (e.g., open accounts, purchase investments) or guide you to do so.\n5. **Ongoing Review:** They hold regular check-ins (usually annually or semi-annually) to adjust the strategy as your life and the markets evolve.\n\n---\n\n### Important Distinctions to Know\n\n* **Fiduciary vs. Non-Fiduciary:** A **fiduciary** (such as a Registered Investment Advisor or Certified Financial Planner™) is legally bound to act in your best interest at all times. Non-fiduciaries may only be required to recommend products that are \"suitable,\" which can lead to conflicts of interest.\n* **Fee Structure:**\n  * **Fee-Only:** Compensated strictly by the client (via a percentage of assets under management, an hourly rate, or a flat retainer fee). They do not earn commissions from financial products.\n  * **Commission-Based:** Earn money by selling specific mutual funds, annuities, or insurance products.\n  * **Fee-Based:** A hybrid model that charges a fee for advice but may also earn commissions on certain products.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0,
+        "groundingMetadata": {
+          "searchEntryPoint": {
+            "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=what+does+a+financial+advisor+do&client=app-vertex-grounding&safesearch=active\">what does a financial advisor do</a>\n  </div>\n</div>"
+          },
+          "groundingChunks": [
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGrvX6GK3wC8Smt5MHESFHGwLs5SaRL4j3MRHLtNPkLQ2zoKHwxXIYKGqlTCIUZonQnEhS9bmpIxQIjCQIYfv7_trGAjvtmaiKUx20QBpmlxaWQpb8TrlgEX2dl9lzPdHqxD3df0kodF1s3IaDZtB9_3KKPdc9925BSS7jW6-nS",
+                "title": "huntington.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEKo3HgCUlXHSQEttRcrGB8SR042oTI2efZ9FAluWleZ5mqIZQ8__K6ShBZumrPSLZ_bPc14oAz6CXxbgoM9kydie4RfzVxZnI9_X6JU7KVT_7qiWXSpxyWaPyExkL3eZwKgUxSrrH7PQavDu5S2ZJg-G8x7mYgEEXosFw=",
+                "title": "edwardjones.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF26zC3MxzQzUfL9z3AJxt0IJ8pQIsAIkjbKBobPftYmnlSii9D04QgwEHx6hGQcoxSI6QxMLnEmB3OKIwgLTooJSVZaNsQo-NBwG9cCAKoH8z0j2iSCU8W13qJn7dimioCWIuyNGrs9pJAzX_FCeHePjXwWpBo8EAudTGipdNsFFONFGlDexSZVxO5csmBrMlKyAoV7OGkCr7lVT9ZUvCLrDfnw3gdy5jSIkrcimdKJw8=",
+                "title": "lpl.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1PwS6dKvTbU32rqWTo6OMW85e_y0j-NvyzEEXbt1q-blvkCBxdNgJhDSInp66LwH7ZA1Kh500XbdtQODebYxXSWX3nvtk4gJ2AeB-t-PGSK9q9wnqLKBSFMqFftry_IQSYeWYYcv3jw==",
+                "title": "coursera.org"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5M1FX8oCN5M4AaKUFhJFjvo5oOgqYW7VQG-gnV_nQfJYeKVhihllN_Gq_3z-818aJr2V_a7z22v0nTWxtD2PA-p1luH9W0KlT4U1m-3m3gtE-zhvBs0pmQXbCE84GiVNTN-UOV0h8i4RlfC0iUaFGuYjw7bSp",
+                "title": "ml.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-1bSMu-vrYqZVmGAcNhc0Dq7Htxk_Lo6czb0Msw3OfVqkjU2VfEf6ZJiqapu6jlNdM4ZEINq9qLIqZ5C2TP1_gPeKcMZx1Aaz-BZ7aKIZPLTmMvH0UB4hbxafc0S1c8oTrvoQaccDhuh5lpxmUtk0pHyBMkCCRFAxBwyORscrpioA4A==",
+                "title": "northwesternmutual.com"
+              }
+            }
+          ],
+          "groundingSupports": [
+            {
+              "segment": {
+                "endIndex": 151,
+                "text": "A **financial advisor** is a professional who helps individuals and families manage their finances, build wealth, and navigate major monetary decisions"
+              },
+              "groundingChunkIndices": [
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 153,
+                "endIndex": 327,
+                "text": "Rather than just picking investments, a comprehensive financial advisor evaluates your entire financial life to create a cohesive strategy for both short- and long-term goals"
+              },
+              "groundingChunkIndices": [
+                1,
+                2
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 414,
+                "endIndex": 474,
+                "text": "Evaluates your current income, expenses, debt, and net worth"
+              },
+              "groundingChunkIndices": [
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 481,
+                "endIndex": 601,
+                "text": "Helps define realistic goals—such as buying a home, saving for a child’s education, starting a business, or retiring"
+              },
+              "groundingChunkIndices": [
+                4,
+                5
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1806,
+                "endIndex": 1916,
+                "text": "Evaluates whether you need life insurance, disability insurance, umbrella policies, or long-term care coverage"
+              },
+              "groundingChunkIndices": [
+                5
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2330,
+                "endIndex": 2442,
+                "text": "Provides advice during major life transitions, such as marriage, divorce, inheriting wealth, or changing careers"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2495,
+                "endIndex": 2609,
+                "text": "**Discovery:** They collect your financial documents, discuss your lifestyle, and identify your goals and concerns"
+              },
+              "groundingChunkIndices": [
+                1,
+                5
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2741,
+                "endIndex": 2809,
+                "text": "**Recommendation:** They present a customized written financial plan"
+              },
+              "groundingChunkIndices": [
+                1,
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2953,
+                "endIndex": 3095,
+                "text": "**Ongoing Review:** They hold regular check-ins (usually annually or semi-annually) to adjust the strategy as your life and the markets evolve"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            }
+          ],
+          "webSearchQueries": [
+            "what does a financial advisor do"
+          ]
+        }
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 258,
+      "candidatesTokenCount": 909,
+      "totalTokenCount": 1798,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 258
+        }
+      ],
+      "thoughtsTokenCount": 631,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "v78ua-23GtfljMcPt8-coAI"
+  }
+}

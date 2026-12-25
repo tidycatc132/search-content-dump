@@ -1,0 +1,58 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "internal audit vs external audit"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ],
+    "systemInstruction": {
+      "parts": [
+        {
+          "text": "Always run Google Search before answering, and base the answer on the pages you find."
+        }
+      ]
+    }
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "While both internal and external audits evaluate an organization’s operations, controls, and compliance, they serve different masters, have different objectives, and look at the organization through distinct lenses.\n\n---\n\n### Quick Comparison Table\n\n| Feature | Internal Audit | External Audit |\n| :--- | :--- | :--- |\n| **Primary Objective** | Improve operations, risk management, governance, and internal controls. | Express an independent opinion on the fairness of financial statements. |\n| **Primary Audience** | Board of Directors, Audit Committee, and Senior Management. | Shareholders, investors, creditors, and government regulators. |\n| **Who Performs It?** | Company employees or an outsourced internal audit firm. | Independent certified public accountants (CPAs) or public accounting firms. |\n| **Scope of Work** | **Broad:** Operational efficiency, IT systems, compliance, cybersecurity, fraud prevention, and financial processes. | **Focused:** Financial reporting, material misstatements, accounting principles, and internal controls over financial reporting (ICFR). |\n| **Independence** | Independent of *daily operations*, but still part of the organization (reports functionally to the Audit Committee). | Completely independent of the company legally and financially. |\n| **Timing / Frequency** | Continuous, ongoing, and scheduled based on organizational risk. | Typically periodic (annual, with quarterly reviews for public companies). |\n| **Mandatory?** | Usually mandatory for public companies and financial institutions; optional (best practice) for private companies. | Mandatory for publicly traded companies, certain regulated entities, and often required by lenders. |\n| **Professional Standards** | Institute of Internal Auditors (IIA) / IPPF standards. | GAAS, ISA, PCAOB, or regional statutory accounting bodies. |\n\n---\n\n### 1. Internal Audit (Looking Inward)\n\n**Internal audit** is an independent, objective assurance and consulting activity designed to add value and improve an organization's operations. \n\n* **Focus Areas:**\n  * **Operational Efficiency:** Are business units operating efficiently and following standard operating procedures?\n  * **Risk Management:** Is the company identifying, assessing, and properly mitigating strategic, operational, and financial risks?\n  * **Governance & Compliance:** Does the company adhere to internal policies, company ethics, industry standards, and local regulations?\n  * **Internal Controls:** Are safeguards adequate to prevent errors, data breaches, and employee fraud?\n* **Reporting:** Internal auditors typically report **functionally** to the Board’s Audit Committee (to maintain objectivity) and **administratively** to executive management (such as the CEO or CFO).\n* **Outcome:** Internal audit reports contain findings, root-cause analyses, and **actionable recommendations** for management to remediate vulnerabilities.\n\n---\n\n### 2. External Audit (Looking from the Outside)\n\n**External audit** is an examination conducted by a licensed third-party accounting firm to verify that a company’s financial statements are free of material misstatement.\n\n* **Focus Areas:**\n  * **Financial Statements:** Do the balance sheet, income statement, and cash flow statement reflect a \"true and fair view\" in accordance with accounting frameworks (such as US GAAP or IFRS)?\n  * **Internal Controls over Financial Reporting (ICFR):** Are financial controls robust enough to prevent or detect significant reporting errors (e.g., Sarbanes-Oxley / SOX compliance)?\n  * **Materiality:** Focus is primarily on errors or fraud large enough to influence the decisions of investors or lenders.\n* **Reporting:** External auditors deliver an audit opinion (e.g., *Unqualified/Clean*, *Qualified*, *Adverse*, or *Disclaimer of Opinion*) addressed to the company's **shareholders** or the public.\n* **Outcome:** An **Audit Report** published alongside the annual financial statements, plus a confidential \"management letter\" highlighting any significant internal control deficiencies discovered during testing.\n\n---\n\n### How They Work Together\n\nInternal and external auditors are not adversaries; they complement each other:\n\n* **Information Sharing:** External auditors often meet with internal audit teams to understand the organization's risk profile, ongoing operational issues, and audit plans.\n* **Reliance on Work:** If the internal audit function is deemed competent and objective under auditing standards (e.g., PCAOB or ISA), external auditors can rely on some of their testing—especially regarding internal controls over financial reporting—to avoid redundant work.\n* **Collaborative Governance:** Together with the Audit Committee and executive leadership, they form the cornerstone of effective corporate governance.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 23,
+      "candidatesTokenCount": 944,
+      "totalTokenCount": 1360,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 23
+        }
+      ],
+      "thoughtsTokenCount": 393,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "sb8ua_-1J53e-sAPz8We4QI"
+  }
+}

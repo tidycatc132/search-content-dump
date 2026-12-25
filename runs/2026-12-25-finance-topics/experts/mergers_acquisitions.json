@@ -1,0 +1,143 @@
+{
+  "topic": "mergers_acquisitions",
+  "category": "corporate_institutional_finance",
+  "model": "gpt-5.5-2026-04-23",
+  "captured_at": "2026-12-25T19:10:41+00:00",
+  "pages": [
+    {
+      "url": "https://corporatefinanceinstitute.com/resources/valuation/mergers-acquisitions-ma-process/",
+      "title": "M&A Process: Steps in the Mergers & Acquisitions Process",
+      "author": "CFI Team",
+      "credentials": "",
+      "organization": "Corporate Finance Institute",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://corporatefinanceinstitute.com/resources/valuation/due-diligence-checklist-i-banking/",
+      "title": "Due Diligence Checklist - Example, Items to Confirm",
+      "author": "CFI Team",
+      "credentials": "",
+      "organization": "Corporate Finance Institute",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://rothcocpa.com/trends/due-diligence-process/",
+      "title": "Mergers and Acquisitions: Using the Due Diligence Process",
+      "author": "Shulem Rosenbaum",
+      "credentials": "CPA, ABV",
+      "organization": "Roth&Co",
+      "expert_type": "practitioner",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.picpa.org/professional-resources/research-publications/cpa-now-blog-archive/cpa-now/2020/02/07/due-diligence-why-it-is-important",
+      "title": "M&A Due Diligence: Why It Is Important",
+      "author": "Catherine T. Marchelletta",
+      "credentials": "CPA, MST",
+      "organization": "Pennsylvania Institute of Certified Public Accountants",
+      "expert_type": "professional_body",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://corpgov.law.harvard.edu/2020/01/08/the-value-killers/",
+      "title": "The Value Killers",
+      "author": "Nuno Fernandes",
+      "credentials": "Professor of Finance",
+      "organization": "Harvard Law School Forum on Corporate Governance",
+      "expert_type": "academic",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://corpgov.law.harvard.edu/2021/06/07/do-firms-with-specialized-ma-staff-make-better-acquisitions/",
+      "title": "Do Firms With Specialized M&A Staff Make Better Acquisitions?",
+      "author": "Sinan Gokkaya, Xi Liu, René M. Stulz",
+      "credentials": "Finance professors",
+      "organization": "Harvard Law School Forum on Corporate Governance",
+      "expert_type": "academic",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.pwc.com/us/en/services/consulting/deals/library/ma-integration-playbooks.html",
+      "title": "M&A Integration playbook: PwC",
+      "author": "",
+      "credentials": "",
+      "organization": "PwC",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.pwc.com/us/en/services/deals/pdf/pwc-ma-integration-capturing-synergies.pdf",
+      "title": "Capturing synergies to deliver deal value",
+      "author": "Gregg Nahass and Derek Townsend",
+      "credentials": "",
+      "organization": "PwC",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.ey.com/en_us/insights/mergers-acquisitions/nine-steps-to-setting-up-an-m-a-integration-program",
+      "title": "Nine steps to setting up an M&A integration program",
+      "author": "Lukas Hoebarth; Elizabeth Kaske",
+      "credentials": "",
+      "organization": "EY-Parthenon",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.ey.com/en_lu/insights/strategy-transactions/mergers-and-acquisitions-ma-keys-to-a-clean-integration",
+      "title": "Mergers and acquisitions (M&A): Keys to a clean integration",
+      "author": "Brice Lecoustey; Grégoire d’Avout",
+      "credentials": "",
+      "organization": "EY",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/how-the-best-acquirers-excel-at-integration",
+      "title": "How the best acquirers excel at integration",
+      "author": "",
+      "credentials": "",
+      "organization": "McKinsey & Company",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/the-artful-synergist-or-how-to-get-more-value-from-mergers-and-acquisitions",
+      "title": "The artful synergist, or how to get more value from mergers and acquisitions",
+      "author": "",
+      "credentials": "",
+      "organization": "McKinsey & Company",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://assets.kpmg.com/content/dam/kpmgsites/ie/pdf/services/deal-advisory/ie-commercial-due-diligence-guideline.pdf.coredownload.inline.pdf",
+      "title": "Commercial due diligence",
+      "author": "",
+      "credentials": "",
+      "organization": "KPMG",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.justice.gov/atr/2023-merger-guidelines",
+      "title": "2023 Merger Guidelines",
+      "author": "",
+      "credentials": "",
+      "organization": "U.S. Department of Justice Antitrust Division and Federal Trade Commission",
+      "expert_type": "regulator",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.ftc.gov/advice-guidance/competition-guidance/guide-antitrust-laws/mergers",
+      "title": "Mergers",
+      "author": "",
+      "credentials": "",
+      "organization": "Federal Trade Commission",
+      "expert_type": "regulator",
+      "in_search_sources": true
+    }
+  ]
+}

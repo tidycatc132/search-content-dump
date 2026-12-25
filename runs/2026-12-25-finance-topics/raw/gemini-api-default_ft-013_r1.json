@@ -1,0 +1,51 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "what does a financial advisor do"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ]
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "A **financial advisor** is a professional who helps individuals and families manage their money, make strategic financial decisions, and plan for future goals. Rather than simply picking stocks, a good advisor takes a holistic look at your entire financial picture.\n\nHere is a breakdown of what a financial advisor typically does:\n\n---\n\n### 1. Core Services Provided\n\n* **Investment Management:** \n  They assess your risk tolerance and time horizon to design and manage an investment portfolio (stocks, bonds, mutual funds, ETFs). They regularly rebalance your assets to keep your portfolio aligned with your targets.\n* **Retirement Planning:** \n  They calculate how much money you will need to retire comfortably, recommend which retirement accounts to fund (e.g., 401(k), Traditional or Roth IRA), and build a tax-efficient withdrawal strategy for when you stop working.\n* **Tax Planning:** \n  While they generally do not replace a CPA for filing tax returns, they structure your investments and withdrawals to minimize what you owe in taxes (e.g., using tax-loss harvesting, capital gains strategies, or Roth conversions).\n* **Estate & Legacy Planning:** \n  They help you plan how your wealth will be transferred to heirs or charities after you pass away. This includes reviewing beneficiary designations, setting up trusts, and working alongside estate attorneys.\n* **Insurance & Risk Management:** \n  They evaluate your exposure to financial risk and advise on whether you need specific insurance policies, such as life, disability, umbrella, or long-term care insurance.\n* **Education & Major Goal Planning:** \n  They help you save for large milestones—such as buying a home, starting a business, or funding a child’s college education (e.g., via 529 plans).\n* **Debt & Cash Flow Management:** \n  For clients early in their careers or facing financial stress, advisors can help structure debt payoff strategies (student loans, mortgages, credit cards) and establish emergency funds.\n\n---\n\n### 2. How the Advisory Process Works\n\n1. **Discovery / Fact-Finding:** The advisor reviews your current financial life—income, expenses, debts, assets, insurance policies, and tax returns.\n2. **Goal Setting:** You discuss your short-term and long-term objectives (e.g., retiring at 60, buying a vacation home, leaving an inheritance).\n3. **Plan Creation:** The advisor builds a comprehensive financial plan outlining specific steps to achieve those goals.\n4. **Implementation:** Depending on the arrangement, the advisor directly executes the plan (managing the accounts) or guides you through doing it yourself.\n5. **Ongoing Review & Adjustments:** Life changes—marriage, children, job transitions, market shifts—require regular check-ins (usually annually or semi-annually) to adjust the plan.\n\n---\n\n### 3. Key Things to Look For\n\nNot all financial advisors operate the same way. When evaluating one, pay attention to:\n\n* **Fiduciary Standard:** A **fiduciary** is legally obligated to act in your best interest at all times. Non-fiduciaries may only be held to a \"suitability standard,\" meaning they can recommend products that earn them higher commissions as long as the product is reasonably suitable for you.\n* **Fee Structure:**\n  * **Fee-Only:** Paid directly by you via a flat fee, hourly rate, or a percentage of Assets Under Management (AUM, often around 0.5% to 1%). They do not accept sales commissions.\n  * **Fee-Based / Commission-Based:** They may charge a management fee *plus* earn commissions from selling specific financial products (like annuities or life insurance), which can create a conflict of interest.\n* **Credentials:** Look for recognized certifications such as **CFP® (Certified Financial Planner)** or **CFA (Chartered Financial Analyst)**, which require rigorous training, testing, and adherence to ethical codes.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 7,
+      "candidatesTokenCount": 826,
+      "totalTokenCount": 1284,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 7
+        }
+      ],
+      "thoughtsTokenCount": 451,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "Hb8ua4jsGrGZ9MoPz6bH8Qs"
+  }
+}

@@ -3,7 +3,7 @@
 
 Usage:
   python3 scripts/capture_gemini.py --run 2026-12-20-pilot --industry accounting-finance \
-      [--model gemini-flash-latest] [--thinking-level low] [--repeat 1] [--only af-001]
+      [--model gemini-flash-latest] [--thinking-level low] [--ask-search] [--repeat 1] [--only af-001]
 
 Grounding metadata exposes the exact Google searches Gemini ran (webSearchQueries),
 which is the fan-out. Grounding links are vertexaisearch redirects; they are resolved
@@ -14,6 +14,7 @@ import argparse
 from common import api_key, append_record, domain, load_prompts, now_iso, post_json, resolve_redirect, save_raw
 
 URL = "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+ASK_SEARCH = "Always run Google Search before answering, and base the answer on the pages you find."
 
 
 def main() -> None:
@@ -26,6 +27,8 @@ def main() -> None:
     ap.add_argument("--repeat", type=int, default=1)
     ap.add_argument("--only", nargs="*")
     ap.add_argument("--variant", default="default", help="label added to record ids when one run holds several Gemini settings")
+    ap.add_argument("--ask-search", action="store_true",
+                    help="add a system instruction asking Gemini to search first (it can still skip; there is no hard switch)")
     args = ap.parse_args()
 
     for p in load_prompts(args.industry, args.only):
@@ -33,6 +36,8 @@ def main() -> None:
             "contents": [{"role": "user", "parts": [{"text": p["prompt_text"]}]}],
             "tools": [{"google_search": {}}],
         }
+        if args.ask_search:
+            body["systemInstruction"] = {"parts": [{"text": ASK_SEARCH}]}
         if args.thinking_level:
             body["generationConfig"] = {"thinkingConfig": {"thinkingLevel": args.thinking_level}}
         captured_at = now_iso()
@@ -62,13 +67,13 @@ def main() -> None:
                         "tool_task_id": resp.get("responseId"), "raw_path": raw},
             "variables": {
                 "model": resp.get("modelVersion") or args.model, "model_mode": "api",
-                "thinking_level": args.thinking_level or "model default", "web_search": "auto",
+                "thinking_level": args.thinking_level or "model default", "web_search": "auto",  # Gemini has no hard switch; --ask-search shows up in system_prompt
                 "fan_out_queries": gm.get("webSearchQueries") or [], "logged_in": False, "account_label": "api",
                 "personalization": {"memory_on": False, "custom_instructions": False, "search_history_on": False,
                                     "prior_turns_in_chat": 0, "notes": "API call, no Gemini app personalization"},
                 "location": {"country": None, "region": None, "city": None, "source": "ip"},
                 "language": "en", "device": "api", "app_surface": "api", "plan_tier": "api",
-                "temperature": None, "system_prompt": None,
+                "temperature": None, "system_prompt": ASK_SEARCH if args.ask_search else None,
                 "other": {"usage": resp.get("usageMetadata"),
                           "grounding_supports": len(gm.get("groundingSupports", []))},
             },

@@ -1,0 +1,453 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "m&a due diligence checklist"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ],
+    "systemInstruction": {
+      "parts": [
+        {
+          "text": "Always run Google Search before answering, and base the answer on the pages you find."
+        }
+      ]
+    }
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "A comprehensive **M&A Due Diligence Checklist** serves as the blueprint for evaluating a target company’s financial health, legal exposure, operational capabilities, and strategic fit. \n\nDue diligence is typically organized across **10 core workstreams**:\n\n---\n\n### 1. Corporate Governance & Legal Structure\n* **Organizational Documents:** Certificate/Articles of Incorporation, bylaws, operating agreements, and all amendments.\n* **Capitalization Table:** Detailed cap table showing common/preferred shares, options, warrants, convertible notes, and phantom stock.\n* **Governance Records:** Minutes of board and shareholder meetings for the past 3–5 years.\n* **Good Standing:** Certificates of good standing and qualification to do business in all relevant jurisdictions.\n* **Subsidiaries & Joint Ventures:** List of all entities, ownership percentages, and intercompany agreements.\n* **Prior M&A / Divestitures:** Past acquisition agreements, earn-out agreements, and divestiture records.\n\n---\n\n### 2. Financial & Accounting Diligence\n* **Financial Statements:** Audited (or reviewed) balance sheets, income statements, and cash flows for the last 3–5 years, plus trailing-twelve-months (TTM) monthly financials.\n* **Quality of Earnings (QoE):** Proof of cash, normalization adjustments (one-off expenses, owner perquisites, non-operating income), and revenue recognition policies (e.g., ASC 606).\n* **Working Capital:** Historical monthly Net Working Capital (NWC) trends to determine a peg/target for closing.\n* **Accounts Receivable / Payable:** Aging schedules (current, 30, 60, 90+ days), bad debt reserve history, and standard vendor payment terms.\n* **Debt & Credit Facilities:** Schedule of all funded debt, loan agreements, equipment leases, covenants, and personal guarantees.\n* **Budgets & Forecasts:** 3-to-5-year financial projections with detailed management assumptions and CapEx plans.\n\n---\n\n### 3. Tax Diligence\n* **Tax Returns:** Federal, state, local, and foreign tax returns for the past 3–5 open tax years.\n* **Audits & Disputes:** History of IRS or state/foreign tax audits, settlements, and open inquiries.\n* **Sales & Use Tax:** Nexus studies to confirm appropriate collection and remittance across operating states (e.g., post-*Wayfair* compliance).\n* **Transfer Pricing:** Documentation and cross-border cost-sharing methodology for multinational targets.\n* **Employment Tax & Withholding:** 1099 vs. W-2 classifications, payroll tax filings, and independent contractor agreements.\n* **Tax Attributes:** Availability and limitations on Net Operating Losses (NOLs), tax credits (e.g., R&D), and §382 limitations.\n\n---\n\n### 4. Commercial & Customer Diligence\n* **Customer Concentration:** Top 10–20 customers by revenue and gross margin over the past 3 years.\n* **Churn & Retention:** Annual/monthly churn rates, Net Revenue Retention (NRR), and Customer Acquisition Cost (CAC) / LTV (especially for subscription/recurring revenue models).\n* **Sales Pipeline:** Weighted and unweighted pipeline, average sales cycle, conversion rates, and backlog reports.\n* **Pricing & Discounts:** Historical pricing adjustments, standard discounting schedules, and price elasticity.\n* **Market Landscape:** Competitor analysis, addressable market sizing (TAM/SAM), and market share dynamics.\n\n---\n\n### 5. Intellectual Property (IP) & Technology\n* **Registered IP:** Patents, trademarks, copyrights, and domain registrations (status, expiration dates, and jurisdictions).\n* **Proprietary Code & Architecture:** Architecture diagrams, development roadmaps, and tech debt assessments.\n* **Chain of Title:** Proprietary invention assignment agreements for all current and former employees, founders, and contractors.\n* **Open Source Software (OSS):** Audit of open-source libraries used, checking for restrictive \"copyleft\" licenses (e.g., GPL, AGPL) that may force disclosure of proprietary code.\n* **IP Disputes:** Threatened, pending, or settled infringement or cease-and-desist claims.\n\n---\n\n### 6. Information Technology (IT), Cyber & Data Privacy\n* **Infrastructure:** Hosting agreements (AWS, Azure, GCP), hardware asset lists, and business continuity/disaster recovery (BC/DR) plans.\n* **Cybersecurity Posture:** Recent SOC 1 / SOC 2 reports, ISO 27001 certifications, penetration test results, and incident response plans.\n* **Breach History:** Past security breaches, unauthorized disclosures, ransomware attacks, and forensic audit reports.\n* **Data Privacy Compliance:** Policies and practices governing GDPR, CCPA/CPRA, HIPAA, or other region-specific data protection regulations.\n\n---\n\n### 7. Human Resources & Labor\n* **Organizational Chart & Census:** List of all employees (titles, locations, tenure, base salaries, bonuses, and severance terms).\n* **Key Person Agreements:** Employment contracts, non-competes, non-solicitation, and retention agreements for executives.\n* **Benefits & Retirement:** Summary plan descriptions for 401(k)/pension plans, health/dental/vision plans, and any underfunded obligations.\n* **Labor Disputes:** Pending or threatened EEOC, wage-and-hour, wrongful termination, or union grievance claims.\n* **Independent Contractors:** List of active 1099 contractors with classification risk assessments.\n\n---\n\n### 8. Material Contracts & Operations\n* **Change-of-Control Clauses:** Identification of contracts requiring customer, vendor, or partner consent prior to closing.\n* **Supplier & Vendor Agreements:** Terms, volumes, minimum commitments, and exclusivity clauses with key suppliers.\n* **Customer Agreements:** Standard terms of service, MSAs, SLAs, and any customized customer paper.\n* **Supply Chain Risks:** Single-source supplier dependencies, lead times, and freight vulnerability.\n\n---\n\n### 9. Litigation, Regulatory & Compliance\n* **Litigation Schedule:** All active, pending, threatened, or settled lawsuits, arbitration, or administrative proceedings (and legal reserves).\n* **Regulatory Licenses:** All operational licenses, permits, and governmental authorizations required to conduct business.\n* **Trade & Sanctions:** OFAC, FCPA, anti-bribery, and export control compliance programs and records.\n* **Antitrust/Competition:** Hart-Scott-Rodino (HSR) filing thresholds, CMA, or EU merger clearance dependencies.\n\n---\n\n### 10. Real Estate, Environmental (EHS) & Insurance\n* **Real Property:** Deeds, title policies, and encumbrances for owned properties.\n* **Leases:** Commercial lease agreements, expiration dates, rent schedules, renewal options, and landlord consent triggers.\n* **Environmental Liabilities:** Phase I / Phase II Environmental Site Assessments (ESAs), hazardous waste permits, and OSHA incident logs.\n* **Insurance Policies:** Current commercial general liability, D&O, E&O, cyber, and worker's compensation policies, along with 5-year claims histories.\n\n---\n\n### Key Execution Tips for Deal Teams\n\n1. **Prioritize Red Flags Early:** Focus early requests on **QoE, top-customer concentration, change-of-control triggers, and key IP ownership**, as these are the issues most likely to alter valuation or kill a deal.\n2. **Tie Diligence to the Definitive Agreement:** Findings in due diligence should directly inform:\n   * **Purchase Price Adjustments:** Direct deductions for identified liabilities (e.g., unpaid taxes, required CapEx).\n   * **Reps & Warranties:** Drafting specific representations around areas of discovered ambiguity.\n   * **Special Indemnities / Escrows:** Segregating funds for active litigation or potential tax exposures.",
+              "thoughtSignature": "EsAICr0IAVjVB3vFmw5Q5Zwdat7d8c5fAX+PBA3pdAnfSKtko4s035RWxIeCZmUKXSi+Qc45dPKGm9rVJnSDfrH8oTPu2+tcJUruHEGzTm9jRFFVLCurrsFFMEpbdO/a4Zb3nohWpH3C4NlWMoDk54M9b9wd8imFXyST5TcCcDtc2dsp4aJRYHW8GB/8ljcNfmxUtHTQzFMAQJjVv4X0jsyhyKi/f5Sm69+eaQlRJfROJ46L5Bm8mjvCKYzGobiw605OmGlfj++xTvd9h7n/3fKTGm2eutJhr/Wh0A2XbcibBrqyJl2CJVlmMF7X/3yRZ6+5OvNND2fZ9u70DSbK3SEVEfEFu5S3taD+quI7s5McoEkmIkp2Sl934XvqfJxokXHyZY/GSKxJzI6IiIaKQhFltNNP+Gi2MTnHe533XQFkoq/Fgo5conl+M67ioIwlLp/EHEJ9od/iGMp/wu1Vr1ugBBFeFwrW7JAFk9ZeuHYJuGeV3nlEN8gPZH3+mNDtcDEAERJaJn3EZ+XUpCjfMri5x929qELSsQpkpdfWSwm/uf8ZeRFT19s7/th5RY0Ojq85gCjTjNzwyxbJ1AHe7s0k41ppUMVuKM8UUbU1z1Plwh8Bc2jQ0xjMSe6m7QaJkdF5RrJbK8Bh3Yt4gaJiBcloXJ7hRhZ8gPO3zQoU6p4K8Po2oC7EDSE7M3tlNVJFP52Y47AYVfxW/Dkv1ZCBNuv19k7z1dmeVDmv5miQvmVlp6899FwgWg2RxkMhJdl14/IChXoh16yg3CjfMyzmv7BlH0Fe1ZAMP17pBN2Wx8883X7Z32/+JSafxIKmeIsrxTMX62PEOPgYRBwIGx/NFeqZRU2Z4Q1fvUQBrU2ng5ye52yPrdiz+9vmj5mSwtql7dItk9u0QuNk2n4vsfqKlVf6o/jgFf6Ft8Qdze3/PH6oRA7iMhDjXk5XPH582FPPh6Wn6drkOPOLA9kQMRY57p6J3APpmlUp1JS25+TzX6qIXtCPHRYclzknyNLarIh73LsbOjZiBDPfOUqlBCQle6c8wx3UvajZ7OZ1H7Q5jFXQzuS9uP5a3jf8kzVOYnVr55sEwE22oEvnI55g+WJ8CHl4hYigYSsdJqLOJkX/BLLosp8rIdflY5D6Vire/ErVi8tsKKSQYiuBmpswi4+ORR2N1zMkfDcTWV9FEc95qt4U6lCUxs3heat/k7POXn1N8N6G6hK1+nO8Zeh1XJN/x09PZH7mE7zosRv7SxZsRGN+SFh4dPUfewTgdI2sCOPkQ/81NZYCqJcZQPj2JPhnC3/BvYpfbjN0rqeoeZhnCuC80b7M7n/UENHZwR4SuL46qbKua/yYXuzLQhhC7+yikrjR/rA421h2zJxwUyZRBS9eDUqBOtieKoHDWYRmrV3+4bKGjqpms8AFxBWHpeZfnsLbThi+pRNRKVuziWbyJeta4Yc="
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0,
+        "groundingMetadata": {
+          "searchEntryPoint": {
+            "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=comprehensive+m+and+a+due+diligence+checklist+framework&client=app-vertex-grounding&safesearch=active\">comprehensive m and a due diligence checklist framework</a>\n  </div>\n</div>"
+          },
+          "groundingChunks": [
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEjvBA1dDM4wnYLMkSn7ssZvnqNtOSJ8CqmIcQQsTojjzqvoGut30h3IkO-WoQ_9btoQsp293oDXSoVgnE_p_TGLQMvLlFIKNt4iMXbSfzYpM-nPW6hTxjDg0bGl2Z1h9PPdI9rlfjNK9F11_0eOtjb3C75",
+                "title": "govern365.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_4ojVyzQkgNfluHi9tBDZ0r-TZecwcZ8uDpSIIpH0aSg2L4AuD88YUiA6gF54c5g4LAoKFCy1OAw69iH9V0xfr3YrmPCyPNHC-MZuP2I09ZqzH5Nc-WzRJkoeIYjlBDkwWdqT2bhVBOx0lVvIWTDVdwfwDq4a-OzkaPpn1Nw18Jv7fRQ_pWkbxjlZKH4=",
+                "title": "wolterskluwer.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF87IOKhyBqrfzf0wol-kV8750ddrfnnhiRof-cu7ngO3C497pfdQzhT9WBjFJoVifcutAqWzHTdncfL-ZizO1gFNu-abDo5U9_a1oH7GPwy52vY34j6rl3lsLtDEmdTioEb4TWvzuBBrgiyGXRd_jG",
+                "title": "peony.ink"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF5SxGPrXCtHfCKGsEASNwSzIFLw5uIAIM3TY_RfssTQKtqCiBesuOcs3__149YBpWJE4JyEKVs_as_hB0dGZgkSJT8fQFc8DprfmNrUyB-RufPu125F2npQFuhK9RtajDV0kaD4rwtoZMC1ma_Qggd",
+                "title": "clarkmeyers.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFau0YZHF79zmSuryCYZh5g9xvxhMqWbL8QCtAynSXh4KKBl9FAafHS0jVl2xBl_9MU8Ma13VMfy2EWJMeM9KDnXPVU3AQ_UTatMDJcWQm9x1Oe2adb_zMngiev2M65Fd-JtRW3e4czqcExZyS9SvMxjXkhBiHKHXK0QxuZwW2C11ufYA==",
+                "title": "northbridgeacquisitions.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF89xFvHIKTMSG0UOmF5-wI4f0rmCWmPejGKc4RZ4d1JPqrYhMSlObi25470Y9GpJM41msRXbPEOQi90AZctOhCFhEBK9nppN9NLJUkl7arZZH5if7Vk1f3cZXSaYOT9YbqKH0-7z2o2qlQ9ayjWpXRto5rFE0acyF2Ejo1KoajuK3IEhwLxMbT9SU=",
+                "title": "diligent.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF-OYALO7omtUO_jWWMcO4Wv6XXlX29OuNroBce8Y8VPn5Lzc4XENCoI96-g2bOSymNmocSv4BXJypVqBj4K2fs23KOAZhoxpVkft6gyDSxaRXh5br3r7xTibRmD2tp8E7V6w==",
+                "title": "v7labs.com"
+              }
+            }
+          ],
+          "groundingSupports": [
+            {
+              "segment": {
+                "endIndex": 185,
+                "text": "A comprehensive **M&A Due Diligence Checklist** serves as the blueprint for evaluating a target company’s financial health, legal exposure, operational capabilities, and strategic fit"
+              },
+              "groundingChunkIndices": [
+                0,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 189,
+                "endIndex": 256,
+                "text": "Due diligence is typically organized across **10 core workstreams**"
+              },
+              "groundingChunkIndices": [
+                0,
+                2
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 312,
+                "endIndex": 429,
+                "text": "**Organizational Documents:** Certificate/Articles of Incorporation, bylaws, operating agreements, and all amendments"
+              },
+              "groundingChunkIndices": [
+                3,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 433,
+                "endIndex": 566,
+                "text": "**Capitalization Table:** Detailed cap table showing common/preferred shares, options, warrants, convertible notes, and phantom stock"
+              },
+              "groundingChunkIndices": [
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 570,
+                "endIndex": 660,
+                "text": "**Governance Records:** Minutes of board and shareholder meetings for the past 3–5 years"
+              },
+              "groundingChunkIndices": [
+                3,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 664,
+                "endIndex": 775,
+                "text": "**Good Standing:** Certificates of good standing and qualification to do business in all relevant jurisdictions"
+              },
+              "groundingChunkIndices": [
+                3,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 779,
+                "endIndex": 886,
+                "text": "**Subsidiaries & Joint Ventures:** List of all entities, ownership percentages, and intercompany agreements"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1043,
+                "endIndex": 1219,
+                "text": "**Financial Statements:** Audited (or reviewed) balance sheets, income statements, and cash flows for the last 3–5 years, plus trailing-twelve-months (TTM) monthly financials"
+              },
+              "groundingChunkIndices": [
+                4,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1223,
+                "endIndex": 1404,
+                "text": "**Quality of Earnings (QoE):** Proof of cash, normalization adjustments (one-off expenses, owner perquisites, non-operating income), and revenue recognition policies (e.g., ASC 606)"
+              },
+              "groundingChunkIndices": [
+                4,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1522,
+                "endIndex": 1661,
+                "text": "**Accounts Receivable / Payable:** Aging schedules (current, 30, 60, 90+ days), bad debt reserve history, and standard vendor payment terms"
+              },
+              "groundingChunkIndices": [
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1665,
+                "endIndex": 1793,
+                "text": "**Debt & Credit Facilities:** Schedule of all funded debt, loan agreements, equipment leases, covenants, and personal guarantees"
+              },
+              "groundingChunkIndices": [
+                5,
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1939,
+                "endIndex": 2036,
+                "text": "**Tax Returns:** Federal, state, local, and foreign tax returns for the past 3–5 open tax years"
+              },
+              "groundingChunkIndices": [
+                3,
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2040,
+                "endIndex": 2138,
+                "text": "**Audits & Disputes:** History of IRS or state/foreign tax audits, settlements, and open inquiries"
+              },
+              "groundingChunkIndices": [
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2287,
+                "endIndex": 2390,
+                "text": "**Transfer Pricing:** Documentation and cross-border cost-sharing methodology for multinational targets"
+              },
+              "groundingChunkIndices": [
+                6
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2696,
+                "endIndex": 2795,
+                "text": "**Customer Concentration:** Top 10–20 customers by revenue and gross margin over the past 3 years"
+              },
+              "groundingChunkIndices": [
+                6
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3370,
+                "endIndex": 3492,
+                "text": "**Registered IP:** Patents, trademarks, copyrights, and domain registrations (status, expiration dates, and jurisdictions)"
+              },
+              "groundingChunkIndices": [
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3738,
+                "endIndex": 3915,
+                "text": "**Open Source Software (OSS):** Audit of open-source libraries used, checking for restrictive \"copyleft\" licenses (e.g., GPL, AGPL) that may force disclosure of proprietary code"
+              },
+              "groundingChunkIndices": [
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3919,
+                "endIndex": 4007,
+                "text": "**IP Disputes:** Threatened, pending, or settled infringement or cease-and-desist claims"
+              },
+              "groundingChunkIndices": [
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4213,
+                "endIndex": 4349,
+                "text": "**Cybersecurity Posture:** Recent SOC 1 / SOC 2 reports, ISO 27001 certifications, penetration test results, and incident response plans"
+              },
+              "groundingChunkIndices": [
+                6
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4473,
+                "endIndex": 4611,
+                "text": "**Data Privacy Compliance:** Policies and practices governing GDPR, CCPA/CPRA, HIPAA, or other region-specific data protection regulations"
+              },
+              "groundingChunkIndices": [
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4785,
+                "endIndex": 4905,
+                "text": "**Key Person Agreements:** Employment contracts, non-competes, non-solicitation, and retention agreements for executives"
+              },
+              "groundingChunkIndices": [
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5311,
+                "endIndex": 5433,
+                "text": "**Change-of-Control Clauses:** Identification of contracts requiring customer, vendor, or partner consent prior to closing"
+              },
+              "groundingChunkIndices": [
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5437,
+                "endIndex": 5550,
+                "text": "**Supplier & Vendor Agreements:** Terms, volumes, minimum commitments, and exclusivity clauses with key suppliers"
+              },
+              "groundingChunkIndices": [
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5554,
+                "endIndex": 5651,
+                "text": "**Customer Agreements:** Standard terms of service, MSAs, SLAs, and any customized customer paper"
+              },
+              "groundingChunkIndices": [
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5806,
+                "endIndex": 5948,
+                "text": "**Litigation Schedule:** All active, pending, threatened, or settled lawsuits, arbitration, or administrative proceedings (and legal reserves)"
+              },
+              "groundingChunkIndices": [
+                3,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5952,
+                "endIndex": 6072,
+                "text": "**Regulatory Licenses:** All operational licenses, permits, and governmental authorizations required to conduct business"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6076,
+                "endIndex": 6175,
+                "text": "**Trade & Sanctions:** OFAC, FCPA, anti-bribery, and export control compliance programs and records"
+              },
+              "groundingChunkIndices": [
+                5
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6179,
+                "endIndex": 6289,
+                "text": "**Antitrust/Competition:** Hart-Scott-Rodino (HSR) filing thresholds, CMA, or EU merger clearance dependencies"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6352,
+                "endIndex": 6431,
+                "text": "**Real Property:** Deeds, title policies, and encumbrances for owned properties"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6435,
+                "endIndex": 6556,
+                "text": "**Leases:** Commercial lease agreements, expiration dates, rent schedules, renewal options, and landlord consent triggers"
+              },
+              "groundingChunkIndices": [
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6560,
+                "endIndex": 6696,
+                "text": "**Environmental Liabilities:** Phase I / Phase II Environmental Site Assessments (ESAs), hazardous waste permits, and OSHA incident logs"
+              },
+              "groundingChunkIndices": [
+                0,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6700,
+                "endIndex": 6849,
+                "text": "**Insurance Policies:** Current commercial general liability, D&O, E&O, cyber, and worker's compensation policies, along with 5-year claims histories"
+              },
+              "groundingChunkIndices": [
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6899,
+                "endIndex": 7111,
+                "text": "**Prioritize Red Flags Early:** Focus early requests on **QoE, top-customer concentration, change-of-control triggers, and key IP ownership**, as these are the issues most likely to alter valuation or kill a deal"
+              },
+              "groundingChunkIndices": [
+                0,
+                6
+              ]
+            }
+          ],
+          "webSearchQueries": [
+            "comprehensive m and a due diligence checklist framework"
+          ]
+        }
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 522,
+      "candidatesTokenCount": 1954,
+      "totalTokenCount": 3186,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 522
+        }
+      ],
+      "thoughtsTokenCount": 710,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "zr8ua5pPvqT89Q_zvJA5"
+  }
+}
