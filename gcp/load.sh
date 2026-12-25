@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Loads one content index from Cloud Storage into BigQuery.
 # Usage, in Cloud Shell: bash gcp/load.sh finance-topics YOUR_BUCKET
-# Expects the page files in gs://YOUR_BUCKET/finance-topics/ and the page list in index/finance-topics/pages.csv.
+# Expects the page files and their pages.csv in gs://YOUR_BUCKET/finance-topics/.
 set -euo pipefail
 name=${1:?index name, for example finance-topics}
 bucket=${2:?bucket name, without gs://}

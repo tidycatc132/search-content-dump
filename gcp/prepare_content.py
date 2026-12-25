@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
-"""Turn collected page files plus index/<set>/pages.csv into load files for BigQuery.
+"""Turn collected page files plus their pages.csv into load files for BigQuery.
 
 Usage: python3 gcp/prepare_content.py finance-topics --content DIR --out DIR
 Needs: pip install pypdf (only if DIR holds PDFs)
 
-Reads <page_id>.md (metadata header, then markdown) and <page_id>.pdf. Writes pages.jsonl (every page in the index)
+Reads <page_id>.md (metadata header, then markdown), or <page_id>.pdf where there is no .md. The page list is
+pages.csv in DIR, or index/<set>/pages.csv in this repo when DIR has none. Writes pages.jsonl (every page in the index)
 and chunks.jsonl (passages of the pages that have text), plus the two schema files `bq load` needs.
 Keep DIR and --out outside this public repo: the text is other people's copyrighted work.
 """
@@ -71,28 +72,40 @@ def pieces(block: str):
         yield joiner.join(buf)
 
 
+def too_long(parts: list[str]) -> bool:
+    text = "\n\n".join(parts)
+    return len(text) > MAX_CHARS or len(text.split()) > MAX_WORDS
+
+
 def chunk(text: str):
-    """Yield (heading, passage). Passages never cross a heading."""
-    heading, buf = "", []
-    for block in re.split(r"\n\s*\n|\n(?=#{1,6} )|(?<=\n)(?=#{1,6} )", text):
+    """Yield (heading, passage). Passages never cross a heading; a heading with no text of its own opens the next passage."""
+    text = re.sub(r"\.{4,}", "...", text)  # dot leaders in tables of contents
+    heading, buf, has_text = "", [], False
+    for block in re.split(r"\n\s*\n|\n(?=#{1,6} )", text):
         block = block.strip()
         if not block:
             continue
         m = re.match(r"#{1,6} +(.+)", block)
         if m:
-            if buf:
+            if has_text:
                 yield heading, "\n\n".join(buf)
-            heading, buf = m[1].strip(" #*"), []
+                buf, has_text = [], False
+            elif heading:
+                if buf and too_long(buf + [heading]):
+                    yield "", "\n\n".join(buf)
+                    buf = []
+                buf.append(heading)
+            heading = m[1].strip(" #*")
             block = block[m.end():].strip()
             if not block:
                 continue
         for piece in pieces(block):
-            trial = "\n\n".join(buf + [piece])
-            if buf and (len(trial) > MAX_CHARS or len(trial.split()) > MAX_WORDS):
+            if buf and too_long(buf + [piece]):
                 yield heading, "\n\n".join(buf)
                 buf = []
             buf.append(piece)
-    if buf:
+            has_text = True
+    if buf or heading and not has_text:
         yield heading, "\n\n".join(buf)
 
 
@@ -121,7 +134,10 @@ def main() -> None:
             ap.error("--content and --out must be outside this public repository")
     args.out.mkdir(parents=True, exist_ok=True)
     pages, chunks, empty = [], [], []
-    for row in csv.DictReader(open(ROOT / "index" / args.name / "pages.csv", encoding="utf-8")):
+    table = args.content / "pages.csv"
+    if not table.exists():
+        table = ROOT / "index" / args.name / "pages.csv"
+    for row in csv.DictReader(open(table, encoding="utf-8")):
         row |= {"index_name": args.name, "page_key": f"{args.name}/{row['page_id']}"}
         md, pdf = (args.content / f"{row['page_id']}{ext}" for ext in (".md", ".pdf"))
         text = ""

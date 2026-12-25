@@ -30,7 +30,7 @@ bq query --use_legacy_sql=false < gcp/create_tables.sql     # once
 bash gcp/load.sh finance-topics YOUR_BUCKET                 # after each collection; safe to rerun
 ```
 
-- `content_index.pages`: one row per page, with the columns of `index/<name>/pages.csv`
+- `content_index.pages`: one row per page, from the `pages.csv` collected alongside the page files
 - `content_index.chunks`: one row per passage (up to 300 words, split at headings); BigQuery fills in the embeddings
 
 ## Variables recorded per answer
