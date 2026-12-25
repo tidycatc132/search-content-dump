@@ -1,0 +1,143 @@
+{
+  "topic": "corporate_treasury",
+  "category": "corporate_institutional_finance",
+  "model": "gpt-5.5-2026-04-23",
+  "captured_at": "2026-12-25T19:10:41+00:00",
+  "pages": [
+    {
+      "url": "https://www.financialprofessionals.org/training-resources/resources/articles/Details/risk-management-need-not-be-expensive-8-tips-for-treasurers",
+      "title": "Risk Management Need Not Be Expensive: 8 Tips for Treasurers",
+      "author": "Boon Long Oh",
+      "credentials": "CTP",
+      "organization": "Association for Financial Professionals",
+      "expert_type": "practitioner",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.financialprofessionals.org/training-resources/resources/articles/Details/keys-to-establishing-and-writing-treasury-policies",
+      "title": "Keys to Establishing and Writing Treasury Policies",
+      "author": "Andrew Deichler",
+      "credentials": "",
+      "organization": "Association for Financial Professionals",
+      "expert_type": "professional_body",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.capitaladvisors.com/wp-content/uploads/2018/07/Counterparty-Risk-Management-for-Corporate-Treasury-Functions.pdf#page=1",
+      "title": "Counterparty Risk Management for Corporate Treasury Functions",
+      "author": "Lance Pan",
+      "credentials": "CFA",
+      "organization": "Capital Advisors Group",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://treasury-management.com/articles/the-third-generation-of-treasury",
+      "title": "The Third Generation of Treasury",
+      "author": "Laurie McCulley",
+      "credentials": "",
+      "organization": "Treasury Strategies, Inc.",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://treasury-management.com/articles/todays-risk-management-challenges-for-corporate-treasury",
+      "title": "Today’s Risk Management Challenges for Corporate Treasury",
+      "author": "",
+      "credentials": "",
+      "organization": "Treasury Management International",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.sc.com/en/uploads/sites/66/content/docs/Standard-Chartered-Cash-and-Liquidity-Management-Guide-for-Corporates-2024-Edition.pdf#page=2",
+      "title": "Cash and Liquidity Management Guide for Corporates",
+      "author": "",
+      "credentials": "",
+      "organization": "Standard Chartered / PricewaterhouseCoopers Singapore",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://flow.db.com/files/documents/more/publications/white-papers-guides/Deutsche-Bank-Corporate-Bank-ACT-International-Treasury-Peer-Review-Guide-2021.pdf#page=5",
+      "title": "International Treasury Peer Review: Best Practice Guide",
+      "author": "",
+      "credentials": "",
+      "organization": "Deutsche Bank / Association of Corporate Treasurers",
+      "expert_type": "professional_body",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://go.strategictreasurer.com/rs/725-EHQ-445/images/EBK_Guide_to_Excellence_in_Treasury_Final.pdf#page=25",
+      "title": "Guide to Excellence in Treasury",
+      "author": "Craig Jeffery",
+      "credentials": "",
+      "organization": "Strategic Treasurer",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://strategictreasurer.com/accurate-cash-forecasting-ebook/",
+      "title": "Accurate Cash Forecasting eBook",
+      "author": "",
+      "credentials": "",
+      "organization": "Strategic Treasurer",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://ctmfile.com/story/important-considerations-for-cash-forecasting-leading-practices-part-9",
+      "title": "Important considerations for cash forecasting: Leading practices part 9",
+      "author": "Pushpendra Mehta",
+      "credentials": "",
+      "organization": "CTMfile",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.53.com/content/dam/fifth-third/docs/articles/thought-leadership/rc-thought-leadership-WCM-plan.pdf#page=1",
+      "title": "Define, Develop, Execute: Putting Together an Effective Working Capital Management Plan",
+      "author": "Marybeth McManus",
+      "credentials": "",
+      "organization": "Fifth Third Bank",
+      "expert_type": "practitioner",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.theglobaltreasurer.com/2010/06/29/cash-forecasting-a-standard-process/",
+      "title": "Cash Forecasting: A Standard Process?",
+      "author": "Patrick Coleman",
+      "credentials": "",
+      "organization": "The Global Treasurer",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.theglobaltreasurer.com/2013/11/14/cash-management-the-art-of-cash-forecasting/",
+      "title": "Cash Management: The Art of Cash Forecasting",
+      "author": "",
+      "credentials": "",
+      "organization": "The Global Treasurer",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.treasurers.org/ACTmedia/oct04TT28-31Gallanis.pdf#page=4",
+      "title": "Cash Forecasting",
+      "author": "Mike Gallanis; Stephen Baird",
+      "credentials": "CPA",
+      "organization": "Association of Corporate Treasurers / Treasury Strategies Inc.",
+      "expert_type": "professional_body",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://static1.squarespace.com/static/5ffe43058b11df4bbed1429c/t/6000a39d570c9f2410ac8af1/1610654621671/Treasury_Alliance_five_steps_to_excellence_in_cash_forecasting.pdf#page=1",
+      "title": "Keep it Simple: Five Steps to Excellence in Cash Forecasting",
+      "author": "",
+      "credentials": "",
+      "organization": "Treasury Alliance Group",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    }
+  ]
+}

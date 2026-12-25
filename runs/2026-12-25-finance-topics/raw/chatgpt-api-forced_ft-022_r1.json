@@ -1,0 +1,273 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "how does venture capital work",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_091bcc0a55d7a602006b2ebf36efac87d1a871c401fbc47666",
+    "object": "response",
+    "created_at": 1798225718,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1798225742,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "ws_091bcc0a55d7a602006b2ebf37b46087d18b59501ffed9721d",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "venture capital explained basics fund lifecycle carried interest limited partners general partners portfolio companies"
+          ],
+          "query": "venture capital explained basics fund lifecycle carried interest limited partners general partners portfolio companies",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/investing/stocks/upcoming-ipos"
+            },
+            {
+              "type": "url",
+              "url": "https://moneyweek.com/investments/investment-strategy/return-of-the-60-40-portfolio"
+            },
+            {
+              "type": "url",
+              "url": "https://www.axios.com/newsletters/axios-pro-rata-5064f2e4-5722-4d1d-a1bc-95e0d8c6b336"
+            },
+            {
+              "type": "url",
+              "url": "https://learn.angellist.com/articles/venture-capital-fund"
+            },
+            {
+              "type": "url",
+              "url": "https://nvca.org/wp-content/uploads/2022/03/NVCA-2022-Yearbook-Final.pdf#page=10"
+            },
+            {
+              "type": "url",
+              "url": "https://www.rbcx.com/ideas/startup-insights/venture-capital-what-startups-need-to-know-about-vc/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.angellist.com/learn/venture-capital-fund"
+            },
+            {
+              "type": "url",
+              "url": "https://www.leverventure.com/learn/venture-capital-firms"
+            },
+            {
+              "type": "url",
+              "url": "https://www.cravath.com/a/web/qtauHRtkL68hXNS4WE7Unz/91Paqo/chambers_venture-capital-2024_020_usa-lp.pdf#page=6"
+            },
+            {
+              "type": "url",
+              "url": "https://chambers.com/practice-guides/guides/venture-capital/usa/law-and-practice"
+            },
+            {
+              "type": "url",
+              "url": "https://www.vcfundinstitute.com/vc-fund-basics"
+            },
+            {
+              "type": "url",
+              "url": "https://www.vcfundinstitute.com/vc-fund-lifecycle"
+            },
+            {
+              "type": "url",
+              "url": "https://nvca.org/wp-content/uploads/2025/03/2025-NVCA-Yearbook.pdf#page=49"
+            },
+            {
+              "type": "url",
+              "url": "https://nvca.org/wp-content/uploads/2022/03/NVCA-2022-Yearbook-Final.pdf?utm_source=openai#page=10"
+            },
+            {
+              "type": "url",
+              "url": "https://chambers.com/practice-guides/guides/venture-capital/usa/law-and-practice?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.vcfundinstitute.com/vc-fund-lifecycle?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.angellist.com/learn/venture-capital-fund?utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_091bcc0a55d7a602006b2ebf391a6c87d1949f6874f7e2ff3c",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrLr9Pg__pX_0T9jwUxUnBkmvaLSZrjqEZE4MyFqj1zLpvZSnum-lltqgny87M9R8da9n4v8MaCgDva2ybFS3oUAJzxmXQzXwzO_bsH59oNm2G5nLIl7lIRBaDTOsKjt6X_vWNtr1JcMuue0wrlFYWyjr4_50fJpTKIVrSekMCrIFgqbzcOGpvgUggLnxLLUn8xn1_w89RAqknRnL8g1FXb3UqbL8FnmCeHlgJ7wvqRqxZIrEsUejefZ9R5zirx2ewaWzz_0FkzfS6cEhOBQUq5NSeOnWX_0CxJDVSDcuV-U-YV_LkFcSMNcAC9UvwnkbAa5I9J2UMFW7Kzd32q1MNSkhr6NMnerN-2YHk3qbavNROw5ShA8AR6flTex3_2DzC9NqfoM2cE7wSqtcLTYUD4Dd-xr-XD45Ewc1AXPhsmnamX7wdXZrVlM7OYGcdB4GvtTN-tCIH-Mt0A1HyJcndT3jZdbdclVtLleQeu6mZF9izQ6DcW9F3_u1DOv1WAgbOh-ADjD0FF7iufY6T_ePK_WbEfT4oyqB-nisJrcrHAuwh9qdciThRHDMHGsR4eXsDyzaov8mg722IhlwO6CUpORvYW9KoaS8knYP2IZ1qpVQOo9EdQbDpa52eYg_luO589Kw21TEql1as6LwIqHDqRz1rbjs-I3_RphP2b3As2rksHqzNuytHApgQ12EhEJOwVChtfDz4Cnq2SkqzK2PbBTjh1CSTS6mNPQikDjhQSc4d8fkpJnLCM3gKxShqn8vgQ-EWq9seDXNJj6VsPVvNUnBqfBk9o0bfuv-vx2GSqq6h7ItrdOtaxK5EtUBLlaIxCXj7sffPjw8_vHVtF_GsSfWk2UFyTfx5bENPzWW2t0AU3iTpuY9RrMHnxDiYeHgretWZ2kLhx3EZCkikFMvRluX53_71-_J934n9vuB3H8MIg7T3_Iwg2GBAVEeBbTll8tHxqjVjfbOE4HFtBkQdj9aJn0EXsHUgOl6cDEuP8JCCKOfImqT3DNSddyCaFT-VmWUjvHqaEv2P-3VQJ1TpakwN8-Gzy5L5DqQpF9fB1NQQhww-HdYIFe1ql4Z9L1a1sLubkXFy_dp5O_Dtl-kXvSEIQgB8B4zWd9J182CvaSZSQ_cPalACFgwpj19VYmOj6V25ILaJCzpWZg1D33sR__d7EAW-34bb8JNN1gdZpk0NroX2Ra7bBNbDbvExNo7gj08ZJvPgUXMuvmylrpotjQAJ8H692QTdy2YDrh11XDxHaOLDOl76wr1DUn1ZPjzdG8wS4F3VhndLfDCEOw0k6fpvfDTh604qKXwQ-rq9WQeTC4maCcUyxKWxSVHhWpqTG-Du7O224ktqIEhquCU86sjXyehnjgsDQPkRqEmodsq8lafpqGOPWo1X5iUPLsGIkzCocyudafQteS_Z4cm8NQ-NdLwZqS7HmJTVekjKuEgZEXnO-Uyog7TGav0RlsvTjbE5cyMj3jEnU9SSCtt95xvKOxqVeiAJqkpujzYn7MJSDF1AamydbelqmUIVXHXeVMLb0JvxsQkLNZtCKyiHenmJBNm1AuVM0ylfTzuTgavpQpMv-Aa5llF1GfdrBmXe7kiIle_QdGW-ZUPceRCcFjtqdzKdC7kXND2dLqjC7xEpYhuQyYlg8i0-aUyTNJpRKgAl-0PLbHPQs6LHc4mDrJ20pBa_I0vVMc0-dIPWyv0q6AFiTS8WdPQPh85fw9-4zdPnAAt8N5LRNmE4TCwcjtI_f3JrJ3VgQytbX7LX8aWveG5ePmwM3BsV6LkDZ7QtWQH3MatTTY28bRzWyDvsc07oDIcSv80nyxUMN2zZOw6wpdxrJQdYtYu7xNHLbEVwiGPVTzT8wrtObhqHYeh8VsXHYxxzPyoydd52odWaxB8CxD0P_91uhWe80Y1INmQeDMl3um_DKW8b_DOYqX-f04eZH8ePqLbS7mEnvay-4tOkmryU4JsyCd2Kn4ccO2zR0WW880lk9jOQOYjcLqbA5FI1nX-RuDprjQaIO8OzbNfJRWz78xB5ceawb0Ev02QCaZITJqO0gHYmK4cS41Aa0CicW9b61mMP6kLSuMGQeFQU0_Mb3PMSxh4Ff0NYXqd_BhB7tfnN8IcreQ4TUkGCgfk2QbG4zFv2EssPSr77xaW0Xauh9KTjlMiFazxdD5-5tgODrujE6Ftace-L9SKqj0S3I9Zfacz2iLpnNZIAzRuwccJXTiPRkYLXIEWZ-DH_EPRwKBlkRzaKIJiOVPsIUIJ1esfNb-kOL-JFmiuS93zYoukCkfalfaRHiYLTLsulNP78ihI7B6INFJhHleG9OMbiah6o1koEdVfcK7k9TrCfcSRmGA3ZED99RHuBbk9xq_0ACTKNRfAe8Umxf-slt8B2GI0Gg708brxx59m4tratdpqgHVzIZjyjUTBqfGQVG0h_hL18JxpWZI05QBz_mCOrMRmUAsK8DYFwPjuHdtvGo2s0660aM1eD9Xq1DRpG67fTGKoCpNynXSSiXeJxD0Ln_5vK4GJfwqpAKIktIPU-cjktEGZfrp2drG123j3wR9hMT87hDkqY-LMVe3FjjhtyBq8MZd3cRnx6JBQv2EaSeTa0G5y9MtrYgQe_J6c3Ohi4QgfAkhoGPd7XW4-RdYEtQEbILN2ruEGFJ8kziFwbeIhx3nUPztKOfdzC1F8sAgaSfG8S0LaSBprpWwYU7WnbgMrqFxrdOClznwwCRphK9u-QqOscFbllV8N-RZjokyNUD_sx_2YcwEltSoKQhygOkHCBnJjjyuie3EwC4NUx0HO9bS0PSmQoQh9c9D2BqF08Kvzyhw4nSmCVZLRHntUanSqELgglazeJaKSn-CuVfEI=",
+        "summary": []
+      },
+      {
+        "id": "msg_091bcc0a55d7a602006b2ebf39880887d1ae09a71b8caa3c33",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 1378,
+                "start_index": 1266,
+                "title": "NVCA\n\nData provided by PitchBook\n\n# Common Structu",
+                "url": "https://nvca.org/wp-content/uploads/2022/03/NVCA-2022-Yearbook-Final.pdf?utm_source=openai#page=10"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1744,
+                "start_index": 1628,
+                "title": "Venture Capital 2026 - USA | Chambers Global Practice Guides",
+                "url": "https://chambers.com/practice-guides/guides/venture-capital/usa/law-and-practice?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2292,
+                "start_index": 2180,
+                "title": "NVCA\n\nData provided by PitchBook\n\n# Common Structu",
+                "url": "https://nvca.org/wp-content/uploads/2022/03/NVCA-2022-Yearbook-Final.pdf?utm_source=openai#page=10"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2640,
+                "start_index": 2548,
+                "title": "1.3 Lifecycle | VC Fund Institute",
+                "url": "https://www.vcfundinstitute.com/vc-fund-lifecycle?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 3057,
+                "start_index": 2968,
+                "title": "What is a Venture Capital Fund? | AngelList Education Center",
+                "url": "https://www.angellist.com/learn/venture-capital-fund?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 3447,
+                "start_index": 3358,
+                "title": "What is a Venture Capital Fund? | AngelList Education Center",
+                "url": "https://www.angellist.com/learn/venture-capital-fund?utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "Venture capital **VC** is a way startups raise money from investors in exchange for ownership in the company. It is designed for companies that are risky, fast-growing, and usually too early to get traditional bank loans.\n\n## The basic idea\n\nA startup needs money to build its product, hire people, acquire customers, or expand. A venture capital firm invests money into the startup. In return, the VC gets **equity**, meaning partial ownership.\n\nIf the company becomes very valuable and later gets acquired or goes public, the VC can sell its shares for a profit. If the company fails, the VC may lose most or all of its investment.\n\nVC is therefore a **high-risk, high-reward** investment model.\n\n---\n\n## Who is involved?\n\n### 1. **Founders**\nThe entrepreneurs building the company.\n\n### 2. **Venture capital firms**\nProfessional investment firms that find startups, invest in them, and help them grow.\n\n### 3. **Limited partners LPs**\nThese are the people or institutions that provide most of the money to VC funds. LPs can include pension funds, university endowments, wealthy individuals, foundations, corporations, and family offices. VC funds are commonly structured as limited partnerships, where LPs supply capital and the general partner manages the fund. ([nvca.org](https://nvca.org/wp-content/uploads/2022/03/NVCA-2022-Yearbook-Final.pdf?utm_source=openai#page=10))\n\n### 4. **General partners GPs**\nThe partners at the VC firm who decide which startups to invest in, manage the fund, sit on boards, and help portfolio companies. The GP is responsible for managing the fund, while LPs are usually passive investors. ([chambers.com](https://chambers.com/practice-guides/guides/venture-capital/usa/law-and-practice?utm_source=openai))\n\n---\n\n## How a VC fund works\n\nA VC firm raises a fund, for example:\n\n> “We are raising a $100 million fund to invest in early-stage AI and software startups.”\n\nInvestors commit money to the fund. The VC firm does not usually take all the money at once. Instead, it makes **capital calls** when it needs money to invest in startups. VC funds often reserve extra money for later rounds so they can continue backing their best companies. ([nvca.org](https://nvca.org/wp-content/uploads/2022/03/NVCA-2022-Yearbook-Final.pdf?utm_source=openai#page=10))\n\nA typical VC fund has a long life, often around **10 years**, with possible extensions. The fund spends the early years investing, then the later years helping companies grow and trying to exit investments through acquisitions, IPOs, or secondary sales. ([vcfundinstitute.com](https://www.vcfundinstitute.com/vc-fund-lifecycle?utm_source=openai))\n\n---\n\n## How VCs make money\n\nVC firms usually make money in two main ways:\n\n### 1. **Management fees**\nThe VC firm charges an annual fee to operate the fund. A common model is around **2% per year** of committed capital, though terms vary. This pays salaries, office costs, legal expenses, research, and other operating costs. ([angellist.com](https://www.angellist.com/learn/venture-capital-fund?utm_source=openai))\n\n### 2. **Carried interest carry**\nCarry is the VC firm’s share of the profits. A common structure is **20% of profits**, meaning after investors get their capital back, the VC firm receives a percentage of the upside. This is how successful venture capitalists can make very large amounts of money. ([angellist.com](https://www.angellist.com/learn/venture-capital-fund?utm_source=openai))\n\nA simplified example:\n\n- LPs invest $100 million into a VC fund.\n- The fund invests in 30 startups.\n- Most fail or return little.\n- A few do well.\n- One becomes huge.\n- The fund eventually returns $300 million.\n- After returning the original $100 million to LPs, there is $200 million of profit.\n- If carry is 20%, the VC firm gets $40 million of the profit.\n- LPs receive the remaining $160 million of profit, plus their original capital.\n\n---\n\n## Why startups take VC money\n\nStartups take VC money because it can help them grow faster than revenue alone would allow.\n\nThey may use VC funding to:\n\n- Build the product\n- Hire engineers, salespeople, and executives\n- Spend on marketing\n- Enter new markets\n- Acquire customers\n- Build infrastructure\n- Survive before becoming profitable\n\nVCs also often provide help beyond money: introductions, hiring support, strategy, future fundraising help, and board guidance.\n\n---\n\n## What VCs look for\n\nVCs usually look for companies that could become very large. They are not just looking for “good small businesses.” They want businesses that could produce huge returns.\n\nCommon things VCs evaluate:\n\n- **Market size:** Could this become a billion-dollar company?\n- **Team:** Are the founders talented, persistent, and credible?\n- **Product:** Is the product meaningfully better than alternatives?\n- **Traction:** Are users, customers, or revenue growing quickly?\n- **Business model:** Can the company eventually make strong profits?\n- **Competitive advantage:** Is there a moat?\n- **Exit potential:** Could the company go public or be acquired?\n\nBecause most startups fail, VCs need a few investments to become extremely successful. Venture returns are often driven by a small number of “home run” companies.\n\n---\n\n## Funding rounds\n\nStartups usually raise money in stages:\n\n### **Pre-seed**\nVery early. Often just an idea, prototype, or founding team.\n\n### **Seed**\nUsed to build the product, test the market, and find early customers.\n\n### **Series A**\nThe company has traction and raises money to scale.\n\n### **Series B, C, D, etc.**\nLater rounds for expansion, hiring, acquisitions, international growth, or preparing for IPO.\n\nEach round usually sells more ownership to investors, which means founders and earlier investors are **diluted**.\n\n---\n\n## Simple example\n\nImagine a startup raises $2 million at a $8 million pre-money valuation.\n\nThat means:\n\n- Company value before investment: $8 million\n- New money invested: $2 million\n- Post-money valuation: $10 million\n- VC ownership: $2 million / $10 million = **20%**\n\nSo the VC owns 20% of the company after the round.\n\nIf the company later sells for $100 million, that 20% stake might be worth $20 million, before considering dilution, preferences, and other terms.\n\n---\n\n## Important VC terms\n\n### **Valuation**\nThe agreed value of the company.\n\n### **Equity**\nOwnership in the company.\n\n### **Dilution**\nWhen new shares are issued, existing owners’ percentage ownership decreases.\n\n### **Term sheet**\nA non-binding document describing the main investment terms.\n\n### **Preferred stock**\nVCs usually receive preferred shares, which often give them special rights compared with common shares held by founders and employees.\n\n### **Liquidation preference**\nA rule that determines who gets paid first if the company is sold. For example, a 1x liquidation preference usually means the investor gets their invested money back before common shareholders receive proceeds.\n\n### **Board seat**\nVCs may get a seat on the company’s board to influence major decisions.\n\n### **Exit**\nThe event where investors can turn ownership into cash, usually through acquisition, IPO, or secondary sale.\n\n---\n\n## Why VC can be good\n\nFor founders, VC can provide:\n\n- Large amounts of capital\n- Credibility\n- Strategic help\n- Hiring and customer introductions\n- Faster growth\n- Access to future investors\n\nFor investors, VC offers the chance to invest early in companies that could become very valuable.\n\n---\n\n## Why VC can be bad\n\nVC is not right for every business.\n\nDownsides for founders include:\n\n- Giving up ownership\n- Pressure to grow very fast\n- Less control\n- Investor expectations for a major exit\n- Risk of dilution\n- Possible conflicts over strategy\n\nVC investors need big outcomes, so they often push companies toward aggressive growth. A steady, profitable small business may be great for the founder but unattractive to many VCs.\n\n---\n\n## The key thing to understand\n\nVenture capital is not just “startup money.” It is a specific financial model:\n\n> VCs invest in many risky startups, expect most not to become huge, and rely on a few massive winners to return the fund.\n\nThat is why VC-backed startups are usually expected to grow extremely fast and aim for large exits."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 8349,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 1793,
+      "output_tokens_details": {
+        "reasoning_tokens": 65
+      },
+      "total_tokens": 10142
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

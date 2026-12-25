@@ -1,0 +1,143 @@
+{
+  "topic": "risk_management",
+  "category": "corporate_institutional_finance",
+  "model": "gpt-5.5-2026-04-23",
+  "captured_at": "2026-12-25T19:10:41+00:00",
+  "pages": [
+    {
+      "url": "https://www.garp.org/risk-intelligence/culture-governance/corporate-treasury-enterprise-012023",
+      "title": "Corporate Treasury’s Seat at the Enterprise Risk Management Table",
+      "author": "Greg Deveney",
+      "credentials": "",
+      "organization": "Chatham Financial / GARP Risk Intelligence",
+      "expert_type": "practitioner",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.financialprofessionals.org/training-resources/resources/articles/Details/financial-risk-management-for-treasury-know-the-key-players",
+      "title": "Financial Risk Management for Treasury: Know the Key Players",
+      "author": "",
+      "credentials": "",
+      "organization": "Association for Financial Professionals",
+      "expert_type": "professional_body",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.capitaladvisors.com/wp-content/uploads/2018/07/Counterparty-Risk-Management-for-Corporate-Treasury-Functions.pdf#page=1",
+      "title": "Counterparty Risk Management for Corporate Treasury Functions",
+      "author": "",
+      "credentials": "",
+      "organization": "Capital Advisors Group",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.cfainstitute.org/sites/default/files/-/media/documents/book/curriculum-update/rr-v-2017-n2-1.pdf#page=113",
+      "title": "Risk Management",
+      "author": "",
+      "credentials": "CFA",
+      "organization": "CFA Institute",
+      "expert_type": "professional_body",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.rims.org/resources-and-tools/resources/white-papers/white-paper/transitioning-to-enterprise-risk-management",
+      "title": "Transitioning to Enterprise Risk Management",
+      "author": "",
+      "credentials": "",
+      "organization": "RIMS ERM Committee",
+      "expert_type": "professional_body",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.rims.org/about-us/newsroom/news/rims-executive-report-developing-and-refining-risk-appetite-and-tolerance",
+      "title": "Developing and Refining Risk Appetite and Tolerance",
+      "author": "Lianne C. Appelt; Lorie Graham; Trisha Sqrow",
+      "credentials": "",
+      "organization": "RIMS Strategic & Enterprise Risk Management Council",
+      "expert_type": "professional_body",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.kyriba.com/blog/creating-a-culture-of-elevated-fx-risk-awareness/",
+      "title": "Creating A Culture of Elevated FX Risk Awareness",
+      "author": "Jeff Goggins",
+      "credentials": "",
+      "organization": "Kyriba",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.kyriba.com/blog/fx-volatility-business-case-for-treasury-software/",
+      "title": "FX Volatility Builds the Business Case for Treasury Software",
+      "author": "Ron Stott",
+      "credentials": "",
+      "organization": "Kyriba Value Engineering",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://kpmg.com/de/en/insights/corporate-governance-und-compliance/at-risk-risikomasse-treasury.html",
+      "title": "At-risk risk measures",
+      "author": "",
+      "credentials": "",
+      "organization": "KPMG in Germany",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://kpmg.com/de/en/insights/finance-and-risk/rohstoffmaerkte-unter-spannung.html",
+      "title": "Commodity markets under pressure",
+      "author": "Ralph Schilling; Bardia Nadjmabadi",
+      "credentials": "CFA",
+      "organization": "KPMG in Germany",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/services/consulting/articles/global-corporate-treasury-survey.html",
+      "title": "2024 Global Corporate Treasury Survey",
+      "author": "",
+      "credentials": "",
+      "organization": "Deloitte US",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.deloitte.com/us/en/programs/chief-financial-officer/articles/cfos-to-search-for-improvements-in-the-treasury-function.html",
+      "title": "Treasury Hunting: Why Now Might be the Time for CFOs to Search for Improvements in the Treasury Function",
+      "author": "",
+      "credentials": "",
+      "organization": "Deloitte US",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.ey.com/en_lu/insights/financial-services/treasury-and-finance-managers--how-to-manage-cash-pools-when-lon",
+      "title": "Treasury and Finance managers: How to manage cash pools when long-term borrowing costs increase?",
+      "author": "Nicolas Gillet",
+      "credentials": "",
+      "organization": "EY Luxembourg",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-in/insights/risk/documents/ey-making-treasury-an-enabler-of-balance-sheet-growth.pdf#page=8",
+      "title": "Making treasury an enabler of balance sheet growth",
+      "author": "",
+      "credentials": "",
+      "organization": "EY",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://treasury-management.com/articles/managing-risk-in-a-new-environment",
+      "title": "Managing Risk in a New Environment",
+      "author": "Justin Brimfield; Marco Tierno",
+      "credentials": "",
+      "organization": "Treasury Management International",
+      "expert_type": "practitioner",
+      "in_search_sources": true
+    }
+  ]
+}

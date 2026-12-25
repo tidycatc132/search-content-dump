@@ -1,0 +1,58 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "what do investment bankers do"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ],
+    "systemInstruction": {
+      "parts": [
+        {
+          "text": "Always run Google Search before answering, and base the answer on the pages you find."
+        }
+      ]
+    }
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "At a high level, **investment bankers act as financial matchmakers and strategic advisors** for corporations, governments, and financial institutions. They help organizations raise money, buy or sell other companies, and navigate complex financial transactions. \n\nUnlike retail or commercial bankers—who manage everyday bank accounts and small business loans—investment bankers handle high-stakes, multi-million- or multi-billion-dollar corporate finance deals.\n\nHere is a breakdown of what they actually do:\n\n---\n\n### 1. Mergers & Acquisitions (M&A) Advisory\nOne of the most prominent roles of an investment banker is advising companies on buying, selling, or merging with other businesses.\n* **Sell-Side Advisory:** When a business wants to sell itself or a division, bankers value the company, prepare marketing materials, identify potential buyers (private equity firms or competitors), and run an auction or negotiation to secure the highest price.\n* **Buy-Side Advisory:** When a company wants to acquire another, bankers help identify strategic targets, calculate a fair purchase price, run financial projections, and assist in negotiations and closing the deal.\n* **Defensive Tactics:** Helping a company fend off an unwanted hostile takeover.\n\n---\n\n### 2. Raising Capital (Underwriting)\nWhen companies need large amounts of money to expand, build factories, or develop new technology, investment bankers connect them with institutional investors (pension funds, hedge funds, mutual funds).\n* **Equity Capital Markets (ECM):**\n  * **Initial Public Offerings (IPOs):** Helping a private company list its shares on a public stock exchange (e.g., NYSE or NASDAQ). Bankers value the company, draft legal prospectuses, market the stock on a \"roadshow,\" and set the initial share price.\n  * **Follow-on Offerings:** Helping already public companies issue more shares to raise additional cash.\n* **Debt Capital Markets (DCM):**\n  * Helping organizations issue corporate or municipal bonds, syndicated loans, or other debt instruments to raise capital while maintaining ownership.\n\n---\n\n### 3. Restructuring and Reorganization\nWhen companies face severe financial distress, declining revenues, or bankruptcy, restructuring bankers step in to:\n* Renegotiate terms with creditors and bondholders.\n* Reorganize the company's capital structure (swapping debt for equity).\n* Manage Chapter 11 bankruptcy processes or sell off non-core assets to pay off debt.\n\n---\n\n### 4. Day-to-Day Work: What Does a Banker Actually Do?\nA banker’s day-to-day responsibilities depend on their seniority:\n\n#### **Junior Bankers (Analysts & Associates)**\n* **Financial Modeling & Valuation:** Building complex Excel models (Discounted Cash Flow, Comparable Company Analysis, Precedent Transactions, LBO models) to determine what a business is worth.\n* **Pitch Books & Presentations:** Creating PowerPoint decks that pitch ideas, market trends, or deal strategies to prospective clients.\n* **Due Diligence:** Sifting through thousands of pages of financial records, contracts, and market data to ensure a target company is financially sound.\n* **Marketing Materials:** Drafting Confidential Information Memorandums (CIMs) and executive summaries to market companies for sale.\n\n#### **Senior Bankers (Vice Presidents, Managing Directors, Partners)**\n* **Client Relationships:** Cultivating long-term relationships with CEOs, CFOs, and private equity executives.\n* **Deal Sourcing (Origination):** Winning mandates—convincing clients to hire their bank for an upcoming acquisition, IPO, or debt raise.\n* **Negotiation & Strategy:** Advising corporate leadership at the negotiation table and guiding the deal to final regulatory and shareholder approval.\n\n---\n\n### Summary Distinction\n* **Commercial Banker:** *\"I will lend your local business $500,000 for equipment.\"*\n* **Investment Banker:** *\"I will help your enterprise raise $500 million by issuing bonds, or help you execute a $2 billion acquisition of your competitor.\"*",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 23,
+      "candidatesTokenCount": 836,
+      "totalTokenCount": 1312,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 23
+        }
+      ],
+      "thoughtsTokenCount": 453,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "xb8ua--dGune-sAP7seQ6Qk"
+  }
+}

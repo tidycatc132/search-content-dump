@@ -1,0 +1,710 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "tax planning strategies for high income earners",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_0bff6f7d97cef4a4006b2ebf06741887d1837646847decd284",
+    "object": "response",
+    "created_at": 1798225670,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1798225719,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "rs_0bff6f7d97cef4a4006b2ebf0773f487d1aa62f2877f5938c7",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrLr84RnDa-tgSQNSID3vmZoclseiWayNYj1SCRmzWcdOqO43NCHmoCrPuWVjOjLf_YHvG9xfv1jy8IAG4wdt2vswOeHj8q1tLYiq1S1kmAWVW9pU6Lt7oVWbLzGIHnOrKChq8OrUB8zas_4_h0ovYE7EOXqpYTx66cB7zCQrcFdKL2wamVVz3aRjF_s9J03Tvcbj4KqNW95sHuqMWk6I_UCc9wKQZvWcXbYrFt95COcB5Es7ip_LO9qupyv4TrsiMHbmF1swpEnMlvEigIdxgh3Wl-ThUEWpKc7QsuMESgKgrZ2LGe3camQODHc1QUHkC6oyuzfrlnMBzj2A_DBApCAGPqEQZGsKF548815mW_FaxcYbwVqMKupiHLtegmiFba-gc8jmLYX9KYl1PyDnsr_6JJZwlW3d1qZmelhTTF3cw0k5QnpCwF33lfUkKgD8A6IqptBRoyy9C7_ehMd59t325frdPxLo1Ps1OnwDbqmxWzlZpe_m2x1szLHeaRomIu6mibYf2ytkKCHzcXarUBRU_2aEdYD9uD0q5T7El_fdWYT88dEA8ittmchF2DoaZ6o-O8sybB5TA68TTceFB73KBIWQ9jXKnBBxPTAbqYoj5SW-9IU2Y3uQgaU9g7EhV_n7gkoo3mEenEOCbRHGCQdYcWfghwbpGH4OpATSvNCyIVKsXjdFwsZTdUS1MOKKMCWgZupvq2nsCXxUSP518hCkf_9OBgi-eWbOoUj6SrzLooNLH6UGj0ZHXJBqyg9VKXA7Re_6tLt0jHnSdoj8gx-wNGgXtXctooAdcaRbi551Fa4HnV2WakQs_uMNZk_Mi63LNdwty7zEuTu6tX3ZOh-KouxkDkClQC2dGFuCnZRXkCyOwxcIo5b64S9o_I2BPxaTm_gzIopvCyzOW5UIWJ3J7nMaGgj3IQIJtBFqqFuyqn_DFfUhUvXq_cVglttyE8uguALjje6kwGLX6Voc61tgoJKwL5vXLklhYkEs3WVwtgUtCIAkw_ybThSjl6eUbED4N1SMfm6JCfJqzQa2EDo1UkO71wT4Q777NZO7SAWR-3-W0WcI7xcuAbCe51UsSTxPC3Lu3DBzGZgTA9J89BRsvSee0iaCImk8GHgEkNm0irnGLd5TaKbNoVqvPCgFt76VmRC-jAn2B_0KwSlqRQj0-mcZgHs1bGamVjytVRsfR-N9jNyt5-QfQiih3U1P7gqyPb53FgdjZpXN2D6cBfWMMOAycowrwXm3F3YnSYsQYTC-oEmVUBVxYw68lyKomO-ZHm_bmQTfLJlLupJH-PBPve44YfzO99v-_180fc-aopoFtSAA1USdGo2SMXBvBUCLm7BR5ChdIi2DOow5Ecc37so9RPYNsFtBZrkCtg5Xm5YaUyBtv5_Nulrx0g-RW1a1yjxFZqQlr1ok72l6gEP-2VnUXdSoqbMYcr2NTmvmHDOl31bIUgmHXsLewrl3nPXxRvUs_3jByL6ANowwt05LGydCN9rSc9bNAc8L3RpN8C4xH3yT8-2ZQUBKkjy8mbCuamX-2lVKMI-NTCVl8-49w2-J9Hr6mTzvBgVSM-sCxgazsZoARbxOujJ0_3B3nvFFkRAIeRqYIBsMfezV1IM5jilpEkz6UFXcdfojkhTHX3Vvkpvj_iZxbRGJ0398UXK-wLYO6xcNFrOmp15_6e_DRFBexk4mKGhnNLawiTdJtVIQpbsHfQzq1LXRUDfjk3BEhAQAgRXJoDhFXmL-dvnA_GbTk8EbQe9rqnsYNIVEPoBh0kKVc-6N0dmaPSToZquML3dfOror8yiHK-K-TMY1beQJNc2kX26WKXFSbXHnNSPNOmT6rVzrh604aMNHpMSAH0fUohqSb37WuHviPBxA4an-Ql1wGlYvU84wJfNBcNkg1Gxtjcx66UOUceonnChJq8YSudKHgB8OcW3iNdASn8KKNAQJ_28osgwsPH35lNACoG9hQIn2mytHCPF1uy_3qye61ZyGhT6iZzLxtARj9nXEwYNoAzVqBlTQZvB28r5vWNoN-_iEzQgNBYRfHBqxFsmKHrRzOOIpRsLIUyh4XwcZ9ugPL9ped5V4r3B9-nBxDmKbAcg0L3JquFsHOiHLzUfKFPCUPJSI9Uy1-EhTgJGLND5trswj_pLR_08R8UY7Q1ZOr8hYYUmXrNFwk2A7NEqgsWB4EhrA_MWfdV6LhIO4s79Q52BckVAXPXsMeBNwAsxHPUt9Fj2K7HX3q2QyHemePeKjRCS31GGYRwaJJ11NIXJLQhtTX6PFK9qVa2B7nhO80cErI1brZOHjbCiRv2A1DZ-4XQ3dHQiuK5HzGVGvjmS4ZXvwimW2I7rY9zeWuymV9_PPGHG3hXfKfJpto2HNQRjSaUR8xvvDnVVsMx7zo-H_FZr1FtAI2AKDfVCLg4u9lPnDf367KHsmTQKLhE1DAtoJLuJoXGq9gCVVfCg4EGaQVtYwWZ0-PafPiGvI22qqJR_OvJe2TLDGv5-2trh0jC0RtZthc5NDu0IPycqcMDXaWJsKI9KsrtLosr4zKqi325Hlz62eZMrtAxHXJ-FLdkMca6uhFyyXcyHCn0Ek2tBUo7-YpSpm0huNYevokULKv5yUNXI__QJoxxno0vwzAT4SXs6g5yW44LvbeZ5Iw-zzWon13yR9LwHKWqATzdhMrBPyQAc8XFsZuv7yQcrWkBifbc-h4MMI9l3GGX_g_poHBTNRzPOR5dFnfXl2DPMNkM6n4Cwjvc0BgaGjULm768Ntrmw1nee2khIR0iQjZQDG2M3Smw71G78aJ-qD0LONYVIesVnHhRhJOHvKK3DvnCNTKr4_VimZpboSxKFuppW-_VtvcBr0qv6lK7JpcFUEluN1Af5QETi6iTwxg3lAMFilB_yNEWxmMHHrfKodtTckeSisgxm8tldSQy6lRgtap90wfmJPPMEiUkRbpO5FOVMOhzTV8J_9g5Zn-8uA9ku3AK1OWEsmgS0jHm9Jpb7ELw13wqia8vFeEiTlTTzotYtlVOiDsnGF7DPiiac7ef2XaRxT5mLW1WkTaMPWyczyQSn9a0yhqVoRb4jfv",
+        "summary": []
+      },
+      {
+        "id": "ws_0bff6f7d97cef4a4006b2ebf08203487d18593e60fff7c325e",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "site:irs.gov 2026 tax inflation adjustments standard deduction tax brackets 401(k) contribution limits 2026 IRS",
+            "site:irs.gov 2026 401(k) IRA contribution limits IRS",
+            "site:irs.gov clean vehicle credit energy efficient home improvement credit 2026 IRS",
+            "site:irs.gov donor-advised fund charitable contribution deduction IRS"
+          ],
+          "query": "site:irs.gov 2026 tax inflation adjustments standard deduction tax brackets 401(k) contribution limits 2026 IRS",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/newsroom/working-families-tax-cuts-individuals-and-workers"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p505"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/irb/2025-45_IRB?_bhlid=46f931a0684223e61945556f9a0ae69f29a4f70e&utm_campaign=10-15-26-thursday-newsletter&utm_medium=newsletter&utm_source=taxstache.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb?utm_source=ts2.tech"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/irb/2025-45_IRB?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits?utm_campaign=tax-smart-moves-for-high-earners-2024-guide&utm_medium=referral&utm_source=kingdoms-newsletter-fa86dc.beehiiv.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p15"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/credits-deductions/energy-efficient-home-improvement-credit"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits?os=f&ref=app"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-irbs/irb25-45.pdf#page=15"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-dft/p3--dft.pdf#page=3"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p4491.pdf?mibextid=Zxz2cZ#page=12"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/newsroom/saving-for-retirement-iras-are-an-option?utm_source=chatgpt.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p505?os=fuzzsc&ref=app"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p505?_bhlid=b791b418388888c86e88b1b96eaa88ac4e31ed3f&utm_campaign=ask-the-stache-10-10-26&utm_medium=newsletter&utm_source=taxstache.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p4012.pdf#page=32"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p6144.pdf#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p505.pdf?mf_ct_campaign=msn-feed#page=2"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0bff6f7d97cef4a4006b2ebf0a865c87d1a7317879eb9bc5a5",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrLr84v81VEjpBfx6ZyKmzETSnFjnN9w1Hh3ql0bMzTOayhkVgkMAycXlnes6wZVcFJ-dnC3iX5Ujg6gQIdhiCZ6G5GfH5hOfY3FcH7_W5N-k1NT0gWoqjLvYLFyIiQ-V-zqRxqSZw8wsnVvKX59eKuptu2SGxrKZQM4aTiyxDUPO4hdGzAsAVsSZR-lr928p3ONOa7jwMVH2r-CgePgcCOhXhTtm91uLSCfv2KriRHsP4OdUKaMymWMTIGF-6roijSey_CtKPulHrUErSo91ErtZv2_uV2v5ugdE0btV78wXts2PiWhoKpmUFrdN482E70FRPdZzXeNpA63pbictfW82eyEIp2Nr6M6PYzK2JHO-r4FtsFyNylwOdxNdZffWwnzAwfn9FNdU06BXzYThoG2ikkWxeTXWZl-VUOnubkJ4uGjfm86P0c64J8B1UTOz0o7M9P0DywJGXDbmPt4zFHmhrw7S-qI4kdzpM1BtPW3fIS2aEw8JMNDXIX1W3PoH71cq45_WK5gcOI96HWbLEsv3f3-g8ZKC4BdPQz7yoa1HjUf5t9ui2pus8waqCRNGF_h2cPFNLwgL55j2RxavQYClB3p3iOKZng0ix-k21-yZ88vDOgtSFqFwpn7n_-ZN3sxz91s07LSsA0yMCRsFy-MYolLmDLBu-_ICvud2wt3Ex0J3NpyVkJFoO-tFsyHyjAvhWn8_SfDaBpg-hFAbSVynvBJjaH4bfsSiqo33CY_hd6WxjOJLovG0kpM4zE8IM1mxnVUnwEk9dn66qeNra67i2MvHN9rI9iyQxKOZ9ldKPvDjuMkVtIh-obrkXAnwACnSekem0gvovqJ0UsqasaItjktKFgNOVk1p1k7wi4NpNqOjKb4jCRtZqZoBoIr1JIAxkeUzR5FNCt0e621tyl7WnrU1MspiePipryP2rWecZyBd2-iMS9-thuX9-bDBU-j4KfpAAC6UrpyG3-SGxIgIUFYYx2L_7c3t8Bwj1SUmdLxy3pCgkMGZweKzyfkXYxDE3I7nn8LC0R6PHZLPbOpXpNFrK3cpjVadGkQmNcC9TuJrf2SMIlvf7Jo6Re3diu0dOfWygEUUHk3MlZprvr_qUg6VLZPabnh3NWf6ZMC47iubxxku_nj0w0IBHvy7nriayHrcoHxlGVPOrYoKCAi9_rB2CAO7m1DwtbnLL2IAZYOaa02d2BjJv8In5WtdpNm6mth10CU__ipedlhpHo1ZEbaov_fKUkUJBvvyedz9h3O8y2QI62ryyfC51JcbzpKVShwQqPWuN6gT03jbakrDCjJCKYbUihUEpVl6PkTk6y2K_p_sS79sD0iBxsowafbxtaF1uU4wyKznLSzKAQQxmOOYFBhfEfqdzm9h_My-JM0d3TlEShqV-3D-LWLHvjVxnrCAhJKz2ejuK9EIy7n_-zR0oEsaf25ha_lJtp-wk8p0o0cWzGk3MLrtwdZeUtejZL2Wt8btd6xdEIGfa8KQilXGG6qrNWBYtXFYgn9ISSAk_9B_PctZqH6XSp923s9ntOkO9HsOGcIl1ZSAfL1ib9pjNm-u-ROSybG8Xr6CNyR8TSPs3uaEfw6MCrVDQ2naiB8_DuHLuKNa3fJ1Jk_UCFzve_E62efJrcJPkwVwFhqrTpr9apUyS1dfH0hW4MyXuUcBwU6ais_FfvlmRwyVgaHZf7BouL3iPu585rkPhyg-5EsWyyW5Knw1YpQ0rKX0eweoZh4Eo9p2WFCfIQaY9-8zOh64tVsZiRIu2b0HACIa0CqtVG_OD7oti0L5fpcs6pMfs_CUsj-l-IOuhz7ZKemROUP2iil_NJQsrfFFnXqxDLZ2gG12Zmmc-s8c6kOp32DqKaiMZ30BvyHkwCmxUE-HyIkDORkGxNSH2ZDDywV0l34Q9iFHkeWAgsPmqCpLgEG2Z5kaH__EOmA5QTOndeKWIb1nWL3GJYZ73H2-GQq0C3qTH1weMHaM1jcgaNMgoloJ5d3eu4hy0vKMwpFoiOFXzR6vt84te4_FuEYGVugor9JAIcQ8RIKpOpyM6RC1kOLLLXyLlsQddSU75sbWqDibk48xLAg4RDg1OQgKuwQKY97haZ03ZNgSCqrdfao9PoSSv-WP5E7EWvisN6JB8Jh_gCK3Ge4z-cpw9ittLWZVRjKp7APCaLPzapGZO9yKt2I4ZjMw1P1cWK8u2PB1-IU6d2a74XOTxqluprMbIjLtmq8a5fHrAb9WzT85ZIJFzZ42JG-mb3SKD_GIVKeiY6pmCNz2vFFdeW8efVC0kK8_PV1QveKC1rVz4nFc8q_8B0t8OYAcUfR-CkULE4U6KMUB7qz6hVhgUij0-oDZIM0RwXJdGRvxQ9zesG0IjVWM65hkkZ8BpKranWnnbrBgh8rw0-mepnpHLMh25VT2iHwe3kcEhjBJmiYtLTyQd5lO1nUPPbj39PDO9CImTlaH6-sVqd5ihhPQhxs1DKt0MSuVm2BWZegn_kb3SndSYHGeepUT9oAlMwhte0mMKTO-ooWej0Rm-dAvPdCC-Y08WnAy8jNgiYhxIwFGKWwCapIkPQEfWf6SNhTJUptgoY4zCqqNaFBTjz9irz-6k6eNuhYGz8rt2SRQwAxBqKWdLDgjx8XivNH06XCNQm3IjLBoSzplbVtZQsEYTuyw0584cRSxp6L4IN1m4v_WtsT7JlQG0zRhxLJQjn8cdMgFUwCbvI3F-N0z5jXuhzp6dLaX9PbcYyNQ8mADDXbmkiNJxEd9rS1TlMB5bpjkAyw0xDEYjbHNdGz5XUjcLtU6AiVeY_atqoH6OwL69VsI1DMvlw7xGKMSqf77OP8ALui91thgyvpLVz7fB1mEQJVRRktDrp5UzSRx74pxoxg-IyWYRKz70XhusKA9PH80lWQEwTvPSDb9ElRbhX_NrL6hPbWM_DqKlqUcAi2-eEvqouju36LlL-FsglUwZMHehqaftIqwpOhYqrml7f7_vY0M0dgZx0KHAxrT1xKCjecWfpii8uMcAIwZKOW7xivYxrtQbwXRfcaJ_6GXTCOI-1hiE3fh00z4B-VxCkNebTe-ThoxDgMv0_scijfNuywE4CCjzqwJjCNp_xefqq8CEmPd8SE5J2oyH17NMznil6tqnCbmeOt1tIMv6OfN_cWw_ZFZfSWkm8hr3yf4DM12a6cqW14kuG6AYrR1GzoJi4bw4crcdF-DulhfLeSedCfs6L4XDya1h3fxPvK27402Ml4TM5PZr4X0aHQm_mxPtI1ynqNoBh0PP4vK3OiTuNzRhZhcGBNJ-8tUjc_PLDNrQGfxdj21aipQ=",
+        "summary": []
+      },
+      {
+        "id": "ws_0bff6f7d97cef4a4006b2ebf0b46ac87d1a748a4db66693c7e",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "open_page",
+          "url": "https://www.irs.gov/newsroom/working-families-tax-cuts-individuals-and-workers"
+        }
+      },
+      {
+        "id": "rs_0bff6f7d97cef4a4006b2ebf0cc8a087d1bb8871a77e5a146b",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrLr84DIx1sVs4khUNyPWDoFSv5SqbmzAGHJJ0GjnQgCGB9TukMj7hM8gOk9wXxTk3l5kibMJZYnBCx0rvRz_meovjGFe8bCvsbH3qamcKIyW8xnhYns50YjjRAbzfPbhzWmhC6D-A_wjyNREOZlOeCEIpLFb60k6cwGnHioMOwIRX1Bgb_BVX3csB4FX0JcyE97H3cre73g_GbDgK_sUKF9GreYPsChY4qQ1RHAbHkSkHwNaCpkuRSk_gxsNTsFthwgRYh6y6kPYMOHLNEvcs6MP0Do93O4xGOS7q5pAoHpNdwSAMU6GDZRODaBNNJVsihiNOREhqMD4IRhiwzkHPsl_czO0ik7jNuU8-jnX006gdworhyCDMBgBlIhQqsAp6sixo63kJENuAH1O0TJ9orIDSFWfg7SGEJh4YYWKoDqvDE4lRSEOB4rS-An28M0m1E_j_WPiq1x3xZvQe0YS_WVPYmQ3qgZKMGRwXWRfUcqije_OsyFkAUsqBAhq2zWu8bUDV21hZdltU_Z-CRSV5G41km-WT8zVpjOSBOXMXiOg7buu00_xcJ-L_ZWUUqsrbOsIWBLxlbTk18eJoO8tPAIb1kF32f5pjceG_RNxtYjqV1yg_MMIYkmSuZBIDfzGnXWwheyFkDIpzWIs-Jwmu8p9wgR9Sla_fzoUec75M7sRbZYdGh82Tra4I78_wiY8XRI2yZbzjJuV95ZN7o3dazkN6xEjIy0qvGp436zBtNIzdIq79tFi2ZErruuWN9ZfAEoH-Ew0PztPG-uYkTtUu0DYB-rcrrEBlGjkez8MTt4ghKuS6IeFdka7YBWGiTY4LfOUswcGWc1UiOuqOfn_qwfE7Fx3F3gok90ngVLI03j7l0C9egENQjLGgu8n1-TOvbiGxbc8LGgvUfU_4jY6WxapIlCBgIalL_JWtRvFq6jrxN3TESx4BONK7iKymK07_hlhV37TtNOlnTsuZDtuQS0F_Pw-GdE2m--k2KErDWaL1h9kC9iTXJoaHjjG9JXlaFzZoprQJRC1is_AldBgNHSlOLFjHK6XHoQsmne3PbmnydzaqBxcxrnSt_4gShBauv_m6kezLshQExHAkAQZ1fdb_gV2IGT3vjzsAhvHQf3T0xQTz8t5EJfBplMDIATF3IuFje-732VW6LABsVpCUvnZEbpagvbRUR3M8AnoUqHjh80P13KEzFC7vKwmFtVMSqlC3o1EIxkXhv8ydYleQv6IfrTTHQih9C36o2CmTUwDkU2L7p5ecmuQeufVzGBBdqhRLDEnW7ccWi1GDqUJUfmmKBeuQ1tm4nDDCL2GmW4JEHgzl0Dt8uj6K40yqypVH-ApITN5COua3E_DRuKeuI4XFsOkf2PBvjsF62lXCKA24ZR5gElyeBeLfaRDjbC4BXxDvT4b2Kv0u5MkTLQWQ3zVj39zqdHjXPYQUl42-d4lkqIAf5-D-_eaQPKOsrixSH4JDZcpZujlHrtrCZPTz2uaON-N2VPJcqsA3q5QvX84Mh2_k9ejWZzF3JoVTPQ8VxnZnOjlqNz4Sb1FkNR0Cbg2kshLtXNCw3wA5gnatEZqUHJevzZdhWhKyM3vCf541fTZYo1_-6CsUAm6Z0FFb2LuXB5NCMb9E_ccnWC9jxUApJtP0tBSL0aw2NyMB11pNsO3fBvTB816NQCNQnloHjGQ_s01QJzebTE4gAuMjrL2coHzneuWvySxaOvqOR_lDgWVbfLY4E5Fi7Mn2mfccPxm6Y7xV98zvv1_uIuCTyQ_wLxuunLEZ5_UArQO4tcIaZo6hGBStnHMb2Cu5nIpbOoTd7iY62OCsCiDH4fVkJwuiUR_PnYM0RpVzRo1yVEA2Pa87c_PzV3SNqOjbZH86s-qNNEKgezQ3ozSbTZmWUDWP-THOgiW3imQF3n_sSf31_O28RJuv1djbrULr_2Q0Ll50ZC0QQGV3C8w5G388fYHy0vAnmSJTCvEV8wES7GVvPUI2LaZfjldmwyN5qtb3rpKSP0JlFGVRYpeyksr2BBCBfdZppb_neMqfsLrqoWeT9E1GhOwTwgGp6yMBjv7Tg6FwPs_02HqzCTqLjUOeGr2BUlQizrxsDyt4Q8LSJe63KxQ_GDe8vDzMgKThUYACjJXQbK1ugPo_i5z3CnP0PPXufOWa8Y5FB63C28rt0bmCpVc_T7GqroVGpZIx04fAdFR7iFVYMG4hFkJYPwSMhU1ZDvXs2077WhG7Pe-cdw6ri7VoqHNm5wgxrazK206cyBzLCmhC0ZdyleIvARVS684qPCMW9vd0vXEID7OkXOyYr62vRf3ycBaTm5DgWaXU2JzyDwCIzvzANkLLfKRY4M2_grSaItNhNOLNGSVvZogmMCYAi6rrDyl4WBUZdpzP2aySC5XEqHDH2p8HAboHPLnJ25azJ-wUH51ThaiOKaPRS-QaLHjANBW33q_1eoDq9muzTTuQlauyjQE4JCe1PAitjfy5UPpcjNStTjJCtiK9LLr6XQWFY6TJKAHvDnfIKcq8B04v55Dmz4nXqvrceJL9q_TmQ7DRsu4BLz1-yy2x6MzUI6ugB2APUu9DiPUmUMgtybPBgp0A4N0SRLmUr8zmsBa7o7j-g_ETrD4Mk4r7K6n_pun7cdKAvEp2FiJNob8uRS79kmcprbaQHz1m6Q5PRfxVPFAqodqcYBgctWUcJuXPFd8w78FmagMd54vfqzBxurTkSy6NjVDx89mDjZo1gfGyeMIZVzChlKyhqZY83y57jtZN1skMBXfl5FeHzbw6S69uNVEheXdOGwtbbZn8YtAvpaQI3yPQrXpjKhg4Qyx5j_pPrc1gQIH8cm2z2QUspKn-aoyM7YvQGFCf6RoTHBqOkDaDguVghBneJcUQtzdk9vdSgBGPCcO2IFtDwFiFBswvIkj0vTln32x9_PdzCYl7Cp_mw3AcyiRfPryVfa5fmLEHDQ8McDoZyXsotXes_vXO-SnBNn8dDxZgvv1D5ngz_ch4hctFCAF25mBGivy5kI5RZJ7my183gpmtEjUob47koiXmPzvt8wJLi9CCgpemHh0m25ADuzIr9puQra50sdrbNoCy0HfYAQdm2Lt2tNGrw4o_Dinh-oSTP0pS6VJx54bJXAyRZ4s7kNNRpTGpYepztEsbk5XVu-ptoIjoVBjSER1w30TeeI8M5x5xG2lGKj4e_e14pZKAVjUt4vaCFSeI_zoWzsqk7DZ6zQpNFJt4AwwCz-68HNqXFRJIFjABIGHw7DucI9h7UE1BP3zve_tGM-_dW71Pi-YPXUM9RVU-TFSAeJbZxLpmzdInVEU=",
+        "summary": []
+      },
+      {
+        "id": "ws_0bff6f7d97cef4a4006b2ebf0dc39087d18ec738da92bc46e2",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "IRS 2026 charitable deduction standard deduction cash contributions itemize 0.5% AGI",
+            "IRS donor-advised funds charitable contribution substantiation high income taxpayers",
+            "IRS capital gains tax rates net investment income tax 3.8 2026",
+            "IRS opportunity zones 2026 qualified opportunity fund tax benefits"
+          ],
+          "query": "IRS 2026 charitable deduction standard deduction cash contributions itemize 0.5% AGI",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/personal-finance/charity/how-to-make-charitable-giving-more-meaningful"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-planning/year-end-planning-for-high-net-worth-families"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-planning/essential-year-end-wealth-moves-for-uncertain-times"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-planning/roth-conversions-for-high-income-earners"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-planning/higher-tax-bracket-considerations-for-your-first-big-year"
+            },
+            {
+              "type": "url",
+              "url": "https://moneyweek.com/investments/investment-strategy/return-of-the-60-40-portfolio"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/irb/2025-45_IRB"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/taxtopics/tc559?trk=article-ssr-frontend-pulse_little-text-block&utm_source=chatgpt.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/taxtopics/tc506"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/newsroom/irs-reminder-permanent-charitable-contribution-deduction-begins-for-returns-filed-next-year-for-taxpayers-who-do-not-itemize"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-dft/i1040gi--dft.pdf?fbclid=IwAR1UOI_z29JRDwdBSLFhGaRU0QlILcvA-xngE2qjGfFENWLL4L1BVd8sfG0#page=7"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p505.pdf?mod=article_inline#page=36"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p505.pdf?initialSessionID=144-1400673-9883906&ld=ASXXSCTCADirect#page=36"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p505?_bhlid=8d55774f7581e94719401c7f1dbf7ed8086259a1&utm_campaign=ask-the-stache-9-26-26&utm_medium=newsletter&utm_source=taxstache.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p550"
+            },
+            {
+              "type": "url",
+              "url": "https://www.taxpayeradvocate.irs.gov/get-help/filing-returns/charitable-contributions/?utm_campaign=Banner&utm_medium=Web&utm_source=TASweb"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/taxtopics/tc409?_bhlid=ad49ad297962a52a0b207427ba26835172db3bc9"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/credits-deductions/businesses/opportunity-zones"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-dft/i1040sca--dft.pdf#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://www.schwab.com/learn/story/how-are-capital-gains-taxed?msockid=00e4b82edb196cf2215fae15da386d9e"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0bff6f7d97cef4a4006b2ebf1025bc87d1898bd9feee172695",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrLr84--jWn0Eeiq3iNpmySImKwe86zG-B9LoLo7uBJnQdr7-V5rgcVi3xsirDVU6cW1kGW4EZ6YKM8jAUO6nGuyZyeDp8qmQKHfUg_OtpjGbaCNgUFGGckwVHyGyGEV9Fo9nTjfSnfp_kzhJRvMB3frZ9GXz432WmvELEoZTOu_7E-S0GPj1G99d60vh9PswNnt7LQt1oU7TB4QhZ4BOmYjU3pgKsGwc9lWtwFjycw71sF7sDCb9iAYmxT9MrI86v0rAxfGYItm9nV0p1hfsp7W0UT5gjylj0ygUe3GDVl32QviIYGAQ1tjyBZ798Z8LRSsvCpCTMFEVofoGt7JljIDeJ79h0afPFfTeYShmssE87BkurIcOKCbO5w5RRj_3F_4Bi9UNgEH6_S1pn5-Lx9Ky6fMriYVNbwx1EDrknsm9vc1K_KeGkW9gEraZgZ9NJmXgLNydsPi_eXmCpzpn2Q_s231sNxGlLqUwByuAIm_s5UQODa0S15EbCOP_P4BwW38ZhWLzPbmrqptIqEZnhVefpycTFKRKjrhKOIx3RUjj_9jmB01fSgCuZE55zmJirytGmF1pQf2O7xcUA0fsE4PjWgnp7mnVyoGCOQ56fa5sDkmTNF6_JbeePt11w7sqjUQMqbmTRdHZGKbi97jnB8faAaP6g-JCVEecVjOP66XTBHa8goqAoBWxiWYqVOiPC3BOra4Erjv49-1VoDNQk1gMQof-s1VXErH2Mqv3WlEnaIAIFauS0_7e8HINbAoQ73vDk2kFoaSE_hljs0APLv_FmaZFnb8cS8hKh43yhZ6rHkNh1WqRH7ALU3s4ZrLWHuKzJV2k_LU_1WXUaGNE5y_2gq4tccgDDTKydZAWmzof_GH7GuM0d0vD-ufc9JtSbjMMfUjGA8Yo4ncPgPIP2wcBvB9_8mRgMqkFzBwjHEb6nTzDWWWNneO1ZukwzydGE90xfto973cbbBXvERoKZ59cj1YFeQ4q5RIdnUg89JLN6NoGiTKhY97iy_zIalAIqE6ufJqn6kHoqyKTRNYzgrEZmTfFV733EzyKOpe0UB_mcfE8AETLn9rbNKgLksUgqq-B2Kok9GwpYULfgSW0Lp21-h57wEYmtbX3SLvefsi5dRLSP-EUsVVUuwNePO09novv-jwarmJ3ZoYV-Cd4NzRGX3vGypIkJtnea5dVKe_6XeqN1n08bNxecHnieLt9lku-ESiKELix0j9upQ8rKJ6EEX0e16TXavVH9rQtRRaFXOWFDrYem-2gQCcwMYYf_dMS7WqmUoLeVpQo8Zjhg8W92hW5ypZQKVcMCM2O8x259NK4SXfPVhwkc_2itHXhsotvu6pjoYhM7G3833FAwzPhIzERiVnCIuIAmeycB5J38wgy2PBZDgko2wX9hNxrglfRBwuyt5jinNg586IIOXa2OzBevS3-sPrpuu9SJ20OXnKVMAfmuOEqfX2vL95V_ghObQbsO9hBWpMkD8uQ8-oI4e8nD6m7uJqOoDhG1vwO-kTl0EJOQ947gtVEbu-61A56VyQzFBApqqlt-4-Xmhd-K547yO8Lj5oqyhcRVf77jjYAl3sZcnENSxnDT1stLUoGxk-gZ-du3g-nwDNM9ZoW8Shc2egJ48TaCSSiKGYdMWpQ1xv7iAjkGbzfNpH9dfFzk_HyAW5H9ztesSE5I3YkOlVnWiXXOkRuq9qmkyvbl5Pp4lXLrUinxqSOJrCjXQiQsNwSWokQSe_zF9l2adR156AsUArEXLWuDYGH5diTQjp8JSM8K85st5Mfpc0ZSodkF5MRfwT1x9zuIuvy6PK4dvsHMVKD5gVqTY0DzRl_yVuhII3GJs0iZYlM7IiRIrwrO1P6kMKzZElhhJGZI8blv_eOI4w2RJkTBpaFg-MmrL636vy8EoIUbMoQab_yX_mi_RoWKHjdk5opCkwVS6jImORT3Br4VJjt3yyIOt_kjL0f-D2lSaWocESQ8OfA4xhx4kOx2ANLW_frxjD-0mcMl3lV3Pop3c05uDgOl3lCikLKaUQu5Olu6DNbXN8dbTHNgViiwtXgvjViHRYYqCbpV6Bh73s-Rr1Veb9wD5f-FCUyfy5uRDd9ZIV7m52cKcDH1zUi4GBgwDfLbBSjPt_eOtC_lHNL15_CjIBQIgd-OR-L22VMDWkvGg8oYn7q_SF4ZnYccowavej6zKwln9DrM6r0F0zIXwrI466BR2dwzLUw6CbitsLnbQOtsARkE3nRPwHFrK2CotL3Dpp2ZqNt7_HM7iFezh67vBBxQzgsk82sUnKGSFhMWRPiHwOYQjDF95VwGo1AHoZnEEp_nXrS4kBpGgwAPNZppNdPW0hmNyugElBhJ41H439qa4BG41f4lV4T_3GovNYNPvTVeQIydjwQ1Czm6CWFOHfGZHYdYUu_8aBRcwRib0UFHYrvCBkkT1Usqa7RnsWhJg08J7wAg6mUn1Dv7HeWCxC3a56gMwmAu-zxFxI3N0_iuxNvgekWvarrXROBak004KZeBwGDieahNFB7reu5-58BKr0c6bnjGzXrMt6Tf9oTX1oEQY11Af9PqqzoglcPwxiEPfh46ljVq2EfUAnIWtwmrx8s9-XquvVm5oSaOQ8IfghfGYcGYMnEYnEPYUmpcUX58wqJMRB713FTn0qjHNJ3EhtNt34BawMPKv369ArUqItSeTxRXXb_dGzODwX9I1O1gFWzt0MPtQFgj_uYXhzGNh3gkDkI2QA4eETnpTQjYuNyCtCLWBe7ot4mdgI8hC2t0u1Ca5ALkRyI6j1tgKgKjGNPrP85FfppJWsLeSEt9NpPCbj2BlCRaYNJOhnvMM1Wt_FjAmfYFU1OTX4jB10JchjBfCBWWyG7g2SMj_X40pzs0q4tTunk9uCelue8fFu4ELMVjFfM7EhYgRmL8_6TW3B94EhWX6I6l1KT_xSihb3Tz0dO9u6xCyExtV2YIT-yQ0ejTx4sZMc_YCq8FdDct6LDT7YnEGOpLasxXewHs3zr2O2jHKFX3hC1yAUerrG_Kv7ys9kUyp8X0KNQrwE7ndhgFVapM1hgnC5myCNSe_EFhNNx_lVtZdUQkZdkxCxhzM-QiHkNz-4SciVQ8AqwXy3KdPjZ8NRlHOu0z5qcVpQkoj7CvrUz8iSqlrzipzThAmliA78f33bn3O2uUqNkZ_FAv4-8ZtHwttBVS9xZMTw3ZFMI1",
+        "summary": []
+      },
+      {
+        "id": "ws_0bff6f7d97cef4a4006b2ebf107c4887d1b41297f0ddcb957e",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "IRS SECURE 2.0 designated Roth catch-up contributions higher income 2026 official",
+            "IRS Notice Roth catch-up contributions high paid employees 2026",
+            "IRS 529 plan superfund gift tax annual exclusion 2026",
+            "IRS gift tax annual exclusion 2026"
+          ],
+          "query": "IRS SECURE 2.0 designated Roth catch-up contributions higher income 2026 official",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-planning/roth-conversions-for-high-income-earners"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-planning/higher-tax-bracket-considerations-for-your-first-big-year"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-planning/essential-year-end-wealth-moves-for-uncertain-times"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-planning/year-end-planning-for-high-net-worth-families"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/personal-finance/charity/how-to-make-charitable-giving-more-meaningful"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/estate-planning/why-estate-planning-could-be-easier-at-holidays"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-catch-up-contributions?trk=public_post_comment-text"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/frequently-asked-questions-on-gift-taxes?_bhlid=8129e7f97d0238c0077afbcd7c9f4899724827e1&utm_campaign=ask-the-stache-10-17-26&utm_medium=newsletter&utm_source=taxstache.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.lonestar529.com/wp-content/uploads/dlm_uploads/2026/09/LS529_enrollment-kit_8.19.26_Online-1.pdf#page=42"
+            },
+            {
+              "type": "url",
+              "url": "https://www.blackrock.com/us/financial-professionals/insights/529-superfunding-five-year-gift-tax-election"
+            },
+            {
+              "type": "url",
+              "url": "https://www.msrb.org/sites/default/files/MSRB-529-Investor-Guide.pdf#page=28"
+            },
+            {
+              "type": "url",
+              "url": "https://content.govdelivery.com/accounts/USIRS/bulletins/3f2adf2"
+            },
+            {
+              "type": "url",
+              "url": "https://www.fidelity.com/learning-center/smart-money/529-contribution-limits"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-dft/p560--dft.pdf#page=30"
+            },
+            {
+              "type": "url",
+              "url": "https://cannon-brown.com/tax-blog/roth-catch-up-rule-high-earners-2026"
+            },
+            {
+              "type": "url",
+              "url": "https://caregiver.va.gov/CAREGIVER/pdfs/LegalFinancialPlanningResources/Planning_for_College_Expenses.pdf#page=3"
+            },
+            {
+              "type": "url",
+              "url": "https://www.schwab.com/learn/story/what-to-know-about-catch-up-contributions?msockid=1429c426589f605938e4d2c4595461cc"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/i709.pdf?utm_source=chatgpt.com#page=9"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p571"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0bff6f7d97cef4a4006b2ebf12be1087d1add9f505d5190b24",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrLr84NeKRMLa-ZYRjkh7uOs8aJdFWkQBvp4pz83uSO1kDxWBU8tQotUe_nSO7mt-9bq0VUk_8_wQP3hO1bjjbmLf2VIBmPqZotiS1ZRufCNL_q1VtK0qvRxt-CU8-KnyGCq011EUOYQB1MJ9AE_cp_zBm_tK9u9U4sBbNmfKz2a9iGuVSO1PfHFNgIMZZc2gMvVqCzF3gtWQqNVXmoB5qMgiXGlaSYECvPReoAFfx3fYjbVyo2sUc2NW7xaHH1PYkREPLpzT69r-kpiUGeWEbgzCWxyvUbL0qCZNK2ClwHGuiaX6VSSlgIznt0cvYtuYfS2FjVj8akcKPoWAq6nsK0jS-z3sgjRUn338_ezGmr6Gr6yIYuAr9YVHdptgZ-jQqQdzcVY521bnJkad_TnSKa8_ZAR8EXvMFrVAruyDIaqS6XXY20zBS50I22E63FMQcOEhXHujVA_VkQGTacGZNfpIvIGOi-QSOEQSCS4jz6MXAA_rRL1g-N1Qs-rN-w_DvutKTCqW81m1WIPA9qDMQIYXyfKh-8jX8S5nOyAJ5o9oqSCCuCQsdA2sOFD01CBlSZ7nTUobCk-awGrpjwc_l5_BDf6tEdO1A2O98bQ1qzDLCPHWqU8FGMHR32pYQQMfXCXxVKnKGmbWgImrGqlGP0zsv4tqjvVhsRgtWM5aMmPPepsq6JCNyULOg12ZQWRkqBtRe50lsbGOlX2dakqjXe1R2JyCdjpGaP4LPKSOEVMNYR88bfV6xsybI6oWdACu81JLq-kK10ZK8wEpxDB4iKSn9GecWDxczjkP-iWnM6t7tz3X5elAcacYx1aqBtYzpUaiYUskzCERT80BWtp1Si3v_z5qXpeISIVauRkkU9kCMWfAVDk1UUIa4mf71M6_VlglsJCEDyB2Z26AkxyQFnBIj6G2tHYsOH2agUE8JKmbbPu_W3s8ukjsE_SfRidxEt-oTKBFwmWDdC8oQ6VMZ-AocKfKGPSZgNXe9bhgZ1LVs_SVotLd7ndPUEWxbdYmNSETZ49FUc8eLbdv5dA_RthBJWE13swIuJPpAUUbFTzdcllWQEM6hPE1AU32JPF-OhXWOMk1RPgkn4p-kKOc5U8Jn-RKPHN6o_dqJFANK2u_5X8tXEhn4BQxXWpSTO_1ScdVa6w2HHIkhnaOvaJK-cxNjmlCRWOte75oBDEbt_SN4briTdCWNBOpB47WuLsKHiLaPsvXiGFKoISWYU9pFPrTP-zhRfuvo0XWK2WBIZcF_82rab3rQwJx0hnHjTAMI7aVA2rPLbG0_pH758F3NbF0aqhMO26vwZOcCgDoDvRZmuvUKdaP8SELByR386u_7kEZyvqKPKh1oSBoB5ozcZ_kPWqOIB48eE4VCyUIpYYdoB_-F5Oord2Xfqtu3NIQoASP4JyBQ-yft_METthF4JSXRQ12orbzjIvS8ng13IyL2H6qefHAHfzUcoa4twEawzKWopKU2Xlp5mY3kRDXCrwoIdd5PNybiljkbkb8UlrKYMAg7F2Z61AYCTVQ9okCQtgxHrq3Ka7tryKkQsRdZmbO3opoJiLKz8HS3keVQWzyg20Hpa6cJkEllSU_GmLROcHOW0FgGnpMTIW8pKsxD55bBVw1ofujvquhS85nxoO-NkI40PVL0tDGZ7C9JwT_Irq4AtvYmSaSOwx1nPxrD33EZuRkNz9TFaoXXf_rU9gmauDy3AQ6MWOBeOrgEw8rUVWBGgrwf0KpdkXSkOIigYUQ3ElHrBsu8Q72EJKwIOHPVZl4vKc5MOb-08atWhrC4lzLBV6u73ndxWD5itSc92nJ0xncutBJdiHiB11J3TAuethury4c1_ZFFIcnLUhB8a-Ba1FFjlBkchQl39Rezqk9zi2w6-eJT3q8wGgc_BOJSzNyzAeRZZXTwkzA0Cncml2bhaglfQtA7vVhC2cHnLmG_wWXlvoshccpiVD39LSWgvSqss_5qFAQ1Jf_dDXLlwfBJaKlmrxbZGIJkGeEwEVSaYP4ExPGPvyCinchq0N5wzO7I55ECBDmiL2RE3Qye5xtQwTfjI7btNKZjuAH6EkRe_RFJ4no4wffEyNVIdBGXYvqH9KDeo31Hv1nzdB74EfAYj_tiqaR16SRpyRm3x2PC3hu01ih0lslnvK8eCt163jXwl5ROSa0Bikxc9QskoRNGi8ViurPgV3umMdT_kqEClKF11UKuYLCbMXjKEORHW6l2mAzaMhKzYhBw67SEAYJKarJN1kra7dFF2mKmnJk1OjLQwZH-z_MUGBUdGoIgy835gzUQJeH8974J1_j3vT0VkIVvRVnGCC9YUpvWR7_WCtfTEUpqIZgo8KpPGEkYXwtdCktcg81diCj9FyyScQfYsBOEl_QIzCJa5vYHZ4Mc0hNa60N2Dq3TYvuFhBgnyWbpXGsv6t1NT4wyEHXFHGbLkqbwg5dERGJYD_yIPelQjKZhGe6DoWmA8Ff1yYpolzJqr3Ku4X7fuOOhaFr6CndIPEcU7FCPLld3YgjlbJZXLf9DPxT8iYq0BTMJ7E7iqwHQz12S3bz46pCd7kJ2yCN26lJg9QSLqVOA3eifRfg8ceUwNxE9ja_nkf7DqsdUEzF8QDv6kFnbxC4mO8WpJbuU_gMsAy4LF_AwutC8gWCit95cv_TVgsSUWcsxTlaxvAoyx0RmNKIRRDu5Ek_poZGAb9Di78c7uGwoO0yDWnfHGZJ7d8j6dDdTfZHeY6DEpBb0MBIAfjh23PwOc59jAGZCLIKqzAP6E1CSQJyJs2H9XnQBSSDV6eiiBVzoYlfskdQwuPJgnzUYiLBhAZStEQNg1DKEEfoYM1-NicG5MrCzHCL8LWAHmlSnz5UFibYoURSw1M-Wb5qIgF8NLSfhFopXPqIK4KadE4LfJzLR2tXnNRm-xQyWK81PJQ_yYTgZEO_klVXRvlevuS7jYrl3MhASb8tsbyccr2DuMqb3-gfyl4YiTkALu8j5tNBY4kdxlIVYxcyi5xL4I-__E4KW19yZKx11n_IGPieHYsl_6cXYegraR95slM2wgrlMVF0q-OCCzpj7iwy2zyhFzdn8kesQgxrA-GA4LPrkNZ1vwRXoe6s3X_6rveM_B6NJEwz0dsdPt3yrCCrFn_PjtPKaLE0cUOzLq40sU0-qG2NCF02WF3_QxtU3XiHzw1hlEaZepxIY14bGQXNbuEe34dJ0wwGRtKjM6x7j8lIEyc5uV_C5SOCBzlmCYwYzAwEFW92hAbMnq54UWbY3bs7wKXXQuWWkCH_urKbhDpRUFUWbX0lLNz2UFYMOOak2L9ILVHVljNU22juK997l5LTd5y8Jqkc934uvdekD5jllw8GlvYg2jJFFgoTwDq00AQWZrDBrAAW-VBLLCrLVkqSsH9zDrwf_NAn6PGiSr1C77J99sVrAVQel3xeExI468aNrmX5aZADf9cnHLKbPVuclW0Ajf9fKuIWqPEMZ0tclOUO6vVSeyDy-tOUyvWqg7o7gJwqQ72LQu00W3_LuSJQ1Zfy57F6umsTtbj0frOEfOnM3uzulrtj-3H9X3HM0QLCzIGn7gZ2xlAUQTKDU9rpKbj5q0BNnbDuCbrBvdBf7Ok0Y_Gju1YfGv7frDvzSecxU-Pr8803JSq789pNxzb-0EjLWBZqHcn5Pe_VDINWiQPFdY7mFA_jvAPmUEWtMmLWpkp3I_ZdV1nx1Taa-8c5jWPjPHqD8APXqdCQ3MRGP3H7yAqKH-GP-mH0M5IeXsAsIJFY6CYFVv-LFrON5g9IXNGzBJmxA25TaIXnmqvt6KYLMLF85nrey8El9uUi9G8lWypVFU1IO0cqoi5lXHndiJRsqegx3oM833m0MxqiXzwCYgUYB1QVe_2Q1MHivHMSBqzz2sanBytgqE85bleZ4OSgXFe3zSl9U6E2Zy9U1gBMhFgR6l3q3TWVkqQw5MWBRBppT8ab5yfYFg6U66wDsdZB5bzeM-N0P5jWlbdFJ1_HmNZqHbL25MB_4e7lest8IEVV7AVpNgqmAM2ISfUI_dY6z8dxtcETrRsG0c2r2RARnFG5wzIQq9_tpX-_KZkjPjEVKmP5U-s-CA1G24v7YlO2-troKfGkTo7FIITPRXQ82rxlEC1OAV24mZRxjOhLfdy551pdH22JuqzHn-HYAfChN1LKOUk-hJavbaYQ4MnqNeaQKhtgF56Y9oXgXwmlubh32THCgBqwlF820a9MQ4ZQft7xvqfPkNc6lTLH8q5XVymesGN7rgziVttOPUfsBj2RhDImQlEWOZNMLcIz_qnZN9jQCFRsW_3zI76y-4-ke-80e6YzRQGBhcJntCyHXglvM9qUqhPg9pIm3R35bg3yp-UwAAXH8kTtT-KAzY9DY_V1lTCHHFxGDUuhj9Cd2JjdPJfEM1jSSrUuHwJ8X6Hw7FxlsP7SD2lz6bfLYi8lVp_krv2oy-pgcMNvfaTCm_45TdotdKbvGImyUIRz79j4b8JBMuZLYEfxaKCcIZI0-IKCDHAAOKxGSYTNlFlcMCFTDaicgYYdCbgoLJZH3WqljbIaSvUHjB5eV4VXFJ-Y9B8RF2pxUceJ2aQoJCPOMFQVtVDl-0a5_9fTPClSY52rfhBMewe5uNpNb8i4l_SxLsCYfPNxi2kZXG7JhmzV4fdW3UAFaoqRXBnrhlADK1h7l0E7gLdtZ250ZfHwxWKXoJbvgtnb3OYaPvVykt-YcUKOm2CeLIdZAnrwKQSi04nhdbUQ2ruFyDEFrc3Moc-7UjU8O4MgXSyxu4d34YwJLFAI-o3zwEZPuIjTfrW9pQ0LtaOP1JWQ3acvp_9B-felC8b1TIWWuzVEufXyDWEqJfq3HSgBLbHGl4W2U-RYaPeYNTPAYfJr7PmOUhpz2wGi-51uDaxvTdlf6whOqP6xNjjH2DR_blvn254OLlCfTjRKkQMVls1HINgTr0MeXdnZuf-GA3mMeADZunWxV43CybK_vJoRCP19ApYH97efuAR5J93OjUR1Y6C6t3WAm0g0xJebvE3P0OcYjbqUGSB-gmp9RL_s4Iwa6za-RsRSj8TGjNqoOb9gCUv2dVOkO8BgdNc_C_LPrWua-Vpl2toGKg-RTmDHJmBu3kAiE5Lmojg9dYaEqc7kcwsMQpftZiF7_rF6QmyixQB0pjhEf3p7TyhCpR9U9_bqxRz13HibYBJ7w5VJ-lOmAoA_KrXPtedeyUaB2OvS_TWf-1pOQ1Ck6aGR4elqatjo4Sni2W2cpZZOUIj1Z3ttW3MJtlmnbA_WtlnS62oDrO_cLPpyRkubSG0TFCnIKT3EzGv6RYVtNOTO5oYj6SfmAcml_2WJxSmRO6Jp12oLkKkr5mSZBpqiqT3J2rgTZz2QlnvknyWwhiO2NeKduOFeEYDlKkb35kiKL83LfI7CKNPgwSkrOOhLMzCQTo90CFg5EFOJgIKSZT5oIt94fVZMan224m-xVlMcwbqn5YRNhq9on022pgKiPmNK8doV2YY-0xSOwXE9v-KM1AL-VlJYmlv0NQIWHxvdc-gpVjtTb16fN7kvZd3XN9vqJYNFHWCx4F2sEmu2n4yLd-McmaDhksYIY62higzhHb9bMnUztTXqerHu54EQ5DpYSsUTjIEzl-CsrV0B0fzT8anUMN3s8Wc519YbelJOIF8d3AjXTy57No3P8SWfObED40XAIQpqNNreqCmskR2ZReSgzjYmFXMsr3qekgnEr1qp_sjmpiL7gmaKi7qH9l2iQLXgbxOGs-DAiT4sfpzd_FAxUDXw5P4hWsBkDIarrG0NEdPW2i5lMaJlNUf9G5XPFD3u0TnqIrOaCf1gKW0pcezlkTsUOXtGjjVocSgB8wwhp2dn5PwtScIvERrn2BdEwLBiVkbFA1Go-GGWlT75QIsKIGIkmb0GUPBEISz2jx4p7VrO-C-SVgdFUY-gVonBkdh5olaRq8-Cd-dnJF1QNQ9nzUJihtyMRBYK9hJipzHQzZYhzvdso6TSoXvw9Xf4ymRvN_ycSot7KemGZL_dxBJinIfJGUFF7QDf9E5fKdp5oQPcQgoojT9HcAcYnKalAypAk6AIX01_FFxg42H-O8TAwfKMAatQwkUAj0Vaxll71i4WMCD36CbHFpHZYxqkzgwfm91yetTGt9kJBLcNLNj4v11NPr1NRK7cmOd9i8UUGEn5d594h_LDxAFQEv5mXWHFm8mn5xlGFTLwlb4rLagSOiNcGsjqY6SSaIBOy_cvIoRvIezpV099UsNjxCbJJ69Y=",
+        "summary": []
+      },
+      {
+        "id": "ws_0bff6f7d97cef4a4006b2ebf15c1e487d18fc44c2773b08060",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "open_page",
+          "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-catch-up-contributions?trk=public_post_comment-text"
+        }
+      },
+      {
+        "id": "rs_0bff6f7d97cef4a4006b2ebf1718c887d1969fa2d6b6850a91",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrLr84jpmibbMwheNW3BPBy7-DalHr0vDauN6Hz713-X4IyIY7fEo-BsWqGpY5kH0J68w7ht56FPA62xND_AqVk0gns2GVL0DoN8xPQ8nD4shKrBnALRQkDpAYiecSt1CfSEI-uTKCTcOzN3VreBHFv5XsXPAJCBNpVc8EDKFnO_qsteB5MAAsS0oI4-YqKvgiaA_sidi-wFa2Ydl6w2o4VuAYNceh5mFE4WbPmecDOA7AFkxnEL3_fPbagKkNw1Y6SVTrMcCBpbCjH4SKQmQg-z4KoksXLZcIlAT5c_4K_-hTgLhMu3YR0CFVwoiMvBM-uIha7vGpQyz-3M1PELcckdiR7MrUpJa0fGm9GvDdq-OkwJbZcCH6JZN_VYkd7wt0pxzSe7BgfmQLjH6SNhfJmfLwZnmcFH2rPOdvAUBSmiDQmFgXt6-e24UEForqHDWiJb3DtcRoHENFuFqpqMY88DnYPBfTOTZVxz-8liGj1wJZyx05qqFTfNLLlHZ5l1n_gL6YjFKt-R6E5OtvH0S7zp0ORtvHeoB14Bbx8LkM5I737xUCZAdkfDU9cqH_pZhj157oi-EHxpU6iphpGtqjOY8n25PHfVA7-2f_yNHUDthRU7nbd1l7WDPpTcN0r-eWwVeIusoKGsvooMtert6bpSIedtkge_YK0XfuDnCgvKX2-wO2Uy5d3GC4ksIK8TCgEGmRl5jkgDMQeGzlqie17BtnxOmJVHQxXf8pqTMyAv1VXgQFMTIt6p5_7I69sjyths1peIZyLV38rfEX-K-dynRWIU-6HdJNWxYDIDxs5x8bb086fBDr2hQReye4P3mF2hnN8pEjiE8gbql2z7UaJK0_F3pQmxbF4EIC7bRqWLej2WKyEhBMv83wMFDdp_rlXE-_ovVrWuG_AyixeZHYYscKkP5yZHIZbDph0KZFyVYpZkTgZpQIrU_n-oOU0yNfvPWg9xvduf2ObTkgeGuPnxUdz6OKgx4AIggKeAC9JYqPNFcs7-bA0uCFiWECHelXQn2Wnh4wXSyULvN8BiZmkgIcZiUiPXTb4o3riahSjcNXCGW7EJmpCf59IokWoiCzJ3vv8RKy8U0San6bhBHfNbhADmNg1MevolZ_VS0e44t5CmaIL_JShCUkZlySJZBqqiF1wfBuTJMi1Gntt-se921kvbOjHZJ_d7-MSxhK4RbGDGdQ3SsljdDsCm1_ZRxu7DT_qtz1qi3YdVi5iws7KMpG5H5vSynsfJivWIMOtuy_IMu2UGjYb8clTf_QDcXY4jKdmYu8uJWrJlv_w9nDiqJ4uOKCqGpTlCY7m86EBtTst-rcKQKmFRVYu3VqoLTYK5X3ZCGvoxUD7VHVE0yJNNlXfM6sdf_6nL4zchcS1pl5cKFk6FpM4EyfLj2h_ypoj57XZRh1GgvMnJuBd8XWk2ejxDK2QWCM8GfNnSlBjYukPdGYyru8ygs68ELasM4WqUMpYpr6478onSqO6exnl1f6HB28uz0YM5pFUttyhHYkPz2XTMJ7y20WrjwpGV1pYkmqTC8sA0WZhTv3iuTbLBtuBOTwzdc9EkAPzSFhrztre3dS-iOTX7kI20dtui6BanetQzZAh991Dd7WUrsu7wvUznUfmnZlXnlgF95tFJrLyos1I9YStSpNHdfzvwI3Da67WwDjE7sT4DbAn10V5uHy7oqbI4OjoKvztus4ZCKRe495JhgNJEZ_f5Mhe1cNcqxJgfnDKMuH1LFzFqnQYhS7B9PRd-wleg_S7shpbR4GMbgV9yyalPzC4-B8wXzsSz-UuQ4Q63eGX1jJ-lCaWaWN6l5i8Jr7GcaJ_wELiU0dSXihiYrXmiEDyCOeMs0UTns6tSv4wqoyQViakht7SYSFo_08e_pvFX-ym1Zb8Gu87eCWO5i1SyrfqjkWEw1trneCfI7ROJe1H6YHGE5zMF_oQhDSozfW74XHEMUQxQ69eFzodSZJYDejDSKZv4fcUWiON2R_zCWIMqjxDbHztOuSlVWHHMolD4YuxzFaBBBl3Hk5jVFvQrmO4UJ9mFH4ABLJa9Vx0UeNrhstUduaCCNfxzgRdR5QfJBqsrIMm3prEEJuj-fgY_BG728tPk8EAiVUsfoaFO9DTrs5pxes36T4ZZqO2ZMdziNSjWpAP67Aa-8IVj7OfFXY9RB58PtLvWnr7bg-wES4SbirUClBzzTrEDk6SCQGzzBDxZyyC2dETWzGlL5ZtNIwInUvUOCE6akFPkZ2JnKgqKmVvIXkohAZvKS0NG5PxxK10jX2vSROPzmobbtDSwq0KpJ4gyJXRiEVgT5sZyCWcZu2wzTDvwSZMN3jLoRc74Pmgm67nx9dYfjFOYWazmNX6iDa4HfiOZNx2NVTh9v4zM75Y4-k6xn00dmUWOuT1Ya1GHhQBm7b5I_3DhOaxka2IPWl-DR1iB6YnORa7nz3srgHeeetanxvnhLX36-tdGO9jvIKylit8hnn_JeqQeBpzOOGf7fS0SmM6LwIh4SmjnjtB94G25yduRB15oEIx9yf75KYgpVCQRCsCL_bKMhPrSX8FtWMby8CinwEn3sUwnUI8k13xH45v5FhZL24P1wOsWpyU7Ri1JCdjvCKiXypOu_vKX4nIyoTuRXuptT8RUbjCqARjfhT-3SUTa0oh6naPKjmnwjGpta8tzOaIy2yk_dMkdoDw2j3UBFdFk_asg6dph99t5Lw8_7uprN379v9eq4SJuN7d8TU_6SZW4Qlj_wnn-KoFUKGYNmyw72QKulK_4lkz8B8ctbeT5NOUrHQwBsBZZy8ztGwUyMwCzkKEDYPfX_0i2I8JfJNhEbOCvaTsB2KrgYBJ5eeSzKy-uqY2aDC1_vewnYLkKjeQX8Q29Xut869slSQKNbIks8yBzK9zYssdkBX_cXg3MwFA3wuQRdVe-_zSHfkqw-UXyPLoVEO1tB_C5IBoWsUboQNGGFx4cwfRx6obIEU6PS5vPLqLLMH-HwIDjuX5qLFq8lgGT21lQp9uWgcTC48dwR_-aDz1MlbLGzNRzX5BdLlea3WNjmsqGtrT1vu4n1JJCrLpJTf8dyPtNfUmyASScY01QyKIksjsQKRkCjdiVZa-O0RCYz9-qBVx0y3PHcLP-s-kfrz4Rm297jFidgYsNHAU7OXf4YnuZUPnWMwz4iVuuWfaUtM7ff3PfW5-TLWcmCSebkwNGw2hUe9jMtbl9ciI7130FX-IW4BkSW8Vsc-F6JZk9MB_Fsw9dRi1EUs3czLhyGP5Fz9vWRJ145jCrSe0FrFbKpx0k-4tA==",
+        "summary": []
+      },
+      {
+        "id": "ws_0bff6f7d97cef4a4006b2ebf17698887d188650c62a7ffc561",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "find_in_page",
+          "pattern": "$200,000",
+          "url": "https://www.irs.gov/taxtopics/tc559?trk=article-ssr-frontend-pulse_little-text-block&utm_source=chatgpt.com"
+        }
+      },
+      {
+        "id": "rs_0bff6f7d97cef4a4006b2ebf1888a887d1bc802c5b4c7b1302",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrLr84E7Y6jHAJ-9eO0G3as_25IHR19OveAtKXDt4JLd6KhsuUNqpMxmfTIG_UhtMhSyUTzhkK_AaT3wzZxEVmbaafaFM_zyvxr9WJ8KcQIa2Q36kRx4hfcYrsYWc1-7N9_3BM6z48tk1Zn1x6oi7G3H3IDehBgDE13lSQViXuSUFPWTgg8Vv-1jZONThTeBHnNr7uipZgjf13A142A71pM5UxgfmynCMMiEMOXZwKqccEMir5EOjZaHtGb1rBYjDlsea5OGYKuTmbUnIZPT3-mSO1dZUnWMCVbmdt8wYguNfKgvL2tTK6aTQyi4s6dREPQL0xvfx3XIQ8wE4-aQgPTd2_KB-p2LEoh9DCLtdIcpddReEewynRklHv9Oo4DUFSi8lOFmnNun4Oa_wWj96B-Q4WqoLdfbszTqlfi07Hzk0IuMYulPw9oJcscAKQCsptA4IoIc3QIi_l3Wzz2SKif-3Vwf--6QYmyNJ8rMqeuLqw11pqwxRmvB00uK4KPeewvOT1lKOvJIpwxVJeMishZGc72QyxOZyifWXOkyWE8Wbzyl7VAwoO_A2jWlkg2ma9wTl-Y-AHltVWRximwc60Hk8euRbJcPOwIs_fTswmLxDJib2VnUbaZKDbeUmRaLQhXJfUKDHCb_WsosmT6cKtSzDEZsD-FgS-3vRuABdVsE6Wwo_RHppV88I1jUvdbUxjduaREaFzlW5kZU0UT87o7aGea6QMFCWMvpx4lVYty0fUA4v5vV0jXoZ8LRmZpCTaVp4fKd5gHKMsdOexfl1csWDMnWFBHHn-i0gk3Vk0NLgp2y7npV2mm2JumPZ035BuwwRnQ1gto24Jf0geV2SqgGpVZabbHZbSCuJg3rf-lm2fkRy6UtJkcTbNLuXOYD8xcakYyljEkeTw7lg5VjHXe5GdjsTWyahFNYpNq0jVQsU8WiXwXhYQfFt3sm_0TUcZ-rJerYRbOWDg21oCz8r9lDu6pSHDWCOqcAPaBSnwlR35gQOIU6oBEir8DY4S11vZsPA4NVXMZq9LFFsiQOQem1g8jXfkISX_rY3JUDHAW3Hp0TjcusPnXdC6cRfE1EdU_kHdFD3iOqMdgsEPFLhb1hh0tfYpA-26TQ08v5lBKG6x6ZLTnCcd727f1DUd0uP8_JVC-Jw4z1Gx4ML9ZAG3HxRbaZCNTnweNx0SzN1Xjf6t0TEGYe-opoHhrolF6O_UaTsHTW0sxgopvkUSyXh5otwnQV6KC-h5ovDptu0IAVFzJdSFm71IlvAtL1laUMe3b0polANyu9kxN525wllpxSlN51rkuIpmHhikWC49iGaKDHIOJmkELrS1weUgvYS5KbeUQsNBZAtWsf_ZlGOKQpCoCBoNjMA3KWwjVkFCxuIFm-wOYUM-TbIbi4LuwBwUin_gV_fZdl3co3VZxS-knC1E1m5V7iVaJ_x1OPXJCVMTj5c2Y5vK9V966iLqAzYMWt8AVo9dJC3_G1EsZGnxUUZoG3_HVDhg2-0HKrpibmmT7i0yJ8cN6Dh09qHaXbOeYJCZqTqeXy_ipxgoeuj8uApm7k6V7Y-drt1G1M6J29DE7DM-zLzZAsJQRDq3mXgl6WLOBVeLFQecL43YYpw-IkTAS4C1tzvGZbdZihTCv7e1ZsraLlFyK0M_YAhzh7zBE9iiS-3DDYa_leV1sYD-FyGWHC_PwaBJJoz4yjLow3aKwZCHsPNV6O62icg4JIE5Yv1HgEzN4XDRniys4QBmWecfbYy4GIQOf9E6AvbZ9CH8peA9_ydxE-eT9C57_w631dGFQsvE-0_bfeZj4i7x1WZg11j5rMWADQu0ZMqJOVAMCRxarqmau9FeFM9JGLhmIPe-v45Jt6Abv2CEqjIeiuGWaDyySPXdNlodGZyKq80Hyl3DHN3QyK-qvjUZb0wzkuJ18c6Rm7xpR-NL75Iz_FbNe5az-raTrBTB_xsZd4p_WZMAlBnWDkRe2KlgsC6LIsSPDwtoLf0BCjOZMZJ1Jh9_vbDMa8A5DY1eoiyMHjvwoHD7qEBrgbptj831Ymxr03pezSw-tgnMTXdJ6X5xrxYKizx_JYJzeSTMcESCU-0uFJ5SE5eSyf02abG5ZY5ft2sCU1DQ9mkDb5wKeNcmDT-alAm1KWdNXtmuRCUPJDgQLfYfU3IkrgbAs9t9CAejmLMeXg5kEaIrGW50LcPi4ZMyJ8HNmfQr3T6XXUhJa2oOM2OwWu2GiZzZVAMpxI1_79OzPlavIQf6TGVlTGmB6xODT8UgqXeXh4eroGy6WSkrCxBif8YM6eyNGydVJ6szNNGsCEB-LnnePTJSkvr9wD1kNkoqeAZ0J7TxG8KBtSJoKU_nzFtpBYh3kJUeKcNd8zreGrM9-CoDAVLYkPUrVjvAHbzlL3RkDmOUAy4bBim-G5sN-jJr3wsTTUXhd2ow-SCo8M-UFTj2kuy4zz-qXZ1N2zh-ZpmwvEeXCohBurjlv_rFZ07eKGq4Ckl3FADoc-wE9nNsibARg8AZsyyon6ab8tivfZ8euYgmuKpJXQvbWAE1YuzVaqfKwLaeecNtO4W5qELz59MgdKokXKWOUwiXFdhJtlHkK5cvmaMfesORK97ZbEoISk7ZR2pNKKYpsRjOngLtsrJT5NKIrGnxKZ7aEECKzpzPiQ8jVet11kq0GRVbQtMVuMXO2pEF3LVTb7-ANuFsVZpvsGCjoEkzKNCEi9LhE_VejZ34UtImwCfIHYkWR_jdVKp3LXZLZsEEyoR1q6w5tznM2wE8S2Yw6SXZ19rmDbnOX82Nluz4uP4Xy9Dd696Vpdc3v_J52mTtljjNyJehcCMElv0H-gh1cxGvXO7qOMsGB-eng1kiuahomqtbS2Y5dCdf_mPfMZ47zMLcTF3k6eIxJYQ9__HlA5wk_wy3ZTq7ZWwcaWlQGephFEWA_PxfdeMQJ0HbG8XuW_TxfedELgg8oC9LyITQPChYn0-Ylm9qEfMTRRZtzL13oxFOQzcdivE8NT3bj5yqJ01xMu4Ul4jjLJE8L2-JYJW99YQlYqkNO0psCWKv4IuNnXUQzOlS4kyhjq0sogQkjueC6SZ5wydClXq5F5olwr1JW1CvYoeQc4X54ewVspY06e40dWg8MquvJEBe4Oy2mg5FRx7QFBxMeRUDoxCwdUTgrP3ijJwUCWRnnrLLXDkXpi_Hf8X99d6EV-fjrkz7F1WiAVcCcNk6a2j0oLs6U2GAK5u63C9Q7EbK8unP30kdjVCoTKkDHlgw7NAZNSRYsHrW_h_OXSWIjKobE32cJ_lkq0TOFeYD1tqsG4nc06z5l1dXdg4-SbfleT0o2hX-U3mFbeX5HDxsM4NrV_vGxtVsuhWULdwv4R_U_Lmg4XXFSytRJ8mLanDCLcnlvNzYsuqQ_FAOQWBOOitsF_jYze74V3PGUnI5TPLZNg2U9PWvKze_43EXN05mHYNla7sgZIzQbm3QT2ulF-8Ck2ZPUwNOdOZLlmEMOEk49tcyKM-bSGaFJcuyyXnAgG03PisYMg4Ke0VqHGU_vtZmpo09lumG-9-Q3mN0A2ROz6UiDJfo8qa_ZKwvlZmW7RaaDGPePRVH-ZrI-M7XYMPOH5uo9e0NN7PX-gCJd0JtPpZNTh064nsx26hj5ORsa3dkvLC_DBOwjiz3waea6CcPogtxtWECkTBlHx2FYZjTfcFOPexFbZrg3qRNyrG-SEzxX9WhFkZxKIPcSC1Nj9JquR_ahS2qCCITvBwV9AUjLeRsHp5vHk74-S-hFCeyaUmTp8h-3UxHNYGnV1_iaYll3BWUaVWjvbfEIYY3IXIm_pTeEI8EhbIGA5fR3GPqWGQZpqFq91-Bi0XQQXPktd-7hszPIEzd9WYWr7cWrAACrD2Z12WHY9lPTB0xFouk8hkFBp3SuRLZKzUiiAnXeiaTgDHBJF5RhkQ0MUnMWqkkMzGMYoA8mpsRDpS2pEF7Q5e7DNtKcB1dvfPxSmIwXHDeU22PkDAgsMf1CY8a2AwzcUxJxaE9-KAhbX3G6VWxBT2tv6pJBfW_rRI0hBxB7cy2L3OXIpOq5NDAZ_i9WxLYDPWBTFKyJc2kPVXkRFD2n3604uOlGaVJ",
+        "summary": []
+      },
+      {
+        "id": "ws_0bff6f7d97cef4a4006b2ebf195f5087d185d11f490e1aef9d",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "site:irs.gov HSA contribution limits 2026 IRS self-only family 8750 4400",
+            "site:irs.gov Publication 969 2026 HSA contribution limits 4400 8750"
+          ],
+          "query": "site:irs.gov HSA contribution limits 2026 IRS self-only family 8750 4400",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/irb/2025-21_IRB?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-irbs/irb25-21.pdf#page=3"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/newsroom/working-families-tax-cuts-individuals-and-workers"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p969"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p505"
+            },
+            {
+              "type": "url",
+              "url": "https://apps.irs.gov/app/vita/content/00/00_29_005.jsp?level=basic"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/irb/2025-45_IRB?_bhlid=46f931a0684223e61945556f9a0ae69f29a4f70e&utm_campaign=10-15-26-thursday-newsletter&utm_medium=newsletter&utm_source=taxstache.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p15"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p4012.pdf#page=32"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/irm/part21/irm_21-006-005r?utm_source=chatgpt.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-prior/i8889--2026.pdf#page=4"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p590a?ref=blog.savvynomad.io"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-catch-up-contributions?trk=public_post_comment-text"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits?utm_campaign=tax-smart-moves-for-high-earners-2024-guide&utm_medium=referral&utm_source=kingdoms-newsletter-fa86dc.beehiiv.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-prior/i8889--2026.pdf?utm_source=openai#page=4"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits?os=f&ref=app"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-dft/i1040gi--dft.pdf?fbclid=IwAR1UOI_z29JRDwdBSLFhGaRU0QlILcvA-xngE2qjGfFENWLL4L1BVd8sfG0&utm_source=openai#page=7"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/taxtopics/tc506"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/taxtopics/tc409?_bhlid=ad49ad297962a52a0b207427ba26835172db3bc9&utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/frequently-asked-questions-on-gift-taxes?_bhlid=8129e7f97d0238c0077afbcd7c9f4899724827e1&utm_campaign=ask-the-stache-10-17-26&utm_medium=newsletter&utm_source=taxstache.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/i709.pdf?utm_source=chatgpt.com#page=9"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/credits-deductions/businesses/opportunity-zones"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/taxtopics/tc559?trk=article-ssr-frontend-pulse_little-text-block&utm_source=chatgpt.com"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0bff6f7d97cef4a4006b2ebf1b0b3887d1914ec05b79d2da29",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrLr84jxCVXxNR_HRp0ZhObNDMZ6WODwQWDWdm2eMdqh0w-cDg8SOlxh72GluVlzwnCVu3QxLKeYl4435j5vJ6ndBS8rsglQBS5FYbqTtr1fdh9JwEmXlF8AHFUQfmWwMt-LjEEIuHvdc8ck-lXCEmZwAqdlEyLvROLIPl9E7z2wRSi40-PdjaY9LM2qSdBSpVo9Y_SKyW9glfsSSlqC5Q7z3lD6MN3xrMCZGFmzdZmGOlb4Wna9MvLoUhHjsUzW9bHHP9NqpyKK7YyNXSBNfsLyTo710B_K0rTYfbLw0L2OLd_Zr0UK12O3jrqNQQU889EmJJey5D5NHhDuobqaVgyQIyfOIhZQ5UTgLyc0_XXCJJNKVbQG7ET4I55ItSKQSasg_1y8MM7i0lbmesTaIPUR10P4W1O2Vye_veb49F2Zyx59PpkMM9CCAnIVTydWhNCAoGof-twpzzpwOwfhHyFl8rCyjB8B5X05DxuD3gcdUE6q_SMTABH3qrodjSzBTBDr32rVZWP11IEg3LgX8fOgjkuzvOpnT0qEdT919KQU-zOQzLUBEDWkCQHXePomikaFhdG3CFWD4UjgJQO0SDZkeUnr2SoxWenWWYeiKH8PDTpfkq57VzUdTVXpEeL7SC7rjs16WANl3rrQp8Jx3i9WR67EQm3Blut3E0E16GMII16fOhDBvRvhLA2eocmAiDOJz_2C2QHa3_R-RsVA0MWotPZHF5nraMZTK3CMzqivycZSnrSjHoCor7npl1pfMap31E4I5k8oBUTiKnAAPDo8eb0DHyw8bvZgrGeDGvDbLYy09UAPagjGVqfo5Z2SF_g96Cv0JPZFSIlf_1Xo_mz4i3m23Z2xO54SJXurbKQZzUPXD7xtQs5K8MKAQ7IjSbBZdwJ4nDyxXKw5CINoWv8ETmdxiNWSJcqKCwxSBhqbdZNIpvxS7R6xY4KQWJOIlxPUv34SYmpNxw7srW8D5difDMgV4KQWKhRnxF0MFBgfG1XHYbJqB2FTEpk-ugTBPmGX6sliUWmXQSqlP1gtyFwuM58YF2ESRRodVcsPeq5XQ9zZPWF-tWi8tgFNvoOVUuuyXYp2ouiunGcISG_Glrt_YZCVjkQ89VvMAzXYImMjP8QCwTY9TuR5FzqspbFMlJAv4cjwNF3yGNQ_LXGyXwDVr2K9KQcqYBSadAQGSELIBt9BHnzBaJcjKZifa22HWfryu4rQzZdgvUb6aSTnjGwV-5WwcR7jA6ipMEOMlwiY7H4XYpmwUJV_hVrbjW5tqYGoNgZ9xeAdIE1qT0l7-Tu29jRH90oyST418PdgH76q3Z-fqqTROeyrsRVlwsGOMVtzek7j7nEvpcBpOEtOm-wVfZLTFhTbDNtDFMolxtSSKkz8Meyz-DFJNl-GBaiaDjopV5gVv0Hm5LBku54XZECsxbicpRzga7kUS0sEpNjVjLmkSh_MBk4mQ9DF3gJ0yjkOktvzJ0mrqHVvw_G_GwYeyo4ci-xOajc3XY_ZM2eEOH0RISWNywSWJkLdXYbokrnN9kUu8t9JYaXAAjTdqmmsD3DpDS8LzR9HlH-Un00GyaN0y54Q-kw748D5mEkIi10NcAvzohTJpwaIUny8Dl6OsJ7Gv0ElNopmwUf_LxV4PVL-tMGlFLje3oZrVKFCq7J_F4bR3706AUknWt7rV4zd6bmUNDEL1HRttzR0mbOLojY8wihUcX4-w0dAydsnRI4lWGMCGX2l1SOPo4GpQF_GIbKcUeMSvLgw6xLMToSlY8QQIq1brpFSqibrQ8qhPGeK1Bu64N9C4pu4_pUW6MhyusOiId18_eM28HNQ4YpjMF0jCbBN0m-CIkL-skMyWk_rh6xSbtSnXEm2r5dldkvYeo6ALM2IWi2urM0P98aZ5K7kZkdTawEhTidi17kupbK3A0yNfq-aBarMxz0MoC-QTrEKtXGpswAsTI1-F9wCoGV1hEZCRNBIwsOUbc4twXd2fRgMx39eg1mJATykLjm8gL7VqeXMpR4uh_vDzIYP3fFQ_uXx0jAtebes-78BmsLdrN-HwHCfGg6zHWRJWaadaTao63xplEpPuQ_EjUS_ihybCMsb4L-CgpIHeCzrxZaj5sJQkGItQaWZ-QiH1I2-Eqr6MbxIKJxPTw_zL02xRQ7ho3LP94toTvqUXS1ENGIBXtOY-kYhIO6gl8nZtS7Rbeh-fbsbi1NQ4uPCKb8jLD4xnxTDeC8LcNkiPu5QAUfdm-ShsPEkjJgBwki-7oONKLFJRqkQp2U2S-IlAplglXA6XR6hTsfoZiySxcNTC73nT4iPJhPPxP8IfNw_4JeTtFrEIKMekhDEPu1AJXhOSssx4ytoZwNA2qNZFcqWeehAm6UuIkkQfQl6kipeHyeCn6Iv0AscHcyZcykJmF_UTshI7pnSuGqV1TBqsGbzFBf6FcOtuMF6b5NJ-8SUjaqm3H4Folb5SiVjmzRRS5CNJf83-5VM87bRptdbjWvjtwxf-isKwI-cajbOHh8_YiD7zwzl1BZnlaO79crC9olHPzJsCffRe6ZcBOEKZzfxc5rLgipt4cmTeFQkZ-xCCL-f-LYeje7IlgHMYFLeY4G2ZLYQx96owfKRn4M_0mGfeAXsG8WqYmF7FoH-x2FxlLZ-tIoFpaMzObV7EXv9aRiPA9Ar9qoleepaxcN7AFKhD_nGUx4rZJoZsEtMVanwHGNBS1ZReZnydR0QADXenDjwoWtJkhea7iY3TiE-tfYMwexniwLbXnhOvTuXr7sYKn1QThfhLVVt0kYL-rDIbbfbX4UsyZR8D9wmAGLWA95YAYjqSmFCSgu7oCD-oMbueljwUVq3GicAAAIXa_2989XlhvcVvUSK6s0I-S42bz2bEQCm8J_vNoX53AHmY11JRYaH3V-9SW6wkgZ41QiehS2--ZBvHlaMXfOO05yCEVN36OwZeAcFOqfHtK-69aAbZxvgK7vJ-KjcP1lu_Xzy1IgjOMdfaJTXCI1zMPMkhXaL5KBav9rAQv9BYElY7FGDPBIUIyjpbj83G35S3zaUmSVLhfDu_uSdGvCgDc4gnBsacIAeC5QySecucMRv5q2FPso1-aOw9rLpAM1CePOjagDUlh3IkI2ysMkmZaqBb6K-PNp3syqlEpr_cZnNRStHxaYn2Fzrlkb0RCEo3wRVv9UDOdmtWmUeD_NUD21liTK0TDb5lNwW0jjpMGYyo6FKAORCTISiHL7v32IMSRaPVCLORO_aQwpn01pGZzlqy4csVpuCDdI_kfcADGhyh0zBd2tQGUvMgopNbsCudrRhaJhPPmuSLrNBvq7Mpz8zZ9KYmfeOoQEJAZKCFdv5o9o6YuEC31QsFetHMONe5IN3Zaje8iIKoHHpZyDqP_lD2KVmk8WdS8KAnhiWJAkZJFnJJgSvFLGFybhMbdCTIT4kMzcPdKSDonrz0E-sYnIFnph2PCve4xpWo4vsVY0sRGJKwOY95vY472lUOnyA8bk4zebPdpqtL3i0ljELZvdr4avDr_8Le9BRsBucXk41hRiQCkmTbSYI4CajOkdNFdmBBar7CMQ7tUG6wYS3YfBQ8zooPX4icnp0-dxnfLgW9djIKTWgLKyGJxWit1_9yvghLj7AITnKzjmtilc5p9sLcUy2IuhjRKofQORcZ_rdgE9QZn1V4oO08Bziax_mjf61vk8sJy7s4TPoqMPq9Y5c5nROjB1hoycyVOOTBS2DHrfuoyxyFDDAAIavask0Kj9_Ch9_bhj2eGPpUisvCzFOO5TguyB8wGquOX-mNjz0j_-ZBGmply6WCwLfNMedU2HUWShscZUxYq5MBuXQm4zpiRDNmYDy7NmqlSMLwKhXVPjkOnC7zP-ZRvFtJ_W4om-RCP-fZaA4BqIkcF7HuyRTEoCAeFt5L9lwx7pMvIFiLsZ1Ng-g1UfJOmyXpJ54spdkIlJ1D6hEsF0G31tOtp9ZvftETJujoAkMfIfZ--rK4GIlEzT2s8jT5JEglVY-Ng7JaJAb1eilonrjIulHubGcoKnyJ4R_sheOBxi0icVT_h3NcSLN5SRMJlYsOl7HiLAzl8Ois_iyGjtCj50Kei5Txr7YMzgXZcK2pFEEKxWkxLqfuzVMZFrTyPiPwhkIyMtrUTG66UusX_hGgMAfLkroM2ByVSvZm4ZA0NZkpGTlPfTXRMAChRdfryB7BuBThpCLgP1oGTCp-pYKD5UZBT6lBjmbXfZqxmQhCBtqENVJzwnB0jrP8UEH52-DHVyf0z_DVM7hcmQ7nid6bwDu4dXNpCPke6XeBeGDqv_Xq5i0zNHQwZRUcIrvSSIG-B4Ll1uZ0EPLv8lhHXX9jo-ppW53XyeuGDY8S2hufSBdp7M4xMvqzGnD3n-9m_PKgi8gIpuv-61r2PdD1zn9TkdU_UaBXXM1__aHbdxQ86D51ueFyzcpM6Sj9XjHRaCHS9alISuI1yFCIFcN1BM6m34oZVBdpiS0SSDCM1oaFv9aSn9ZU4XtTNu8Vyd0wnhJbLjSpKnPp4flWQ8OSs2UNvq1HdpGP4XFrG_tAfYLIC0xr-7ozZMWIa1XLIulj-y8VjFSwcpqQq7jjXFBQPJGMDWOVEhfCTF2ZQL4DRiJcNyIB7y_GfMhsZAPxxNFu9h5CNiTEHPvErjW_DBn6OIzEeFAjqxC8mawCvaDc-NrTpqDyomy63Vvk7ICZd6fOoWBpOvna1zOySAeJMAQ-3zxgwZMgJSroirbS_GAzcEt--8CPLsb8GmEPcqhZIR-a0gXOxNz-6lk_TU9gq-wbjynWgvrt-z175knWdvcA_d7RpCXP9x2ssNUAnucZ0-6OlZr5wgZxKnVrmyo2_ITxI6DQIoEi-roMxwTFoWvlsps9EccCS4M6B0tlpkBhZu_yLqeONesb_OhOL4zTFM9-LPC8kQrSjMeV1xF90y51njFYbjB4E1ivAcip2S7SoYafX2z-822pK4N6kHb6sl-UysyIzDZT_NAw2UZLUGnCAeudGfkE3UTUCLpL1ZGhtftnm4HKJ3Bk8L4dNVpWiTF-KqibJjrev2tBZNZokMY1yUM2U9zXl52-5u5fwjxi577DF0wmTTYRs0CFeg9LO5zhLRCoFrPdVfWiP5oiRXtNhCjDAj772BLZNnxDe1O0F1cirp4jFtv765-VDFLjet3ZX6FrOCz1DHCYCWp9yCnhFJQiFdhdNw88H4mpu8pJtcsLNnDAb3lBevdPt-Cjo4zb1NcKLtQxJDuf01iFr-fHFeJ1-I3JN2xajo2jFGrmQUweTRsJjbgHupSANe6--5uQo23NGsMxivSMYdxyYgYvEm2HXzUagbYOS_Wzjt3ONuuNZVitIuKi9_TqCghEgUOvOtipjjDHHpDIEwZz7hLIXIf_CU-gqmjo_aaJVkQhHwOx7CkLxR8ggDGGYh9Lca0AbDWwgXYQy8VsL0t0g8ipNIOgPjzEYLik2xezl7iL38nKBVJ-sr6KOWRbTRPBvI6SsOL_yASkm1v1NGmmmey19aZcGafmDgoriZXlaJh5EdAJ-kgkxRqFLRa1a774KF7gI_s48xav3XanH9XNZjiKqNmaCREMqNlK0BQXNEf1SZ8OA3JX3Kn5XJdFa2lcnt1Po_pb1TNg5bIkxCfhegiB6p19vYtWigrPmfs_DlbDXKuh_THH7vKCcutzlRVK8BiLimuC56Yaf4WIPqUMIgVMbpvLMCt9uoc8jcA5QjxfDJ0Dbo_HBPzQtuRYnwVi-inax4V7mAQ79qSjI_79qVKcS-Ik7Vn-FINPLkgPLLonwRenmRrM0BvpYacj3V2LZs7LSVA2LWfrEAXzjMdmVChoje2dYDmmUz3IHQ2iRzyNAGBoVIse6PW-82yWdkmClZsNOgiYJWu7yRBj2DxKThYDykVc4e4fzKRjIYO4eWZOOl-kHPUWigyTuGFDYpX5CWOjqrNXSGcRUT1Q3XykC8A2wqwj4mGIbO8Y5XIsw7R_kPMurpyP8G0FVs_fQa4u9t2LJQvq8iMRou67boUmBAgFdD-sKDf0P1XuEGxImjQ0-qaGuubXuUksgFiV-Na7Me_V3xUNJ-L8R6u2af0eNYEUhBODu7VySCUVBihTL44KeueZ6RY85T1d2Q0C03ObKwVqKjNjr8uM3Ql8Bism3AlI5qAWA26Hsu2b2Nd2jfs_zJuYeaPCxivNhxCbH0xikoPv1ZBy2uKXvKSiOgNWnuoRsh4AzqxirlZ-n3aGAK2lUtoMbJDBQ2DbOP9m7E9csBSj1yKC--agZwH5GAF6Wv7E7O8c1jiiXpz2XzChtBdOhUvlgan8Ss8OZK1NyvFYX9wbqu0k570kqvxJ3XVddHBVaLGT0I6iflId9E5lcj_rfFe_MLELw2o13wv2FVQdEMqfsRANNDhBTHMZTxeCASDq9FdnhEzhjn7wkdLV42x3OwB3Vz15FajcmJwhT3eGlx9H4lovOpy1vqFzVsz3n9WkyPPhd_swpc3gN4ConR7x9x4AzeS6kN91nJbXYK5-SCqEsgrVxANtwN2FAHGq0jYmA5nN2uxUw8Nf9yxdCdKHMdINygS-9k9-fx7eU1lQ1TMC1S4JzBBVhpdrRLHlZI9MRT8Ew1qbvy0Nm7HSs-YpofqZAmVUhczLCKzEV21sLOTYYpPzW8HZ2LDpsoml1oxaqvgEchQ3tToCMpoJRJkpUoBenQJanPYYTS_JulwShlkAiSkYVksV3-awp2sC37N4DcziQTyAIzuFsDsFj3kalK0PNsRhiSfsmVKlKq8deyAQ1WnDQm03hjqPL-kKZbXdcdoYAfFrPUtKUx0O5M8mRYUpT9yhKJN6eFtW3yxShPKBZES4w3LqWCcbPgoJLr5BB37V0oqGr3YzyakcbfZ7lalyIOvCKDeyBhj5kC6AovYOXZt6d1Uc-gKPSNZToScmgX7I_Xz6cybcJCF1u_J7ocleQ4yV8M52qf4m8AiXZ6YpRdIUzBBPx2EHRo6PvRsREYyddKmjytZ5HFJyauWIHg1z9PupDo3i-55cbpRz3XnE5mqQmyGjehWEdKSX8j1jhjuWYVvWnqdIXtaqzZVi-YIRDFfw35GPb6sgcN80Qif0rPOp74fOsLpczREJncv2b4GOk3lvxT48edClRm-oms2WGycfeixT2mV0g_2pPxQTKGq5ZPZ1NNj0kgr6K2XDS7MzgfBK4ja7VeHNhilbjZ8NovjhstfrO6TNV_7pluIMwfReY-KUfDz4_n6YAiBKnJ9j1kKLbgy-vI8mFalL4wRytK7ABk0yTko7_2dl_c_TvAFMqKcF_hPOVK2YgEEgZqkIt5GkwjNrojUgiINHKRxVfuFNHIAcdoODaqlElHr6ogChfS_JqfrCr9ImNNcasIawI-v5XvKQIxi9OkoJlXRiZd-F9wE9Kzuz2Vgd2W87uK-q7kOqCICEYr15Z3t5Z6Avww4_C8_L_iOgUsqzlCxWKqf4Esz-2EGO4Nr5VoB8X_Sy5nf2ChVtpG9Qffz4URIs4yPSvoXY-KJjgsaVHSjrvSftrFNt040na_cJUkBcESN_Dmp-XnaYWvdofj4lAOt2Lzh5DF4jY8zL9aiebpS8Qf6PdnkqShLtLFxBMdGbbRp2vTKdrJOrULpMxNLb2K6YX2xOgK4r4gVh_G8OnrgNsusx4uewWnEEy-lKJ3RWYbV1yNOlrsZeOeUTN9D9Oy3GCOV2eBJya7cl6XHeSYF7Z63JgNJBIJWfjdTfI1PMeSQqv4WWZUL48a3YusQmRJ0UeHnbA21oS7CqlcZ-cbZCM1OA_USJTAoT-vDFgcx7sHz6mh9SpWyYb1RJ6u5G46h9Nj330vIEqhq9jsN6WOjV7SdRapoKBZZr2KJ4Coga_ie7UoyPoMxjlKZmb8WAS8pube4GZZ7exizc4gmxAgl1fEK9CjgcA7rInuo0egpC2zxI7RbiUJFsubGeD54ruwe_apFc1_0-5zkUXNLVgsvwV0gnfdUFtjBRgkWGJw2T-bO5HDyUH1-TRn1SnFzdHpsW0NAinojsfwdNmlFwOtEgH55VqsS51Cd7LNOogo04AQlfn22dxgWMdeTXrVArFVdX_DU3bDPtU4igLaDjIkmDCw4O2qeMSaValz-efEWwLNugFgXrBD5LN50EKGi5Cz6tk6YdsLx1l0PDwCz-vkTj9QKsoULAE00M5yZipvpGVG9JOQMHKxsRwzgk3s5buZkaCbl2plV91e9cnSoZWrzYNT5FAAXZnqFCqgDmL-RRjriemX5aEy3c3CKi2dLV2s69npvt9QHPRYvbPSARGYWz35eE_7lGzyKueNQ3yYtXj5jicxaXqwvVmOT53s3c0inGOQ7WoEKzPM3ncu7K2SYNI-WQhNI7214hYecjAm_QGp-dDnG7QS3DvJIkivhLaSpaOjNr7baXdCIjvt0k1HokLqRGjucR1LuekRPwEaW7kMINYoZ3hdXzWnlEEJ9Dcp_pZ8Qv9F8HuU0NBI0UUvkpTGctTAn4hsig4nxsvcWzNYYV2CiJTLGAOwZY32vais3sVZRbggGmN5Sr_nt05p5er135RScPn0e75AcM_ndXODa47gIl2N0gCaEzPsw6uaqshrRblDoiCp1TMVSMysXuQCEzGox03zE4qf13_i1TQTU8smvfnQ926vD8lfDWe2ZNE70QHjSdYblFbUm92vSsim5IaB-g6uGatJkqmiUozVLmbMk6C-X8bnpkpVAl_6uBPSj1wySdiQL38Kkl7xc1rxpZGd1PJNMOkoQ3qXaB4ivFNGyihB9X9Vo--8uKZTviKFjglw69mH0K8yMoxbZ9DZN7OGXyVEOcVEo4qGH-4YxUlJRfHpxHqHZML2R2oXuJFkOcksLC6FVdTmW_dreV0V7zaWkPoC7PobgGnkDPt_-bwgKaOxsZ4H4_08ocxdQa6wyN46mlPH0mf8OdPdNwjHqC0xRtplwfSGjqmK0gpfj1CrI-NbE3U4RET9v66TpA8dUfbB2RZy-R6Qdz4YMldQe6VUHcMpjNVfKszIRZ2KP-yxnYYXaw4SwxNG6tFfAT1_zOfFTME3PZS2pNJxkIzaYKgbpvJcp90bLhb69QkMvAQ6Df_OQO2uh1RvPmkqgXg8iiPvC9IMb45fN6gCMTWeJU6zN9ClmB3xE9KNooyIwIwumh7-RTPR8Kb2Y4WWW5Ap_xKlowvxrvsOUnnQiftt1lI03rJnr5hNIrjrLVZuPNVMS8KbD7oEjsw57TLtn5UMIZiDoYNSkiKCFKnK2nZJcfR2O2mrR3ddcjSqJLhtc2ycs3jxhFtMFVYw2BtMSy7-7MP-2DyGmRa_TVOfn8jW3zAUEExqjd_yfkBmPwYFMX_KU9ECx6D3-rCG4Po",
+        "summary": []
+      },
+      {
+        "id": "msg_0bff6f7d97cef4a4006b2ebf21a61887d1b2eaceb165227e88",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 782,
+                "start_index": 691,
+                "title": "Working Families Tax Cuts – Individuals and workers | Internal Revenue Service",
+                "url": "https://www.irs.gov/newsroom/working-families-tax-cuts-individuals-and-workers"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1575,
+                "start_index": 1430,
+                "title": "Retirement topics - Catch-up contributions | Internal Revenue Service",
+                "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-catch-up-contributions?trk=public_post_comment-text"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2262,
+                "start_index": 1993,
+                "title": "Retirement topics - 401(k) and profit-sharing plan contribution limits | Internal Revenue Service",
+                "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits?utm_campaign=tax-smart-moves-for-high-earners-2024-guide&utm_medium=referral&utm_source=kingdoms-newsletter-fa86dc.beehiiv.com"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2701,
+                "start_index": 2614,
+                "title": "2026 Instructions for Form 8889",
+                "url": "https://www.irs.gov/pub/irs-prior/i8889--2026.pdf?utm_source=openai#page=4"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 3356,
+                "start_index": 3226,
+                "title": "Retirement topics - IRA contribution limits | Internal Revenue Service",
+                "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits?os=f&ref=app"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 4184,
+                "start_index": 4029,
+                "title": "2026 Instruction 1040",
+                "url": "https://www.irs.gov/pub/irs-dft/i1040gi--dft.pdf?fbclid=IwAR1UOI_z29JRDwdBSLFhGaRU0QlILcvA-xngE2qjGfFENWLL4L1BVd8sfG0&utm_source=openai#page=7"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 4632,
+                "start_index": 4584,
+                "title": "Topic no. 506, Charitable contributions | Internal Revenue Service",
+                "url": "https://www.irs.gov/taxtopics/tc506"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 5313,
+                "start_index": 5199,
+                "title": "Topic no. 409, Capital gains and losses | Internal Revenue Service",
+                "url": "https://www.irs.gov/taxtopics/tc409?_bhlid=ad49ad297962a52a0b207427ba26835172db3bc9&utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 6407,
+                "start_index": 6357,
+                "title": "Publication 505 (2026), Tax Withholding and Estimated Tax | Internal Revenue Service",
+                "url": "https://www.irs.gov/publications/p505"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 6791,
+                "start_index": 6741,
+                "title": "Publication 505 (2026), Tax Withholding and Estimated Tax | Internal Revenue Service",
+                "url": "https://www.irs.gov/publications/p505"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 7477,
+                "start_index": 7230,
+                "title": "Frequently asked questions on gift taxes | Internal Revenue Service",
+                "url": "https://www.irs.gov/businesses/small-businesses-self-employed/frequently-asked-questions-on-gift-taxes?_bhlid=8129e7f97d0238c0077afbcd7c9f4899724827e1&utm_campaign=ask-the-stache-10-17-26&utm_medium=newsletter&utm_source=taxstache.com"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 7766,
+                "start_index": 7683,
+                "title": "2026 Instructions for Form 709",
+                "url": "https://www.irs.gov/pub/irs-pdf/i709.pdf?utm_source=chatgpt.com#page=9"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 8157,
+                "start_index": 8077,
+                "title": "Opportunity zones | Internal Revenue Service",
+                "url": "https://www.irs.gov/credits-deductions/businesses/opportunity-zones"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 8620,
+                "start_index": 8500,
+                "title": "Topic no. 559, Net investment income tax | Internal Revenue Service",
+                "url": "https://www.irs.gov/taxtopics/tc559?trk=article-ssr-frontend-pulse_little-text-block&utm_source=chatgpt.com"
+              }
+            ],
+            "logprobs": [],
+            "text": "Below are **U.S.-focused tax planning strategies for high-income earners**. This is general education—not personalized tax, legal, or investment advice—so run major moves through a CPA/EA and, for estate planning, an attorney.\n\n## 1) Know your marginal bracket and “hidden” surtaxes\n\nFor 2026, the top federal ordinary income rate is **37%** on taxable income over **$640,600 single** or **$768,700 married filing jointly**; the 2026 standard deduction is **$16,100 single** and **$32,200 MFJ**. High earners may also face the **3.8% Net Investment Income Tax** when MAGI exceeds **$200,000 single / $250,000 MFJ**, applied to the lesser of net investment income or MAGI over the threshold. ([irs.gov](https://www.irs.gov/newsroom/working-families-tax-cuts-individuals-and-workers))\n\n**Planning idea:** prioritize deductions and income shifting in years where your marginal rate is highest, but don’t let tax savings override good investment or cash-flow decisions.\n\n## 2) Maximize tax-advantaged retirement contributions\n\nIf available, max out workplace retirement plans. In 2026, 401(k)/403(b)/governmental 457(b) elective deferrals generally reach **$24,500**, with catch-up contributions up to **$8,000** for age 50+ and **$11,250** for ages 60–63. Beginning in 2026, if prior-year wages from the plan sponsor exceeded **$150,000**, catch-up contributions to plans with Roth features generally must be made as Roth catch-ups. ([irs.gov](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-catch-up-contributions?trk=public_post_comment-text))\n\nFor business owners or side-income earners, consider a **solo 401(k), SEP IRA, cash balance plan, or defined benefit plan**—these can create much larger deductions than a standard IRA, depending on age, income, employee headcount, and plan design. For 2026, defined-contribution “annual additions” can reach **$72,000** before catch-ups, and compensation considered for plan contributions is capped at **$360,000**. ([irs.gov](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits?utm_campaign=tax-smart-moves-for-high-earners-2024-guide&utm_medium=referral&utm_source=kingdoms-newsletter-fa86dc.beehiiv.com))\n\n## 3) Use HSAs if eligible\n\nIf you have a high-deductible health plan, an HSA is one of the strongest tax shelters: deductible or pre-tax contributions, tax-deferred growth, and tax-free withdrawals for qualified medical expenses. For 2026, HSA contribution limits are **$4,400 self-only** and **$8,750 family**, plus **$1,000** catch-up if age 55+. ([irs.gov](https://www.irs.gov/pub/irs-prior/i8889--2026.pdf?utm_source=openai#page=4))\n\n**Planning idea:** if cash flow allows, pay current medical expenses out of pocket, save receipts, and let the HSA compound for future tax-free medical reimbursements.\n\n## 4) Consider backdoor Roth / mega-backdoor Roth carefully\n\nHigh-income earners are often phased out of direct Roth IRA contributions. For 2026, Roth IRA contribution phaseouts are **$153,000–$168,000 single/head of household** and **$242,000–$252,000 MFJ**; the combined traditional/Roth IRA contribution limit is **$7,500**, or **$8,600** if age 50+. ([irs.gov](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits?os=f&ref=app))\n\n**Planning idea:** a **backdoor Roth IRA** may work if you have little or no pre-tax IRA money, but the pro-rata rule can make it taxable. A **mega-backdoor Roth** may be possible if your employer plan allows after-tax contributions and in-plan Roth conversions or in-service rollovers.\n\n## 5) Bunch deductions and charitable giving\n\nWith high standard deductions and limits on itemized deductions, “bunching” charitable gifts into one year can make itemizing more valuable. For 2026, itemizers can deduct charitable contributions only to the extent they exceed **0.5% of AGI**, and non-itemizers may deduct up to **$1,000 single / $2,000 MFJ** of qualifying cash gifts. ([irs.gov](https://www.irs.gov/pub/irs-dft/i1040gi--dft.pdf?fbclid=IwAR1UOI_z29JRDwdBSLFhGaRU0QlILcvA-xngE2qjGfFENWLL4L1BVd8sfG0&utm_source=openai#page=7))\n\n**High-income giving tactics:**\n\n- Donate **appreciated stock** instead of cash to potentially avoid capital gains and receive a deduction.\n- Use a **donor-advised fund** to bunch a large charitable deduction now while granting to charities over time.\n- Keep records: for gifts of **$250+**, you need contemporaneous written acknowledgment; noncash gifts over **$500** generally require Form 8283. ([irs.gov](https://www.irs.gov/taxtopics/tc506))\n\n## 6) Manage investment taxes\n\nFocus on **asset location** and realization timing:\n\n- Hold tax-inefficient assets, like high-yield bonds or REITs, in tax-advantaged accounts when possible.\n- Favor long-term capital gains over short-term gains.\n- Harvest losses to offset gains; unused losses can carry forward, and up to $3,000 of net capital loss can offset ordinary income annually.\n- Consider municipal bonds in taxable accounts, especially if you are in a high federal and state bracket. NIIT generally does **not** apply to tax-exempt municipal bond interest. ([irs.gov](https://www.irs.gov/taxtopics/tc409?_bhlid=ad49ad297962a52a0b207427ba26835172db3bc9&utm_source=openai))\n\n## 7) Plan around equity compensation\n\nIf you receive RSUs, ISOs, NSOs, ESPP shares, or carried interest, tax timing matters.\n\nKey moves:\n\n- **RSUs:** plan for withholding shortfalls; supplemental withholding may be too low for top-bracket taxpayers.\n- **ISOs:** model AMT before exercising or holding.\n- **NSOs:** exercise timing can shift ordinary income between tax years.\n- **Concentrated stock:** diversify deliberately; pair staged sales with charitable gifts or tax-loss harvesting.\n\n## 8) Use business-owner strategies if applicable\n\nIf you own a business or are self-employed, review:\n\n- Entity structure: sole proprietor vs. S corporation vs. partnership vs. C corporation.\n- **S corp reasonable compensation** and payroll tax planning.\n- Retirement plans: solo 401(k), SEP IRA, SIMPLE IRA, cash balance plan.\n- Accountable reimbursement plans.\n- Section 179/bonus depreciation timing.\n- Qualified Business Income deduction planning; recent IRS guidance notes QBI deduction changes, including that the deduction was made permanent. ([irs.gov](https://www.irs.gov/publications/p505))\n\n## 9) Plan for SALT and itemized deduction limits\n\nFor 2026, the federal SALT deduction cap is **$40,400** or **$20,200 if married filing separately**, reduced when MAGI exceeds **$505,000** or **$252,500 MFS**, but not below **$10,000 / $5,000 MFS**. Overall itemized deductions may also be reduced for high taxable income levels. ([irs.gov](https://www.irs.gov/publications/p505))\n\n**Planning idea:** if you are a business owner in a high-tax state, ask about your state’s **pass-through entity tax** election, which may help reduce the impact of the SALT cap.\n\n## 10) Estate and gifting strategies\n\nFor 2026, the annual gift tax exclusion is **$19,000 per recipient**, or **$38,000 per recipient** for a married couple splitting gifts. The 2026 federal estate tax basic exclusion amount is **$15 million** per person. ([irs.gov](https://www.irs.gov/businesses/small-businesses-self-employed/frequently-asked-questions-on-gift-taxes?_bhlid=8129e7f97d0238c0077afbcd7c9f4899724827e1&utm_campaign=ask-the-stache-10-17-26&utm_medium=newsletter&utm_source=taxstache.com))\n\nFor education funding, 529 plans can be “front-loaded”: in 2026, you may elect to treat up to **$95,000** of contributions to a qualified tuition plan for one beneficiary as made ratably over five years. ([irs.gov](https://www.irs.gov/pub/irs-pdf/i709.pdf?utm_source=chatgpt.com#page=9))\n\n## 11) Consider Opportunity Zones only if the investment stands on its own\n\nQualified Opportunity Funds can allow temporary deferral of eligible gains when investing in Qualified Opportunity Zones, but these deals can be illiquid and fee-heavy. Treat the tax benefit as a bonus—not the main reason to invest. ([irs.gov](https://www.irs.gov/credits-deductions/businesses/opportunity-zones))\n\n## 12) Don’t ignore estimated taxes and withholding\n\nHigh earners often under-withhold because bonuses, stock comp, K-1 income, business income, capital gains, and NIIT are not always fully covered by payroll withholding. The IRS notes that taxpayers may need to increase withholding or estimated payments to cover NIIT and avoid penalties. ([irs.gov](https://www.irs.gov/taxtopics/tc559?trk=article-ssr-frontend-pulse_little-text-block&utm_source=chatgpt.com))\n\n---\n\n### Practical priority list\n\nIf you want a simple order of operations:\n\n1. Max 401(k)/403(b)/457 and HSA.\n2. Model Roth vs. pre-tax contributions.\n3. Review equity comp before year-end.\n4. Harvest losses and realize gains deliberately.\n5. Bunch charitable giving, ideally using appreciated assets.\n6. For business owners: review entity structure and retirement plan design.\n7. Update estate plan, beneficiary designations, and gifting strategy.\n8. Run a tax projection before Q4 estimated payments."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 4
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 46115,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 3568,
+      "output_tokens_details": {
+        "reasoning_tokens": 1585
+      },
+      "total_tokens": 49683
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

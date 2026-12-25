@@ -1,0 +1,478 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "small business tax planning strategies"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ],
+    "systemInstruction": {
+      "parts": [
+        {
+          "text": "Always run Google Search before answering, and base the answer on the pages you find."
+        }
+      ]
+    }
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "Effective small business tax planning is proactive and occurs throughout the year, rather than just during tax filing season. The goal is to legally minimize your taxable income, lower your self-employment tax burden, and protect cash flow.\n\nBelow are the most proven and impactful small business tax planning strategies:\n\n---\n\n### 1. Optimize Your Business Entity Structure\nYour legal and tax classification dictates how your profits are taxed:\n* **The S-Corporation Election:** For LLCs or C-Corps generating consistent profits beyond a fair market owner’s salary (typically $60,000–$80,000+ net profit), electing S-Corp status can yield significant savings. You only pay payroll taxes (FICA) on your \"reasonable compensation\" (W-2 salary), while remaining profits can be taken as distributions free from self-employment taxes.\n* **Qualified Business Income (QBI) Deduction:** Pass-through entities (sole proprietors, partnerships, LLCs, S-Corps) may qualify to deduct up to **20% of their qualified business income** under Section 199A, subject to taxable income phase-outs and W-2 wage limitations.\n\n### 2. Maximize High-Contribution Retirement Plans\nFunding a retirement account is one of the fastest ways to take a direct above-the-line deduction while building wealth:\n* **Solo 401(k):** Ideal for owner-only businesses (or those where the only employee is a spouse). You can contribute both as an *employee* and as an *employer* (profit sharing), allowing for substantial annual deductions.\n* **SEP IRA:** Simple to set up with flexible annual contributions (up to 25% of net adjusted earnings), but requires contributing equal percentages for all eligible employees.\n* **Cash Balance / Defined Benefit Plans:** For high-income business owners (e.g., $300k+ profit), these can allow tax-deductible contributions in excess of $100,000–$200,000+ per year.\n\n### 3. Utilize Accelerated Depreciation & Asset Expensing\nPurchasing equipment, machinery, software, or business vehicles before year-end can yield immediate tax write-offs:\n* **Section 179 Expensing:** Allows you to deduct the full purchase price of qualifying equipment and software placed in service during the tax year, rather than depreciating it over many years.\n* **Bonus Depreciation:** Allows immediate write-offs for eligible property. Combining Section 179 with bonus depreciation provides powerful flexibility depending on current-year tax rules.\n\n### 4. Implement an Accountable Plan & Fringe Benefits\nAn **Accountable Plan** is an IRS-compliant reimbursement arrangement that allows the business to reimburse owners and employees for mixed personal/business expenses tax-free (and fully deductible to the business):\n* **Home Office & Utilities:** Deduct business percentages of rent/mortgage interest, utilities, and internet.\n* **Vehicle Mileage:** Track and deduct actual expenses or take the standard IRS mileage rate for business travel.\n* **Health Reimbursement Arrangements (HRAs):** Set up a QSEHRA (Qualified Small Employer HRA) or ICHRA (Individual Coverage HRA) to reimburse employee/owner health insurance and medical expenses pre-tax.\n* **Health Savings Accounts (HSAs):** Fund an HSA for triple-tax savings (tax-deductible contributions, tax-free growth, tax-free withdrawals for medical expenses).\n* **The Augusta Rule (Section 280A):** Allows you to rent your primary residence to your business for up to 14 days per year (e.g., for board meetings or retreats) at fair market value. The business deducts the rental expense, and the income is completely tax-free to you personally.\n\n### 5. Time Your Income and Expenses (Cash-Basis Accounting)\nIf your business operates on a cash accounting basis, you have control over the timing of transactions at year-end:\n* **Defer Income:** If you expect to be in a lower tax bracket next year, delay sending invoices until late December so customer payments arrive in January.\n* **Accelerate Deductions:** Pay upcoming operational expenses, vendor bills, software subscriptions, insurance premiums, or supplies in late December rather than waiting until the new year.\n\n### 6. Elect the Pass-Through Entity Tax (PTET)\nThe federal $10,000 cap on deducting State and Local Taxes (SALT) can penalize business owners in high-tax states (e.g., CA, NY, NJ, IL). \n* More than 35 states offer an optional **PTET workaround**.\n* This election allows pass-through businesses (S-Corps, partnerships) to pay state income tax directly at the entity level. This converts non-deductible personal state tax into a fully deductible federal business expense.\n\n### 7. Hire Family Members\nPutting family members on payroll can shift income from high tax brackets to lower or zero tax brackets:\n* **Hiring Your Children:** If you operate as a sole proprietorship or single-member LLC, wages paid to your children under age 18 are exempt from FICA (Social Security and Medicare) and FUTA taxes.\n* Children can use the standard deduction to pay 0% federal income tax on earned income up to the standard deduction threshold, and they can use those earnings to fund a Roth IRA.\n* *Rule:* The work must be legitimate, age-appropriate, and paid at reasonable market wages with documented timesheets.\n\n### 8. Capture Small Business Tax Credits\nTax credits provide dollar-for-dollar reductions against taxes owed (more valuable than deductions):\n* **Work Opportunity Tax Credit (WOTC):** Up to $2,400 to $9,600 per eligible employee hired from designated groups (e.g., veterans, long-term unemployed).\n* **R&D Tax Credit:** Available not just to scientists, but to any business designing, developing, or improving software, manufacturing processes, or custom products. Small businesses can even apply this credit against payroll taxes if they do not yet have income tax liability.\n* **Retirement Plan Startup Credit:** Covers up to 100% of the administrative costs (up to $5,000 per year for the first three years) plus employer contribution credits for small employers establishing new retirement plans.\n\n---\n\n### Action Steps:\n1. **Clean up your books quarterly:** Accurate financial statements are required to project income and avoid leaving deductions on the table.\n2. **Review estimated tax payments:** Avoid IRS underpayment penalties by meeting \"safe harbor\" payment thresholds (paying 100% or 110% of prior-year tax, or 90% of current-year tax).\n3. **Conduct a Q3/Q4 tax strategy meeting:** Work with a CPA or licensed tax strategist before December 31; most of these maneuvers cannot be applied retroactively after the tax year ends.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0,
+        "groundingMetadata": {
+          "searchEntryPoint": {
+            "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=small+business+tax+planning+strategies+2025+2026&client=app-vertex-grounding&safesearch=active\">small business tax planning strategies 2025 2026</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=tax+planning+strategies+for+small+business+owners&client=app-vertex-grounding&safesearch=active\">tax planning strategies for small business owners</a>\n  </div>\n</div>"
+          },
+          "groundingChunks": [
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQESSsX06oSxYPSS1uuZcKnuWsoYtYiKJTQiqfoilwc7DGprBFbyhP-kNeRaE4dtHu5_c4gkpGk7fRMQmHDJPPpZML5H2fnCXtCvNhdtQjGua-DKGkITXK7XmvCcVDWprm8ECifqh5OMRA==",
+                "title": "taxstra.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGOxNzi_H6RNYLvsMYiLqojAK2hdBfqqd0RV7nE8AZdijNLSmVPnY9zbYbAO_kEjQaSAxYUPnKiDSukDVNf2FDG3oX5dc3vfNagE8woEbmxcNNWAXGbI-bbQFaS6I5ddVZyG0ODyx8qrrzrTitqMbqyPPNFO13g9Nye",
+                "title": "oregonsbdc.org"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE35EO7Nj84t7QNvYrwPdVTQrdl1gkFWGxAcOcCw6f7JFZOQXMnQK2uLGkqmOI6tNRKXPr5uoLTeXwrxe2w23xvAdgN4qFveI_mb5qI5sQAEfRaAHA99gDf0te-Vf-ObXjK",
+                "title": "youtube.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG27omsvRtYH4-7X66YrIC9J__A6tHuY42Su58iQGOZBh898Vnt7Nt_g39c6yN6_eDksPIwNqzqxmsmRdBzQpU9OGNlFUVm-_e8BI-Iwx0yhERxyxzWWBwAdBKUcu9qgMFGzzZ582zRjOQK4RFT4mUyNcKZvYVAuVBzkCUuwlA-5Sa4lJxSRfAHTybHaChcvtApOz7LAkLNS4UvAR-6Uw==",
+                "title": "franklintempleton.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEu9V0ChTA6xezgP0UuM7M_Abo59C_1N1zJ64sltahcA0_PWMkdhTbu43H_SQ-SxZ2HzM2-neyJcy98gwjagYw2Q8fg0iewO1p-gyf_Z8qBz8gEYvQ52lrkzM53t1CBiYHBbblHcoIWqTWQMhX96cOc1lJPWglWZAQkQNm4htunqnvrlx5Nrl_87g==",
+                "title": "fennemorelaw.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFeQlwdbuYIQ5iw-zLOLedLVbFqVT9xIP-ct72ODa9DG2koF7hy_iDbC75yQKU3mmKfB-NG1muPsQoJTd-wFhM-QyHoFTIVdh10gUhlnx08CJO03aArd1leExD_qZtbPoxN1rSBYdEBzkGK1royh_yDElDZUxq7ETzXinY_I5qgH36Lo2ZDvtj1xRWQWS38WIovv8yvtCgBb-7QJ8AyimVS45dBHQGXCU3SZymDBqzQG6I=",
+                "title": "intuit.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCXiI10zuNzZNA27P1fDBSMzJq6VQYHNpGmtglGo-PSX70MQ2K7ODheuysC8mMEQUlR0O91SBIyqHfwH42mA5xL2O6Uf3xwRYZ_N4qEeRUNX1RZUNn5gT5s7aMACyk8wh-",
+                "title": "youtube.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSX2df7U0AnnhYSz7moVwI3d--uyuI43g9jNzlZe0gYg3XWYwLcN-AHqCSDUAjQpxj-XShUVkC_RtbN0WDvZjuIDTjrk3A23ifgY1I-QvMG4uFnn9zH_dNzGSRqo1CPIjZu88vFworlY1h0KKzgT-I-89T2HcKTK2jlJ4Z-G9y_zTxUlStyD5-",
+                "title": "claconnect.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrm2sCR16POf0v9rMsBj9M1NTW14VvsmEVu4wUD3AVAdlKEsSEer7zhGMPtMkdpYt92cM8Tvh31udK9-Q94SjMyCFI2L_lsTOIBJ_1gYFxvWgXOQNScddCLGxrk57qPiMhxgPijEI6sellXS-jmQ-TQAS3gTzwev0=",
+                "title": "myrescpa.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGWnFw8xmbJD_EjbqIvQ_IAHdgbWz86H9Fzqa5xLpBaY05Y0LmDty6Ja9cjaKA414DsbfVFH2FjSZc4nvpYfkhH7BirqKjaVugwbTCSlQ21yFtAhhCisfFQjttHNLsbqfVLeQPuxlKE99RNUfpilKsxdPliDLMT80FT6wDy",
+                "title": "fhassoc.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQErX8pfnhuoOzsoqyvQUQj9pUIxABNiCYpJXtmOvVQ9vzdxHdJsYwAB4HZCfpE7tIfCjL2XxpbZMfSg_1Kd-OYqEkRAu44hovbReLvRi_kPlsZloCx8_C0b8zvpCtm1Bo9GFCOR",
+                "title": "carta.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8VNaQmQEREvYxcZna25sgbthaQbe8dOJ60zMqhIWKXjZteZkP97ipb8MO-85Tdxr6I00X9QEOB_qLjvazDrAr0iqUr4SjzHYMPy7hrAmYRcO0JH7NDelNS6aTrW7aDohpBnqUH9vV",
+                "title": "youtube.com"
+              }
+            }
+          ],
+          "groundingSupports": [
+            {
+              "segment": {
+                "endIndex": 124,
+                "text": "Effective small business tax planning is proactive and occurs throughout the year, rather than just during tax filing season"
+              },
+              "groundingChunkIndices": [
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 448,
+                "endIndex": 663,
+                "text": "**The S-Corporation Election:** For LLCs or C-Corps generating consistent profits beyond a fair market owner’s salary (typically $60,000–$80,000+ net profit), electing S-Corp status can yield significant savings"
+              },
+              "groundingChunkIndices": [
+                1,
+                2
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 665,
+                "endIndex": 832,
+                "text": "You only pay payroll taxes (FICA) on your \"reasonable compensation\" (W-2 salary), while remaining profits can be taken as distributions free from self-employment taxes"
+              },
+              "groundingChunkIndices": [
+                0,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 836,
+                "endIndex": 1105,
+                "text": "**Qualified Business Income (QBI) Deduction:** Pass-through entities (sole proprietors, partnerships, LLCs, S-Corps) may qualify to deduct up to **20% of their qualified business income** under Section 199A, subject to taxable income phase-outs and W-2 wage limitations"
+              },
+              "groundingChunkIndices": [
+                0,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1159,
+                "endIndex": 1278,
+                "text": "Funding a retirement account is one of the fastest ways to take a direct above-the-line deduction while building wealth"
+              },
+              "groundingChunkIndices": [
+                4,
+                5
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1282,
+                "endIndex": 1377,
+                "text": "**Solo 401(k):** Ideal for owner-only businesses (or those where the only employee is a spouse)"
+              },
+              "groundingChunkIndices": [
+                6,
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1927,
+                "endIndex": 2041,
+                "text": "Purchasing equipment, machinery, software, or business vehicles before year-end can yield immediate tax write-offs"
+              },
+              "groundingChunkIndices": [
+                7,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2045,
+                "endIndex": 2236,
+                "text": "**Section 179 Expensing:** Allows you to deduct the full purchase price of qualifying equipment and software placed in service during the tax year, rather than depreciating it over many years"
+              },
+              "groundingChunkIndices": [
+                7,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2240,
+                "endIndex": 2313,
+                "text": "**Bonus Depreciation:** Allows immediate write-offs for eligible property"
+              },
+              "groundingChunkIndices": [
+                7
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2315,
+                "endIndex": 2426,
+                "text": "Combining Section 179 with bonus depreciation provides powerful flexibility depending on current-year tax rules"
+              },
+              "groundingChunkIndices": [
+                7,
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2484,
+                "endIndex": 2697,
+                "text": "An **Accountable Plan** is an IRS-compliant reimbursement arrangement that allows the business to reimburse owners and employees for mixed personal/business expenses tax-free (and fully deductible to the business)"
+              },
+              "groundingChunkIndices": [
+                2
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2927,
+                "endIndex": 3128,
+                "text": "**Health Reimbursement Arrangements (HRAs):** Set up a QSEHRA (Qualified Small Employer HRA) or ICHRA (Individual Coverage HRA) to reimburse employee/owner health insurance and medical expenses pre-tax"
+              },
+              "groundingChunkIndices": [
+                8,
+                2
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3132,
+                "endIndex": 3293,
+                "text": "**Health Savings Accounts (HSAs):** Fund an HSA for triple-tax savings (tax-deductible contributions, tax-free growth, tax-free withdrawals for medical expenses)"
+              },
+              "groundingChunkIndices": [
+                8,
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3297,
+                "endIndex": 3479,
+                "text": "**The Augusta Rule (Section 280A):** Allows you to rent your primary residence to your business for up to 14 days per year (e.g., for board meetings or retreats) at fair market value"
+              },
+              "groundingChunkIndices": [
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3481,
+                "endIndex": 3577,
+                "text": "The business deducts the rental expense, and the income is completely tax-free to you personally"
+              },
+              "groundingChunkIndices": [
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3641,
+                "endIndex": 3755,
+                "text": "If your business operates on a cash accounting basis, you have control over the timing of transactions at year-end"
+              },
+              "groundingChunkIndices": [
+                9,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3759,
+                "endIndex": 3912,
+                "text": "**Defer Income:** If you expect to be in a lower tax bracket next year, delay sending invoices until late December so customer payments arrive in January"
+              },
+              "groundingChunkIndices": [
+                9,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3916,
+                "endIndex": 4103,
+                "text": "**Accelerate Deductions:** Pay upcoming operational expenses, vendor bills, software subscriptions, insurance premiums, or supplies in late December rather than waiting until the new year"
+              },
+              "groundingChunkIndices": [
+                9
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4154,
+                "endIndex": 4290,
+                "text": "The federal $10,000 cap on deducting State and Local Taxes (SALT) can penalize business owners in high-tax states (e.g., CA, NY, NJ, IL)"
+              },
+              "groundingChunkIndices": [
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4295,
+                "endIndex": 4352,
+                "text": "More than 35 states offer an optional **PTET workaround**"
+              },
+              "groundingChunkIndices": [
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4356,
+                "endIndex": 4477,
+                "text": "This election allows pass-through businesses (S-Corps, partnerships) to pay state income tax directly at the entity level"
+              },
+              "groundingChunkIndices": [
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4479,
+                "endIndex": 4575,
+                "text": "This converts non-deductible personal state tax into a fully deductible federal business expense"
+              },
+              "groundingChunkIndices": [
+                0,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4605,
+                "endIndex": 4708,
+                "text": "Putting family members on payroll can shift income from high tax brackets to lower or zero tax brackets"
+              },
+              "groundingChunkIndices": [
+                8,
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4712,
+                "endIndex": 4907,
+                "text": "**Hiring Your Children:** If you operate as a sole proprietorship or single-member LLC, wages paid to your children under age 18 are exempt from FICA (Social Security and Medicare) and FUTA taxes"
+              },
+              "groundingChunkIndices": [
+                8
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5091,
+                "endIndex": 5207,
+                "text": "*Rule:* The work must be legitimate, age-appropriate, and paid at reasonable market wages with documented timesheets"
+              },
+              "groundingChunkIndices": [
+                8
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5252,
+                "endIndex": 5351,
+                "text": "Tax credits provide dollar-for-dollar reductions against taxes owed (more valuable than deductions)"
+              },
+              "groundingChunkIndices": [
+                10
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5355,
+                "endIndex": 5507,
+                "text": "**Work Opportunity Tax Credit (WOTC):** Up to $2,400 to $9,600 per eligible employee hired from designated groups (e.g., veterans, long-term unemployed)"
+              },
+              "groundingChunkIndices": [
+                8
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5511,
+                "endIndex": 5674,
+                "text": "**R&D Tax Credit:** Available not just to scientists, but to any business designing, developing, or improving software, manufacturing processes, or custom products"
+              },
+              "groundingChunkIndices": [
+                8
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6039,
+                "endIndex": 6176,
+                "text": "**Clean up your books quarterly:** Accurate financial statements are required to project income and avoid leaving deductions on the table"
+              },
+              "groundingChunkIndices": [
+                9
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6181,
+                "endIndex": 6360,
+                "text": "**Review estimated tax payments:** Avoid IRS underpayment penalties by meeting \"safe harbor\" payment thresholds (paying 100% or 110% of prior-year tax, or 90% of current-year tax)"
+              },
+              "groundingChunkIndices": [
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6365,
+                "endIndex": 6468,
+                "text": "**Conduct a Q3/Q4 tax strategy meeting:** Work with a CPA or licensed tax strategist before December 31"
+              },
+              "groundingChunkIndices": [
+                7,
+                11
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6365,
+                "endIndex": 6549,
+                "text": "**Conduct a Q3/Q4 tax strategy meeting:** Work with a CPA or licensed tax strategist before December 31; most of these maneuvers cannot be applied retroactively after the tax year ends"
+              },
+              "groundingChunkIndices": [
+                0,
+                11
+              ]
+            }
+          ],
+          "webSearchQueries": [
+            "small business tax planning strategies 2025 2026",
+            "tax planning strategies for small business owners"
+          ]
+        }
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 419,
+      "candidatesTokenCount": 1792,
+      "totalTokenCount": 3016,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 419
+        }
+      ],
+      "thoughtsTokenCount": 805,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "sb8ua9TMJ-Ck_PUP1_PekAc"
+  }
+}

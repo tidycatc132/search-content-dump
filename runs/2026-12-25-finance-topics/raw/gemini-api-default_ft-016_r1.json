@@ -1,0 +1,51 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "what do investment bankers do"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ]
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "At a high level, **investment bankers act as financial matchmakers and strategic advisors** for large corporations, institutions, and governments. Their primary goal is to help clients raise money (capital) and navigate massive corporate transactions, such as buying or selling other companies. \n\nUnlike commercial or retail bankers—who handle checking accounts, personal mortgages, and small business loans—investment bankers deal with multi-million and multi-billion-dollar corporate finance deals.\n\nHere are the primary things investment bankers do:\n\n---\n\n### 1. Capital Raising (Underwriting)\nWhen a company wants to build a new factory, expand internationally, or fund research, it needs significant capital. Investment bankers help them get it through two main channels:\n\n* **Equity Financing:** Helping private companies \"go public\" via an **Initial Public Offering (IPO)** or helping existing public companies issue additional shares. The bankers determine the stock's price, navigate regulatory paperwork (e.g., with the SEC), and sell the shares to institutional investors (like mutual funds and pension funds).\n* **Debt Financing:** Helping companies or governments issue bonds or take on syndicated corporate loans. Bankers determine the interest rate, maturity, and terms that will make the debt attractive to investors while remaining cost-effective for the client.\n\n### 2. Mergers & Acquisitions (M&A) Advisory\nInvestment bankers advise companies on buying, selling, or merging with other businesses. \n* **Sell-Side Advisory:** If a founder or board wants to sell their company, bankers market the business, find qualified buyers, set up competitive bidding, and negotiate the highest possible sale price.\n* **Buy-Side Advisory:** If a company wants to acquire a competitor, bankers identify target companies, assess how much those targets are worth, advise on bid strategy, and structure the purchase offer.\n\n### 3. Restructuring\nWhen a company is in financial distress, on the verge of bankruptcy, or unable to pay its debt, restructuring bankers step in. They negotiate with lenders and bondholders to alter debt terms, extend payment deadlines, or reorganize the company's capital structure so it can survive.\n\n---\n\n### What Their Day-to-Day Work Looks Like\nThe daily tasks vary depending on seniority, but generally involve:\n\n* **Financial Modeling & Valuation:** Building complex financial models in Excel (such as Discounted Cash Flow [DCF] or Leveraged Buyout [LBO] models) to figure out what a company or asset is worth.\n* **Creating \"Pitchbooks\":** Designing comprehensive slide decks (presentations) to pitch a bank’s services to prospective corporate clients, or to showcase a business being marketed to buyers.\n* **Due Diligence:** Digging deep into a target company’s financial records, customer contracts, and tax filings to uncover any risks before a deal closes.\n* **Client & Investor Relations:** Senior bankers (Managing Directors) spend most of their time building relationships with corporate CEOs, board members, and private equity executives to win new mandates and negotiate deal terms.\n\n---\n\n### Summary\nIf a company needs to **borrow $500 million**, **sell shares on the stock market**, or **buy its biggest competitor**, it calls an investment banker to figure out the price, find the money/buyer, handle the legal and regulatory process, and guide the deal to the finish line.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 6,
+      "candidatesTokenCount": 691,
+      "totalTokenCount": 1233,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 6
+        }
+      ],
+      "thoughtsTokenCount": 536,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "Kb8ua7D6EJjN_PUPs_aocA"
+  }
+}

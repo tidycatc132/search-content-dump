@@ -1,0 +1,263 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "enterprise risk management framework",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_046271636c18420f006b2ebf3bc16087d1a75065efe6c264e2",
+    "object": "response",
+    "created_at": 1798225723,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1798225746,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "ws_046271636c18420f006b2ebf3c8ca087d1b93fc82c6f804325",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "enterprise risk management framework COSO ISO 31000 overview 2026"
+          ],
+          "query": "enterprise risk management framework COSO ISO 31000 overview 2026",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.bdemerson.com/article/enterprise-risk-management-framework"
+            },
+            {
+              "type": "url",
+              "url": "https://oxford.edu.eu/training/foundations-of-risk-management/2/?lang=en"
+            },
+            {
+              "type": "url",
+              "url": "https://guides.loc.gov/dealing-with-business-risk/standards"
+            },
+            {
+              "type": "url",
+              "url": "https://www.smartsuite.com/blog/enterprise-risk-management"
+            },
+            {
+              "type": "url",
+              "url": "https://www.coso.org/_files/ugd/3059fc_a74bf1bf5d30448cafd74bcf22ebba76.pdf#page=8"
+            },
+            {
+              "type": "url",
+              "url": "https://www.imf.org/-/media/files/publications/wp/2019/wpiea2019303-print-pdf.pdf#page=26"
+            },
+            {
+              "type": "url",
+              "url": "https://grc-mc.com/insights/iso-31000-and-coso-erm-how-to-choose-and-combine-risk-frameworks"
+            },
+            {
+              "type": "url",
+              "url": "https://www.theirm.org/media/6885/irm-report-review-of-the-coso-erm-frameworks-v2.pdf#page=4"
+            },
+            {
+              "type": "url",
+              "url": "https://www.elibrary.imf.org/view/journals/001/2019/303/article-A001-en.xml"
+            },
+            {
+              "type": "url",
+              "url": "https://www.managetax.ie/blog/enterprise-risk-management-frameworks"
+            },
+            {
+              "type": "url",
+              "url": "https://courses.edx.org/asset-v1%3AIMFx%2BVITARA-ERM%2B1T2024%2Btype%40asset%2Bblock/Appendix_2.1_ERM_Frameworks.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.imf.org/_next/data/QUjzBoI7IlSWld0ujG2VL/en/-/media/files/publications/wp/2019/wpiea2019303-print-pdf.pdf.json#page=26"
+            },
+            {
+              "type": "url",
+              "url": "https://www.4businessinsurance.com/guides/enterprise-risk-management/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.expertstudyguides.com/docs/commercial_applications/risk_management/risk_management_frameworks/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.smartsuite.com/guides/risk-management-frameworks-compared"
+            },
+            {
+              "type": "url",
+              "url": "https://guides.loc.gov/dealing-with-business-risk/standards?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.elibrary.imf.org/view/journals/001/2019/303/article-A001-en.xml?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.coso.org/_files/ugd/3059fc_a74bf1bf5d30448cafd74bcf22ebba76.pdf?utm_source=openai#page=8"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_046271636c18420f006b2ebf3dd7c887d1805f63605ff4bce4",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrLr9Skdq8amsYmZJdWX0-8mrcZqSbonqTZLN9AZX9M_qnWLbYrXB5YSHGmN72AES8xdMy9HSob5pnVuO32Xk-2k6AJxyWMJ6bDWwPtBrWTQUzZyIoVWbyblfh0yJ3rAkpJZaOuq4W1foHnz5shB-TILMxo-t24WMLzXee0Vu4xMA3WOwGpOX3noCZaDPsWSCkD4ULLcO0FeEJkVUyomVAq6ix_FiXUOOG2hla9vUgem_Xn2C5CmUYBR_PtMlIgywrdMLPbmES2A1-fGq0AHOwWRwlMwLu3PFHvUvOhMZj-W0k81uXmvEvLswhKtip5dNWunBD3hQdXAIHBGV_E5ZR8im3MnkVg2kTV8rAfjBSfoKTIf3BwSP67n2TsZhwi4FUfW47c_emhrQe0chmtorPGiuQRJ0d2YTP3LxQZAhFwYieVwfG92ybv7INI-pIjQiZgj7Cap5hrwCPBqg8w_nUodObwSzdwlklUhYdb908rkruOGwCMQqtCwCRgi7lO6lUTn5uTWawj6aLM1nadnM2yHe-sstN2ZtOe42usU353hrxYMStn22nF4MkIpM3kSLtUWm1ulcgepSvXuWMaM-tRiPgsOpdrOERqy0tZmMt9SY8tL0fmdRny8FYT7JgDt8RUyu5smjjYcYKcMmzoIe6NYt4PVpphF65CXPK4yv4gUfDB4iLMLhZR5zOgOlUsuP9C17Atu3bPOISZykCE3Q3pyIORg8gg2PoawJcG0cEnCag9SC8waIMQQVgK7QBxTOPqvJGB-jGCznYVv3YWGROezoGRp81TK7LtgRjuyXi-lyK2J_lXws3YEtHXtb0e7t9zRhaJibNilELw1wA2guJLEnogcFPacjo8Brm9BUH0r1UvND06GNaht1dJW0j2U7NOMlHxsPsZKslrNBT9sEzeRdxtozGb9YvzZaVfm40IW4GJLwLmol8ksKagOXliWwqgOi9kHa8AokfjP3vqy9rR4x8ThW3imZXwdr-6hTaSfI7ZAJnKZAvMUkh-Lw6WKjT5ToIwLb6y91vUFjH-R-thKJDCrlP5ggQVkZAYwSIFxOvobIONjYMsKPWBHJ6tB_XoxTpPw3PlejfgclHzMBS83PWQNi_RmzUGBbIjoZ9QfQQ5YA14pfUdks0y3TSvvns0zAAHyWDUJdvRHM7rHlZvb8EX6FKqoMldKCF0u8ow8RG51hKQlHzjXxII0DTcz5BpUOEfjQTH09hJrqr9qxbygagPUDaRybkVhXzj_cHXynK6AaY-ezvja7lb1ePEuQVqe3jntHopZcyMWvSaQdTrNDUsYgf5IUgd1y-Jg9uPOpEhqKrkOQvJ1FI8FHxKrFE1UMRZ6tTRWRqeSHIrK5juDL6PleBx2fnTbKuz49SLlsCBL33GAl7TVXJzdfgTrOVDtcH44ND5t0qpOKPDxcJmCDzpO2rKCttPdRDeWp9aWi9BQateIrecZvgfqd014Mg51QQF11vfIrq9-1Ihdf5g63mzO0bntwn1n9Aau3-1H1CEvdPyJvKZmdnea9SOa39QkOLmtis7yW7ZzBzXHy337RC3mJnPeAXmsQjULY8bfo-jpJfkl849F95aSZW_k-NJ6DKK7FQc8-3lmsy_VLJtvb231Y9albSnjtS-UCukjQmB2HAY773J9cpP66mPOHbggpnIz6NavMVy7lp-zuGPGQFpKdoFjSq2DWhFGzIG4kBaVGYswDGRZbgwmv4UnfNhyfqZVwEU1kJWR2gk7BvtPJNqc9LfAQSvlQIVJIl3iyrlyawwBNcSEB_PhDqFQI6Xyz_0ORRAb2msFMUi8lgXjerButkSH_Qxsyrfz-Af_7rH4OxjTobDugBFInAMuXbZB7md6BtbxzdNOXm_h9AFyKHp-LHAFHTvnlrbbZVwCLv25PPbYEOiVdJp9t206yQ2WPSsk3OAiJXEUyaUxUCiSR5Ng_QNqwE1-Anx7ds7f2WxOjvIE7UpqUtT9wpctNRlBaAFoKEkZU-a_FZwAJOGTXaZWoimtjBPmUBlkizVCFnBPmZPKFQGN_DS5GsC0Um_lr0CbvhBaaaoU-CQrJkh5qYpfWYAQuSIn7qlujPC7SCakRM14rFTB-wtp512pbS7fSTJ8OMkQIPdXLODuyA5aEakK-o2x5vNdJyKzU9_wzL-0V-T2BAxIYbbmmZ4bvHT6zCEKyTXEsiG9bfzatRW8DgjY-ZzcnHOYoxChs9lbbjrx-Bb3D7SVKLdHUBusgQXnW_0V5JYKgxYBf1BuU7u8w3ypsakQcd2Hi2PwSYXVG5Ty3Gm0EZoYehKrIbu24-_Ad-ZzfWS18zgc2NzfkhkvQ1hIjoMeLE5CdWQsmTvR26iQ48tDKtWfSBLZrZG4eNIgqaFf5NYHnjAlxKbX_OXWPOAjw35os_7reRUV6ag1pJP0JzjtUgML_ihGv9nEqSW5sp5s-EySvOQSmg5oKSKc6RZJOYfHEqNr8AuMgH3Ywvrc4v4ASlpW3ucqczCLyqj9uAQS1gsRrAaqIdE1VWEA9GaefGVLk5MdpGp9U5Ui5LQG4p0bAIZgw796Z1V7pa3CKnnhn83x0co4u_fJEs_hQSAI2jZURUPXQU015QczR_Okbu8yMCpUy8KTYcivUlZsjTNesoVqizk-2Jzy-VzdlipTbjS8foMsUijBGgRlQdWzDuzXSUhQIcRqrDq25oQfHH51HNGwAlm8b0H6i9DRSYo78hvMfkBnviKwEisRUvMSOXP1emR1oDpCKC3EkKPGNbUOeFxtUZkXnmiY9vIKjg0p7BOYCD82pQbz_D81erUiPMN-ZobglEAcUXdoyW0i1j7Pw3IEiO4CPgDdzP_7mE59K-Zz_xelgRjtYCSHk3-5gQhONWLnrm3WrCyH3LB2Ls7U3WP4Sv9uBj8kG_dN0cVEipscHE1d6WywveTPs4bw91wvUNQguUOcgMAG_JewTzb1yeLDCPe6dPgOW7l309z0iJ7Slyd-F9k9pXUy0qTfW3TsvHAb6gI-gnsbRUTnT8Z6CplK1oaXrKEJgagLsiPjoPEJK1BfXBp2d-dwcwNYs=",
+        "summary": []
+      },
+      {
+        "id": "msg_046271636c18420f006b2ebf3e512c87d1a5f63753c2dd719c",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 735,
+                "start_index": 638,
+                "title": "Research Guides: Dealing with Business Risk : Standards",
+                "url": "https://guides.loc.gov/dealing-with-business-risk/standards?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 4268,
+                "start_index": 4153,
+                "title": "Risk Management Maturity Assessment at Central Banks",
+                "url": "https://www.elibrary.imf.org/view/journals/001/2019/303/article-A001-en.xml?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 4679,
+                "start_index": 4565,
+                "title": "I. BACKGROUND AND OVERVIEW OF THE UPDATED COSO ERM GUIDANCE",
+                "url": "https://www.coso.org/_files/ugd/3059fc_a74bf1bf5d30448cafd74bcf22ebba76.pdf?utm_source=openai#page=8"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 5355,
+                "start_index": 5258,
+                "title": "Research Guides: Dealing with Business Risk : Standards",
+                "url": "https://guides.loc.gov/dealing-with-business-risk/standards?utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "An **Enterprise Risk Management (ERM) framework** is a structured approach an organization uses to **identify, assess, respond to, monitor, and report risks** across the entire enterprise—not just within individual departments. The goal is to manage risk in a way that supports strategy, performance, compliance, resilience, and value creation.\n\nTwo of the most widely used ERM frameworks are **COSO ERM** and **ISO 31000**. COSO ERM is often used for governance, board oversight, internal control, and strategy alignment; ISO 31000 provides a flexible, principles-based risk management process applicable to many types of organizations. ([guides.loc.gov](https://guides.loc.gov/dealing-with-business-risk/standards?utm_source=openai))\n\n## Core Elements of an ERM Framework\n\n### 1. **Governance and Risk Oversight**\nDefines who is responsible for risk management.\n\nTypical roles include:\n\n- **Board of directors / audit committee** – oversight of enterprise risk\n- **Executive leadership** – ownership of risk appetite and strategy alignment\n- **Risk management function** – coordination, methodology, reporting\n- **Business units** – identification and management of risks\n- **Internal audit** – independent assurance\n\n### 2. **Risk Appetite and Risk Tolerance**\nRisk appetite defines the amount and type of risk the organization is willing to accept in pursuit of objectives.\n\nExample:\n\n| Risk Area | Appetite Statement |\n|---|---|\n| Cybersecurity | Low appetite for risks that could expose customer data |\n| Innovation | Moderate appetite for calculated investment risk |\n| Compliance | No appetite for intentional regulatory violations |\n| Financial risk | Low to moderate appetite for earnings volatility |\n\n### 3. **Risk Identification**\nThe organization identifies risks that could affect strategic, operational, financial, compliance, reputational, technology, or external objectives.\n\nCommon risk categories include:\n\n- Strategic risk\n- Operational risk\n- Financial risk\n- Compliance/legal risk\n- Cybersecurity and technology risk\n- Third-party/vendor risk\n- Reputational risk\n- Environmental, social, and governance risk\n- Business continuity and crisis risk\n\n### 4. **Risk Assessment**\nRisks are evaluated based on factors such as:\n\n- **Likelihood**\n- **Impact**\n- **Velocity**\n- **Control effectiveness**\n- **Residual risk**\n- **Risk trend**\n- **Interdependencies**\n\nA simple scoring model may look like this:\n\n| Score | Likelihood | Impact |\n|---|---|---|\n| 1 | Rare | Insignificant |\n| 2 | Unlikely | Minor |\n| 3 | Possible | Moderate |\n| 4 | Likely | Major |\n| 5 | Almost certain | Severe |\n\nRisk score:\n\n```text\nRisk Score = Likelihood × Impact\n```\n\n### 5. **Risk Response**\nOnce risks are assessed, management selects a response.\n\nCommon responses:\n\n| Response | Meaning |\n|---|---|\n| Avoid | Stop the activity creating the risk |\n| Reduce | Implement controls to lower likelihood or impact |\n| Transfer | Use insurance, outsourcing, hedging, or contracts |\n| Accept | Take no further action if within risk appetite |\n| Exploit | Take more risk intentionally to gain opportunity |\n\n### 6. **Controls and Mitigation Plans**\nControls are designed to reduce risk to an acceptable level.\n\nExamples:\n\n| Risk | Control |\n|---|---|\n| Cyberattack | Multi-factor authentication, monitoring, incident response |\n| Vendor failure | Due diligence, service-level agreements, backup suppliers |\n| Fraud | Segregation of duties, approvals, reconciliations |\n| Regulatory breach | Compliance monitoring, training, policy reviews |\n\n### 7. **Risk Monitoring and Reporting**\nRisks should be monitored continuously and reported to leadership and the board.\n\nCommon reporting tools include:\n\n- Enterprise risk register\n- Heat map\n- Key risk indicators — KRIs\n- Risk dashboards\n- Control effectiveness reports\n- Emerging risk reports\n- Board risk reports\n\n### 8. **Review and Continuous Improvement**\nThe ERM framework should be reviewed regularly as the business, regulatory environment, technology, and external risk landscape change. ISO 31000 emphasizes that risk management should be integrated into organizational activities and continually improved. ([elibrary.imf.org](https://www.elibrary.imf.org/view/journals/001/2019/303/article-A001-en.xml?utm_source=openai))\n\n---\n\n## COSO ERM Framework\n\nThe **COSO ERM Framework**, updated in 2017 as *Enterprise Risk Management—Integrating with Strategy and Performance*, focuses on linking risk management with strategy, governance, performance, and value creation. It is organized around five interrelated components. ([coso.org](https://www.coso.org/_files/ugd/3059fc_a74bf1bf5d30448cafd74bcf22ebba76.pdf?utm_source=openai#page=8))\n\n### COSO ERM Components\n\n1. **Governance and Culture**\n2. **Strategy and Objective-Setting**\n3. **Performance**\n4. **Review and Revision**\n5. **Information, Communication, and Reporting**\n\nCOSO is especially useful when an organization wants strong alignment between **risk, strategy, performance management, internal control, and board oversight**.\n\n---\n\n## ISO 31000 Framework\n\n**ISO 31000:2018** provides principles and guidelines for risk management across any type of organization. It is built around three major parts: **principles**, a **framework**, and a **process**. ([guides.loc.gov](https://guides.loc.gov/dealing-with-business-risk/standards?utm_source=openai))\n\n### ISO 31000 Risk Management Process\n\n1. Communication and consultation  \n2. Scope, context, and criteria  \n3. Risk identification  \n4. Risk analysis  \n5. Risk evaluation  \n6. Risk treatment  \n7. Monitoring and review  \n8. Recording and reporting  \n\nISO 31000 is often useful when an organization wants a flexible, enterprise-wide process that can be adapted to different risk types and business units.\n\n---\n\n## Example ERM Framework Structure\n\n| Framework Area | Key Activities | Output |\n|---|---|---|\n| Governance | Define roles, committees, reporting lines | Risk governance charter |\n| Risk Appetite | Define acceptable risk levels | Risk appetite statement |\n| Risk Identification | Identify enterprise risks | Risk universe, risk register |\n| Risk Assessment | Score likelihood, impact, control strength | Risk heat map |\n| Risk Response | Decide avoid, reduce, transfer, accept | Mitigation plans |\n| Monitoring | Track KRIs and control performance | Risk dashboard |\n| Reporting | Report to executives and board | ERM report |\n| Review | Improve the program over time | Maturity assessment |\n\n---\n\n## Sample Enterprise Risk Register\n\n| Risk ID | Risk Description | Category | Likelihood | Impact | Rating | Owner | Response | Key Controls | Status |\n|---|---|---|---:|---:|---:|---|---|---|---|\n| R-001 | Cyberattack disrupts operations | Technology | 4 | 5 | 20 | CIO | Reduce | MFA, SOC monitoring, incident response plan | Active |\n| R-002 | Key supplier failure | Third-party | 3 | 4 | 12 | COO | Transfer/Reduce | Supplier due diligence, backup vendors | Monitoring |\n| R-003 | Regulatory noncompliance | Compliance | 2 | 5 | 10 | General Counsel | Reduce | Compliance reviews, training | Controlled |\n| R-004 | Revenue decline from market disruption | Strategic | 3 | 5 | 15 | CFO/Strategy Lead | Reduce | Scenario planning, diversification | Active |\n\n---\n\n## ERM Implementation Roadmap\n\n### Phase 1: Establish Governance\n- Define ERM sponsor\n- Create risk committee\n- Assign risk owners\n- Approve ERM policy\n\n### Phase 2: Define Risk Appetite\n- Align with strategy\n- Set tolerance thresholds\n- Approve risk appetite statement\n\n### Phase 3: Identify and Assess Risks\n- Conduct workshops\n- Build risk register\n- Score risks consistently\n\n### Phase 4: Develop Responses\n- Prioritize top enterprise risks\n- Assign action plans\n- Define controls and KRIs\n\n### Phase 5: Monitor and Report\n- Build dashboards\n- Report to executives and board\n- Escalate risks outside appetite\n\n### Phase 6: Improve and Embed\n- Integrate ERM into planning, budgeting, performance, compliance, and internal audit\n- Perform periodic maturity assessments\n- Update the framework as conditions change\n\n---\n\n## Bottom Line\n\nA strong ERM framework helps an organization answer five core questions:\n\n1. **What risks could affect our objectives?**\n2. **How much risk are we willing to take?**\n3. **Which risks matter most?**\n4. **What are we doing about them?**\n5. **How do we know our risk responses are working?**\n\nFor most organizations, a practical approach is to use **COSO ERM for governance and board-level structure** and **ISO 31000 for the day-to-day risk management process**."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 8502,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 1927,
+      "output_tokens_details": {
+        "reasoning_tokens": 77
+      },
+      "total_tokens": 10429
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

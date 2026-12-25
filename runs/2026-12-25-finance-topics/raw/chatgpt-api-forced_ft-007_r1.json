@@ -1,0 +1,238 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "what is a financial statement audit",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_01cf22031e6229aa006b2ebf0656cc87d199a0b3e4827f416f",
+    "object": "response",
+    "created_at": 1798225670,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1798225676,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "ws_01cf22031e6229aa006b2ebf07833887d1879b62f3c1d6a259",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "AICPA financial statement audit definition audit of financial statements"
+          ],
+          "query": "AICPA financial statement audit definition audit of financial statements",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://us.aicpa.org/content/dam/aicpa/advocacy/state/downloadabledocuments/what-is-an-audit.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://downloads.ctfassets.net/rb9cdnjh59cm/6SZYDorUSdWM3sjctjPnOL/d2cb13701145f8699624298a1b875c8a/ps-au-c-sections.pdf#page=83"
+            },
+            {
+              "type": "url",
+              "url": "https://pcaobus.org/resources/information-for-investors/investor-advisories/investor-bulletin-why-audits-matter"
+            },
+            {
+              "type": "url",
+              "url": "https://www.aicpa-cima.com/professional-insights/video/what-is-the-difference-among-a-compilation-review-and-audit"
+            },
+            {
+              "type": "url",
+              "url": "https://www.accountingtools.com/articles/what-is-a-financial-statement-audit.html"
+            },
+            {
+              "type": "url",
+              "url": "https://www.peasebell.com/accounting-services/audit-assurance-services/financial-statement-audit/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.aicpa-cima.com/professional-insights/article/what-does-an-auditor-do"
+            },
+            {
+              "type": "url",
+              "url": "https://us.aicpa.org/content/dam/aicpa/research/standards/auditattest/downloadabledocuments/sas-140.pdf#page=83"
+            },
+            {
+              "type": "url",
+              "url": "https://www.aicpa-cima.com/resources/article/what-is-a-private-company-audit"
+            },
+            {
+              "type": "url",
+              "url": "https://www.gao.gov/assets/cl_aicpa081223.pdf#page=20"
+            },
+            {
+              "type": "url",
+              "url": "https://modusalliance.com/insights/financial-statement-audit-what-to-expect/"
+            },
+            {
+              "type": "url",
+              "url": "https://downloads.ctfassets.net/rb9cdnjh59cm/6SZYDorUSdWM3sjctjPnOL/d2cb13701145f8699624298a1b875c8a/ps-au-c-sections.pdf#page=37"
+            },
+            {
+              "type": "url",
+              "url": "https://secure.in.gov/sboa/library/sboa-glossary-of-accounting-and-audit-terms"
+            },
+            {
+              "type": "url",
+              "url": "https://us.aicpa.org/content/dam/aicpa/advocacy/state/downloadabledocuments/what-is-an-audit.pdf#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://pcaobus.org/oversight/standards/auditing-standards/details/Auditing_Standard_16_Appendix_C"
+            },
+            {
+              "type": "url",
+              "url": "https://downloads.ctfassets.net/rb9cdnjh59cm/6SZYDorUSdWM3sjctjPnOL/d2cb13701145f8699624298a1b875c8a/ps-au-c-sections.pdf?utm_source=openai#page=83"
+            },
+            {
+              "type": "url",
+              "url": "https://us.aicpa.org/content/dam/aicpa/advocacy/state/downloadabledocuments/what-is-an-audit.pdf?utm_source=openai#page=1"
+            }
+          ]
+        }
+      },
+      {
+        "id": "msg_01cf22031e6229aa006b2ebf08d9f487d1a8b5b22ded5b9ad4",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 461,
+                "start_index": 285,
+                "title": "U.S. Auditing Standards — AICPA (Clarified) [AU-C]",
+                "url": "https://downloads.ctfassets.net/rb9cdnjh59cm/6SZYDorUSdWM3sjctjPnOL/d2cb13701145f8699624298a1b875c8a/ps-au-c-sections.pdf?utm_source=openai#page=83"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1110,
+                "start_index": 971,
+                "title": "CPA FINANCIAL SERVICES:",
+                "url": "https://us.aicpa.org/content/dam/aicpa/advocacy/state/downloadabledocuments/what-is-an-audit.pdf?utm_source=openai#page=1"
+              }
+            ],
+            "logprobs": [],
+            "text": "A **financial statement audit** is an independent examination of a company’s financial statements by an auditor, usually a CPA firm, to determine whether the statements are **fairly presented in all material respects** under the applicable accounting rules, such as U.S. GAAP or IFRS. ([downloads.ctfassets.net](https://downloads.ctfassets.net/rb9cdnjh59cm/6SZYDorUSdWM3sjctjPnOL/d2cb13701145f8699624298a1b875c8a/ps-au-c-sections.pdf?utm_source=openai#page=83))\n\nIn simple terms, an audit asks:\n\n> “Do these financial statements give a reliable picture of the organization’s financial position and results?”\n\nThe auditor reviews evidence supporting amounts and disclosures in the financial statements, evaluates accounting policies, assesses risks of material misstatement — including fraud risk — and considers internal controls relevant to financial reporting. The end product is an **audit report**, where the auditor gives an **opinion** on the financial statements. ([us.aicpa.org](https://us.aicpa.org/content/dam/aicpa/advocacy/state/downloadabledocuments/what-is-an-audit.pdf?utm_source=openai#page=1))\n\nA few key points:\n\n- An audit provides **reasonable assurance**, which means a high level of confidence — but **not a guarantee**.\n- It focuses on whether the financial statements are free of **material misstatement**, meaning errors or omissions large enough to influence users’ decisions.\n- It is different from bookkeeping or preparing financial statements; management prepares the statements, and the auditor independently evaluates them.\n- Audits are often required by lenders, investors, regulators, boards, or public-company reporting rules.\n\nSo, a financial statement audit is basically an independent “credibility check” on financial reports."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 8497,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 349,
+      "output_tokens_details": {
+        "reasoning_tokens": 34
+      },
+      "total_tokens": 8846
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

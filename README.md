@@ -43,4 +43,16 @@ Every record has a `variables` block. Unknown values are `null`, never guessed.
 ```
 python3 scripts/validate.py runs/2026-12-20-pilot/records.jsonl
 python3 scripts/build_index.py accounting-finance
+python3 scripts/collect_experts.py --run 2026-12-25-finance-topics --industry finance-topics
+python3 scripts/build_content_index.py finance-topics
+python3 scripts/fetch_content.py finance-topics --out /path/outside/the/repo
 ```
+
+## Content indexes
+
+`prompts/finance-topics.csv` holds 30 topic queries (10 finance topics, 3 each), separate from the locked core set.
+`index/finance-topics/pages.csv` lists the pages worth collecting for them and why each qualified: cited by an AI answer,
+in Google's top 10, in a general web search's first 10, or written by an expert (low bar: practitioner, academic,
+professional body, regulator or specialist firm). The full page text is other people's copyrighted work, so it is
+stored outside this public repo; the index only records whether it was fetched, its length and its file name.
+

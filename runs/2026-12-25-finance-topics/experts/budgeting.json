@@ -1,0 +1,143 @@
+{
+  "topic": "budgeting",
+  "category": "financial_planning_accounting",
+  "model": "gpt-5.5-2026-04-23",
+  "captured_at": "2026-12-25T19:10:41+00:00",
+  "pages": [
+    {
+      "url": "https://clarknuber.com/articles/building-an-effective-budgeting-process/?action=genpdf&id=1647#page=1",
+      "title": "Building an Effective Budgeting Process",
+      "author": "Cheryl Olson",
+      "credentials": "CPA, CGMA",
+      "organization": "Clark Nuber PS",
+      "expert_type": "practitioner",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.aicpa-cima.com/resources/article/4-steps-to-better-budgeting",
+      "title": "4 Steps to Better Budgeting",
+      "author": "",
+      "credentials": "",
+      "organization": "AICPA & CIMA",
+      "expert_type": "professional_body",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://news.northeastern.edu/2025/03/17/faculty-staff/expert-advice-how-to-create-a-budget/",
+      "title": "Expert Advice: How to Create a Budget",
+      "author": "",
+      "credentials": "",
+      "organization": "Northeastern University",
+      "expert_type": "academic",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://business.ucr.edu/blog/2025/05/23/expert-insights-budgeting",
+      "title": "Expert Insights on Budgeting",
+      "author": "Eric Allen",
+      "credentials": "",
+      "organization": "UC Riverside School of Business",
+      "expert_type": "academic",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://fitsmallbusiness.com/how-to-create-small-business-budget/",
+      "title": "How To Create a Small Business Budget [+Free Template]",
+      "author": "Eric Gerard Ruiz",
+      "credentials": "CPA",
+      "organization": "Fit Small Business",
+      "expert_type": "practitioner",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://corporatefinanceinstitute.com/resources/fpa/budgeting-process-guide-fpa/",
+      "title": "The Budgeting Process: Step-by-Step Guide for FP&A Professionals",
+      "author": "Kelly Bailey",
+      "credentials": "",
+      "organization": "Corporate Finance Institute",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://corporatefinanceinstitute.com/resources/fpa/top-budget-models-fpa/",
+      "title": "Top 6 Budget Models in FP&A (+ 1 Niche) Explained",
+      "author": "",
+      "credentials": "",
+      "organization": "Corporate Finance Institute",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.uschamber.com/co/run/finance/budgeting-for-small-business",
+      "title": "Small Business Budgeting Guide: How to Build a Financial Plan",
+      "author": "",
+      "credentials": "",
+      "organization": "U.S. Chamber of Commerce",
+      "expert_type": "professional_body",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.smith-howard.com/a-guide-to-financial-forecasting-for-nonprofits/",
+      "title": "A Guide to Financial Forecasting for Nonprofits",
+      "author": "Darcy Copeland",
+      "credentials": "Verified by: CPA",
+      "organization": "Smith + Howard",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.mjcpa.com/essential-budget-strategies-for-nonprofits/",
+      "title": "Essential Budget Strategies for Nonprofits",
+      "author": "Brian Carter and Jack Wiles",
+      "credentials": "CPA",
+      "organization": "Mauldin & Jenkins",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.alanet.org/legal-management/2020/february/features/building-a-better-budget",
+      "title": "Building a Better Budget",
+      "author": "Travis C. Armstrong",
+      "credentials": "CLM, CPA",
+      "organization": "Association of Legal Administrators",
+      "expert_type": "professional_body",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.cpajournal.com/2026/08/19/nonprofit-budgeting-in-uncertain-times-2/",
+      "title": "Nonprofit Budgeting in Uncertain Times",
+      "author": "",
+      "credentials": "",
+      "organization": "The CPA Journal",
+      "expert_type": "professional_body",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://spectrumnonprofit.com/nonprofit-budgeting-process/",
+      "title": "The Nonprofit Budgeting Process",
+      "author": "",
+      "credentials": "",
+      "organization": "Spectrum Nonprofit Services",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://aslcpa.com/budgeting-nonprofits/",
+      "title": "Nonprofits | Step by Step Guide to Budgeting",
+      "author": "",
+      "credentials": "",
+      "organization": "Abbott, Stringham & Lynch",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://personal-finance.extension.org/what-should-a-good-budget-include-and-what-are-the-limitations-of-budgeting/",
+      "title": "What should a good budget include, and what are the limitations of budgeting?",
+      "author": "",
+      "credentials": "",
+      "organization": "Financial Security for All / Cooperative Extension",
+      "expert_type": "professional_body",
+      "in_search_sources": true
+    }
+  ]
+}

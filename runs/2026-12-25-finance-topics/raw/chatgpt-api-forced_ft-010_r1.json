@@ -1,0 +1,248 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "bookkeeping basics for small business",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_024df1c5fd9c9d8f006b2ebf0e3ad887d1be1508ee30d0666e",
+    "object": "response",
+    "created_at": 1798225678,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1798225701,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "ws_024df1c5fd9c9d8f006b2ebf0f089487d1b9787664efc14d3d",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "IRS small business recordkeeping bookkeeping basics"
+          ],
+          "query": "IRS small business recordkeeping bookkeeping basics",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/how-should-i-record-my-business-transactions"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p583"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p583.pdf?responsive=true#page=13"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p583.pdf#page=15"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/what-kind-of-records-should-i-keep?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/taxtopics/tc305?src=expense-academy"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/eitc-central/recordkeeping?utm_source=chatgpt.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p583?ref=receiptsai.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p583?ref=landlordsheet.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p4491.pdf#page=102"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p583.pdf?trk=public_post_comment-text#page=12"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/eitc-central/recordkeeping"
+            },
+            {
+              "type": "url",
+              "url": "https://www.neat.com/blog/bookkeeping-tips-for-small-business-owners"
+            },
+            {
+              "type": "url",
+              "url": "https://www.actaintl.com/blog/bookkeeping-for-small-business"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/taxtopics/tc305?src=expense-academy&utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p583?utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_024df1c5fd9c9d8f006b2ebf104fe487d1b48a3dc1499359ec",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrLr8lPHyBkC_w9qJQ0Q27VY6B9tPIJrSrOveUzI9V9duM01yky-U3k-a2i4Qg4U1gkYXGTnQ4XS5LYiiLqw6iDOzSb1Ryg4nY7xSzgC-eyEz39aWQSi-u2qPX3XiQaFWta3-LUOAeoMByREdil4lKsbOKTGnIaIdRKqwhhdIadLXP2Dkays3jwzjTE65BDIcWcFycBQ8czOKTlfTGRS8e88rQUlAYNR-zZs8A503Hgk62NsdM8ycmg7PJseQ9arA4QPqmFK_ZEt7Da-QdvmHIBvtFsOV3CFMGFlY8ifrr18EDVJvxKRW5ngRDsKNFsyhQgdjlJJz_3LllJJTjzPD8Z_bgXkvIrWbpVrU3BTRDCmUfeP4wDu0B5ZQg7L1o1UugUOOSqlpYgh5HcSaHAtZAuVHWIEnuhKdwaPidrZr9QMJDfB2fOTvKXucgsQ5fGBtcJ3Pp1D1mDQAHtlVG_GV-SzPVVleC5NZeyUurR5HEXed3wYUqSFcnsLmsTayU9BrgPGCec_O9ub2g0b_KKTyxvrriq0fP6mLJV5Dj181PZ9FAKFnmt7EICpkoi2m7NC-yO8cTquU4zu74e6Ur7SJsxZKdULodNu6G0z9eZgoMTig_msh2NWKltSpUenw1caVfXCWZWSWdCrC6QFGNE11YWbpICApbKPafLD6Lw-G80iq-e2dQAGjMyZ3WjOGDHFsRWculwDUYjZRJAC445b_enPw0GtH983ZeH-Whv93VR9Ys8JmZBPLzOsHHskwElcgLPU2KiqWJj8TLy6QrbZy0US-lA0W7W_NpN_4LbayBpG0zjoXZfSPvKa4Dzh33oheQvVtrCQqq6rHKS8HkYgRTT2jpK3d7yWHe0maUmDdg0Dun4aN7MjPJNRR3dbFWxuY4MPaO7Ugb_5pP--ZxCB5MwmtlizUjRTDseDR8bN9qqReuFPm6DtaMPnL7sdOi4Nu7l-k8W-p-2EwEhssnVvmowXCPpgjxvvQhAzr091oGCdToNeoZTB19Oa8jHti-vvApWQy2vJ1Fi3mT-Pm0qqbJ2JWGVrVnXAYekv_0K4fHNeZR6j4Rz_4afFePXVm5KbUGTkZzrdtL54O57H3g95cXQHDhm-bD-JXl6wFG8ED9XNprCk11S9C-A-RinsptA4PyeCBi9dQ_GuoUCL6egRDuGCUu9kvPY-6P7BPhPSeYd24VwVdyYfboZ7unUYfR1IbjyEYZ9uGytj_QCDdgb4dfheV8PE3bZM6ckJa7XVyFGuhb-18qYp3EFKIUiUUlAav-dfBfz02Jy4KQjFboD-bR3Ht2CGExMYon7FhEf1roUAWF-HIOGaJqZ3uG9Lb0SnHSQhsJwHIXEiStT3Q-XXWUMCJGx4VAnb1jswmmR-H0xfGatHWY0wjGDqJRmaPqPhM_nVBUqKHCcQRIgWdE0Cr7Ah5hkyqscPzbUWYRAHwzd3HHtHtMmgs8W7aYyARnPnfZ1bP4QTgJEE7tFqfWtw0N94XrvdFFTfgt-rOObnoh2GX01WZ76lP1_Gzx41rMuAaZPIkYoLqa_eTDV7kpZ9rtjDTyQ7hki9udSIRMmIIDFeFhBZOboa13BNJZGqsAMHQz4tT0ykzpHhWQSU_VfoyUxgy_mX0KOeGhNx8k48NK1_nO1dEnXrNCQNhynG0zasGQCRnHG1-3i9M_FpbNh4HygYMiIWbhmFcCr90j3uErsMYYsic2J8J5iLGqiswn8Wpq6E3dgDxm56htc_RjYcmYjPwKAcMEXXLKcCFBMjIZeFEq-7oTzj-MM4KZdQxCarwdNJLiQ1kF-wsTOR7yQMq7jTTCshhGgOGCK5B-jVdo1Eftu84M09uGjox__3BqyMhcGUwN7NlKh--rMk_VApJHjeNXgMePZK-btL76lVtXYS0nt6R7g8jRhgv3QZZPAS_nW9qUQ_DyTifbWh7W2zUwb-WiA14BfKS-NieTG03FcsnF3rAszP_CHSZvf9GfQzQYXY14nEgTs5TMr5CjZcPifKJuV_Go7-Lg_acL-C6H5ID9hWXb7ih11CnJXGxdayeRoR7yWnpYYCz0gURL9QE5OuHYOka6HxXUIzlQukCGjlFB7ZXAZr0SrHli3eU_0W2rPTL59ZIs4hHHk5weIRU1GyESQIecbC2ppYlKgsF_7l3NfzoWDLZ2DjK4-RfYtBAW6SnL7I49AhGcezue7XN8LxsxabRHc31eOIO4meP4Cwo7EPpVGA4VxuBhIDgsc7kv8ndzm56zpyxv_7if68yGSKYUbzw7DnRbK5dvvzA6X2lle10yEK9t_cKrQb9dkF_Vp7LiL-PlQ6XL4iMfBbKRIDsQlZZprV3kyryShM3y5oySGElo76Rn3glXO7rjZ8JOqhEEdBDp32iyrcaU8Pz3VbSoIkFlHFmjFOLXSVsIaFkZqALTXTATeiWQ_asD1ojhd37DuZ7mOdqMGp0343Qx-m9E3FhCNYd2ZBMnMDsAIenMN4cc4WOpCNjJhyyKFgmXSo61m9NiiwIoLmXVqCtvV8K_nNb4Kr4HN_ytl1Y_rbbntJR0qWeD4SLaGfSyvyZOxxAW9Oh_FqF6RvUI5IzuNcAPSDYD_WXg8QUBsqlArjReuIjAqJuzv14Vjd6bz_5kPT4pl4vzKOkgh0_nPKf2GPylqmeGccr6GEvaq3_R3m-B61UCD0e22J1_lRP7l7siUPlf4gaRdLfgFThPpBLwRjH3Q3uTLwITylrkiKdPyOLGQy5Jz2iD0THIrNYyRIgYMkJbwcupQPc4XOtFo5V6nytw3w==",
+        "summary": []
+      },
+      {
+        "id": "msg_024df1c5fd9c9d8f006b2ebf10806087d1a78a9e0eef3cefb1",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 544,
+                "start_index": 417,
+                "title": "What kind of records should I keep | Internal Revenue Service",
+                "url": "https://www.irs.gov/businesses/small-businesses-self-employed/what-kind-of-records-should-i-keep?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1121,
+                "start_index": 1035,
+                "title": "Topic no. 305, Recordkeeping | Internal Revenue Service",
+                "url": "https://www.irs.gov/taxtopics/tc305?src=expense-academy&utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2659,
+                "start_index": 2591,
+                "title": "Publication 583 (12/2024), Starting a Business and Keeping Records | Internal Revenue Service",
+                "url": "https://www.irs.gov/publications/p583?utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "Here are the **bookkeeping basics for a small business**—the practical stuff you should set up and do consistently.\n\n## 1. Separate business and personal money\n\nOpen a **business checking account** and, ideally, a business credit card. This makes bookkeeping, taxes, deductions, and cash-flow tracking much easier. For most small businesses, the business checking account is the main source for entries in the books. ([irs.gov](https://www.irs.gov/businesses/small-businesses-self-employed/what-kind-of-records-should-i-keep?utm_source=openai))\n\n## 2. Track every transaction\n\nBookkeeping is simply recording:\n\n- **Money coming in**: sales, service income, interest, refunds\n- **Money going out**: rent, supplies, software, payroll, advertising, insurance\n- **Assets**: equipment, inventory, vehicles, cash\n- **Liabilities**: loans, credit cards, unpaid bills\n- **Owner transactions**: owner contributions and owner draws/distributions\n\nThe IRS allows businesses to use any recordkeeping system that clearly shows income and expenses. ([irs.gov](https://www.irs.gov/taxtopics/tc305?src=expense-academy&utm_source=openai))\n\n## 3. Choose cash or accrual accounting\n\nMost very small businesses start with **cash-basis accounting**:\n\n- Record income when you receive payment.\n- Record expenses when you pay them.\n\n**Accrual accounting** is more advanced:\n\n- Record income when earned, even if unpaid.\n- Record expenses when incurred, even if unpaid.\n\nCash basis is simpler; accrual gives a clearer financial picture if you invoice customers, carry inventory, or have many unpaid bills.\n\n## 4. Use categories, also called a chart of accounts\n\nCommon income and expense categories include:\n\n**Income**\n- Product sales\n- Service income\n- Consulting income\n- Other income\n\n**Expenses**\n- Advertising and marketing\n- Bank fees\n- Contract labor\n- Insurance\n- Meals\n- Office supplies\n- Rent\n- Repairs and maintenance\n- Software subscriptions\n- Telephone/internet\n- Travel\n- Utilities\n- Vehicle expenses\n- Wages/payroll\n- Professional fees\n\nDo not just label everything “miscellaneous.” Good categories help you understand profit and prepare taxes.\n\n## 5. Keep receipts and supporting documents\n\nKeep records such as:\n\n- Receipts\n- Invoices\n- Bills\n- Bank statements\n- Credit card statements\n- Deposit records\n- Payroll records\n- Mileage logs\n- Loan documents\n- Asset purchase records\n\nSupporting documents matter because they back up the entries in your books and tax return. The IRS notes that proof of payment alone may not be enough; you should also keep documents showing what the expense was for. ([irs.gov](https://www.irs.gov/publications/p583?utm_source=openai))\n\n## 6. Reconcile your bank accounts monthly\n\n**Bank reconciliation** means comparing your bookkeeping records to your bank and credit card statements.\n\nDo this every month to catch:\n\n- Missing transactions\n- Duplicate entries\n- Bank fees\n- Payment processor fees\n- Customer payments not recorded\n- Fraud or errors\n\nIf your bookkeeping software balance does not match your bank balance, your books are probably incomplete or inaccurate.\n\n## 7. Know your key reports\n\nAt minimum, review these reports monthly:\n\n### Profit and Loss Statement\n\nShows:\n\n> Income − Expenses = Profit or Loss\n\nThis tells you whether the business is making money.\n\n### Balance Sheet\n\nShows:\n\n> Assets − Liabilities = Equity\n\nThis tells you what the business owns, owes, and is worth on paper.\n\n### Cash Flow\n\nShows how cash moves in and out of the business. A business can be profitable but still run out of cash if customers pay late or expenses come due too soon.\n\n## 8. Set aside money for taxes\n\nA common beginner mistake is spending all the business cash and forgetting taxes.\n\nDepending on your structure and location, you may owe:\n\n- Federal income tax\n- State income tax\n- Self-employment tax\n- Payroll taxes\n- Sales tax\n- Local taxes\n\nMany small business owners set aside **20%–30% of profit** for taxes, though the right amount depends on your income, state, entity type, and deductions.\n\n## 9. Track sales tax separately\n\nIf you sell taxable goods or services, sales tax is not your income. You collect it from customers and later remit it to the state or local tax agency.\n\nBook it separately as a liability, not as revenue.\n\nExample:\n\n| Sale | Amount |\n|---|---:|\n| Product price | $100 |\n| Sales tax collected | $8 |\n| Total paid by customer | $108 |\n\nYour income is **$100**, not $108. The $8 is money you owe to the tax authority.\n\n## 10. Understand owner pay\n\nHow you pay yourself depends on your business type.\n\n### Sole proprietor or single-member LLC\n\nYou usually take an **owner’s draw**. This is not a payroll wage and usually is not a business expense.\n\n### Partnership\n\nOwners usually take draws or guaranteed payments, depending on the arrangement.\n\n### S corporation\n\nOwner-employees generally need to run reasonable compensation through payroll, then may also take distributions.\n\n### C corporation\n\nOwners who work in the business are typically paid through payroll, and profits may be distributed as dividends.\n\nIf you are unsure, ask a CPA before paying yourself incorrectly.\n\n## 11. Use software or a spreadsheet\n\nFor very simple businesses, a spreadsheet can work. But accounting software is usually better once you have regular transactions.\n\nPopular options include:\n\n- QuickBooks Online\n- Xero\n- Wave\n- FreshBooks\n- Zoho Books\n\nA basic spreadsheet should include:\n\n| Date | Vendor/Customer | Description | Category | Income | Expense | Payment Method |\n|---|---|---|---|---:|---:|---|\n| Jan 5 | Client A | Website design | Service income | 1,000 |  | Bank |\n| Jan 6 | Adobe | Software | Software |  | 59 | Credit card |\n\n## 12. Basic bookkeeping routine\n\n### Weekly\n\n- Record income\n- Record expenses\n- Upload/save receipts\n- Send invoices\n- Follow up on unpaid invoices\n\n### Monthly\n\n- Reconcile bank accounts\n- Reconcile credit cards\n- Review profit and loss\n- Review unpaid invoices\n- Review unpaid bills\n- Set aside tax money\n\n### Quarterly\n\n- Pay estimated taxes if required\n- Review profit trends\n- Review budget vs. actual spending\n- Check payroll and sales tax filings\n\n### Year-end\n\n- Organize tax documents\n- Send required contractor forms if applicable\n- Review asset purchases\n- Confirm loan balances\n- Give clean books to your tax preparer\n\n## Simple example\n\nSuppose you run a small consulting business.\n\nIn one month:\n\n| Item | Amount |\n|---|---:|\n| Client payments | $5,000 |\n| Software | $200 |\n| Internet | $100 |\n| Advertising | $400 |\n| Contractor help | $1,000 |\n| Office supplies | $150 |\n\nYour bookkeeping would show:\n\n| Category | Amount |\n|---|---:|\n| Income | $5,000 |\n| Expenses | $1,850 |\n| Net profit | $3,150 |\n\nThat $3,150 is your business profit before taxes and owner draws.\n\n## Biggest bookkeeping mistakes to avoid\n\n- Mixing personal and business spending\n- Not saving receipts\n- Not reconciling bank accounts\n- Waiting until tax season to update books\n- Misclassifying owner draws as expenses\n- Forgetting sales tax\n- Forgetting payroll taxes\n- Not tracking mileage\n- Recording loan proceeds as income\n- Recording loan payments entirely as expenses instead of separating principal and interest\n\n## Bottom line\n\nGood bookkeeping does three things:\n\n1. Shows whether your business is profitable  \n2. Helps you manage cash flow  \n3. Keeps you ready for taxes, loans, and audits  \n\nIf you are just starting, keep it simple: separate your accounts, record every transaction, categorize income and expenses, save receipts, and reconcile monthly."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 8380,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 1701,
+      "output_tokens_details": {
+        "reasoning_tokens": 51
+      },
+      "total_tokens": 10081
+    },
+    "user": null,
+    "metadata": {}
+  }
+}
