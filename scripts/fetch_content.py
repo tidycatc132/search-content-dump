@@ -2,11 +2,11 @@
 """Fetch the pages in index/<set>/pages.csv and save their readable text.
 
 Usage: python3 scripts/fetch_content.py finance-topics --out /path/outside/the/repo [--limit 20] [--retry-failed]
-Needs: pip install trafilatura
+Needs: pip install trafilatura pypdf
 
 This repository is public and the pages are other people's copyrighted work, so the full text goes to --out,
 never into the repo. The repo only gets fetch_status, word_count and content_file. Each file is markdown with a
-small metadata header. robots.txt is respected, and a page that blocks the request is recorded, not worked around.
+small metadata header (PDFs are kept too, next to their extracted text). robots.txt is respected, and a page that blocks the request is recorded, not worked around.
 """
 import argparse
 import csv
@@ -15,11 +15,13 @@ import urllib.error
 import urllib.request
 from collections import defaultdict
 from concurrent.futures import ThreadPoolExecutor
+from io import BytesIO
 from pathlib import Path
 from urllib.parse import urlsplit
 from urllib.robotparser import RobotFileParser
 
 import trafilatura
+from pypdf import PdfReader
 
 from common import _OPENER, ROOT, now_iso
 
@@ -44,6 +46,19 @@ def robots_for(host: str) -> RobotFileParser | None:
         return None  # no readable robots.txt means no stated limits
 
 
+def save(row: dict, out: Path, text: str, data: dict, status: str) -> dict:
+    words = len(text.split())
+    if words < MIN_WORDS:
+        return {"fetch_status": "too_little_text", "word_count": words, "content_file": ""}
+    meta = {"page_id": row["page_id"], "url": row["url"], "title": data.get("title") or row["title"],
+            "author": data.get("author") or row["author"], "published": data.get("date"), "site": data.get("sitename"),
+            "topics": row["topics"], "why": row["why"], "fetched_at": now_iso(), "word_count": words}
+    name = f"{row['page_id']}.md"
+    header = "\n".join(f"{k}: {json.dumps(v, ensure_ascii=False)}" for k, v in meta.items())
+    (out / name).write_text(f"---\n{header}\n---\n\n{text}\n")
+    return {"fetch_status": status, "word_count": words, "content_file": name}
+
+
 def fetch(row: dict, robots: RobotFileParser | None, out: Path) -> dict:
     url, result = row["url"], {"fetch_status": "", "word_count": "", "content_file": ""}
     if robots and not robots.can_fetch(AGENT, url):
@@ -55,22 +70,16 @@ def fetch(row: dict, robots: RobotFileParser | None, out: Path) -> dict:
     except Exception as e:
         return {**result, "fetch_status": "host_not_allowed" if "403" in str(e) else "unreachable"}
     if ctype == "application/pdf" or body[:5] == b"%PDF-":
-        name = f"{row['page_id']}.pdf"
-        (out / name).write_bytes(body)
-        return {**result, "fetch_status": "ok_pdf", "content_file": name}
+        (out / f"{row['page_id']}.pdf").write_bytes(body)
+        try:
+            text = "\n\n".join(page.extract_text() or "" for page in PdfReader(BytesIO(body)).pages)
+        except Exception:
+            text = ""
+        return save(row, out, text, {}, "ok_pdf")
     extracted = trafilatura.extract(body, url=url, output_format="json", with_metadata=True, include_tables=True)
     data = json.loads(extracted) if extracted else {}
     text = trafilatura.extract(body, url=url, output_format="markdown", include_tables=True) or ""
-    words = len(text.split())
-    if words < MIN_WORDS:
-        return {**result, "fetch_status": "too_little_text", "word_count": words}
-    meta = {"page_id": row["page_id"], "url": url, "title": data.get("title") or row["title"],
-            "author": data.get("author") or row["author"], "published": data.get("date"), "site": data.get("sitename"),
-            "topics": row["topics"], "why": row["why"], "fetched_at": now_iso(), "word_count": words}
-    name = f"{row['page_id']}.md"
-    header = "\n".join(f"{k}: {json.dumps(v, ensure_ascii=False)}" for k, v in meta.items())
-    (out / name).write_text(f"---\n{header}\n---\n\n{text}\n")
-    return {"fetch_status": "ok", "word_count": words, "content_file": name}
+    return save(row, out, text, data, "ok")
 
 
 def main() -> None:
@@ -85,7 +94,7 @@ def main() -> None:
     args.out.mkdir(parents=True, exist_ok=True)
     path = ROOT / "index" / args.name / "pages.csv"
     rows = list(csv.DictReader(open(path)))
-    todo = [r for r in rows if not r["fetch_status"] or (args.retry_failed and not r["fetch_status"].startswith("ok"))]
+    todo = [r for r in rows if r["fetch_status"] in ("", "host_not_allowed") or (args.retry_failed and not r["fetch_status"].startswith("ok"))]
     todo = todo[:args.limit]
     by_host = defaultdict(list)
     for r in todo:
