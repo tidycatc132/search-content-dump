@@ -44,3 +44,15 @@ Every record has a `variables` block. Unknown values are `null`, never guessed.
 python3 scripts/validate.py runs/2026-12-20-pilot/records.jsonl
 python3 scripts/build_index.py accounting-finance
 ```
+
+## Content database (Google Cloud)
+
+`gcp/` puts collected page text into BigQuery for search by meaning. Page text stays in a private bucket, never in this repo.
+
+```
+bq query --use_legacy_sql=false < gcp/create_tables.sql     # once
+bash gcp/load.sh finance-topics YOUR_BUCKET                 # after each collection; safe to rerun
+```
+
+- `content_index.pages`: one row per page, with the columns of `index/<name>/pages.csv`
+- `content_index.chunks`: one row per passage (up to 300 words, split at headings); BigQuery fills in the embeddings
