@@ -7,7 +7,7 @@ Purpose: find pages to collect for 10 finance topics. This is a source-finding r
 | ChatGPT | 30 queries, gpt-5.5, search forced, medium effort | all 30 searched |
 | Gemini (default) | 30 queries, gemini-3.8-flash | searched on 0 of 30, so no citations |
 | Gemini (search-asked) | same 30, with a system instruction asking it to search first | searched on 12 of 30; Gemini has no hard switch |
-| Web search | 19 of the 20 short queries, first 10 results | `web_search.csv`; a general web search, **not Google rankings**. Hand-trimmed: country and tracking duplicates, LinkedIn profiles and most mirror sites were left out |
+| Web search | all 20 short queries, first 10 results | `web_search.csv`; a general web search, **not Google rankings**. Hand-trimmed: country and tracking duplicates, LinkedIn profiles and most mirror sites were left out |
 | Expert pages | 10 topics, 15 pages each, gpt-5.5 with search | `experts/`; author and credentials are as reported by the model, not yet checked against the pages |
 
 Not captured: Google AI Overviews and Google organic rankings, because the SE Ranking account had 0 units left on
