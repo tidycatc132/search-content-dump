@@ -1,0 +1,143 @@
+{
+  "topic": "investment_banking",
+  "category": "corporate_institutional_finance",
+  "model": "gpt-5.5-2026-04-23",
+  "captured_at": "2026-12-25T19:10:41+00:00",
+  "pages": [
+    {
+      "url": "https://corporatefinanceinstitute.com/resources/career/investment-banking-overview/",
+      "title": "Investment Banking Overview - Roles, Services & Career Path",
+      "author": "",
+      "credentials": "",
+      "organization": "Corporate Finance Institute",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://mergersandinquisitions.com/ma-investment-banking/",
+      "title": "M&A Investment Banking: Careers, Deals, Exit Opportunities & More",
+      "author": "Brian DeChesare",
+      "credentials": "",
+      "organization": "Mergers & Inquisitions",
+      "expert_type": "practitioner",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://mergersandinquisitions.com/equity-capital-markets/",
+      "title": "Equity Capital Markets (ECM): The Definitive Guide",
+      "author": "Brian DeChesare",
+      "credentials": "",
+      "organization": "Mergers & Inquisitions",
+      "expert_type": "practitioner",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.sifma.org/wp-content/uploads/2024/09/SIFMA-Insights-Primer_Capital-Markets_FINAL.pdf#page=42",
+      "title": "SIFMA Insights Primer: Capital Markets — Investment Banking: Corporate Financial Advisors",
+      "author": "Katie Kolchin",
+      "credentials": "CFA",
+      "organization": "SIFMA",
+      "expert_type": "professional_body",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.sifma.org/research/insights/sifma-insights-primer-series",
+      "title": "SIFMA Insights Primer Series",
+      "author": "SIFMA Insights",
+      "credentials": "",
+      "organization": "SIFMA",
+      "expert_type": "professional_body",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://pitchbook.com/news/articles/ma-101-investment-banking",
+      "title": "M&A 101: What investment bankers do in mergers and acquisitions",
+      "author": "Adam Putz; interview with Giovanna Burns",
+      "credentials": "",
+      "organization": "PitchBook; Meridian Capital",
+      "expert_type": "practitioner",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://pitchbook.com/news/articles/pitchbooks-ma-101-series",
+      "title": "PitchBook's M&A 101 series",
+      "author": "Adam Putz",
+      "credentials": "",
+      "organization": "PitchBook",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.streetofwalls.com/finance-training-courses/investment-banking-overview-and-behavioral-training/investment-banking-overview/",
+      "title": "Investment Banking Overview",
+      "author": "",
+      "credentials": "",
+      "organization": "Street Of Walls",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://wallstreetprep.com/knowledge/about-investment-banking/",
+      "title": "Investment Banking Functions",
+      "author": "",
+      "credentials": "",
+      "organization": "Wall Street Prep",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://wallstreetprep.com/topics/investment-banking/",
+      "title": "Investment Banking Knowledge Base",
+      "author": "",
+      "credentials": "",
+      "organization": "Wall Street Prep",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://rpc.cfainstitute.org/research/financial-analysts-journal/2009/investment-banking-valuation-leveraged-buyouts-and-mergers",
+      "title": "Investment Banking: Valuation, Leveraged Buyouts, and Mergers & Acquisitions (a review)",
+      "author": "Jerry H. Tempelman",
+      "credentials": "CFA",
+      "organization": "CFA Institute Research and Policy Center",
+      "expert_type": "professional_body",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.cfainstitute.org/programs/cfa-program/careers/investment-banker",
+      "title": "What is an Investment Banker?",
+      "author": "",
+      "credentials": "",
+      "organization": "CFA Institute",
+      "expert_type": "professional_body",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.jpmorgan.com/investment-banking/corporate-finance-advisory",
+      "title": "Corporate Finance Advisory: Strategic Financial Consulting",
+      "author": "",
+      "credentials": "",
+      "organization": "J.P. Morgan",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://umbrex.com/resources/industry-primers/financial-services-industry-primers/investment-banking-industry-primer/",
+      "title": "Investment Banking Industry Primer",
+      "author": "",
+      "credentials": "",
+      "organization": "Umbrex",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://learn.mheducation.com/rs/303-FKF-702/images/BUS%20CHAP%20Investment%20Banking%20Explained%20Ch.%206.pdf#page=18",
+      "title": "Investment Banking Explained: An Insider's Guide to the Industry, Second Edition — sample chapter",
+      "author": "Michel Fleuriet",
+      "credentials": "",
+      "organization": "McGraw Hill Education",
+      "expert_type": "practitioner",
+      "in_search_sources": true
+    }
+  ]
+}

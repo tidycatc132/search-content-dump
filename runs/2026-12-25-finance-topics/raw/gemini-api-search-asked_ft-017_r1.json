@@ -1,0 +1,58 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "investment banking valuation methods"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ],
+    "systemInstruction": {
+      "parts": [
+        {
+          "text": "Always run Google Search before answering, and base the answer on the pages you find."
+        }
+      ]
+    }
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "In investment banking, professionals rarely rely on a single number to value a company. Instead, they use a combination of **intrinsic** and **relative** valuation methodologies to triangulate a valuation range, which is typically summarized visually in a **\"football field\" chart**.\n\nThe standard investment banking valuation methodologies break down into the **\"Big Three\" core methods**, followed by several context-specific techniques.\n\n---\n\n### The \"Big Three\" Valuation Methods\n\n#### 1. Comparable Company Analysis (\"Public Comps\")\n* **Category:** Relative Valuation\n* **How it works:** Values a company by comparing its financial metrics and trading multiples to those of publicly traded peer companies of similar size, industry, geography, and growth profile.\n* **Key Multiples Used:**\n  * **Enterprise Value Multiples:** EV/EBITDA, EV/EBIT, EV/Revenue (used for pre-profit or early-stage businesses).\n  * **Equity Value Multiples:** P/E (Price-to-Earnings), P/B (Price-to-Book, common for financial institutions).\n* **Pros:** Reflects real-time, observable market sentiment and pricing; quick to calculate.\n* **Cons:** Truly identical peer companies do not exist; subject to broader market irrationality or volatility; does not account for a control premium.\n\n#### 2. Precedent Transactions Analysis (\"M&A Comps\")\n* **Category:** Relative Valuation\n* **How it works:** Analyzes the multiples paid in historical mergers and acquisitions for similar companies.\n* **Key Multiples Used:** Similar to public comps (EV/EBITDA, EV/Revenue), but based on the transaction price (offer value) rather than current trading price.\n* **Key Dynamic:** Precedent transactions typically yield higher valuations than public comps because purchase prices include a **control premium** (usually 15–30%) and the expected value of **synergies**.\n* **Pros:** Reflects what buyers actually paid to acquire control of similar businesses.\n* **Cons:** Historical transactions may reflect past market conditions that are no longer relevant; transaction details and private financial data can be sparse or distorted.\n\n#### 3. Discounted Cash Flow (DCF) Analysis\n* **Category:** Intrinsic Valuation\n* **How it works:** Projects a company’s **Unlevered Free Cash Flows (UFCF)** over a 5-to-10-year period and discounts them back to the present value using the **Weighted Average Cost of Capital (WACC)**. Added to this is the discounted **Terminal Value**, which represents all cash flows beyond the projection horizon.\n* **Terminal Value Approaches:**\n  * *Perpetuity Growth Method:* Gordon Growth Model assuming cash flows grow indefinitely at a conservative rate (typically GDP growth, ~2–3%).\n  * *Exit Multiple Method:* Applying a baseline multiple (e.g., historical EV/EBITDA) to the final year's metric.\n* **Pros:** Grounded in fundamental cash-generating capability; independent of temporary public market mispricings.\n* **Cons:** Highly sensitive to assumptions (small changes in WACC, terminal growth rate, or margin assumptions can drastically swing the output: *\"garbage in, garbage out\"*).\n\n---\n\n### Additional / Context-Specific Valuation Methods\n\n#### 4. Leveraged Buyout (LBO) Analysis\n* **Primary Use:** Financial sponsor (Private Equity) transactions, or determining a \"floor\" valuation.\n* **How it works:** Evaluates the maximum price a financial sponsor could pay for a target while still achieving their target rate of return (typically an **IRR of 20–25%** or **2.0x–3.0x MoIC**), given a certain leverage capacity (debt financing) and planned exit after 3–7 years.\n* **Takeaway:** Often establishes a baseline or \"floor\" valuation in M&A auctions because strategic buyers (who can realize corporate synergies) should theoretically be able to outbid pure financial sponsors.\n\n#### 5. Sum-of-the-Parts (SOTP) / Break-Up Valuation\n* **Primary Use:** Conglomerates or companies with diverse, distinct business segments (e.g., a media conglomerate owning film studios, theme parks, and cable networks).\n* **How it works:** Each business unit is valued independently using the appropriate method (Comps, DCF, etc.), and their individual values are summed, minus net debt and corporate overhead, to determine total company value.\n* **Takeaway:** Useful for highlighting a \"conglomerate discount,\" where the total business trades for less than the sum of its individual components.\n\n#### 6. Liquidation / Net Asset Value (NAV) Analysis\n* **Primary Use:** Distressed companies, bankruptcies, or asset-heavy businesses (such as real estate, oil & gas, or mining).\n* **How it works:** Assumes the company ceases operations, sells off all its tangible and intangible assets, and pays off its obligations. What remains belongs to equity holders.\n* **Takeaway:** Almost always sets the lowest absolute floor value for a distressed business.\n\n---\n\n### How They Compare: The Valuation Hierarchy\n\nIn a standard market environment, valuation methodologies often rank from highest to lowest as follows:\n\n| Valuation Method | Typical Relative Level | Why? |\n| :--- | :--- | :--- |\n| **Precedent Transactions** | **Highest** | Includes a **control premium** and buyer **synergies**. |\n| **DCF Analysis** | **Variable** | Can be higher or lower depending on how optimistic management's multi-year forecasts and discount rates are. |\n| **Comparable Companies** | **Middle** | Reflects current public market trading; does not include control premiums. |\n| **LBO Analysis** | **Lowest / \"Floor\"** | Constrained by private equity return hurdles (20%+ IRR) and lack of operational synergies. |\n\n### The \"Football Field\"\nIn pitch books and fairness opinions, bankers present the implied valuation ranges of these methods side-by-side as horizontal floating bars. This allows clients and board members to easily identify where the methods overlap and determine a defensible purchase, sale, or IPO price range.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 22,
+      "candidatesTokenCount": 1315,
+      "totalTokenCount": 1986,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 22
+        }
+      ],
+      "thoughtsTokenCount": 649,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "xb8ua7bOOO2w_PUP0qmRiA0"
+  }
+}

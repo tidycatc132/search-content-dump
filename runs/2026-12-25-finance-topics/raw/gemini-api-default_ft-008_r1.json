@@ -1,0 +1,51 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "internal audit vs external audit"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ]
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "While both **internal audits** and **external audits** evaluate an organization’s financial and operational processes, they serve fundamentally different purposes, report to different audiences, and operate under different mandates.\n\nHere is a comprehensive breakdown of the differences between the two.\n\n---\n\n### Comparison Table\n\n| Feature | Internal Audit | External Audit |\n| :--- | :--- | :--- |\n| **Primary Objective** | Improve operations, risk management, governance, and internal controls. | Express an independent opinion on the fairness and accuracy of financial statements. |\n| **Target Audience** | Management, the Board of Directors, and the Audit Committee. | Shareholders, investors, creditors, regulators, and the general public. |\n| **Who Conducts It?** | Internal employees or an outsourced internal audit advisory firm. | An independent third-party accounting/CPA firm. |\n| **Scope of Work** | **Broad:** Operations, cybersecurity, regulatory compliance, fraud prevention, and strategic risks. | **Focused:** Financial statements, accounting practices, and internal controls over financial reporting (ICFR). |\n| **Reporting Line** | Functionally reports to the Audit Committee/Board; administratively to the CEO or CFO. | Reports directly to the Shareholders/Audit Committee. |\n| **Requirement** | Often optional for private firms; required by certain exchanges (e.g., NYSE) and regulated sectors (e.g., banking). | **Mandatory** by law for public companies and certain regulated entities. |\n| **Frequency** | Continuous and ongoing throughout the year on a rotating project basis. | Conducted annually (often with quarterly reviews for public companies). |\n| **Public Disclosure** | **Confidential:** Reports are kept strictly internal. | **Public:** The audit report is published alongside the annual financial statements. |\n\n---\n\n### Key Differences in Detail\n\n#### 1. Purpose and Focus\n* **Internal Audit:** Acts as a strategic advisor. It assesses whether the organization’s processes are efficient, risks are properly mitigated, and company policies are followed. The goal is **operational improvement and risk management**.\n* **External Audit:** Acts as an independent verifier. It checks whether the company’s financial records adhere to accounting standards (such as US GAAP or IFRS) and are free from material misstatements. The goal is **financial assurance and investor protection**.\n\n#### 2. Independence and Objectivity\n* **Internal Auditors:** While internal auditors strive to remain objective, they are ultimately paid by the company and work internally. To protect independence, industry best practices dictate that they report directly to the Board’s Audit Committee rather than executive management.\n* **External Auditors:** They must maintain strict professional independence. They cannot have financial, personal, or advisory ties to the client that would create a conflict of interest.\n\n#### 3. Scope of Testing\n* **Internal Audit:** Might review whether customer data is securely stored, evaluate employee onboarding processes, test anti-bribery policies, or assess warehouse safety procedures.\n* **External Audit:** Tests transaction samples, confirms bank balances and accounts receivable with third parties, verifies physical inventory counts, and audits revenue recognition practices.\n\n---\n\n### How They Work Together\n\nInternal and external auditors do not operate as adversaries; in fact, they often collaborate:\n* **Reliance on Controls:** External auditors may review the work performed by internal auditors to understand the company's internal control environment, which can reduce the time and cost of the external audit.\n* **Sharing Findings:** If internal auditors discover weaknesses in financial systems or controls during the year, they flag them so management can remediate them before the external auditors arrive.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 6,
+      "candidatesTokenCount": 752,
+      "totalTokenCount": 1384,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 6
+        }
+      ],
+      "thoughtsTokenCount": 626,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "Fb8ua-GPBfqN39IP5t3o8AE"
+  }
+}

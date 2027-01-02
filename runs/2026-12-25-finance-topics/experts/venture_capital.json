@@ -1,0 +1,143 @@
+{
+  "topic": "venture_capital",
+  "category": "corporate_institutional_finance",
+  "model": "gpt-5.5-2026-04-23",
+  "captured_at": "2026-12-25T19:10:41+00:00",
+  "pages": [
+    {
+      "url": "https://ryanoconnellfinance.com/private-equity-venture-capital/",
+      "title": "Private Equity & Venture Capital: How PE and VC Work",
+      "author": "Ryan O'Connell",
+      "credentials": "CFA",
+      "organization": "",
+      "expert_type": "practitioner",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://meketa.com/wp-content/uploads/2023/09/MEKETA_Venture-Capital-Primer.pdf#page=1",
+      "title": "Venture Capital Primer",
+      "author": "",
+      "credentials": "",
+      "organization": "Meketa Investment Group",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.cfainstitute.org/insights/professional-learning/refresher-readings/2026/private-equity",
+      "title": "Private Equity",
+      "author": "",
+      "credentials": "",
+      "organization": "CFA Institute",
+      "expert_type": "professional_body",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.schwab.com/learn/story/what-is-private-equity",
+      "title": "What Is Private Equity?",
+      "author": "Ken Pennington",
+      "credentials": "CFA",
+      "organization": "Charles Schwab / Schwab Center for Financial Research",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.williamsmullen.com/sites/default/files/files/Venture%20Capital%20Guide_F3.pdf#page=3",
+      "title": "Williams Mullen Venture Capital Guide",
+      "author": "Rob Tyler",
+      "credentials": "",
+      "organization": "Williams Mullen",
+      "expert_type": "practitioner",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://gouldratner.com/adsb%202025%20chapter%2015%20revision.pdf#page=1",
+      "title": "Chapter 15. Venture Capital Financing",
+      "author": "",
+      "credentials": "",
+      "organization": "Gould & Ratner",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://cassels.com/our-insights/levelling-up-what-startups-should-know-about-venture-capital-financing/?pdf=1&postid=14057#page=1",
+      "title": "Levelling Up - What Startups Should Know About Venture Capital Financing",
+      "author": "",
+      "credentials": "",
+      "organization": "Cassels / Zeifmans",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://maples.com/wp-content/uploads/2023/12/English-and-Luxembourg-venture-capital-funds-key-features.pdf#page=1",
+      "title": "English and Luxembourg Venture Capital Funds: Key Features",
+      "author": "",
+      "credentials": "",
+      "organization": "Maples Group",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://montague.law/venture-capital/vc-fund-formation-gp-lp-structuring/",
+      "title": "VC Fund Formation & GP/LP Structuring",
+      "author": "",
+      "credentials": "",
+      "organization": "Montague Law",
+      "expert_type": "practitioner",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.legal500.com/intelligence/united-states/corporate-commercial-law/venture-capital-inside-out-who-they-are-what-types-of-deals-they-do",
+      "title": "Venture Capital Inside-out: Who They Are, What Types Of Deals They Do?",
+      "author": "",
+      "credentials": "",
+      "organization": "The Legal 500",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.affinity.co/guides/due-diligence-checklist-for-venture-capital?trk=article-ssr-frontend-pulse_little-text-block",
+      "title": "VC Due Diligence Checklist: A Comprehensive Guide for Venture Capital Firms",
+      "author": "",
+      "credentials": "",
+      "organization": "Affinity",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.rings.ai/blog/venture-capital-due-diligence",
+      "title": "Venture Capital Due Diligence: Process, Checklist & Best Practices",
+      "author": "",
+      "credentials": "",
+      "organization": "Rings AI",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://familybusiness.org/content/93-what-venture-capital-can-do-for-your-company",
+      "title": "Venture Capital 101: What Entrepreneurs Need to Know Before Seeking Funding",
+      "author": "",
+      "credentials": "",
+      "organization": "FamilyBusiness.org",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.afurrier.com/blog/the-current-state-of-the-us-venture-capital-industry-2025",
+      "title": "The Current State of the U.S. Venture Capital Industry (2025)",
+      "author": "",
+      "credentials": "",
+      "organization": "",
+      "expert_type": "practitioner",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.mondaq.com/unitedstates/corporate-and-company-law/1759332/family-office-investments-whats-different-about-venture-capital-funds",
+      "title": "Family Office Investments: What's Different About Venture Capital Funds?",
+      "author": "",
+      "credentials": "",
+      "organization": "Mondaq",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    }
+  ]
+}

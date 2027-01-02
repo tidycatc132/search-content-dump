@@ -1,0 +1,260 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "What bookkeeping habits keep a small business's financial records accurate and ready for tax time?",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_0612e250ff27d04f006b2ebf15dc5487d1ad55e58ef2786148",
+    "object": "response",
+    "created_at": 1798225685,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1798225699,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "rs_0612e250ff27d04f006b2ebf16c13487d18431b0a6e7ab27e1",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrLr8jibKSK_jgC_ilZMwxmhiNYswAeFHvCc77y9N3B3D1sy-ztydk9GscY6cBPQinKuVsNeHgq8ORp-an0BoZ1pMK1kKXReX9kaE2MKEpetip49TYvIWOMH_BCRfVJ2ux0B8D9wROTPsyujWFyYCQYQnqEDUAyEL9Wse6ZpWWh454dA_6AtxA4NX0hn8bakmvDrqdbgXyTbxAgJdLLuzq3l4lySIAAuT_3wjzq2VgJLfRvYPmvRDWkhKIrxRXEc-cP3WJj0J626Xytg2YifKwR_vfdHSbNKJ1vd3I50jdpGLv0zDOGOzNsPCTn5eeQHdqclJ7e6eggd9p38SBWjkvkxfPgKIJKBxnNm1C1srHK61kaUt96pH-mowLtgsMWhjt1Zg0zVHNdUX_K0QLC5bvNN7QS1_Mkp1zxW4wRBieigaBoqq16AIY6jX1xTGlNS-nOI5yzP8qon09svalNtBiOdAU6IDEObG3hhlznTbYD9UIHrHy8paqTMWmnICpiO8YxCIJrO43UMaOPU1aTlkomNE7X0QAs_-eEZQ0mG2JD1qMG3da2DI0zCn5cQK_uHmaqWK-CJAmDto4glLZWlRcUjXRPtcZ_4QVt4EkZWJJpj3FnrPyslEVTHQvfdOS8Tw-TJczi6sglzggqg6edPVil-mqn8SpIvNVsjCGHJUV4MYFaRT8KjEX8eM3WBnA5DkLdRlWy1vcdEOh2pBx4iVJJKG11vd1ec7wBs2_fGTUtj3--UM-JD3EGzI01avP_wOxAfq44OMfW4DTfI7Gq6ibVdPSgGukrrTSqW1aEsTI3IfXnC0e0-EWrwkheRpnywwhXOuq7dz2nY53HqtE9bidvt8egWls2I_1kYglFF_zFNaMNRSHZD-6KRa4UhjHmsr6qZTBVQs7cSySpDloigeVdMJh-vxyXxay_xSYwWAr4RosyIoT3fNn5PSzEZbKyJV5eb5KIQj0_Gis4cJYmwXbGYYa41e41mx8_ObYIHCqGuVCKNj4Zkg78amEnMyDCY7SmLo96ZpMbD4ptUtzdPXVufMGHblnp_puBi2Zxfi5z9DySi0QtoIOCeW1oTATDthIeACsQgmznilT8Wu6jApFrRtm2PEZsFbgQtXY6jO7k0A7WaKhjmFoliCfJgI82-gNWCRduynNR9GDQS-B1PcrAByaLYCQy_idfaDRdD_rvvGjJ7QoX-GQiVOICeUsSix7-LQmiUd4d-hqSkEGgYLpCVcfRjpdYpcevPqrD43Ae0dEqNEvBmeNXgASP0bn37qGBy_Qidvt9YhlXT9tq25MXiNwQixeTUcfDDC-orZLeb6AwmfDswsbdKwz83C0zIQJ-xphuH6sB-xtUiywHcTM4V_MxyEj_I0czFipKJEmCvf-4O6DC9wzdPGHpLmUvDs29ty9W_OXk1EBeyf83FGkXuDhDPn3t6Uee7YGKwtc9TC73jC0lCRzSY2vVNxshdPKgnEoGGdU47PS_og32VCmtTpWod4AVFM42rPReHiGQCiaNQQb0jZNtkxWkpR0JW0Xl-fa0bjaJZ_Tvax3i8sI7kpbjK6kZbp6xiF6YgFy9BXJ-q_TOEuc4rfIKyBydQ-zOgycKkJgcqEOdaylmptaCfNKE9PL3Y5E1CJZxr2JEMgzO_bZpN0yLJVU82dLCUr8YqPU7KrBOYZvYadET3J_7iu8JnvmEZ1xEn5dvFYJMFPJSEW53eopi_R5pFpFl2mJCDqPLjxEEqz8bAX-z9Pr4_-j16i_40h30IOAporc3wxUq0fdWw9lxJQxC6-HPP0Ho7Tthb9GxIudkjFdDkArxCCjQ38jzRiVQ-5AHWR8DLMn23VdC7cfEZ7WgHeFZG-f4Gt9iswcdNSlF-LZSnAa6TIIdsHAyV6jIXTOCJRIg_RemmlGT38rDilmhKYEV32idX1IOUlq1iO9pcs-MEpFucfhpuZP-Xwr5wA_wyidlgnxKmXK8o-swk4scsyk5O_9D_s7ln5x029eSH_2I3rYQEkzMvlKojj9ImUvEPf4UQLNV30X1glq9CcQMkowvW6WYCMx62j3E93YdxEuGluNF28MGWXiFb7pQJJ1DZn6QnzbPXNvQ1jR2cJTWYeaxIamLjbkFWFbGY-2SQrTL_0x9QIPxC_6NTLpUMzxFfpGojGozt_ac-BGUxDSJU88FKxhVNaRjxs_FtkGttGzt4Lr4zbSMLDOSQBnSVCdgxIdKY1V60hbqkbtRXPVPchyFdIEGm3Lr-U9ROjzO8ibGkoQeJCMbl-nd7iPHZPn_2EnPa-k4GA6DTeXWF2J4bhtCMa0YBI9JBBrAldcDXX2y1b3lJWw1QkJjtA0480m9bQCpHCbn9XsAHZtQYMpT5B7SYp-hM8o2HUuC75iSpQkTt29onXfpr1YrlnqEbXlrvBdLpEitpqSuBxM1Q86J45e0OEgQrJbcnUlRtNhIMCVCIAL50ljCia0WR5NCmkRBvvvPraHIeyItZ_F2CbRtW1mJ_NGpqzoJzsEQGBW605d2tywsAOMWooHMG4tRrpmJsItIK2NmJQFqayZxGDC92N5wMIeuOlloJk6BrEbOFwPJTgcEMXTi7jpWeybXqNTsWWfa0krQzN14nH1fAGagni17xrInXuJecLlrJBbpiiMX-RGZmQCPuu-HXLdKXXOARn6ynTKLBgyXWZbxt-nMXd_w8yrRczgZ6gVWgV3M7ln76Ibb4bkF_fVgHUYdwM2_auVOfG81aKqL_6epB8Fpeb9VUrSDs7sDR34uYAwYx3zl0XFRBohb0OiQe_G_-4UXalWe1rQHxpSETxnaJ9uvX_YpobsmgsNIndnM_Klpt0w5QI0hz2Bqluk6xyLR2aQlTKsY6O-7KZc8OPLbr3R0kmPECPyx8RuxJEWrE7Wjz9isBq2puwpw6sSizl-km84mbL58H-PcbC9f7oGC0-kUds8f6PYNy75DV4IwOkjlSlqYFlrvJXB3g==",
+        "summary": []
+      },
+      {
+        "id": "ws_0612e250ff27d04f006b2ebf175a6887d1bd7106537f8496a7",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "IRS small business recordkeeping what records to keep tax time bookkeeping habits",
+            "SBA small business bookkeeping record keeping taxes habits"
+          ],
+          "query": "IRS small business recordkeeping what records to keep tax time bookkeeping habits",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-planning/higher-tax-bracket-considerations-for-your-first-big-year"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/recordkeeping?ref=bookkeepdiy.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/what-kind-of-records-should-i-keep?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/tax-professionals/eitc-central/recordkeeping?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p4491.pdf#page=102"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p583?ref=receiptsai.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p583.pdf?trk=public_post_comment-text#page=12"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p583.pdf?responsive=true#page=13"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p583?ref=landlordsheet.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-dft/p583--dft.pdf#page=13"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/newsroom/good-recordkeeping-is-just-good-business"
+            },
+            {
+              "type": "url",
+              "url": "https://sba.cpa/insights/real-cost-of-messy-bookkeeping/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p225.pdf?responsive=true#page=6"
+            },
+            {
+              "type": "url",
+              "url": "https://institutionhq.com/resources/insights/tax-ready-bookkeeping"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p583.pdf?responsive=true&utm_source=openai#page=13"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p583?ref=receiptsai.com&utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/recordkeeping?ref=bookkeepdiy.com&utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "msg_0612e250ff27d04f006b2ebf18b10087d18e38e93b87853702",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 1330,
+                "start_index": 1203,
+                "title": "What kind of records should I keep | Internal Revenue Service",
+                "url": "https://www.irs.gov/businesses/small-businesses-self-employed/what-kind-of-records-should-i-keep?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1721,
+                "start_index": 1626,
+                "title": "Publication 583 (Rev. December 2024)",
+                "url": "https://www.irs.gov/pub/irs-pdf/p583.pdf?responsive=true&utm_source=openai#page=13"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 3050,
+                "start_index": 2963,
+                "title": "Publication 583 (12/2024), Starting a Business and Keeping Records | Internal Revenue Service",
+                "url": "https://www.irs.gov/publications/p583?ref=receiptsai.com&utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 3884,
+                "start_index": 3758,
+                "title": "Recordkeeping | Internal Revenue Service",
+                "url": "https://www.irs.gov/businesses/small-businesses-self-employed/recordkeeping?ref=bookkeepdiy.com&utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "Good bookkeeping is less about “tax season cleanup” and more about **small, repeatable habits throughout the year**. Here are the habits that keep a small business’s records accurate and tax-ready:\n\n1. **Keep business and personal finances separate**  \n   Use dedicated business bank accounts and credit cards. This makes income, expenses, transfers, and owner draws much easier to classify and defend.\n\n2. **Record transactions regularly**  \n   Update books weekly or at least monthly. The longer you wait, the more likely you are to forget what a purchase was for or misclassify income and expenses.\n\n3. **Reconcile bank, credit card, loan, and payment processor accounts every month**  \n   Match your books to statements from banks, credit cards, PayPal/Stripe/Square, loans, and merchant accounts. Monthly reconciliation catches duplicate entries, missing deposits, bank fees, and errors early.\n\n4. **Save receipts, invoices, and supporting documents**  \n   The IRS says supporting documents can include sales slips, paid bills, invoices, receipts, deposit slips, and canceled checks, and they should support entries in your books and tax return. Keep digital copies organized by year and category. ([irs.gov](https://www.irs.gov/businesses/small-businesses-self-employed/what-kind-of-records-should-i-keep?utm_source=openai))\n\n5. **Document the business purpose of expenses**  \n   A receipt alone may not prove a deduction. Add notes for meals, travel, gifts, vehicle use, unusual purchases, and mixed-use expenses. The IRS notes that proof of payment by itself does not necessarily establish entitlement to a deduction. ([irs.gov](https://www.irs.gov/pub/irs-pdf/p583.pdf?responsive=true&utm_source=openai#page=13))\n\n6. **Use consistent expense categories**  \n   Do not create a new category every time you are unsure. Use a clean chart of accounts and apply categories consistently so your profit and loss statement is meaningful.\n\n7. **Track accounts receivable and accounts payable**  \n   Know who owes you money and what bills you owe. Review unpaid invoices and vendor bills regularly so income and expenses do not fall through the cracks.\n\n8. **Track payroll, contractor payments, and sales tax separately**  \n   Payroll taxes, contractor payments, and sales tax are common problem areas. Keep payroll reports, W-2/1099 information, sales tax filings, and payment confirmations organized.\n\n9. **Set aside money for taxes throughout the year**  \n   Move a percentage of profit or revenue into a separate tax savings account. This helps with estimated tax payments and prevents surprises at filing time.\n\n10. **Keep asset and loan records updated**  \n   For equipment, vehicles, computers, furniture, and other assets, save purchase documents and track date placed in service, cost, business use, depreciation, and disposal information. The IRS says asset records are needed to figure depreciation and gain or loss when property is sold or disposed of. ([irs.gov](https://www.irs.gov/publications/p583?ref=receiptsai.com&utm_source=openai))\n\n11. **Review financial statements monthly**  \n   Look at your profit and loss statement, balance sheet, cash flow, accounts receivable, accounts payable, and payroll reports. Watch for negative balances, uncategorized transactions, unusually high expenses, or income that looks missing.\n\n12. **Close each month before moving on**  \n   Once accounts are reconciled and questions are answered, mark the month as closed. This prevents old transactions from being accidentally changed.\n\n13. **Keep records long enough**  \n   The IRS generally requires records to be kept as long as needed to prove income or deductions on a return, and employment tax records typically need to be kept for at least four years. ([irs.gov](https://www.irs.gov/businesses/small-businesses-self-employed/recordkeeping?ref=bookkeepdiy.com&utm_source=openai))\n\n14. **Back up your records**  \n   Use cloud accounting software, secure document storage, and periodic backups. If you scan paper receipts, make sure files are readable and easy to retrieve.\n\n15. **Meet with a bookkeeper or tax professional before year-end**  \n   Do a tax-readiness review before December 31: clean up uncategorized transactions, review estimated taxes, check payroll/1099 data, confirm asset purchases, and plan deductions.\n\nA simple rhythm works well: **weekly transaction review, monthly reconciliation, quarterly tax checkup, and year-end cleanup before tax season starts.**"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 8536,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 967,
+      "output_tokens_details": {
+        "reasoning_tokens": 88
+      },
+      "total_tokens": 9503
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

@@ -1,0 +1,274 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "How do venture capital firms evaluate startups and decide how much to invest?",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_07774c7e31901db9006b2ebf39d0b487d1b79c6ceeb1e9c817",
+    "object": "response",
+    "created_at": 1798225721,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1798225757,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "ws_07774c7e31901db9006b2ebf3a9ee487d1a73ea29edd5ffb52",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "venture capital investment decision process valuation ownership target fund model startup due diligence"
+          ],
+          "query": "venture capital investment decision process valuation ownership target fund model startup due diligence",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/investing/stocks/upcoming-ipos"
+            },
+            {
+              "type": "url",
+              "url": "https://www.axios.com/newsletters/axios-pro-rata-5064f2e4-5722-4d1d-a1bc-95e0d8c6b336"
+            },
+            {
+              "type": "url",
+              "url": "https://dfdf.vc/insights/a-guide-to-our-direct-investments-deal-lifecycle-process/"
+            },
+            {
+              "type": "url",
+              "url": "https://nvca.org/wp-content/uploads/2024/12/NVCA-Darden-Congressional-Briefing-2024-12-17.pdf#page=32"
+            },
+            {
+              "type": "url",
+              "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/jsc.70074"
+            },
+            {
+              "type": "url",
+              "url": "https://onlinelibrary.wiley.com/doi/10.1002/jsc.70074"
+            },
+            {
+              "type": "url",
+              "url": "https://www.vcfundinstitute.com/vc-fund-investments"
+            },
+            {
+              "type": "url",
+              "url": "https://city.yale.edu/sites/default/files/2022-05/Intro%20to%20Venture-Slides.pdf#page=8"
+            },
+            {
+              "type": "url",
+              "url": "https://www.maineventurefund.com/wp-content/uploads/2020/11/VentureCapitalPrimer-WebVersion.pdf#page=13"
+            },
+            {
+              "type": "url",
+              "url": "https://chambers.com/downloads/gpg/1218/028_usa.pdf#page=8"
+            },
+            {
+              "type": "url",
+              "url": "https://www.cravath.com/a/web/qtauHRtkL68hXNS4WE7Unz/91Paqo/chambers_venture-capital-2024_020_usa-lp.pdf#page=10"
+            },
+            {
+              "type": "url",
+              "url": "https://www.hkdca.com/wp-content/uploads/2024/04/doing-diligence-well-in-venture-investing.pdf#page=7"
+            },
+            {
+              "type": "url",
+              "url": "https://venturecapitalcareers.com/blog/how-venture-capital-works"
+            },
+            {
+              "type": "url",
+              "url": "https://www.rings.ai/blog/venture-capital-due-diligence"
+            },
+            {
+              "type": "url",
+              "url": "https://nvca.org/wp-content/uploads/2024/12/NVCA-Darden-Congressional-Briefing-2024-12-17.pdf?utm_source=openai#page=32"
+            },
+            {
+              "type": "url",
+              "url": "https://www.hkdca.com/wp-content/uploads/2024/04/doing-diligence-well-in-venture-investing.pdf?utm_source=openai#page=7"
+            },
+            {
+              "type": "url",
+              "url": "https://city.yale.edu/sites/default/files/2022-05/Intro%20to%20Venture-Slides.pdf?utm_source=openai#page=8"
+            },
+            {
+              "type": "url",
+              "url": "https://chambers.com/downloads/gpg/1218/028_usa.pdf?utm_source=openai#page=8"
+            },
+            {
+              "type": "url",
+              "url": "https://dfdf.vc/insights/a-guide-to-our-direct-investments-deal-lifecycle-process/?utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_07774c7e31901db9006b2ebf3c0eec87d1a35d6624112862bf",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrLr9drGtDq_sTn2bY0OZW1VpKc-uclt-kDdI6eoYPRhksE0rhqV4Ol5_hy59re6moOV1LTDdyek6tRAXYmaWWs-yxuQDilxb46SBNjst-Ag_FiuG_FCAIWruJkhpuahc9g3dJHdYSS7Hkvam4EG6HSNS7yH5myLrr6RxgCD2wXD0ysTwtEuqIJsMKQtvRbkWa6JxAatAQ4wTZqsGkeEFtiQYjv0sRw3OdJSBTWn_9CAXY59BPMvFoy-07hV5w6nNZs5hM0t7lKiIUde7deJGyxmEV6oYfc1BaBX0PcMHVJGvcdEHSVUOK1mOxOBNJhv4DQTPcN9bYRrd6IglfFx-bTfr7EAfCRbwAQskTHcNBf9lKrQRglOyZ7envXeSanXSHQ66OhWFygD9uAChi5CyigF0BBrMeaeZxHxeu5B2wfRlfXiKoh0k2VfF1d4jd3PuCQEfoWvd7A2OzL5TK5PRWx5yHTxC6xp1JHApBnpVZJ1qFtQ17LBr9slVfBTEDAT5raJke1m8SFeaCvBmvaM5P39iwWMIJ9mq9isqhXJwx7NYK5FODc_5l_cbi2vOfabCm7u4SLCz6Gju7P6CGwDRafIMXMTdd6c75nd3oA1rTaRo238ngcgggms5NldGwO_x1Z6X0MGHX0zZQtfMl38Ur5T8fXCzpOfx67M4QVE9D_kFCf7gLHJINZoA9Fh7Fa_q9-W-Prkgj8lmcJqcbS6wlq8fWlENvHqKyZaZMT6R9SeB9lzOfDmtD7d5dan2i7Auh1mMEYVFANYZTEI0AqpgixK3njzn50xr5JBli5-gvs_1vHmYN2Riu9C1-IEfPMHG0NsdupLAMWAcrtLIhKadXEVGlG9jov_fGb0BKX4ysMqH5H-5WDg3aJcQnh4tvJf5CkE_ZudOw8H3FbJ_wRUY2K6zH-E4-FNjbKtohlgchcNU35wxrGiObxq6aIJyq-nCQJGyPN20rKj_QJ8Z02hsUW7Qsa4V2dBkuN0g4CgVSa8QwrA-AkFAhcMLqPF1vtncvWY5Yovlx2YpZovZMTcmaedGVcYnSPGz8X94ghnsSWY_8XyHzhzDvaV0r4H8Ss73lrSdxa460ShsjoUy6MnEnFbadbPFZidVG1nGGFr6PtJGI-b1sjx8Mxeuz6A8HQ33iG7lg6BlDRkkN7apGEBVrzac3EJHYnGOm_6Ld0Yu5BYm34YX6LBKMDd3Xpr7zNrjlm9GtMyZ278J7ajh_14ROHOpo3Te07v8EfNIOshFFbIYZ-jCR2XCaeWTABsloXV8c2tRD55vlRP_GxLaNtc5YU6PV6VQzZT2osUOaRCkKNmuLGtK_5mfZc-71qYI_IKtqB1Gzgr_z25HlhmKcdmL0oW1IQFXl50BRhx6dUHRhkfEfI3cj4fezZ85ofoo_2KuQwHA218NUBEZZPyYptlQty-4Ejgv4iUaA1HDERivkSwVzZ5qaApzg2wRJNxYLPFvt_7raomc7KUf2xyevfgxR9U3uBPRAPIARXxS7UETolEe7BJV5D7M1m62DODzUDacVP2u1sT7vTg851hdjp6TalXOKvhaLRt1X5poHI0eL1-QyJyyUeiSlv9eiUDG3c9HpD4ohEvbr5lYa6iIFVzSaNiVnBDQd4ez6M1xj1pvGCEUsUIDv-42d52-C9tMtouLLlvXlM15y4kgg6mad2U7UWHudzozDrGz1Zd1fKYm_BB1dKQDOrR2MutBB9GFhMO-30Hsw_Oa6KtR5HW9UFFiFs0_R3edRwiM6kmiBNsN5Ux0pSSLT-ok1Avc0ISfWuW8_852pZY_DYGKOOFQeJ9kcLFQCTItfnKLJ2qtf7AVp0eNcLIFs9R6nuwMvkoNk9wLObu3SU2A74gqW5z32cHVnTpF3h6PwN7aiTT53IK9XYu5B956sD5br7aRoJXEVECw8joC_fUQu9JagK9vCK63MhohTVHsFrzlxqexmQQeY62eCwKVQZeuR0PRTSbrTvBuRQjI4C0UdciVu5wL2iz3oVeNTS6wAMqSqteK-tmHCQQFlh7pruoHemaomRh2mpsrR1EABAOgnQBK0x0pq8CAfFmfO4OwANChuB9B1y0_7EQ5J_ay8tkUKZkQBT_J_rj2x7D-D8mGZ_McAlPTBF0mCI03_Qgq_nQ1vGhUpnTocFDVl1U8UHM3fRCVJAsBH7cF_tZRhVtTXWCnlngNJgN3bz8-PwhGMOjBeu_daz_BTu5rRtkJegFzNC44iYc5cB5K6jonhmz9k1M94CmIo5E37XJNvHnjRChQhRxD_B3MM7rk3Clxzvl7F7FOshp3pyaeKDcEQivtkVIlw2XKseQ6GvFONFcVoheCKI45aZS0ST9JLhsYubINwz6XvqGNfoZMIshCXHj-ukjmxfCyFbDVsblXlPnCAur0Ghoj3-MfS_llfNNNxiQ3Zr-dA67V5rhhy43LKa9fh2Oj8bzWS_fZh_-RvpfSnI1-sRCJWpeawVN3a-hEEHaZPF8wERQ0Fr6nfdfdWxT7i-xfmQdFaV8R-0JUfrWWeG43uv3VfkrXtPJP9BV8BPP0VyaLwP4PZq_o6f1hXI4Au0OFP0yRmDco3h-D8y9YHB9PUcRldR_uJTbjw94d8KwY_7bS1BlUSrXLV6PEM0s9905o8b5-aiozxl5Sj161OAXI1vtDZtMMcalg-UMn4fi_krka3cF9SoFz5Nmh4hXyHU5m5zv1D1kU3hEUyLkwV0i7eFfdnere802H2-TSrdpHnuyMhBG3rRvS-f_Jz_yKXcdfaARovWzHG8XQitoDKsr1Yj6tuBdGn7z6Pz7eA3KhRuKgo76xf5HLn14ofv86L-jhlt6P9w8RIaxmm3_totvHPZQ4Dfqh44MH8exbJWW4dYJhdjFytKqx-t9ziPLoq5hUFlZBMNoMak3ipycxeeJgdbHx_XJKjJm3s7Cl71WqXenKgLz5Ex8dVYUquQGXjDnW1eImR32QDmu1s3NmzUHfA-_E0hMKP8y5BFNKY6BpL5qnD_kc6MDfmvOH8qBvLGCBzG0L3G8rMb1vyfNQaQXLNfrmJlxWN21oaZrLfmXJ0-QSepV2kZTfoSWklh4Ggk2gbjrU_s8bry3iWwgjgsv9bNhrNIOKDYHD8RwLc97RgnbZVlX1aJAmdI1jA3_bEybvMI47mAtURwzyQZ-4pH1DpwkxgzvDsDpLs11vfHgoBnDsxyB6hqZqLY2WbhbpGHQ3uHstiEo5y0Glzz3D4vn_8G7PtPX8Q30Rm0yQ9t1Wlveqf4tTssS1qhwTHtA9ZQrAfzLlIoXoodkqXNm6XSz5itCkAPXKUX_la5hWsoTxj5Cu8QQ4vWl6WXhAm2y_jsApW2dh9aGfZtwENgmyb6mahbdkA4cUMoLA82AVq8bcyxfVqqATU1qWqmMeEHB_PHXuUeLp4C-rsIpy2bzpNw55fNCuLoCPxENeyreJsSa9Z4sBhzkUjxHH3kze0EOi0tJAkDoNWf5oX9FI3jk0wkxFd-95mH7lk08FfhP21IM3eZZ7_BaeL6fNam9yh7I0A1LanLVE7pJ1xAMmdhyfYYCzzNNYyrdnkKcx9o39Xqa3GNnR4Ql6IGkBEeRJdaL5PD5VHYxs5_UgPRIvu_zF6nXEYGOXo6VV8uTkv-sUV-5Q2DEbJ4DiB69-akTmf-5QpWMPQi4WbdKTXA4_dMAteC0kaDs0ANL0mut0wsch4fvu14pXujzzA3GyOMko9qyt-QSDAcupVbuZHVBUVeHyZEt1MsEkbJMSLuED1cStbHG9QfwlDSVqK7PbWwAd068KaBiSZz1vLjkiLbx4QfXFVeYRWzYHrHyYkHdyU_ON2kyDTvs3lBu0LjGaD069ypnCNBdJSijBPdjo-tfxH8jh1dbGDB6iiSeXteN8t1RghyniSQq4o19aBCo7ucJaiNgEnj4JSqBkV_DdLZjbAPRj24iikPm0GzmZmtoJE3OtePo3v0k1364ERayWlTRlD",
+        "summary": []
+      },
+      {
+        "id": "msg_07774c7e31901db9006b2ebf3db62087d1bb11d5d150013c1b",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 1126,
+                "start_index": 993,
+                "title": "PowerPoint Presentation",
+                "url": "https://nvca.org/wp-content/uploads/2024/12/NVCA-Darden-Congressional-Briefing-2024-12-17.pdf?utm_source=openai#page=32"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1897,
+                "start_index": 1763,
+                "title": "sizing the market. How it is conducted will vary based on the investor, the VC firm, and especially the investment opportunity.",
+                "url": "https://www.hkdca.com/wp-content/uploads/2024/04/doing-diligence-well-in-venture-investing.pdf?utm_source=openai#page=7"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2910,
+                "start_index": 2785,
+                "title": "MGT 846  Class II Firm Structure",
+                "url": "https://city.yale.edu/sites/default/files/2022-05/Intro%20to%20Venture-Slides.pdf?utm_source=openai#page=8"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 5090,
+                "start_index": 4996,
+                "title": "USA LAW AND PRACTICE",
+                "url": "https://chambers.com/downloads/gpg/1218/028_usa.pdf?utm_source=openai#page=8"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 9559,
+                "start_index": 9446,
+                "title": "Direct Investment Deal Lifecycle Process | DFDF",
+                "url": "https://dfdf.vc/insights/a-guide-to-our-direct-investments-deal-lifecycle-process/?utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "Venture capital firms evaluate startups by asking two big questions:\n\n1. **Can this company become very large?**\n2. **Can our fund make a venture-scale return if we invest now?**\n\nBecause most VC-backed startups fail or return modestly, VCs usually need a small number of investments to return a large portion—or all—of the fund.\n\n## 1. Initial screening: “Is this even a fit?”\n\nBefore deep diligence, a VC checks whether the startup matches the fund’s mandate:\n\n- **Stage:** pre-seed, seed, Series A, growth, etc.\n- **Sector:** AI, fintech, biotech, SaaS, climate, consumer, etc.\n- **Geography**\n- **Check size:** whether the firm can write the amount needed\n- **Ownership target:** whether the round allows them to buy enough of the company\n- **Conflict with existing portfolio companies**\n- **Potential return size**\n\nA typical VC process moves from sourcing, screening, diligence, investment committee approval, term-sheet negotiation, closing, post-investment support, and eventual exit. ([nvca.org](https://nvca.org/wp-content/uploads/2024/12/NVCA-Darden-Congressional-Briefing-2024-12-17.pdf?utm_source=openai#page=32))\n\n## 2. Core evaluation criteria\n\n### A. Founding team\n\nFor early-stage startups, the team is often the most important factor. VCs look for:\n\n- Founder-market fit\n- Technical or domain expertise\n- Speed of execution\n- Ability to recruit talent\n- Resilience and coachability\n- Sales ability\n- Integrity and reference checks\n\nAt very early stages, there may be little revenue or product data, so investors rely heavily on founder quality, market insight, and early signals. One diligence report noted that founders are cited by VCs as one of the most important investment factors, especially when companies are pre-revenue or pre-product. ([hkdca.com](https://www.hkdca.com/wp-content/uploads/2024/04/doing-diligence-well-in-venture-investing.pdf?utm_source=openai#page=7))\n\n### B. Market size\n\nVCs prefer startups addressing very large markets because they need the possibility of outsized outcomes.\n\nThey ask:\n\n- Is this a multibillion-dollar market?\n- Is it growing?\n- Why now?\n- Is there a structural change creating opportunity?\n- Could this company become a category leader?\n\nA startup in a small market may be a good business but still unattractive to VC if it cannot plausibly become large enough.\n\n### C. Product and technology\n\nVCs evaluate whether the product is meaningfully better than alternatives.\n\nThey consider:\n\n- Is the product 10x better, cheaper, faster, or easier?\n- Is there technical differentiation?\n- Is there intellectual property or proprietary data?\n- Is the product hard to copy?\n- Is the technology feasible?\n\nFor technical companies, diligence may include expert interviews, product reviews, IP checks, and technical validation. ([city.yale.edu](https://city.yale.edu/sites/default/files/2022-05/Intro%20to%20Venture-Slides.pdf?utm_source=openai#page=8))\n\n### D. Traction\n\nThe later the stage, the more VCs expect hard evidence.\n\nExamples of traction include:\n\n- Revenue growth\n- Customer retention\n- Usage growth\n- Paid pilots\n- Enterprise contracts\n- Waitlists\n- Developer adoption\n- Strong engagement\n- Repeat purchases\n- Low churn\n- High net revenue retention\n\nAt seed, traction may be mostly qualitative. At Series A and beyond, VCs usually expect stronger metrics.\n\n### E. Business model and unit economics\n\nVCs want to know whether the company can eventually become highly profitable, even if it is losing money today.\n\nThey examine:\n\n- Gross margin\n- Customer acquisition cost, or CAC\n- Customer lifetime value, or LTV\n- Payback period\n- Pricing power\n- Sales efficiency\n- Churn\n- Expansion revenue\n- Contribution margin\n\nFor SaaS companies, for example, VCs may look at ARR growth, net revenue retention, gross margin, burn multiple, and sales efficiency.\n\n### F. Competitive landscape\n\nVCs ask:\n\n- Who else is solving this problem?\n- Why will this startup win?\n- Are incumbents likely to copy it?\n- Does the startup have distribution advantages?\n- Are there network effects, data moats, switching costs, brand, or regulatory barriers?\n\nA startup does not need zero competitors. In fact, no competition can signal that the market is not real. But the startup needs a credible wedge and path to leadership.\n\n### G. Financial plan and burn\n\nVCs look at:\n\n- Current cash balance\n- Monthly burn rate\n- Runway\n- Hiring plan\n- Revenue forecast\n- Capital needed to reach the next milestone\n- Future financing needs\n\nThey usually want the round to give the startup enough runway—often 18–24 months—to hit milestones that justify the next financing round.\n\n### H. Legal, cap table, and governance\n\nDiligence also includes practical checks:\n\n- Corporate formation\n- IP ownership\n- Founder equity vesting\n- Employee option pool\n- Existing investor rights\n- Customer contracts\n- Regulatory issues\n- Litigation\n- Debt or SAFEs/notes\n- Cap table complexity\n\nLegal diligence tends to be lighter at the earliest stages and deeper in later rounds. ([chambers.com](https://chambers.com/downloads/gpg/1218/028_usa.pdf?utm_source=openai#page=8))\n\n---\n\n# 3. How VCs decide whether the investment can return the fund\n\nVCs usually think in terms of **fund math**.\n\nSuppose a VC has a **$200 million fund**. A single investment that returns $20 million is nice, but it only returns 10% of the fund. The VC is often looking for companies that could return **$100 million, $200 million, or more** to the fund.\n\nThat means they ask:\n\n- Could this company become worth $1 billion+?\n- What ownership can we get?\n- How much dilution will happen in future rounds?\n- What is the likely exit value?\n- What is the probability of success?\n- Does this investment have the potential to return a meaningful portion of the fund?\n\nExample:\n\n- VC invests **$5 million**\n- Gets **10% ownership**\n- Diluted over time to **6%**\n- Company exits for **$1 billion**\n- VC receives **$60 million**\n\nThat is a **12x return** on the $5 million investment. For a $200 million fund, that returns 30% of the fund—not enough by itself, but meaningful.\n\n---\n\n# 4. How VCs decide how much to invest\n\nThe amount a VC invests is not random. It is usually driven by several factors.\n\n## A. The startup’s financing need\n\nThe company estimates how much capital it needs to reach the next value-creating milestone.\n\nFor example:\n\n- Build product\n- Hire engineering team\n- Prove customer demand\n- Reach $1M ARR\n- Expand sales team\n- Complete clinical trial\n- Launch in new market\n\nIf the startup burns $300,000 per month and wants 18 months of runway, it may need at least:\n\n**$300,000 × 18 = $5.4 million**\n\nAdd some buffer, and the round might be $6–7 million.\n\n## B. Target ownership\n\nVCs often have ownership targets. A seed fund may want 5–10%. A Series A lead may want 15–25%. Growth investors may accept less ownership if the company is more mature.\n\nThe basic formula is:\n\n**Ownership = Investment ÷ Post-money valuation**\n\nAnd:\n\n**Post-money valuation = Pre-money valuation + New investment**\n\nExample:\n\n- Pre-money valuation: **$20 million**\n- New investment: **$5 million**\n- Post-money valuation: **$25 million**\n- VC ownership: **$5M ÷ $25M = 20%**\n\nIf the VC wants 20% ownership and the agreed post-money valuation is $25 million, it needs to invest $5 million.\n\n## C. Valuation\n\nValuation determines how much ownership the investor receives.\n\nVCs may use:\n\n- Comparable company valuations\n- Recent funding rounds in the sector\n- Revenue multiples\n- Growth rate comparisons\n- Quality of team and market\n- Competitive round dynamics\n- Venture return modeling\n- Expected exit value discounted by risk and dilution\n\nAt early stages, valuation is often more art than science because there may be little revenue. At later stages, financial metrics matter more.\n\n## D. Fund size and check-size discipline\n\nA VC’s fund size heavily influences investment size.\n\nExample:\n\n- A $30 million seed fund might write $500k–$2M checks.\n- A $300 million Series A fund might write $5M–$15M checks.\n- A $2 billion growth fund might write $25M–$100M+ checks.\n\nVCs also reserve capital for follow-on investments. If a fund invests $5 million initially, it may reserve another $5–10 million to maintain ownership in future rounds.\n\n## E. Lead vs. follow investor role\n\nA **lead investor** usually:\n\n- Sets valuation\n- Negotiates the term sheet\n- Performs deeper diligence\n- Takes a board seat\n- Writes the largest check\n\nA **follow-on investor** may invest a smaller amount under the lead’s terms.\n\n## F. Round construction\n\nThe startup and lead investor decide how much total money to raise and how much room to leave for other investors.\n\nExample Series A round:\n\n- Total round: **$12 million**\n- Lead VC: **$8 million**\n- Existing investors: **$2 million**\n- Strategic angels/new funds: **$2 million**\n\nThe lead wants enough ownership and influence, but the company may want a diversified investor base.\n\n---\n\n# 5. Investment committee decision\n\nAfter diligence, the deal team prepares an investment memo. This usually covers:\n\n- Company overview\n- Market thesis\n- Product\n- Team\n- Traction\n- Competition\n- Financials\n- Risks\n- Valuation\n- Proposed investment amount\n- Expected ownership\n- Return scenarios\n- Exit possibilities\n- Deal terms\n\nThe investment committee then debates whether to approve the deal. Common questions include: Why this company? Why now? Why this team? What could go wrong? How big can the outcome be? How much should we own? ([dfdf.vc](https://dfdf.vc/insights/a-guide-to-our-direct-investments-deal-lifecycle-process/?utm_source=openai))\n\n---\n\n# 6. Common reasons VCs pass\n\nVCs may reject a startup because:\n\n- Market is too small\n- Team lacks relevant experience\n- Product is not differentiated\n- Weak customer demand\n- Poor retention or unit economics\n- Valuation is too high\n- Fund cannot get enough ownership\n- Startup is outside the fund’s thesis\n- Cap table is messy\n- Growth is not fast enough\n- Too much regulatory, technical, or execution risk\n- Exit potential is not large enough\n\nImportantly, a VC pass does not always mean the company is bad. It may just not fit that fund’s strategy or return requirements.\n\n---\n\n# Simple example\n\nA startup is raising a Series A.\n\n- Revenue: $1.5M ARR\n- Growth: 15% month-over-month\n- Market: large\n- Gross margin: 80%\n- Burn: $400k/month\n- Desired runway: 24 months\n- Capital needed: about $10M\n- VC target ownership: 20%\n\nThe VC and company agree on:\n\n- Pre-money valuation: **$40M**\n- Investment: **$10M**\n- Post-money valuation: **$50M**\n- VC ownership: **20%**\n\nThe VC invests because it believes:\n\n- The company could become worth $1B+\n- Its 20% stake may dilute to perhaps 10–12%\n- A $1B exit could return $100M–$120M\n- That outcome is meaningful for the fund\n\n---\n\n## Bottom line\n\nVCs evaluate startups by combining **qualitative judgment**—team, market, product, timing—with **quantitative analysis**—valuation, ownership, dilution, burn, revenue growth, and return potential.\n\nThey decide how much to invest based on:\n\n1. How much money the startup needs  \n2. The valuation  \n3. The ownership the VC wants  \n4. The fund’s check-size strategy  \n5. Follow-on reserve planning  \n6. Expected return relative to fund size  \n\nIn short: **VCs invest when they believe the startup has a credible path to becoming very large and when the deal structure gives their fund a chance to earn an outsized return.**"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 8561,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 2725,
+      "output_tokens_details": {
+        "reasoning_tokens": 147
+      },
+      "total_tokens": 11286
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

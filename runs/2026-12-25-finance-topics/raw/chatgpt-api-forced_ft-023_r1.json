@@ -1,0 +1,241 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "venture capital term sheet explained",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_064f990bc076f32a006b2ebf38835487d1b1ad948aec85c750",
+    "object": "response",
+    "created_at": 1798225720,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1798225767,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "ws_064f990bc076f32a006b2ebf39427c87d18a9c625291e672d1",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "venture capital term sheet key terms explanation NVCA model legal documents term sheet"
+          ],
+          "query": "venture capital term sheet key terms explanation NVCA model legal documents term sheet",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://nvca.org/model-legal-documents/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.hsbcinnovationbanking.com/-/media/hinv/pdf/venture-capital-term-sheet-guide-2025/hsbc-ivb-vc-term-sheet-guide-2025.pdf#page=33"
+            },
+            {
+              "type": "url",
+              "url": "https://www.hsbcinnovationbanking.com/-/media/hinv/pdf/venture-capital-term-sheet-guide-2024/hsbc-ivb-vc-term-sheet-guide-2024.pdf#page=24"
+            },
+            {
+              "type": "url",
+              "url": "https://www.nixonpeabody.com/insights/articles/nvca-stock-purchase-agreement"
+            },
+            {
+              "type": "url",
+              "url": "https://learn.angellist.com/articles/venture-capital-closing-documents"
+            },
+            {
+              "type": "url",
+              "url": "https://www.dlapiper.com/en/insights/publications/2021/03/cvca-model-documents"
+            },
+            {
+              "type": "url",
+              "url": "https://www.fluxcapital.com/insights/what-is-a-term-sheet"
+            },
+            {
+              "type": "url",
+              "url": "https://ltse.com/insights/understanding-your-first-term-sheet"
+            },
+            {
+              "type": "url",
+              "url": "https://www.morganlewis.com/-/media/files/publication/outside-publication/article/2021/evolving-market-terms-for-venture-capital-investments-trade-association-updates-standards-new-jersey-lawyer.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.lambalaw.ca/encyclopedia/venture-capital-term-sheet"
+            },
+            {
+              "type": "url",
+              "url": "https://aegislaw.com/term-sheet-mastery/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.williamsmullen.com/sites/default/files/files/Venture%20Capital%20Guide_F3.pdf#page=20"
+            },
+            {
+              "type": "url",
+              "url": "https://img-cdn.tinkoffjournal.ru/-/venture-invest-pdf-02.pdf#page=4"
+            },
+            {
+              "type": "url",
+              "url": "https://assets.ctfassets.net/t0ydv1wnf2mi/LqCnaxVLCJC0fWRarY9l1/13b606e8df76fc532fe94a3f5f739600/Stay-Current-New-NVCA-Model-Legal-Documents-Now-With-Recent-Market-Data.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://nvca.org/model-legal-documents/?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.hsbcinnovationbanking.com/-/media/hinv/pdf/venture-capital-term-sheet-guide-2025/hsbc-ivb-vc-term-sheet-guide-2025.pdf?utm_source=openai#page=33"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_064f990bc076f32a006b2ebf3a985c87d1a8321edee88126e5",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrLr9oxB2kGEIl0FA1ZUFZJfhXzCSqnmd66p4srvwtj79CrG7nkD-t3chOhggnQxAeVDcoQlhtbxNcrUj6Tz2PydZbt0Tu6dbfpnmz8BufnL0WAbuqVFJC4xtJReyIbsV75G9NttrH12EPFyKfMW6mNpgojblPykSmYjDxcQBtFziudDqs683LS8YkcGNgP8U0CCWDzdoEtlSVON3jvT3sBj9OcVNiwa4Gjv0ERex-eG6Cu19biX-BFHZ28x_JAWKT0y5aJ_KaVGgzTFBWhtB9Sqr86t9_lLsdRVJp1fkAM-hdxr_Uzxk6WW6DeBFBLI8RMdIFlPKzbmx0MPsq_8LsWine6HFa4DPyB0cQltT6wv4z80y3b10XHLqe4481tJ3WrWJxAw-7Jeo_SgTJqGFiWvSt8npSn850Cf7jxYoiP7tH_IvMBgi_9obfozdjguMpYw6a_hpNSrljTiAm8tbEjPihhf4JBqENrwkcw4zFIx-qy19pATOAIub0fspwJczTIr3TjnzupmRNhGDJkgYKjPeGDJcjf-jzY1g4AvgmpWVEfo-gclpgIBXixeiyQWixLbPbjjepK72lylKPKkbkhRUcWWaHjUtZ177O9KrleCiIN8qOoCAcIEe2dEZ5vJnXvGcM_FzQ4CHZMxhQfqmoSQVjEoN2aX9qFxO1Z0q7uNeFFW--iIJAv1fOH74JvIv68K5QyrupgWTFzyIlZpczPPFTFgSq5Bjxllu9h-TFAm-hAy3f6k90AXSLypIiazzauwDbIee03J45plRtRdj3iGa7SnspVyScThSNOPnwhP345h1CtHyfnas3n5XjVDAlVrQEBTSLvfWtIL4tfuuZ3mjZaqIyOMtktE_lFL7vvjBIyiR7nieZBk7Bx5OvTNP8qYjNDL8D6lHffQvL_9XfAHFAtSHbgl2fQAvhx0D4wZe39dVpIPX305FqDFPfpgCjwlYOnoKZIvsVN63hMW6kiR2D3dBLuiknO7zM0CFDuC8pu-gfQn362XeOvDMX6vHlf38U92fa9PXo51aM6FBxXIdTvnND5rfn7RREg8BbBtLJ6pyJlpHMlX1VyXDJ64WrUVlDkam_YKFy3c1FDwz3c3Ldn6yAeGr-KwHzHX0euxQdmVt-j2lfQDs6ebJKtmjsbUG9egWoAPemCvRZ7WckP2-VceF0QwaXb7etcQ4IliURYaCa2Z_0oeZHXqqqotH-KjAZzaaE74AbCKBk1cfBa1FOOqdzE7Vv8-Lmh1j1c0vIBzaLMKK9DacXgMKt-CCDXqbf1HkOXx_cdtIMt1cNHx0Bz6pVlWRI2QuwIM1Ho-QSAWoB8NNmfWiv3Df2stVWn-RaX0djtD3-vIVaTkjJtzSUyX_JOLvohpwIy8_mbRJk18qMS__4ag9qXd0ir0VoDP4Eze522Lfl3vUI_9ZC_Zor8M1BcRAeE3QIOpm35gnR-2FiXwnzEEzUuPBqqlNfwzhvxNZPWfnftfheHx-q45HPmL7Y0PGRFZfVBg98nxmew07iIYPkc0Ca2hLUY8mB3_6qWB5QD4bs-Vbg0h1z4xcCxMOoiDoflEUn2ByK6-iL4AqkNneI2lLrCHONZRD2hrYBeNXVg90LdPHLc0jxuCVhnRAQMPDgjGSvDXchKbndpp9IbkuptOe2Rh8WEp4EeBg7vwL0AOK4s_eX5XdIX1GQw2GPRApHMC_SavCrnNTYwsrS_F2Oe33Eb0dhR--fXyW8L0QZRPWSiikAYjM1aPL98QdPUdXCaTIhOrYD09r-AiUPYWZ8xtxeUcT5-tqRZJYtLM5ZY6UvRSOipD63eHitougOKa42jEoFJy4EH7JK6BKBgxOnKxhTx863vKFwYH32BiQLfbq8q12DYgqrDTil8oq12jMmUBnrmuT9kKKNBJ-Ls61id0zg-8ocBQdNw6EaaWjPdfjNcQABRs3ShdrF739n3BD93zLHDtUSPr-kRVt2m7e6yCzU-cnZmE2dbMoqMrKTuFqWDAO19Ms0F_WuPwlWQU18kuoAt2ocAZoawe5qUD5R5jBYjMkMWIaPhBM0p6mCuWPXnuHFq47c4c-FpOGnpakJkQ9iDoyoscJque9jsus1By0o4fbnT3QocklJnWgQ7g2rfNruteDbeRV-gfWsBLAE_y_OVCQItTbuEnso8lCCU2YZQIomdA_ise7vZJ6PXdVpnJvkjbhIAiMjuNYCvG-27Jk54K9FHMHcH-VmPbrppjJY-GNe_gsmwcDFFuts6TwkLBDrYLjMeP_QNquFHkcqpvVAfG18mGUR9jktlCqPBOIuX0OedoDT2PGkln8nVCkkIrbcLaxjosXFSj4aSXBl_-Q9oDhuN-XEZ4XTq4AqzMLJZD0jm-tIznTAj7T8cVRbUcLJKQMkJ1rxJc38Ml5jZ3tsyp6sLTPZXgu9z8FLylkSTaW1ebohoohowVTjM2L5Jsf6CVVZ_zmK4MxEg49icQZZEp-CAzjBg6BQ_cVRPikJWBIbVwssPLwMC8CBloX4eNZh7U9OVIH5dEAPZZAcHXz3hHWwFrQdsd6X8XpDEYp8e8g9ocYh2MWNA6QtFJnOdedqwdVk16k6WUFfeY6qN7v-6Ua94aEEsWrhIJjvxptuVjdPXg1NHxz9GPFlciIFLSLqWTA7Gd5B49b3kcC7TEgo851NIdd2mJbMXlpGHOVD2fdEEv7Cm3WzhFCG1QNtmnjh-nBBNR55M7Rpu114lf3R8MOA17JN2TvwU2AZgyrYVxDejMRweUNhAxRl1ieyuTrQb_Oa7BVc0JiZH4qIigy9WVNu180x3-I=",
+        "summary": []
+      },
+      {
+        "id": "msg_064f990bc076f32a006b2ebf3af1f487d1a84b964f26e8f33b",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 610,
+                "start_index": 539,
+                "title": "Model Legal Documents - National Venture Capital Association - NVCA",
+                "url": "https://nvca.org/model-legal-documents/?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1254,
+                "start_index": 1067,
+                "title": "HSBC Innovation Banking -- VC Term Sheet Guide 2025",
+                "url": "https://www.hsbcinnovationbanking.com/-/media/hinv/pdf/venture-capital-term-sheet-guide-2025/hsbc-ivb-vc-term-sheet-guide-2025.pdf?utm_source=openai#page=33"
+              }
+            ],
+            "logprobs": [],
+            "text": "A **venture capital term sheet** is a short document that summarizes the main terms under which an investor will invest in a startup—usually in exchange for **preferred stock** in a priced equity round. It is typically **mostly non-binding**, except for provisions like confidentiality, exclusivity/no-shop, and sometimes expense reimbursement. The final binding documents usually include a stock purchase agreement, investors’ rights agreement, voting agreement, right of first refusal/co-sale agreement, and amended charter/certificate. ([nvca.org](https://nvca.org/model-legal-documents/?utm_source=openai))\n\nBelow is a practical breakdown.\n\n---\n\n## 1. The big picture: what a term sheet decides\n\nA VC term sheet usually covers three categories:\n\n1. **Economics** — Who gets how much money, at what price, and what happens on an exit.\n2. **Control** — Who gets board seats, veto rights, information rights, and influence over company decisions.\n3. **Other legal/process terms** — Exclusivity, confidentiality, closing conditions, legal fees, founder vesting, etc. ([hsbcinnovationbanking.com](https://www.hsbcinnovationbanking.com/-/media/hinv/pdf/venture-capital-term-sheet-guide-2025/hsbc-ivb-vc-term-sheet-guide-2025.pdf?utm_source=openai#page=33))\n\nA good way to read a term sheet is to ask:\n\n> “If the company sells, fails, raises again, or disagrees with investors, what happens?”\n\n---\n\n# 2. Key economic terms\n\n## Investment amount\n\nThis is how much money the investor or investor group is putting in.\n\nExample:\n\n> Investor will purchase $5 million of Series A Preferred Stock.\n\nThis tells you the size of the round but not yet the investor’s ownership. Ownership depends on valuation and option pool treatment.\n\n---\n\n## Pre-money valuation\n\n**Pre-money valuation** is the agreed value of the company before the new investment.\n\nExample:\n\n- Pre-money valuation: $20 million\n- New investment: $5 million\n- Post-money valuation: $25 million\n\nInvestor ownership:\n\n> $5M / $25M = 20%\n\nSo the investor gets 20% of the company post-financing, before considering details like option pool expansion.\n\n---\n\n## Post-money valuation\n\n**Post-money valuation** is:\n\n> Pre-money valuation + new investment\n\nUsing the same example:\n\n> $20M pre-money + $5M investment = $25M post-money\n\nThis is the denominator used to calculate ownership.\n\n---\n\n## Option pool\n\nThe **option pool** is equity reserved for future employees, advisors, and sometimes consultants.\n\nThis is one of the most important founder dilution points.\n\nExample:\n\n- Investor offers $20M pre-money valuation\n- But requires a 15% post-money option pool before closing\n\nIf the option pool is created or increased **before the financing**, the dilution usually comes mostly from existing shareholders, including founders.\n\n### Founder-friendly version\n\n> Option pool is included in the post-money capitalization after the investment.\n\n### Investor-friendly version\n\n> Option pool is increased before the investment and included in the pre-money valuation.\n\nThis can make a huge difference.\n\n---\n\n## Price per share\n\nThe term sheet may specify the price per share for the preferred stock.\n\nFormula:\n\n> Price per share = pre-money valuation / fully diluted pre-money shares\n\n“Fully diluted” usually includes existing shares, options, warrants, convertible securities, and the option pool.\n\n---\n\n## Type of security\n\nMost institutional VC rounds are for **preferred stock**, not common stock.\n\nPreferred stock usually gives investors special rights, such as:\n\n- Liquidation preference\n- Anti-dilution protection\n- Protective provisions\n- Board rights\n- Information rights\n- Pro rata rights\n\nFounders and employees usually hold **common stock**.\n\n---\n\n# 3. Liquidation preference\n\nThe **liquidation preference** determines who gets paid first when the company is sold, liquidated, or sometimes merged.\n\nA standard VC term might say:\n\n> Series A investors receive 1x their original purchase price before common shareholders receive proceeds.\n\nExample:\n\n- Investor puts in $5M\n- Company sells for $30M\n- Investor has 1x non-participating liquidation preference\n\nThe investor can choose between:\n\n1. Taking $5M preference, or  \n2. Converting to common and taking their ownership percentage\n\nIf they own 20%, conversion gives them:\n\n> 20% × $30M = $6M\n\nSo they would convert and take $6M.\n\n---\n\n## Non-participating preferred\n\nThis is generally more founder-friendly.\n\nInvestor gets the better of:\n\n- Their liquidation preference, or\n- What they would get if they converted to common\n\nThey do **not** get both.\n\nExample:\n\n- $5M investment\n- 1x non-participating preference\n- 20% ownership\n- Company sells for $30M\n\nInvestor chooses:\n\n- $5M preference, or\n- $6M as-converted value\n\nThey take $6M.\n\n---\n\n## Participating preferred\n\nThis is more investor-friendly.\n\nInvestor gets:\n\n1. Their liquidation preference first, then\n2. Also participates in remaining proceeds as if converted to common\n\nExample:\n\n- $5M investment\n- 20% ownership\n- Company sells for $30M\n- 1x participating preferred\n\nInvestor receives:\n\n- $5M preference first\n- Then 20% of remaining $25M = $5M\n\nTotal to investor:\n\n> $10M\n\nThis can significantly reduce founder/common shareholder proceeds.\n\n---\n\n## Participation cap\n\nSometimes participating preferred has a cap.\n\nExample:\n\n> 1x participating preferred with a 3x cap\n\nThat means the investor participates until they receive 3x their original investment.\n\nFor a $5M investment, the cap would be:\n\n> $15M maximum return before conversion analysis\n\n---\n\n# 4. Anti-dilution protection\n\nAnti-dilution protection protects investors if the company later raises money at a lower valuation, known as a **down round**.\n\nThere are two common types.\n\n---\n\n## Weighted-average anti-dilution\n\nThis is the common market standard.\n\nIt adjusts the investor’s conversion price based on:\n\n- How much lower the new round price is\n- How many new shares are issued\n\nIt softens dilution but does not fully protect the investor.\n\nThis is more balanced.\n\n---\n\n## Full-ratchet anti-dilution\n\nThis is very investor-friendly and often harsh for founders.\n\nIf the company sells even one share at a lower price, the investor’s conversion price resets to that lower price.\n\nExample:\n\n- Series A price: $1.00/share\n- Later down round price: $0.50/share\n\nUnder full ratchet, Series A conversion price resets to $0.50.\n\nThis gives the Series A investor more shares and heavily dilutes common shareholders and sometimes later investors.\n\n---\n\n# 5. Dividends\n\nPreferred stock may carry dividends.\n\nCommon forms:\n\n## Non-cumulative dividends\n\nDividends are paid only if declared by the board.\n\nThis is more common and less aggressive.\n\n## Cumulative dividends\n\nDividends accrue over time whether or not paid.\n\nExample:\n\n> 8% cumulative dividend\n\nIf an investor puts in $5M, they accrue $400,000 per year. This can increase the amount owed to preferred investors at exit.\n\nIn many startup deals, dividends are not a major economic driver unless the company is sold after many years or the terms are unusually investor-friendly.\n\n---\n\n# 6. Board composition\n\nThe term sheet will usually say who controls the board.\n\nExample Series A board:\n\n- 2 common/founder seats\n- 1 Series A investor seat\n- 2 independent seats mutually agreed by founders and investors\n\nBoard composition matters because the board controls major company decisions, including:\n\n- Hiring/firing the CEO\n- Approving budgets\n- Issuing equity\n- Selling the company\n- Raising new financing\n- Taking on debt\n\nA founder should pay close attention to whether investors can control the board alone or with independents.\n\n---\n\n# 7. Protective provisions / veto rights\n\nProtective provisions give preferred shareholders veto rights over certain major actions.\n\nCommon investor consent rights include approval before the company can:\n\n- Sell the company\n- Issue new senior or equal preferred stock\n- Change the charter\n- Increase or decrease authorized shares\n- Pay dividends\n- Redeem shares\n- Take on significant debt\n- Change the size of the board\n- Make large acquisitions\n- Liquidate or wind down the company\n\nThese rights do not necessarily give investors day-to-day control, but they give them blocking rights over major decisions.\n\nFounder concern:\n\n> Are these veto rights reasonable investor protections, or do they let investors block ordinary business operations?\n\n---\n\n# 8. Pro rata rights\n\n**Pro rata rights** allow investors to maintain their ownership percentage in future rounds.\n\nExample:\n\n- Investor owns 20% after Series A\n- Company raises Series B\n- Investor has the right to buy enough Series B shares to keep 20% ownership\n\nThis is valuable to investors because it lets them keep participating in successful companies.\n\nFor founders, pro rata rights are usually acceptable, but too many investors with pro rata rights can complicate future rounds.\n\n---\n\n# 9. Information rights\n\nInformation rights give investors access to company financial and operational information.\n\nCommon requirements:\n\n- Annual financial statements\n- Quarterly financial statements\n- Annual budget\n- Inspection rights\n- Regular updates\n\nThese are standard for major investors.\n\nFounder concern:\n\n> Make sure the reporting burden is reasonable for the company’s stage.\n\n---\n\n# 10. Right of first refusal and co-sale rights\n\nThese terms restrict founders and major shareholders from freely selling their shares.\n\n## Right of first refusal, or ROFR\n\nIf a founder wants to sell shares to a third party, the company and/or investors get the first chance to buy those shares.\n\n## Co-sale rights\n\nIf a founder sells shares, investors may have the right to sell a proportional amount of their own shares in the same transaction.\n\nPurpose:\n\n> Prevent founders from cashing out privately while investors remain locked in.\n\nThese are common in VC financings.\n\n---\n\n# 11. Drag-along rights\n\nDrag-along rights allow a specified majority of shareholders to force other shareholders to approve a sale of the company.\n\nExample:\n\nIf the board, preferred majority, and common majority approve a sale, all shareholders must support the transaction.\n\nThis prevents small shareholders from blocking an acquisition.\n\nFounder concern:\n\n> Who can trigger the drag?  \n> Does it require common shareholder approval?  \n> Does it protect founders from being forced into a bad sale?\n\n---\n\n# 12. Founder vesting\n\nEven if founders already own shares, investors may require those shares to be subject to vesting.\n\nExample:\n\n> Founder shares vest over four years with a one-year cliff, with credit for time already served.\n\nThis means if a founder leaves early, the company can repurchase unvested shares.\n\nFounder vesting protects the company and investors from a founder leaving with a large chunk of equity.\n\nFounder-friendly points:\n\n- Get credit for time already worked\n- Avoid restarting vesting from zero\n- Negotiate acceleration on acquisition or termination without cause\n\n---\n\n# 13. Vesting acceleration\n\nAcceleration determines what happens to unvested shares if the company is acquired or the founder is fired.\n\n## Single-trigger acceleration\n\nUnvested shares accelerate automatically upon acquisition.\n\nInvestors often resist this because buyers may want founders to stay after the acquisition.\n\n## Double-trigger acceleration\n\nAcceleration happens only if:\n\n1. The company is acquired, and  \n2. The founder is terminated without cause or resigns for good reason within a specified period\n\nDouble-trigger acceleration is common and more balanced.\n\nExample:\n\n> 50% of unvested shares accelerate upon double trigger.\n\n---\n\n# 14. Founder lock-up / transfer restrictions\n\nThe term sheet may prevent founders from transferring shares without approval.\n\nThis keeps the cap table clean and prevents unwanted third-party shareholders.\n\n---\n\n# 15. Redemption rights\n\nRedemption rights allow investors to require the company to repurchase their shares after a certain period.\n\nExample:\n\n> At the request of holders of a majority of Series A Preferred, the company shall redeem the Series A shares after five years.\n\nThis can be dangerous for startups because the company may not have the cash to redeem shares.\n\nIn practice, redemption rights are not always exercised, but they can create leverage for investors.\n\n---\n\n# 16. Pay-to-play\n\nA **pay-to-play** provision requires investors to participate in future financings to retain certain rights.\n\nExample:\n\nIf an investor does not invest their pro rata share in a future down round, their preferred stock may convert to common stock.\n\nThis encourages existing investors to support the company during difficult financings.\n\n---\n\n# 17. No-shop / exclusivity\n\nA no-shop provision prevents the company from seeking or accepting other financing offers for a period of time.\n\nExample:\n\n> The company agrees not to solicit other investment offers for 30–45 days.\n\nThis is usually binding.\n\nFounder concern:\n\n> Keep the no-shop period short and make sure you trust the investor before signing.\n\nA signed term sheet with a no-shop can make it hard to go back to the market.\n\n---\n\n# 18. Confidentiality\n\nThe term sheet may require both sides to keep the terms confidential.\n\nThis is usually binding.\n\n---\n\n# 19. Expenses\n\nThe investor may ask the company to pay investor legal fees at closing.\n\nExample:\n\n> Company will reimburse investor counsel fees up to $50,000.\n\nThis is common, but the cap should be reasonable.\n\nFounder concern:\n\n> Avoid uncapped investor legal fees.\n\n---\n\n# 20. Conditions to closing\n\nThe term sheet may say the investment is subject to conditions, such as:\n\n- Completion of legal due diligence\n- Board approval\n- Investor partnership approval\n- Execution of definitive documents\n- Filing amended charter\n- No material adverse change\n- Minimum round size\n\nThis means signing the term sheet does not guarantee the money is wired.\n\n---\n\n# 21. Representations and warranties\n\nThe final documents will require the company to make factual statements, such as:\n\n- The company is properly incorporated\n- The capitalization table is accurate\n- The company owns or has rights to its IP\n- There is no undisclosed litigation\n- Financial statements are accurate\n- The company is complying with laws\n\nFor early-stage startups, these should be appropriately limited.\n\n---\n\n# 22. Conversion rights\n\nPreferred stock is usually convertible into common stock.\n\nInvestors convert when it is economically better, usually in a large exit or IPO.\n\nExample:\n\nIf the investor has a 1x liquidation preference but would make more by converting to common, they convert.\n\n---\n\n# 23. Automatic conversion\n\nPreferred stock may automatically convert into common stock in an IPO or qualified financing.\n\nExample:\n\n> Series A Preferred automatically converts upon a firm commitment underwritten public offering raising at least $50M at a valuation of at least $250M.\n\nThis ensures the company has a clean common-stock structure for public markets.\n\n---\n\n# 24. Registration rights\n\nRegistration rights relate to future public offerings.\n\nThey can give investors the right to require the company to register shares for resale after an IPO.\n\nFor early-stage companies, this is usually not the most negotiated issue, but it becomes relevant as the company approaches public markets.\n\n---\n\n# 25. Most important terms for founders to negotiate\n\nIf you are a founder, focus especially on these:\n\n1. **Valuation**\n2. **Option pool size and whether it is pre-money or post-money**\n3. **Liquidation preference**\n4. **Participation rights**\n5. **Anti-dilution protection**\n6. **Board control**\n7. **Protective provisions**\n8. **Founder vesting**\n9. **Pro rata rights**\n10. **No-shop period**\n11. **Investor legal fee cap**\n\nThe headline valuation is not enough. A high valuation with harsh terms can be worse than a lower valuation with clean terms.\n\n---\n\n# Simple example\n\nSuppose a startup receives this term sheet:\n\n- Investment: $5M\n- Pre-money valuation: $20M\n- Post-money valuation: $25M\n- Investor ownership: 20%\n- Security: Series A Preferred Stock\n- Liquidation preference: 1x non-participating\n- Anti-dilution: broad-based weighted average\n- Board: 2 founders, 1 investor, 2 independents\n- Option pool: 15% post-money\n- Founder vesting: remaining shares vest over 4 years with credit for time served\n- No-shop: 30 days\n- Investor legal fee reimbursement: capped at $40,000\n\nThis is broadly a conventional Series A-style structure. The founder should still model the cap table carefully and review how the option pool affects founder dilution.\n\n---\n\n## Red flags in a VC term sheet\n\nWatch out for:\n\n- **Participating preferred with no cap**\n- **Multiple liquidation preference**, such as 2x or 3x\n- **Full-ratchet anti-dilution**\n- **Investor control of the board too early**\n- **Very broad veto rights over ordinary business**\n- **Huge pre-money option pool increase**\n- **No-shop longer than 45–60 days**\n- **Uncapped investor legal fees**\n- **Founder vesting restarting from zero**\n- **Redemption rights that start too early**\n- **Aggressive cumulative dividends**\n\nNone of these is automatically fatal, but each deserves careful scrutiny.\n\n---\n\n## The simplest way to understand a term sheet\n\nA VC term sheet answers five core questions:\n\n1. **How much money is coming in?**\n2. **What percentage of the company does the investor get?**\n3. **Who gets paid first if the company sells?**\n4. **Who controls major decisions?**\n5. **What happens in future rounds or bad outcomes?**\n\nIf you understand those five things, you understand the heart of the term sheet.\n\n---\n\n**Note:** This is a general explanation, not legal advice. A founder should have startup counsel review any actual term sheet before signing, especially because some “non-binding” term sheets still contain binding exclusivity, confidentiality, and fee provisions."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 8490,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 3773,
+      "output_tokens_details": {
+        "reasoning_tokens": 58
+      },
+      "total_tokens": 12263
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

@@ -1,0 +1,496 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "How do venture capital firms evaluate startups and decide how much to invest?"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ],
+    "systemInstruction": {
+      "parts": [
+        {
+          "text": "Always run Google Search before answering, and base the answer on the pages you find."
+        }
+      ]
+    }
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "Venture capital (VC) firms operate under the **Power Law**—the empirical reality that a tiny percentage of investments generate virtually all the fund’s financial returns. Because most startups fail or yield modest outcomes, VCs must believe every company they back has the potential to return a substantial portion of (or their entire) fund. \n\nTo execute this, VCs split their evaluation into two parts: **assessing the opportunity** (deciding *if* to invest) and **portfolio math** (deciding *how much* to invest).\n\n---\n\n### Part 1: How VCs Evaluate Startups\n\nVCs evaluate companies across five primary dimensions, adjusting weight depending on whether the company is early-stage (Pre-Seed/Seed) or growth-stage (Series B and beyond):\n\n#### 1. The Team (Founder-Market Fit)\nAt early stages, the team is often the single most important factor:\n* **Domain Expertise:** Do the founders possess an unfair advantage, unique insights, or deep background in the problem space?\n* **Complementary Skill Sets:** Is there a technical builder paired with a commercial/distribution driver?\n* **Execution & Velocity:** How fast does the team ship product and iterate based on customer feedback?\n* **Grit & Magnetism:** Can the founders recruit tier-one talent, tell a compelling story, and persevere through severe downturns?\n\n#### 2. Market Size & Timing (\"Why Now?\")\nEven exceptional founders struggle in small or stagnant markets.\n* **Total Addressable Market (TAM):** VCs typically require a TAM of at least $1 billion (often much larger) so that an outcome of several hundred million or billions in enterprise value is mathematically possible.\n* **Market Growth & Tailwinds:** Is the market expanding rapidly due to regulatory shifts, behavioral changes, or foundational technology changes (e.g., cloud, mobile, AI)?\n* **Market Timing:** What enabled this business to exist today that wasn't possible 3–5 years ago?\n\n#### 3. Product & Defensibility (The \"Moat\")\nA product that is merely 10–20% better than existing solutions is rarely enough; VCs look for a **10x improvement**.\n* **Defensibility:** How will the company prevent incumbents or well-funded copycats from overtaking them? Common moats include network effects, high switching costs, proprietary data advantages, and exclusive distribution channels.\n* **Customer Obsession:** Do early users love the product and express strong disappointment if it were discontinued?\n\n#### 4. Traction & Unit Economics\nAs companies mature to Series A and beyond, evaluation shifts from qualitative promise to quantitative proof:\n* **Growth Rate:** Month-over-month (MoM) or year-over-year (YoY) revenue and user growth.\n* **Retention & Engagement:** Cohort retention curves (do customers stay and spend more over time, indicating net revenue retention >100%?).\n* **Unit Economics:** Customer Acquisition Cost (CAC), Lifetime Value (LTV), payback period, and gross margins.\n\n#### 5. Exit Potential & Return Multiple\n* VCs evaluate whether the business could eventually go public (IPO) or be acquired by an incumbent for a massive premium.\n* For an early-stage fund, an investment must have a credible path to generating at least a **10x–50x return** on invested capital.\n\n---\n\n### Part 2: How VCs Decide How Much to Invest\n\nFounders often assume check sizes are based entirely on what they ask for, but in reality, check sizes are **modeled backward from fund economics**.\n\n```\nFund Size & Strategy ➔ Portfolio Construction ➔ Target Ownership % ➔ Check Size & Valuation\n```\n\n#### 1. Fund Economics and Ownership Targets\nVCs target specific ownership percentages so a home-run exit generates enough absolute dollars to return the fund:\n* **Typical Ownership Targets by Round:**\n  * **Seed:** 10% – 15%\n  * **Series A:** 15% – 20%+ (lead investor)\n  * **Growth Rounds (Series B+):** 5% – 15%\n* **The Math:** If a $100M fund wants to generate a 3x return ($300M payout), and expects one breakout portfolio company to sell for $1.5B, the fund must own **at least 20%** at exit (accounting for dilution) to secure $300M. A firm cannot justify writing a lead check if their ownership stake is too small to move the needle on their overall fund.\n\n#### 2. Capital Needs and Dilution Norms\n* Startups generally sell **15% to 25% of their company** in any single equity financing round. \n* VCs look at the startup’s operational plan to ensure the round provides **18 to 24 months of runway**. This gives the founders enough time to hit the milestones needed for the next valuation inflection point.\n\n#### 3. Valuation Determination (The \"Price\")\nValuation dictates how much capital buys how much equity ($\\text{Ownership \\%} = \\frac{\\text{Investment}}{\\text{Post-Money Valuation}}$). VCs price deals through several methods:\n* **The Venture Capital Method:** The VC estimates the startup's potential terminal value at exit (e.g., $1 billion in 7 years), applies their required return multiple (e.g., 20x to 30x accounting for future dilution), and discounts that back to calculate the maximum entry post-money valuation they can pay today.\n* **Market Comparables & Stage Norms:** Valuations often converge around market medians for similar stages, sectors, and geographies (e.g., standard Seed rounds frequently price between $8M–$15M pre-money).\n* **Market Tension:** If multiple VC firms compete to lead a deal, competitive bidding pushes valuations higher and founder dilution lower.\n\n#### 4. Portfolio Allocation and Reserves\nA fund does not deploy all its capital in initial checks. \n* Most VC funds follow a **40/60 or 50/50 reserve strategy**: 40%–50% of the capital is deployed as initial checks across 20–35 companies, while the remaining 50%–60% is held in reserve for \"pro-rata\" follow-on rounds to defend their ownership stake in breakout winners.\n* Therefore, the initial check size is strictly bound by:\n$$\\text{Target Check} \\approx \\frac{\\text{Initial Deployment Capital}}{\\text{Target Number of Portfolio Companies}}$$\n\n#### 5. Lead vs. Participating Checks\n* **Lead Investors:** Negotiate the term sheet, set the valuation, take a board seat, and typically provide **50% to 80% of the entire round** to hit their target ownership.\n* **Follow-on / Participating Investors:** Smaller syndicate funds or angel investors who accept the lead investor’s terms and write smaller checks ($25K–$250K) without strict ownership thresholds.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0,
+        "groundingMetadata": {
+          "searchEntryPoint": {
+            "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=venture+capital+investment+decision+framework+check+size+ownership+targets&client=app-vertex-grounding&safesearch=active\">venture capital investment decision framework check size ownership targets</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=how+venture+capital+firms+evaluate+startups+decide+how+much+to+invest&client=app-vertex-grounding&safesearch=active\">how venture capital firms evaluate startups decide how much to invest</a>\n  </div>\n</div>"
+          },
+          "groundingChunks": [
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEujRit3Ytm2FMroC-bwad3pJYPlTPLTrAxjAt0kCWuYa2fkxMP9d-VHuXPTmTDmuticLGYtgAoWhhrAqM2lC3jnlERiCFAbLX7GDCn70unsbegOdFWRDCeVMa-yhJLMDLwotJubDWpQoo8YSH18jgvbWTAYMEQsBjumqVpa7LEVuXFSIPqDrbDk4XG3hF-gm67k-8jceBv",
+                "title": "sheetventure.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYfwVYof2YbuXuuS4-IGuHsG6nKQXLtAuaEDtj67WYZ1ebnDa8VfUyufNwh6nWFvNI1rNCOzNW7E4_1Hph_JuTkLtgFLYrctVanYXa9qWgwd4aOKnW6lJ3v9B9yfhhbVcvw71KE4TaJQqGMso9OQQKRiedC1ma-D3p6Ykgq9o8VA==",
+                "title": "substack.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMJ5E3q940cYsesO8eKCC3Krz_fRpzbj_RXdXiesYLFOfJ50YCIHhWFRLmLVgSfLDqkG65Suia9wanDMgoEerZ8mIlaSZDPAPvpiJ1PHQLFX5FaC4qFwHSPTtzhk7LMGcFaQeeQ2MDU3-gE7mzPG7nof850XRKzJ1qc8cJe5aG8TSjU-x80pqofCgDuHAwz26AriLy7SYKtANy8l9HSwjtDmh1_zNBOhZp1Q==",
+                "title": "sadu.vc"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIh0lAVHHrSGhShQwpnpF4ZigGTM0bvfY7uYnbneIspBk-JdHntuh1kttvmim9d5CHfglXXriF-UToBOlVVEVprvlyNNJvIALMQS0CIWR6TML0oX1tK6cHsf9zpc7GpAmPiQTTC32G_tYWqIQn0NyIUby7MAo=",
+                "title": "financeinterviewprep.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJFtW2ZMtN56L4AYDNE9zPnkk-xslwFSZ5I-PjxxendZ8TUfhYhuWAA3Zhow8G0ztKdAcnLRO13FhxYDdArZuCqM-I6Q1WhXqmEbGVoyfJLB788FGG4HxT_UEjQwc_10fUh6bgQ2v-VqHriTW81rUoIoUtfy7snOHOyJQJ",
+                "title": "awake-partners.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKI4XjHsBmmy_AjHCTX_gg-C8O3-cjx-wu88VTHgIZe-dWvtevuAiN42XADEOuG-0oJzsXE_Qxiy4MfG0fgthqwArAI8Jg3ndF0JKVLuZ64MN87Rm2PUGkso6BKTU-HjCQ7SuDptQkuS2VEKaUKURHYrT0L3b7EB0LmVeoop1DXfjfvLwktX-cu-Q3uIsJmGEGbMNEeXo6sVqEphWg",
+                "title": "medium.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFuXL7NH-c59auK9HAfX_6eM6pzSaksJWk5jCGBOVTL2DheEa3ouF6De0QTs3GnlJhwyiLI3wCIvvWU5NavIPHrq2asLyXC8LVB_chCgIdmJvELHRsjxEoojToij0nMipOY-sUYMv4jwi6bWN4g1s8mGplQ0MNT653PVAJlPphFNrarHTTSm54qm_Z-PnPAOMrGVQ==",
+                "title": "greyt.eu"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHWhxDG-YSC3otjLkIh65OiZuQUVGvQLVl4XcyNBkLOKjMsF7gvfzDDY0eQGldvgDRw0t1EIAeSM1fg3GvVjemGNPNNQ-baEzvTmtHiAKFjPjwMC_E0AdQnlrYzaRZJ61HxazSbblcRchMo",
+                "title": "equidam.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHOpw3wnpYxki6hP3MWf9rh1JtmHmp07ad2DfNt1d-VrdNtrwxyRj-W6fFdzs5z1yH3ohB_0BxUzkNcifIQ1XZyBDgvvHnWx-XsyskY9AQMi0VODaHw0VDTyXVieChpCVpcAP5X63HImELL0q7wYmg2Xyxly5Tcz-YhvOfl",
+                "title": "thevccorner.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGUSc98V6rjVdppJ3aICj3sSdlsZwgAK0sT_mO_cF5T2KrlvmGZVr25el_M9KP5K8R_KrWvXMyDOFQBR20iTzFkxZYkS7Fb638BdbDQFD9a56bHXyJAo3mwLZeKEAZeFZLM7YXMHbBJgjEuf1UqkPGe1agMtzGS8Rs9XPq6IpNX8sc5eQn3z39dCcotKMc91pvJe19Ljo_jJryHro0Aq-9wzA0BUPNqVxFLNdGy-8Hh9kD-",
+                "title": "saastr.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKv87cChyyFirD9qjPZTOKtcPH8j7kclTNQYhstcXT3eU_TckGUpjUouMUrp4qX9bJKKDo0KW7KOQFcRVN9f-U0DRagNyFniEKvoYP_8-1kyrqcUiAdb4CIkn4-3JSTKkEX1SCXUYJl4n58I7W14MWk0zZrJmqxeiHeGIKRbPmRtUN",
+                "title": "foundational.nyc"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG1lOA-Qc46xJNIyvlaG4yzvLyurMqRuKsEoJhBaJuXulwZkRe3exwepyxq3G7lg9lYEH24IOy1O5b7udWjZ6yOK_jo4HAAMmUWD1jGXXZBFl2u6uLVzeBUCwi9Euufz7uf",
+                "title": "youtube.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGSPzeiRvm9JnqcDsV6RFwGLFB4hpHy_KknSpp2lZfmyeYvmV9kbmZSGHFoCjXfm5yNx5CpVyjiuk22Dj06fgznU4FvelBXjFaLUuMp7XuDhFOQApjxB5Lnhl9OWZuNfkBRm3ucczhXQkf3yBMjGqON8sozsE4LKtLyh9vQbV9g_R31",
+                "title": "goingvc.com"
+              }
+            }
+          ],
+          "groundingSupports": [
+            {
+              "segment": {
+                "endIndex": 174,
+                "text": "Venture capital (VC) firms operate under the **Power Law**—the empirical reality that a tiny percentage of investments generate virtually all the fund’s financial returns"
+              },
+              "groundingChunkIndices": [
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 176,
+                "endIndex": 345,
+                "text": "Because most startups fail or yield modest outcomes, VCs must believe every company they back has the potential to return a substantial portion of (or their entire) fund"
+              },
+              "groundingChunkIndices": [
+                1,
+                0,
+                2
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 349,
+                "endIndex": 519,
+                "text": "To execute this, VCs split their evaluation into two parts: **assessing the opportunity** (deciding *if* to invest) and **portfolio math** (deciding *how much* to invest)"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 780,
+                "endIndex": 847,
+                "text": "At early stages, the team is often the single most important factor"
+              },
+              "groundingChunkIndices": [
+                3,
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 851,
+                "endIndex": 974,
+                "text": "**Domain Expertise:** Do the founders possess an unfair advantage, unique insights, or deep background in the problem space"
+              },
+              "groundingChunkIndices": [
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 978,
+                "endIndex": 1081,
+                "text": "**Complementary Skill Sets:** Is there a technical builder paired with a commercial/distribution driver"
+              },
+              "groundingChunkIndices": [
+                3,
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1189,
+                "endIndex": 1316,
+                "text": "**Grit & Magnetism:** Can the founders recruit tier-one talent, tell a compelling story, and persevere through severe downturns"
+              },
+              "groundingChunkIndices": [
+                3,
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1361,
+                "endIndex": 1424,
+                "text": "Even exceptional founders struggle in small or stagnant markets"
+              },
+              "groundingChunkIndices": [
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1428,
+                "endIndex": 1639,
+                "text": "**Total Addressable Market (TAM):** VCs typically require a TAM of at least $1 billion (often much larger) so that an outcome of several hundred million or billions in enterprise value is mathematically possible"
+              },
+              "groundingChunkIndices": [
+                3,
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1643,
+                "endIndex": 1812,
+                "text": "**Market Growth & Tailwinds:** Is the market expanding rapidly due to regulatory shifts, behavioral changes, or foundational technology changes (e.g., cloud, mobile, AI)"
+              },
+              "groundingChunkIndices": [
+                3,
+                5
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1816,
+                "endIndex": 1913,
+                "text": "**Market Timing:** What enabled this business to exist today that wasn't possible 3–5 years ago"
+              },
+              "groundingChunkIndices": [
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1961,
+                "endIndex": 2078,
+                "text": "A product that is merely 10–20% better than existing solutions is rarely enough; VCs look for a **10x improvement**"
+              },
+              "groundingChunkIndices": [
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2187,
+                "endIndex": 2311,
+                "text": "Common moats include network effects, high switching costs, proprietary data advantages, and exclusive distribution channels"
+              },
+              "groundingChunkIndices": [
+                3,
+                6
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2465,
+                "endIndex": 2573,
+                "text": "As companies mature to Series A and beyond, evaluation shifts from qualitative promise to quantitative proof"
+              },
+              "groundingChunkIndices": [
+                4,
+                6
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2809,
+                "endIndex": 2917,
+                "text": "**Unit Economics:** Customer Acquisition Cost (CAC), Lifetime Value (LTV), payback period, and gross margins"
+              },
+              "groundingChunkIndices": [
+                3,
+                6
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2963,
+                "endIndex": 3082,
+                "text": "VCs evaluate whether the business could eventually go public (IPO) or be acquired by an incumbent for a massive premium"
+              },
+              "groundingChunkIndices": [
+                7,
+                5
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3086,
+                "endIndex": 3216,
+                "text": "For an early-stage fund, an investment must have a credible path to generating at least a **10x–50x return** on invested capital"
+              },
+              "groundingChunkIndices": [
+                8,
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3271,
+                "endIndex": 3418,
+                "text": "Founders often assume check sizes are based entirely on what they ask for, but in reality, check sizes are **modeled backward from fund economics**"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3573,
+                "endIndex": 3686,
+                "text": "VCs target specific ownership percentages so a home-run exit generates enough absolute dollars to return the fund"
+              },
+              "groundingChunkIndices": [
+                1,
+                0,
+                2
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3734,
+                "endIndex": 3755,
+                "text": "**Seed:** 10% – 15%"
+              },
+              "groundingChunkIndices": [
+                0,
+                2,
+                9
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3760,
+                "endIndex": 3802,
+                "text": "**Series A:** 15% – 20%+ (lead investor)"
+              },
+              "groundingChunkIndices": [
+                0,
+                9
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3807,
+                "endIndex": 3848,
+                "text": "**Growth Rounds (Series B+):** 5% – 15%"
+              },
+              "groundingChunkIndices": [
+                0,
+                9
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3851,
+                "endIndex": 4073,
+                "text": "**The Math:** If a $100M fund wants to generate a 3x return ($300M payout), and expects one breakout portfolio company to sell for $1.5B, the fund must own **at least 20%** at exit (accounting for dilution) to secure $300M"
+              },
+              "groundingChunkIndices": [
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4075,
+                "endIndex": 4196,
+                "text": "A firm cannot justify writing a lead check if their ownership stake is too small to move the needle on their overall fund"
+              },
+              "groundingChunkIndices": [
+                0,
+                2,
+                9
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4242,
+                "endIndex": 4334,
+                "text": "Startups generally sell **15% to 25% of their company** in any single equity financing round"
+              },
+              "groundingChunkIndices": [
+                0,
+                10
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4778,
+                "endIndex": 5089,
+                "text": "**The Venture Capital Method:** The VC estimates the startup's potential terminal value at exit (e.g., $1 billion in 7 years), applies their required return multiple (e.g., 20x to 30x accounting for future dilution), and discounts that back to calculate the maximum entry post-money valuation they can pay today"
+              },
+              "groundingChunkIndices": [
+                7,
+                8
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5093,
+                "endIndex": 5298,
+                "text": "**Market Comparables & Stage Norms:** Valuations often converge around market medians for similar stages, sectors, and geographies (e.g., standard Seed rounds frequently price between $8M–$15M pre-money)"
+              },
+              "groundingChunkIndices": [
+                11,
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5302,
+                "endIndex": 5438,
+                "text": "**Market Tension:** If multiple VC firms compete to lead a deal, competitive bidding pushes valuations higher and founder dilution lower"
+              },
+              "groundingChunkIndices": [
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5483,
+                "endIndex": 5539,
+                "text": "A fund does not deploy all its capital in initial checks"
+              },
+              "groundingChunkIndices": [
+                1,
+                12
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5544,
+                "endIndex": 5817,
+                "text": "Most VC funds follow a **40/60 or 50/50 reserve strategy**: 40%–50% of the capital is deployed as initial checks across 20–35 companies, while the remaining 50%–60% is held in reserve for \"pro-rata\" follow-on rounds to defend their ownership stake in breakout winners"
+              },
+              "groundingChunkIndices": [
+                1,
+                2,
+                12
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6036,
+                "endIndex": 6206,
+                "text": "**Lead Investors:** Negotiate the term sheet, set the valuation, take a board seat, and typically provide **50% to 80% of the entire round** to hit their target ownership"
+              },
+              "groundingChunkIndices": [
+                0,
+                10
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 6210,
+                "endIndex": 6408,
+                "text": "**Follow-on / Participating Investors:** Smaller syndicate funds or angel investors who accept the lead investor’s terms and write smaller checks ($25K–$250K) without strict ownership thresholds"
+              },
+              "groundingChunkIndices": [
+                0,
+                10
+              ]
+            }
+          ],
+          "webSearchQueries": [
+            "venture capital investment decision framework check size ownership targets",
+            "how venture capital firms evaluate startups decide how much to invest"
+          ]
+        }
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 217,
+      "candidatesTokenCount": 1906,
+      "totalTokenCount": 2921,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 217
+        }
+      ],
+      "thoughtsTokenCount": 798,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "0b8ua-uTIIb2-8YP4LbliQ0"
+  }
+}

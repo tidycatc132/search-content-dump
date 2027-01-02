@@ -1,0 +1,58 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "what is a financial statement audit"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ],
+    "systemInstruction": {
+      "parts": [
+        {
+          "text": "Always run Google Search before answering, and base the answer on the pages you find."
+        }
+      ]
+    }
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "A **financial statement audit** is an independent, objective examination of an organization’s financial records and statements. Conducted by certified external auditors (such as Certified Public Accountants, or CPAs), its primary purpose is to provide **reasonable assurance** that the financial statements are presented fairly and are free of material misstatements caused by either fraud or error.\n\n---\n\n### Key Financial Statements Examined\nAuditors evaluate the complete set of financial statements along with the accompanying notes and disclosures, including:\n* **Balance Sheet (Statement of Financial Position):** Assets, liabilities, and equity at a specific point in time.\n* **Income Statement (Profit & Loss):** Revenues, expenses, and net profit over a reporting period.\n* **Cash Flow Statement:** Inflows and outflows of cash from operating, investing, and financing activities.\n* **Statement of Shareholders’ Equity:** Changes in equity interests over time.\n* **Notes to the Financial Statements:** Detailed policies, accounting estimates, contingencies, and breakdowns of line items.\n\n---\n\n### The Audit Process\nA typical financial statement audit follows several phases:\n\n1. **Planning and Risk Assessment:**  \n   The auditor gains an understanding of the business, its industry, and the regulatory environment. They identify areas with a higher risk of material misstatement (e.g., complex revenue recognition or inventory valuation).\n\n2. **Testing Internal Controls:**  \n   Auditors evaluate the effectiveness of the company’s internal accounting controls (the systems and safeguards management uses to ensure accurate record-keeping). Strong internal controls reduce the volume of direct transaction testing needed.\n\n3. **Substantive Testing (Fieldwork):**  \n   Auditors gather evidence by:\n   * Reconciling bank statements and asking banks to confirm balances.\n   * Confirming accounts receivable balances directly with customers.\n   * Physically observing inventory counts.\n   * Reviewing vendor invoices, contracts, and supporting documentation.\n   * Assessing whether management's accounting estimates are reasonable.\n\n4. **Reporting and Issuing an Opinion:**  \n   The audit concludes with the issuance of an **Auditor’s Report**, which contains the auditor's professional opinion on the financial statements.\n\n---\n\n### Types of Audit Opinions\nThe auditor’s report will result in one of four standard conclusions:\n\n* **Unqualified Opinion (\"Clean\"):** The financial statements present fairly, in all material respects, the financial position of the company in accordance with the applicable accounting framework (e.g., US GAAP or IFRS). This is the best possible outcome.\n* **Qualified Opinion:** The financial statements are mostly fairly presented, *except* for a specific, isolated issue or a limitation in what the auditor was able to examine.\n* **Adverse Opinion:** The financial statements are materially misstated or pervasive noncompliance exists, meaning the statements as a whole cannot be relied upon.\n* **Disclaimer of Opinion:** The auditor was unable to obtain sufficient audit evidence (often due to severe scope limitations or lack of independence) and therefore cannot issue an opinion.\n\n---\n\n### Why Are Audits Important?\n* **Credibility for Stakeholders:** Investors, lenders, suppliers, and prospective buyers rely on audited statements to make informed financial decisions.\n* **Regulatory Compliance:** Publicly traded companies are legally required to file audited statements with securities regulators (such as the SEC in the United States).\n* **Loan and Covenant Requirements:** Banks and financial institutions often require audited statements before issuing loans or to monitor ongoing compliance with loan terms.\n* **Internal Accountability:** Audits encourage sound governance, detect operational weaknesses, and deter fraud.\n\n---\n\n### What an Audit Is *Not*\n* **Not an Absolute Guarantee:** An audit provides *reasonable assurance*, not absolute assurance. It relies on sampling and testing; it does not review 100% of transactions.\n* **Not a Specific Fraud Investigation:** While auditors are required to assess fraud risks, an audit is not designed to catch every small fraud or embezzlement—its focus is on misstatements that are large enough to influence the decisions of users (material misstatements).",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 24,
+      "candidatesTokenCount": 846,
+      "totalTokenCount": 1256,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 24
+        }
+      ],
+      "thoughtsTokenCount": 386,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "sb8ua9ePJ72qsOIPlZPMoAU"
+  }
+}

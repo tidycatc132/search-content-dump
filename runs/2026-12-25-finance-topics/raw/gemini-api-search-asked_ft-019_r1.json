@@ -1,0 +1,396 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "mergers and acquisitions process steps"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ],
+    "systemInstruction": {
+      "parts": [
+        {
+          "text": "Always run Google Search before answering, and base the answer on the pages you find."
+        }
+      ]
+    }
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "The Mergers and Acquisitions (M&A) process is a structured, multistep lifecycle that typically spans anywhere from **3 to 12+ months**. It is generally categorized into four primary phases: **Preparation & Sourcing**, **Preliminary Evaluation**, **Due Diligence & Deal Structuring**, and **Closing & Integration**.\n\n---\n\n### **Phase 1: Pre-Deal Strategy & Sourcing**\n\n#### 1. Define M&A Strategy & Acquisition Criteria\n* **Objective:** Align the transaction with broader corporate objectives.\n* **Activities:** Determine whether the goal is market expansion, acquiring IP/talent, vertical integration, or cost synergies. Establish target criteria, including industry, revenue/EBITDA thresholds, geographic footprint, and customer profile.\n\n#### 2. Target Sourcing & Screening\n* **Activities:** \n  * Compile a “longlist” of potential targets (or prospective buyers in a sell-side process) through industry research, network outreach, or investment bankers.\n  * Filter down to a “shortlist” of high-priority candidates that best meet the strategic criteria.\n\n#### 3. Initial Outreach & Non-Disclosure Agreement (NDA)\n* **Activities:**\n  * Initial contact is made with target executives, owners, or their advisory team.\n  * A **Confidentiality Agreement / NDA** is executed to allow the sharing of sensitive company information.\n\n---\n\n### **Phase 2: Preliminary Evaluation & Offer**\n\n#### 4. Information Exchange & Preliminary Valuation\n* **Activities:**\n  * The seller provides a **Confidential Information Memorandum (CIM)** or preliminary data pack.\n  * The buyer’s team performs preliminary financial modeling and valuation using methodologies such as Discounted Cash Flow (DCF), Comparable Company Analysis, and Precedent Transactions.\n\n#### 5. Letter of Intent (LOI) / Term Sheet\n* **Activities:**\n  * The buyer submits an **Indication of Interest (IOI)** or a formal **Letter of Intent (LOI)** (sometimes called a Term Sheet or Memorandum of Understanding).\n  * The LOI outlines key economic terms: proposed purchase price, deal structure (asset vs. stock purchase), payment terms (cash, stock, earnout), timeline, and usually an **exclusivity period** (30–90 days) during which the seller cannot negotiate with other parties.\n\n---\n\n### **Phase 3: Due Diligence & Deal Execution**\n\n#### 6. Comprehensive Due Diligence\nOnce exclusivity is secured, the buyer opens detailed investigations via a Virtual Data Room (VDR). Critical areas of review include:\n* **Financial & Accounting:** Quality of Earnings (QoE) report, working capital requirements, revenue sustainability.\n* **Legal:** Ownership history, existing litigation, customer/supplier contracts, material liabilities.\n* **Tax:** Historical compliance, liabilities, and structuring tax efficiency.\n* **Commercial & Operational:** Customer retention, competitive dynamics, supply chains.\n* **Technology & Cybersecurity:** Architecture scalability, IP ownership, technical debt.\n* **Human Resources & Culture:** Key executive retention, benefit plans, cultural fit.\n\n#### 7. Deal Structuring & Financing\n* **Activities:**\n  * Finalize the legal structure of the deal (e.g., Stock Purchase, Asset Purchase, or Statutory Merger).\n  * Secure external capital commitments if the deal involves debt (leveraged buyout/credit facilities) or equity syndication.\n\n#### 8. Drafting Definitive Legal Agreements\n* **Activities:**\n  * Corporate attorneys draft the core purchase agreement (e.g., **Stock Purchase Agreement (SPA)** or **Asset Purchase Agreement (APA)**).\n  * Heavy negotiation occurs around **Representations and Warranties (Reps & Warranties)**, indemnification limits/caps, escrows, covenants, and closing conditions.\n\n---\n\n### **Phase 4: Approvals, Closing & Integration**\n\n#### 9. Regulatory Approvals & Signing/Closing\n* **Activities:**\n  * **Regulatory & Shareholder Approval:** Antitrust clearance (e.g., Hart-Scott-Rodino / HSR in the U.S. or foreign merger control clearances) and approval from the board of directors and shareholders.\n  * **Signing vs. Closing:** In simple deals, signing and closing occur simultaneously; in complex deals requiring regulatory clearance, signing occurs first, followed by closing once conditions precedent are met.\n  * **Closing:** Funds and equity ownership are formally exchanged.\n\n#### 10. Post-Merger Integration (PMI)\n* **Objective:** Realize the anticipated synergies and avoid operational disruption.\n* **Activities:**\n  * **Day 1 Plan:** Ensure immediate continuity in payroll, email/IT systems, internal communications, and customer operations.\n  * **Long-Term Integration:** Combine IT infrastructures, consolidate overlapping administrative functions, align product roadmaps, and integrate sales teams.\n  * **Cultural Integration:** Align corporate values, leadership styles, and human resources policies to retain key talent.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0,
+        "groundingMetadata": {
+          "searchEntryPoint": {
+            "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=m%26a+deal+lifecycle+steps&client=app-vertex-grounding&safesearch=active\">m&amp;a deal lifecycle steps</a>\n<a class=\"chip\" href=\"https://www.google.com/search?q=mergers+and+acquisitions+process+steps+cfi&client=app-vertex-grounding&safesearch=active\">mergers and acquisitions process steps cfi</a>\n  </div>\n</div>"
+          },
+          "groundingChunks": [
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1ivXUll7p5ZGHAHdKWKNIZTfccNgjo9jf3SlGdbCf0YPup281kwmNNx4hrxYmYwW5zJwe49yOumnE1DKNwaKrl8i2XjjEJtEjKuSI0ZBhO1wkIMVmpCltAo-a9xXq6GElQfkpqGFzdluyLJmBmXJASnUc1-g2Q16vcDZVaBnNr3ODzFbU",
+                "title": "dfinsolutions.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtn6NaQueF3DEvQIk_VosxBsiNiSBmI9plInG515RnaXLFSDkeOa0vsMiUGQBM5nlHRuqgxjrqK0jHGp-EDzbs5LytpMtE7DsE6bno3e4NZnhvRfcHTve8ggJd6czWgp9W5DyDixmO0fCr60GkVw==",
+                "title": "mascience.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwrqgEDIe5E87oxSknKyxJvmkSbbESL6U0vSuvQqjn06OjTcG6FsuxW7W2JQasTQP6R-HXnMt8oKfW0DvUJD5YN5lB4KvU2UNsiNkvt23hDtfq7NgTqp9ZWnd_NFfV",
+                "title": "valuetize.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMik53AIVUC1t14-BwuJ1dzPHyCyKSHOcnomOaZcVXKSAjPxSiIPupgrCt52Ovm4CBYI_dWUCS8v0r4aWjacCL6ihvOFd7LLXFzF0AC37bal6KLWZTAg9_J4mAVFmbh6VC",
+                "title": "youtube.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEl6CP9ZBGg4pL-XsoAETs2ylYYz0PfEO4T3JKPDEZaZorhx60FMZAETUjOsU1lbqEvUd_5Cv0OyIFAvMYCMVnLDNuH5cvHzYJGoJZ-eACBi6ovdJGKz-iPbfk69Jfe6xe7",
+                "title": "youtube.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGA-rGAyo0f6P2063SRi9fjMSdC4rju2ILZlI2y-xAng_BbrWfc6ABzIsH-SwKtMPd80o2xeFh1uwttpkPWfVIcYy_tHRbSnNnoM8NUsLOj5JpaFy_0gpEPlK74S44sXjy2c5pYa47DAUbMCYB-lzfK52wsNvRbYQMz",
+                "title": "crowe.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtqIyP-FjzgPW0ZA-GOXf0C5Mbl-aZqzBit5ALSAVA5YXGXksbKcY1KhqUMBN_0PRiQ5C1LK_n8DaU18nurLakptkVGQZDrJMsz8KisvfNJ79tJhtdlRj72OSlW5pEgUF1",
+                "title": "youtube.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPdQmR1sNS8Z0JEu6oNma7IRFOdzbPdXwHO0VApdKJSbvhLLUlVt9WG7u1GhCDA9DXTppUmBBFGWPgf1fuV4G4FTiQEHVemsciVuQfq3nvWoxNdLbunJ091rgKmZdIjL6l3Qlp2zDJbSbprQG8DEap6xLSzpF4-mhBryKpJwJ0RlYRJ5LP",
+                "title": "capstonepartners.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQcW-D0mSfhmKolfD4jG2UEAtKQM7sKWt9KQ6tkH6npUF3p8W-vk7cSc0v7JwsWVEc7gFiohyBcSN6fLAcSyf4vrXqALf-_ig9K5a-xaTUh04MuPISJM0ep3RuAKi2VNrhGnMiuA==",
+                "title": "windhambrannon.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmJzarpTvbnVInjN-yrpCXRybc5dPz7HLbr58JicGB5qqF1UQc4wr0afjUWCv81tbbwJIcyLBI8VPDBQBSXhSWAF7Cg9lBQHXjpJ0QfQ1LvCwzpy3EBPI_QWz-OlKa6MrfCb3LLXcUndjfEh91pJt1AW3VFYgOCZvcAWAWoecNm3vsbD3OUg==",
+                "title": "wolterskluwer.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF08MXJHPodbDI1Ylebvk1Gu-xrFDMU-py8e9NhkKcKc0yHBidjyMxa380zVTIQxjpCjwvIj6gk0DpseWwr314c-PtR-Dn0wRsKY05bmLP5y9nYb3haLJaPpXgJ9A0uEp97eFiFY2Ei6WwWhCEfXXkJUmpK2_CiyUWoWvCUepeeMpj7llgrL7ptZZOyuopy3jk=",
+                "title": "corporatefinanceinstitute.com"
+              }
+            }
+          ],
+          "groundingSupports": [
+            {
+              "segment": {
+                "endIndex": 134,
+                "text": "The Mergers and Acquisitions (M&A) process is a structured, multistep lifecycle that typically spans anywhere from **3 to 12+ months**"
+              },
+              "groundingChunkIndices": [
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 136,
+                "endIndex": 313,
+                "text": "It is generally categorized into four primary phases: **Preparation & Sourcing**, **Preliminary Evaluation**, **Due Diligence & Deal Structuring**, and **Closing & Integration**"
+              },
+              "groundingChunkIndices": [
+                1,
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 421,
+                "endIndex": 491,
+                "text": "**Objective:** Align the transaction with broader corporate objectives"
+              },
+              "groundingChunkIndices": [
+                2,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 495,
+                "endIndex": 619,
+                "text": "**Activities:** Determine whether the goal is market expansion, acquiring IP/talent, vertical integration, or cost synergies"
+              },
+              "groundingChunkIndices": [
+                2,
+                4,
+                5
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 621,
+                "endIndex": 737,
+                "text": "Establish target criteria, including industry, revenue/EBITDA thresholds, geographic footprint, and customer profile"
+              },
+              "groundingChunkIndices": [
+                2
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 799,
+                "endIndex": 958,
+                "text": "Compile a “longlist” of potential targets (or prospective buyers in a sell-side process) through industry research, network outreach, or investment bankers"
+              },
+              "groundingChunkIndices": [
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 964,
+                "endIndex": 1062,
+                "text": "Filter down to a “shortlist” of high-priority candidates that best meet the strategic criteria"
+              },
+              "groundingChunkIndices": [
+                2
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1145,
+                "endIndex": 1223,
+                "text": "Initial contact is made with target executives, owners, or their advisory team"
+              },
+              "groundingChunkIndices": [
+                2,
+                5
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1229,
+                "endIndex": 1332,
+                "text": "A **Confidentiality Agreement / NDA** is executed to allow the sharing of sensitive company information"
+              },
+              "groundingChunkIndices": [
+                1,
+                6
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1464,
+                "endIndex": 1556,
+                "text": "The seller provides a **Confidential Information Memorandum (CIM)** or preliminary data pack"
+              },
+              "groundingChunkIndices": [
+                1,
+                7
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1562,
+                "endIndex": 1746,
+                "text": "The buyer’s team performs preliminary financial modeling and valuation using methodologies such as Discounted Cash Flow (DCF), Comparable Company Analysis, and Precedent Transactions"
+              },
+              "groundingChunkIndices": [
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1815,
+                "endIndex": 1970,
+                "text": "The buyer submits an **Indication of Interest (IOI)** or a formal **Letter of Intent (LOI)** (sometimes called a Term Sheet or Memorandum of Understanding)"
+              },
+              "groundingChunkIndices": [
+                1,
+                6
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1976,
+                "endIndex": 2241,
+                "text": "The LOI outlines key economic terms: proposed purchase price, deal structure (asset vs. stock purchase), payment terms (cash, stock, earnout), timeline, and usually an **exclusivity period** (30–90 days) during which the seller cannot negotiate with other parties"
+              },
+              "groundingChunkIndices": [
+                6,
+                4,
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2334,
+                "endIndex": 2432,
+                "text": "Once exclusivity is secured, the buyer opens detailed investigations via a Virtual Data Room (VDR)"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2692,
+                "endIndex": 2767,
+                "text": "**Tax:** Historical compliance, liabilities, and structuring tax efficiency"
+              },
+              "groundingChunkIndices": [
+                8
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3095,
+                "endIndex": 3195,
+                "text": "Finalize the legal structure of the deal (e.g., Stock Purchase, Asset Purchase, or Statutory Merger)"
+              },
+              "groundingChunkIndices": [
+                8,
+                6
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3201,
+                "endIndex": 3321,
+                "text": "Secure external capital commitments if the deal involves debt (leveraged buyout/credit facilities) or equity syndication"
+              },
+              "groundingChunkIndices": [
+                9
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3391,
+                "endIndex": 3525,
+                "text": "Corporate attorneys draft the core purchase agreement (e.g., **Stock Purchase Agreement (SPA)** or **Asset Purchase Agreement (APA)**)"
+              },
+              "groundingChunkIndices": [
+                10,
+                6
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3818,
+                "endIndex": 4015,
+                "text": "**Regulatory & Shareholder Approval:** Antitrust clearance (e.g., Hart-Scott-Rodino / HSR in the U.S. or foreign merger control clearances) and approval from the board of directors and shareholders"
+              },
+              "groundingChunkIndices": [
+                6,
+                4,
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4021,
+                "endIndex": 4229,
+                "text": "**Signing vs. Closing:** In simple deals, signing and closing occur simultaneously; in complex deals requiring regulatory clearance, signing occurs first, followed by closing once conditions precedent are met"
+              },
+              "groundingChunkIndices": [
+                1,
+                6,
+                0
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4235,
+                "endIndex": 4297,
+                "text": "**Closing:** Funds and equity ownership are formally exchanged"
+              },
+              "groundingChunkIndices": [
+                1,
+                6
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4341,
+                "endIndex": 4422,
+                "text": "**Objective:** Realize the anticipated synergies and avoid operational disruption"
+              },
+              "groundingChunkIndices": [
+                1,
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4574,
+                "endIndex": 4728,
+                "text": "**Long-Term Integration:** Combine IT infrastructures, consolidate overlapping administrative functions, align product roadmaps, and integrate sales teams"
+              },
+              "groundingChunkIndices": [
+                4,
+                9
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4734,
+                "endIndex": 4852,
+                "text": "**Cultural Integration:** Align corporate values, leadership styles, and human resources policies to retain key talent"
+              },
+              "groundingChunkIndices": [
+                4,
+                9
+              ]
+            }
+          ],
+          "webSearchQueries": [
+            "m&a deal lifecycle steps",
+            "mergers and acquisitions process steps cfi"
+          ]
+        }
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 369,
+      "candidatesTokenCount": 1340,
+      "totalTokenCount": 2394,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 369
+        }
+      ],
+      "thoughtsTokenCount": 685,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "yb8ua8OsIfSPjrEP09ra-QY"
+  }
+}

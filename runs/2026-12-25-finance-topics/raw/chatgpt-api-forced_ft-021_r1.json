@@ -1,0 +1,298 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "Why do so many mergers and acquisitions fail, and what do experienced dealmakers do differently?",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_063b3c30aa6782ce006b2ebf312b7087d1be92e0207a1312cb",
+    "object": "response",
+    "created_at": 1798225713,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1798225741,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "ws_063b3c30aa6782ce006b2ebf31fc8c87d1a0195e4b2826273f",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "Harvard Business Review mergers and acquisitions failure rate experienced acquirers integration due diligence",
+            "McKinsey why mergers fail M&A integration experienced dealmakers",
+            "BCG M&A success serial acquirers programmatic M&A evidence"
+          ],
+          "query": "Harvard Business Review mergers and acquisitions failure rate experienced acquirers integration due diligence",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/done-deal-why-many-large-transactions-fail-to-cross-the-finish-line"
+            },
+            {
+              "type": "url",
+              "url": "https://hbr.org/2024/05/a-better-approach-to-mergers-and-acquisitions"
+            },
+            {
+              "type": "url",
+              "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/running-a-winning-m-and-a-shop"
+            },
+            {
+              "type": "url",
+              "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/where-mergers-go-wrong"
+            },
+            {
+              "type": "url",
+              "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/tailoring-your-integration-approach-to-specific-deals"
+            },
+            {
+              "type": "url",
+              "url": "https://www.mckinsey.com/capabilities/m-and-a/our-insights/the-culture-compass-using-early-insights-to-guide-integration-planning"
+            },
+            {
+              "type": "url",
+              "url": "https://www.mckinsey.com/~/media/mckinsey/business%20functions/strategy%20and%20corporate%20finance/our%20insights/done%20deal%20why%20many%20large%20transactions%20fail%20to%20cross%20the%20finish%20line/done-deal-why-many-large-transactions-fail-to-cross-the-finish-line.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/done-deal-why-many-large-transactions-fail-to-cross-the-finish-line?trk=article-ssr-frontend-pulse_little-text-block"
+            },
+            {
+              "type": "url",
+              "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/the-organization-blog/how-to-win-at-ma"
+            },
+            {
+              "type": "url",
+              "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/habits-of-the-busiest-acquirers"
+            },
+            {
+              "type": "url",
+              "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/focusing-your-m-and-a-team-on-revenue-growth"
+            },
+            {
+              "type": "url",
+              "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/building-the-right-organization-for-mergers-and-acquisitions"
+            },
+            {
+              "type": "url",
+              "url": "https://web-assets.bcg.com/pdf-src/prod-live/ten-lessons-to-succeed-on-mergers-and-acquisitions.pdf#page=3"
+            },
+            {
+              "type": "url",
+              "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/how-the-best-acquirers-excel-at-integration"
+            },
+            {
+              "type": "url",
+              "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/done-deal-why-many-large-transactions-fail-to-cross-the-finish-line?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/running-a-winning-m-and-a-shop?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/tailoring-your-integration-approach-to-specific-deals?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.mckinsey.com/capabilities/m-and-a/our-insights/the-culture-compass-using-early-insights-to-guide-integration-planning?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/focusing-your-m-and-a-team-on-revenue-growth?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://web-assets.bcg.com/pdf-src/prod-live/ten-lessons-to-succeed-on-mergers-and-acquisitions.pdf?utm_source=openai#page=3"
+            },
+            {
+              "type": "url",
+              "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/building-the-right-organization-for-mergers-and-acquisitions?utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_063b3c30aa6782ce006b2ebf33f8e887d1aabfdaacc1fd0562",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrLr9NLNj97LBi3SPXg_u0KebmXcePTuR8gqhvuQdc3lWYQ1fquxCDZ1VJzH_Er1qqAaeBbhpyFUByKET0yMqEFDpuOsluwlUGONDMY0unaijgZYdWAXjHqieK_3ywv-DBQt2a5GnUigALQFjCdas2PitPL2I_vpAoG9mEI_HQPnjwAO9mDr6xeRWIUGhIQOf-ahNoz7fDNLEw6SMREQzstYe3FVB-sHcxlZCqjDteiHQ7A_jSVIal7YAt28LM7zkDTVWOObHpgN75tsqo3l7wwyJ3tnwglubX2pTyDEpkDjG8PkrGNvyfRmy2pIHwNDY4pnBRcO5QkvFFvfNEZ02bGHbiA_qzPsqHUh6V6XY8odbaDGTIBhZ0fUqSLgCshd5Vp1jgFi-eNcgqMX3iNFqqmMrr5fLa1MztV-TMBltqFtguBSJUuFQ51_w8UPH5tvxxIa0x6gYXHC-8hJrgx1IbkxFdInTmWyefSeqUjpohHTwWQScc9uthskTvACHl049Q7D1xppdNh9KSf79xkbxclMTuy7FnJzRHtdOjxbtz7N9Iep7kcjlXTuM076RRte9kF0VVfAnT9IH23ulyQv1cLKJPRijWgSUKkPG98SVpBqTJp0Qcfn5M8i5V7Bu-60zzyJVsNQyzbi8_eSa7NkM9z4RzBPRnz1c72GIUXaeu9GOVBZWlr6SsJPExEXECTFr7pu6Rw0AT3hglnOlnAmxxhyZ8kXBfw-mQo_JoCOi0ZsoPNvArrgfCmlfLoGThG-m8N-vsMwZn5XBDGOxJs6QnFhgMk6HdMxxGTat12GDD92rlCLQ96Zz7ryTtiLeuviYUWSPufbAY_f8hOLN8KwZI2nrZvOgEhObwuaH_eW-YY_cPvik10kgcnv59ImMiXG3TPtoBxGdND58HAM-5dqAn5HjdYDYGCDjuSL7SX7rzyKGWYvzT-GSZY4UeLCbWbYw47P7iDjoe42EGLz-koSIbOboCzuDOv0FKeNLHE4Rfq55Gc_xQJfIwR_3lJP_p-ylW8_rN4K6mt5SE0jjov9Xdd4aJCDnH48M_5t8OOMMS8kCX_fqhes33bhMJId7aLRKod71WelyCkEdE_oBoXsJdhhEFeEaMP0Grj4okEa1kZYH7ZUGdOteQtv3nq1jhjcQ2qUlVkPJQxk7Sx9RVPK1fm7SPJ7ZuzwxSgtOrP5rHlpgYOUXnrIHl1NQ2HNZMTrcTPO8JjDuRgZUFDtH9PQUPQ7AktPnjqxR80EzSDjmZXUENMVtkdC4exrD8Rhou_3Jg7iqrxjBQN7WvcRrtCdWatbxwfCj_DNLNwvPCsQb0Pu9tQTqyGQnxo6J-oE6dY4-gz23DiBuNF5epAojKXw6adnYKNw_RJTYOQpMAy0YxtEvDFW_7QeYHX1Bug11TZn7F_yvmkh-HybcvXnFgLU3weZBHnKBGD9YkxCIK3CUDP7OXrn1HZEyxBWqRH1T0Ub4jKyQmYHnFJ3r75M5_w9tKkUElXOAxnkqLjJZT-N_Rkgotrp3DUIMjvwjM-91G4zrQDUssjn4fAQ65f8qCkoyk1VvNgq8cjgs3ZGZGQ47s24LCb0lTv1XI822_ATfDqMKs2RWbOJ6JlwhErkYSXktp-fenP2HwSncRksvaVgT2iQsb2BgeVlhyH98C0LzUIIg-Zj-nyYoJdu6nd7MWri7LYvLzzirohOSYuin62ViZqyiFDKps8JZvz_4yPnSIaBGwsJLmr4vY7qdufLihE_aN0bBFSkTCgQV8Mkd6CtLbTBITESnRCVNKewXeVuLCxBhwxkyvDVqpSY5F7nB4Ku1-YANaOoyggNBfTUy5YsTsuOKfyEsOBT5LkIhD-gM1nPqkarcCQwtr1f3EqsS3_G2LDSd9USx38llY85URiRIgbtmTHGNGBm1dd8oD74-uWtjXEbdYWpLTDmKe3ndX361qr7j2C778BSmMj6WooCIZxV4tqR9YsTW37VwvFuTEX1CVEXwLJ0qfTfDOZKP3dQBoy2LOCUq65_6ClR3hD7ld3IX6epiGJ2ZKbdEoehWwXEsXvrUv0Car1auKUEIDHS1YY8Ek_BZ3EJoTVGj0oZV4SxGi-Nml-VSXZWdFHw7JyOvgInXjxze5o_eujQc2GzFQuJLwRwTBiM2PHfcajVJbUzRYYELlwm6B7ax9B6zfJHRoNqdH40w9oO1hjlHrjMExpl9dbtP3hq6MVb6QUHTh9Rw9hwlQkxiyoV25vibWIVMB5rOrzp239_hbUN_Eufk6fWX1laAP0UQjZaEgsFo94U43Gez6KZTw3mgOIxZTlnWVoJLeCLhT8CS6ipyLMXUzKCBBCW_dJ5GlCFtAMY0OhkVMK1pOv48kmkRaAisC03rJ2ml8wbkCp-jpA-DWCvPJZw8zYtMTMf9OP_gtEg20fUwG7F2pXOqYuGetO69OEQpygbVpZ7unOMghIuO-UxaY_LiFb2e6qqiwUUsC1woIvO9EMsmekYDtnA7bDn7ur9KWJapHaJE2PGiDGWYHvGWS-4T9xXNLOHjbor3XK6Z-gECfpzo4I9ZHuhvik_X08GS9ma53kBQf8hm3XqsNTtJBAtdUFgYvgc-HqZccaDGB6eGFvkbsqKe2191x3MJn6-1TsLCPGU1eOpnFD_UsD7aQd0kd4ZiXZTEyl0YbvxUwFahp1f3QYIwrxUBnrIBRwLa2NcREOMZoLtsrQY1IBZiYLVd7_Y0Fz7hmEMg4K-dr5XdTa8leHdvvbncC9yVc-BLHVBQRQUmkBIqqKHZAmZdX0aVaOB9HJE-_2jML8qYqAGks7MKARDU_rkymy8pZosoYABId3ZOJredd6Ze7DBinEnspWWPuuiXviWUSxGNKXxH-nqUrqa916DzOIT-TdBnOjL9Z9fpy0vch4QKB5Envcjr3Pf2OD0KB5yrNyJCYEChRBGEIOKcUDQ_89zcizx-XVo2gg2qntEthZqE7JnXgsRIA-w==",
+        "summary": []
+      },
+      {
+        "id": "msg_063b3c30aa6782ce006b2ebf34674c87d1ac9816fbfb27751e",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 1194,
+                "start_index": 1009,
+                "title": "Done deal? Why many large transactions fail to cross the finish line",
+                "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/done-deal-why-many-large-transactions-fail-to-cross-the-finish-line?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2444,
+                "start_index": 2296,
+                "title": "Running a winning M&A shop",
+                "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/running-a-winning-m-and-a-shop?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 3266,
+                "start_index": 3102,
+                "title": "Tailoring your integration approach to specific deals",
+                "url": "https://www.mckinsey.com/capabilities/people-and-organization/our-insights/tailoring-your-integration-approach-to-specific-deals?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 3850,
+                "start_index": 3685,
+                "title": "The culture compass: Using early insights to guide integration planning",
+                "url": "https://www.mckinsey.com/capabilities/m-and-a/our-insights/the-culture-compass-using-early-insights-to-guide-integration-planning?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 4932,
+                "start_index": 4770,
+                "title": "Focusing your M&A team on revenue growth",
+                "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/focusing-your-m-and-a-team-on-revenue-growth?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 5767,
+                "start_index": 5619,
+                "title": "Ten Lessons from 20 Years of BCG’s M&A Report | BCG",
+                "url": "https://web-assets.bcg.com/pdf-src/prod-live/ten-lessons-to-succeed-on-mergers-and-acquisitions.pdf?utm_source=openai#page=3"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 8161,
+                "start_index": 7983,
+                "title": "Building the right organization for mergers and acquisitions",
+                "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/building-the-right-organization-for-mergers-and-acquisitions?utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "Many M&A deals “fail” because the transaction is treated as the finish line, when it is really the beginning of a difficult operating transformation. The classic failure pattern is: **strategic story sounds plausible, price assumes perfect execution, diligence misses operational/cultural realities, integration starts too late, and the combined company loses focus before synergies materialize.**\n\n## Why so many M&A deals fail\n\n### 1. The deal thesis is too vague\nBad deals often start with broad claims: “scale,” “synergies,” “strategic fit,” “digital transformation,” “market access.” Those can be real, but they are not a plan. If the buyer cannot specify **exactly where value will come from, who owns it, when it will be captured, and what must not be disrupted**, the deal is already at risk.\n\nMcKinsey’s research on failed or abandoned large deals found that mismatched expectations around synergies and value creation are among the most common obstacles, along with regulatory and political issues. ([mckinsey.com](https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/done-deal-why-many-large-transactions-fail-to-cross-the-finish-line?utm_source=openai))\n\n### 2. Buyers overpay because they compete on optimism\nIn competitive auctions, the buyer that wins is often the one that believes the most aggressive synergy case. This creates the “winner’s curse”: the winning bidder may have won because it was the most optimistic, not because it was the most disciplined.\n\nExperienced buyers know that a deal can be strategically attractive and still be financially unattractive at the wrong price.\n\n### 3. Diligence focuses on the deal, not the day after\nTraditional diligence often emphasizes financials, legal risks, tax, contracts, and headline operations. Those are necessary, but insufficient. Many failures come from weak diligence on:\n\n- customer retention risk  \n- salesforce disruption  \n- technology compatibility  \n- management depth  \n- employee flight risk  \n- culture and decision-making norms  \n- true cost to integrate systems/processes  \n- whether projected synergies are actually executable  \n\nMcKinsey has argued that diligence should connect directly to the strategic rationale and integration plan, not sit as a separate checklist exercise. ([mckinsey.com](https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/running-a-winning-m-and-a-shop?utm_source=openai))\n\n### 4. Integration is either too slow, too fast, or too generic\nA common error is applying the same integration template to every deal. But a cost-synergy merger, a technology acquisition, a geographic expansion, and a talent acquisition require very different integration models.\n\nFor example, if the reason for the deal is to acquire innovation capability, full integration may destroy the very culture and talent the buyer wanted. If the deal is about eliminating duplicative costs, moving too slowly can allow value leakage. McKinsey’s research on integration emphasizes tailoring the speed, scope, and sequencing of integration to the deal rationale. ([mckinsey.com](https://www.mckinsey.com/capabilities/people-and-organization/our-insights/tailoring-your-integration-approach-to-specific-deals?utm_source=openai))\n\n### 5. Culture is dismissed as “soft”\nCulture is often treated as secondary to financial modeling, but it shows up in very hard ways: missed decisions, employee exits, customer confusion, political infighting, slow execution, and failure to capture synergies.\n\nIn a McKinsey survey of nearly 1,100 M&A leaders, 44% cited lack of cultural fit and friction between acquirer and target as top reasons integrations fail. ([mckinsey.com](https://www.mckinsey.com/capabilities/m-and-a/our-insights/the-culture-compass-using-early-insights-to-guide-integration-planning?utm_source=openai))\n\n### 6. The business loses momentum during the deal\nLarge deals consume executive attention. While leadership is negotiating, financing, announcing, closing, and integrating the transaction, competitors keep selling, customers get nervous, employees update résumés, and managers wait for clarity. A deal can look good in a model but fail because the base business deteriorates during the process.\n\n### 7. Synergies are counted before they are earned\nCost synergies are easier to model than to capture. Revenue synergies are even harder: cross-selling, pricing uplift, channel expansion, and product bundling all require behavioral change by customers and sales teams. Many buyers book the upside in the valuation but underestimate the execution difficulty.\n\nMcKinsey found that companies that achieved or exceeded revenue-synergy goals often had strong senior-leadership involvement and clear communication strategies. ([mckinsey.com](https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/focusing-your-m-and-a-team-on-revenue-growth?utm_source=openai))\n\n---\n\n## What experienced dealmakers do differently\n\n### 1. They start with a clear investment thesis\nExperienced acquirers do not ask, “Is this a good company?” They ask:\n\n- Why are we the best owner of this asset?\n- What can we do with it that others cannot?\n- What value will be created that is not already priced in?\n- What must be true for the deal to work?\n- What would make us walk away?\n\nThe best acquirers often build M&A around a repeatable strategic logic rather than opportunistic one-off deals. BCG’s long-running M&A research emphasizes that buyers need a detailed M&A strategy, clear target criteria, financial guardrails, diligence playbooks, and integration playbooks. ([web-assets.bcg.com](https://web-assets.bcg.com/pdf-src/prod-live/ten-lessons-to-succeed-on-mergers-and-acquisitions.pdf?utm_source=openai#page=3))\n\n### 2. They price risk, not just upside\nExperienced dealmakers separate three numbers:\n\n1. **Standalone value** of the target  \n2. **Value of synergies they can realistically capture**  \n3. **Maximum price they can pay while still earning an acceptable return**\n\nThey do not let the strategic appeal of the asset justify any price. They also probability-weight synergies instead of assuming every initiative lands perfectly.\n\n### 3. They make integration part of diligence\nSophisticated buyers begin integration planning before signing or closing. They identify:\n\n- Day 1 requirements  \n- leadership roles  \n- operating model changes  \n- customer communication plans  \n- employee retention risks  \n- systems dependencies  \n- synergy owners  \n- decision rights  \n- cultural friction points  \n\nIn other words, they diligence not only **what they are buying**, but **how they will own it**.\n\n### 4. They tailor the integration model to the deal type\nExperienced acquirers choose the integration approach based on the value thesis:\n\n| Deal rationale | Better integration posture |\n|---|---|\n| Cost synergies | Faster functional integration, clear synergy tracking |\n| Revenue growth | Protect customers and sales momentum; align go-to-market carefully |\n| Technology/talent acquisition | Selective integration; preserve autonomy where needed |\n| Geographic expansion | Keep local market knowledge; integrate controls and governance |\n| Transformational merger | Strong central integration office and rapid operating-model clarity |\n\nThe key is not “integrate fast” or “leave it alone.” The key is **integrate only what must be integrated to realize the deal thesis**.\n\n### 5. They put top operators, not just deal people, in charge\nBankers, lawyers, and corporate development teams can get a deal signed. Operators make it work. Experienced acquirers involve business-unit leaders, HR, IT, finance, sales, and operations early. They assign accountable owners to each synergy and track value capture after close.\n\nMcKinsey notes that strong M&A organizations connect corporate development, business units, and integration teams across the full process rather than treating M&A as a handoff from deal team to operators. ([mckinsey.com](https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/building-the-right-organization-for-mergers-and-acquisitions?utm_source=openai))\n\n### 6. They overcommunicate\nEmployees want to know: Do I have a job? Who is my boss? What changes? What stays? Customers want to know: Will service quality change? Will prices change? Will my account team change?\n\nInexperienced buyers delay answers until everything is certain. Experienced buyers communicate what they know, what they do not yet know, and when decisions will be made.\n\n### 7. They are willing to walk away\nThe best dealmakers are not defined by the deals they close; they are defined by the bad deals they avoid. They walk away when:\n\n- the price breaks the return case  \n- the diligence findings contradict the thesis  \n- regulatory risk is too high  \n- management quality is weaker than expected  \n- customer churn risk is underestimated  \n- integration would distract from more valuable priorities  \n\nDiscipline is a competitive advantage in M&A.\n\n---\n\n## The short version\n\nM&A fails when companies **buy the story but underestimate the work**. They overpay for hoped-for synergies, discover too late that integration is harder than modeled, mishandle people and culture, and lose business momentum.\n\nExperienced dealmakers do the opposite: they define the value thesis precisely, price conservatively, diligence integration risks early, tailor the integration to the deal rationale, assign real operators to capture value, communicate relentlessly, and walk away when the facts no longer support the deal."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 8662,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 1887,
+      "output_tokens_details": {
+        "reasoning_tokens": 106
+      },
+      "total_tokens": 10549
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

@@ -1,0 +1,395 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "How do financial advisory services help individuals and business owners, and how are advisors paid?"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ],
+    "systemInstruction": {
+      "parts": [
+        {
+          "text": "Always run Google Search before answering, and base the answer on the pages you find."
+        }
+      ]
+    }
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "Financial advisory services provide structured guidance to help clients build, protect, and transfer wealth. Because the financial needs of private individuals and business owners differ significantly, advisors tailor their strategies to each group.\n\n---\n\n### 1. How Financial Advisors Help Individuals\n\nFor individuals and families, an advisor’s primary role is aligning day-to-day finances with long-term lifestyle and legacy goals:\n\n* **Retirement Planning:** Modeling retirement scenarios to determine how much to save, when to retire, how to optimize Social Security benefits, and how to withdraw funds sustainably.\n* **Investment Management:** Building customized portfolios aligned with an individual's risk tolerance, time horizon, and ethical or financial preferences, while handling rebalancing and asset allocation.\n* **Tax-Efficient Strategies:** Implementing strategies such as tax-loss harvesting, Roth IRA conversions, and asset location (placing tax-inefficient assets in tax-advantaged accounts) to minimize lifetime taxes.\n* **Estate & Legacy Planning:** Working alongside estate attorneys to ensure wills, trusts, powers of attorney, and beneficiary designations protect assets and transfer wealth smoothly to heirs or charities.\n* **Risk Management:** Evaluating life, disability, and long-term care insurance needs to protect against catastrophic events.\n* **Behavioral Coaching:** Serving as an objective partner during market volatility to prevent panic selling or speculative investing.\n\n---\n\n### 2. How Financial Advisors Help Business Owners\n\nBusiness owners have complex financial lives because their personal wealth is heavily concentrated in their enterprise. Financial advisors assist owners with:\n\n* **Separating Business and Personal Wealth:** Ensuring the owner diversifies their assets so their personal financial security isn’t entirely tied to the company's performance.\n* **Exit and Succession Planning:** Helping owners prepare for the sale, transfer, or liquidation of the business. This includes pre-sale tax planning, valuation coordination, and managing the liquidity event when the business is sold.\n* **Company Retirement Plans:** Designing and managing employee benefits such as 401(k) plans, SEP-IRAs, SIMPLE IRAs, or Defined Benefit plans to help recruit/retain talent while maximizing owner tax deductions.\n* **Risk Mitigation & Key Person Protection:** Setting up funding strategies for buy-sell agreements among partners and establishing key-person life and disability insurance to protect the business if a vital executive or partner passes away or becomes disabled.\n* **Executive Compensation:** Structuring non-qualified deferred compensation (NQDC) or equity incentive plans for founders and key executives.\n\n---\n\n### 3. How Financial Advisors Are Paid\n\nAdvisors generally operate under one of three compensation models. Understanding how an advisor gets paid is crucial because it can create—or eliminate—potential conflicts of interest.\n\n#### A. Fee-Only\nFee-only advisors are paid **directly by the client** and do not receive commissions, kickbacks, or referral fees from third parties. They are typically legally bound to a **fiduciary standard**, meaning they must act in the client's best interest at all times. They usually charge in one of four ways:\n1. **Assets Under Management (AUM):** The advisor charges an annual percentage of the portfolio they manage on your behalf (typically around **0.50% to 1.50%** per year, often decreasing on larger balances).\n2. **Flat / Fixed Fee:** A one-time or project fee (often $1,500 to $10,000+) to produce a financial plan or handle a specific scenario.\n3. **Hourly Rate:** Billed by the hour (often $150 to $500/hour) for targeted consulting, review sessions, or one-off questions.\n4. **Subscription / Retainer:** An ongoing monthly or quarterly fee (e.g., $100 to $500/month) popular with younger professionals or business owners who need ongoing planning but do not have large investment portfolios to manage.\n\n#### B. Fee-Based\nIn a **fee-based** model, the advisor charges the client a fee (such as an AUM fee or planning fee), but they are **also licensed to earn commissions** on specific products they sell, such as certain mutual funds, annuities, or insurance policies. \n* *Note:* This introduces potential conflicts of interest, as an advisor might be incentivized to recommend a specific financial product that pays them an extra commission.\n\n#### C. Commission-Only\nCommission-based advisors (often brokers, insurance agents, or representatives at traditional broker-dealers) do not charge clients directly for their planning time. Instead, they are paid commissions by third-party financial institutions when you buy an investment or insurance product through them.\n* Historically, these professionals are held to a **suitability standard** (or Reg BI in the U.S.), meaning the recommended product must be appropriate for the client, though it may not necessarily be the lowest-cost or absolute best option available.\n\n---\n\n### What to Ask Before Hiring an Advisor\nWhen interviewing an advisor, always ask:\n1. *\"Are you a fiduciary 100% of the time across all services you provide me?\"*\n2. *\"Are you fee-only, fee-based, or commission-based?\"*\n3. *\"What is the total cost I will pay in actual dollars each year, including both your fees and the underlying investment/fund expenses?\"*",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0,
+        "groundingMetadata": {
+          "searchEntryPoint": {
+            "renderedContent": "<style>\n.container {\n  align-items: center;\n  border-radius: 8px;\n  display: flex;\n  font-family: Google Sans, Roboto, sans-serif;\n  font-size: 14px;\n  line-height: 20px;\n  padding: 8px 12px;\n}\n.chip {\n  display: inline-block;\n  border: solid 1px;\n  border-radius: 16px;\n  min-width: 14px;\n  padding: 5px 16px;\n  text-align: center;\n  user-select: none;\n  margin: 0 8px;\n  -webkit-tap-highlight-color: transparent;\n}\n.carousel {\n  overflow: auto;\n  scrollbar-width: none;\n  white-space: nowrap;\n  margin-right: -12px;\n}\n.headline {\n  display: flex;\n  margin-right: 4px;\n}\n.gradient-container {\n  position: relative;\n}\n.gradient {\n  position: absolute;\n  transform: translate(3px, -9px);\n  height: 36px;\n  width: 9px;\n}\n@media (prefers-color-scheme: light) {\n  .container {\n    background-color: #fafafa;\n    box-shadow: 0 0 0 1px #0000000f;\n  }\n  .headline-label {\n    color: #1f1f1f;\n  }\n  .chip {\n    background-color: #ffffff;\n    border-color: #d2d2d2;\n    color: #5e5e5e;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #f2f2f2;\n  }\n  .chip:focus {\n    background-color: #f2f2f2;\n  }\n  .chip:active {\n    background-color: #d8d8d8;\n    border-color: #b6b6b6;\n  }\n  .logo-dark {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #fafafa 15%, #fafafa00 100%);\n  }\n}\n@media (prefers-color-scheme: dark) {\n  .container {\n    background-color: #1f1f1f;\n    box-shadow: 0 0 0 1px #ffffff26;\n  }\n  .headline-label {\n    color: #fff;\n  }\n  .chip {\n    background-color: #2c2c2c;\n    border-color: #3c4043;\n    color: #fff;\n    text-decoration: none;\n  }\n  .chip:hover {\n    background-color: #353536;\n  }\n  .chip:focus {\n    background-color: #353536;\n  }\n  .chip:active {\n    background-color: #464849;\n    border-color: #53575b;\n  }\n  .logo-light {\n    display: none;\n  }\n  .gradient {\n    background: linear-gradient(90deg, #1f1f1f 15%, #1f1f1f00 100%);\n  }\n}\n</style>\n<div class=\"container\">\n  <div class=\"headline\">\n    <svg class=\"logo-light\" width=\"18\" height=\"18\" viewBox=\"9 9 35 35\" fill=\"none\" xmlns=\"http://www.w3.org/2000/svg\">\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M42.8622 27.0064C42.8622 25.7839 42.7525 24.6084 42.5487 23.4799H26.3109V30.1568H35.5897C35.1821 32.3041 33.9596 34.1222 32.1258 35.3448V39.6864H37.7213C40.9814 36.677 42.8622 32.2571 42.8622 27.0064V27.0064Z\" fill=\"#4285F4\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 43.8555C30.9659 43.8555 34.8687 42.3195 37.7213 39.6863L32.1258 35.3447C30.5898 36.3792 28.6306 37.0061 26.3109 37.0061C21.8282 37.0061 18.0195 33.9811 16.6559 29.906H10.9194V34.3573C13.7563 39.9841 19.5712 43.8555 26.3109 43.8555V43.8555Z\" fill=\"#34A853\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M16.6559 29.8904C16.3111 28.8559 16.1074 27.7588 16.1074 26.6146C16.1074 25.4704 16.3111 24.3733 16.6559 23.3388V18.8875H10.9194C9.74388 21.2072 9.06992 23.8247 9.06992 26.6146C9.06992 29.4045 9.74388 32.022 10.9194 34.3417L15.3864 30.8621L16.6559 29.8904V29.8904Z\" fill=\"#FBBC05\"/>\n      <path fill-rule=\"evenodd\" clip-rule=\"evenodd\" d=\"M26.3109 16.2386C28.85 16.2386 31.107 17.1164 32.9095 18.8091L37.8466 13.8719C34.853 11.082 30.9659 9.3736 26.3109 9.3736C19.5712 9.3736 13.7563 13.245 10.9194 18.8875L16.6559 23.3388C18.0195 19.2636 21.8282 16.2386 26.3109 16.2386V16.2386Z\" fill=\"#EA4335\"/>\n    </svg>\n    <svg class=\"logo-dark\" width=\"18\" height=\"18\" viewBox=\"0 0 48 48\" xmlns=\"http://www.w3.org/2000/svg\">\n      <circle cx=\"24\" cy=\"23\" fill=\"#FFF\" r=\"22\"/>\n      <path d=\"M33.76 34.26c2.75-2.56 4.49-6.37 4.49-11.26 0-.89-.08-1.84-.29-3H24.01v5.99h8.03c-.4 2.02-1.5 3.56-3.07 4.56v.75l3.91 2.97h.88z\" fill=\"#4285F4\"/>\n      <path d=\"M15.58 25.77A8.845 8.845 0 0 0 24 31.86c1.92 0 3.62-.46 4.97-1.31l4.79 3.71C31.14 36.7 27.65 38 24 38c-5.93 0-11.01-3.4-13.45-8.36l.17-1.01 4.06-2.85h.8z\" fill=\"#34A853\"/>\n      <path d=\"M15.59 20.21a8.864 8.864 0 0 0 0 5.58l-5.03 3.86c-.98-2-1.53-4.25-1.53-6.64 0-2.39.55-4.64 1.53-6.64l1-.22 3.81 2.98.22 1.08z\" fill=\"#FBBC05\"/>\n      <path d=\"M24 14.14c2.11 0 4.02.75 5.52 1.98l4.36-4.36C31.22 9.43 27.81 8 24 8c-5.93 0-11.01 3.4-13.45 8.36l5.03 3.85A8.86 8.86 0 0 1 24 14.14z\" fill=\"#EA4335\"/>\n    </svg>\n    <div class=\"gradient-container\"><div class=\"gradient\"></div></div>\n  </div>\n  <div class=\"carousel\">\n<a class=\"chip\" href=\"https://www.google.com/search?q=financial+advisory+services+for+individuals+and+business+owners+compensation+fee+structure&client=app-vertex-grounding&safesearch=active\">financial advisory services for individuals and business owners compensation fee structure</a>\n  </div>\n</div>"
+          },
+          "groundingChunks": [
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYxK7yXwPtmoMzJ50rSWhfQt6VE-F0IMl8k60Y8fC2E9IWdpvW_h2czOaCmwT0PR1k2yKE9zb6UFA_DlCxi7mJGSYPifCZrzTrHtqSe-YGlLiZsMlX1G9PbWEbtVIAq2bVlU4vPDmOVM3M2feCA77iCFv0rc4LMnrYXpR0Rw==",
+                "title": "myguardianresources.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFwhfaeE_1VuGBpaeYLqS-PeDSfghcf_K6g0d9OMSbFTr32a8rBWuRZtgtg9mVNASlDsAJfrAfkBs-MNeUxKF4QyMMdje05zf37s180fsBwSSsLtiex_qW8WIYGRloq7xvOXuzf54vSdT9X8bjSmovKhikInIyTbpGSb3quyClg37ZmAvfHteC1kweK8vDTEg==",
+                "title": "smartasset.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFxr2uDQHDftJ7enOk9_9rtW31aqSNAqeFvPFalGFXTLxdekREB23pznP7hTx2NaEvEpRASJBsyM5RtysDZSx57lac_7m8Ohg1UI_w_fSojuZYME9Ae47oaZ_-wGr5gDgGX-JT1zvCTvQY=",
+                "title": "inclinevest.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbFEBdwWfPOeWeI0737dq87IJLH3UpGwg3XGLuItAhTYU7jf3sFg6WUOk9mkKH2SZszK983mxIOPIB4k6q0Ksfnqq5wIEBdpcTk-J4XCvzdV6HM46ccrgh5MSEXKJtq94Xy1smTwvukKtEHb6qLI5qJ8gKQXKOqul2-CtltoLFiy0zWcC88ECu-oIeQJOFYtF1WQ==",
+                "title": "forbes.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGv4S8h86LuNstovMSjyQKZ4i_6YqFhuwjTTkNq-DFyJBC-fTcK1OFgsmXM6f6XHal3x0XFCUPdjYD5YUdi773Id0x88_rhsFaIeoonED6qAgTuosOhPGSMu-l5kXgHzocQVq8zedPaaPLMVAsWxbE3BbrZqjruEgQ2YfLN8ldqOSm9R2UJvv9MQlzX6xM=",
+                "title": "envestnet.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqa0pls7lMVaHN_z0-rikb5jlyeoIvjDCdwCQcaZ1u3l1wQQTl9zZUlEKvkPKbXb-EyEEa_joIKnzI-4YKciG4gtxrTxkmsaDsFo6Wmj8C7bmn_S5wmCE6HKLVvTsGq2zTDtD9Qs-GYLw6AlSdwfzW9axZ0PYEyDZZOD7e9Svq8jpxpW8bB5lQeemiOnzSbhc=",
+                "title": "nerdwallet.com"
+              }
+            },
+            {
+              "web": {
+                "uri": "https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF49BGGICcT0LqMSnb6jybyOYkChf8kcvbsH-_LokuvnCxjLZSgWyntH8-5SKN8wKbha4hPGyoCXtd5uBroXldG_hRFo3u-VeTl1JIc8XLS5kSRjggeOZ1MJ2ytxWZ7L7h8VvPeGzr6h0TclToWtA==",
+                "title": "wealthcarelv.com"
+              }
+            }
+          ],
+          "groundingSupports": [
+            {
+              "segment": {
+                "endIndex": 107,
+                "text": "Financial advisory services provide structured guidance to help clients build, protect, and transfer wealth"
+              },
+              "groundingChunkIndices": [
+                0,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 109,
+                "endIndex": 248,
+                "text": "Because the financial needs of private individuals and business owners differ significantly, advisors tailor their strategies to each group"
+              },
+              "groundingChunkIndices": [
+                2,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 304,
+                "endIndex": 435,
+                "text": "For individuals and families, an advisor’s primary role is aligning day-to-day finances with long-term lifestyle and legacy goals"
+              },
+              "groundingChunkIndices": [
+                0,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 440,
+                "endIndex": 621,
+                "text": "**Retirement Planning:** Modeling retirement scenarios to determine how much to save, when to retire, how to optimize Social Security benefits, and how to withdraw funds sustainably"
+              },
+              "groundingChunkIndices": [
+                0,
+                2
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 625,
+                "endIndex": 827,
+                "text": "**Investment Management:** Building customized portfolios aligned with an individual's risk tolerance, time horizon, and ethical or financial preferences, while handling rebalancing and asset allocation"
+              },
+              "groundingChunkIndices": [
+                0,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 831,
+                "endIndex": 1041,
+                "text": "**Tax-Efficient Strategies:** Implementing strategies such as tax-loss harvesting, Roth IRA conversions, and asset location (placing tax-inefficient assets in tax-advantaged accounts) to minimize lifetime taxes"
+              },
+              "groundingChunkIndices": [
+                0,
+                2
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1045,
+                "endIndex": 1249,
+                "text": "**Estate & Legacy Planning:** Working alongside estate attorneys to ensure wills, trusts, powers of attorney, and beneficiary designations protect assets and transfer wealth smoothly to heirs or charities"
+              },
+              "groundingChunkIndices": [
+                2
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1253,
+                "endIndex": 1376,
+                "text": "**Risk Management:** Evaluating life, disability, and long-term care insurance needs to protect against catastrophic events"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1380,
+                "endIndex": 1511,
+                "text": "**Behavioral Coaching:** Serving as an objective partner during market volatility to prevent panic selling or speculative investing"
+              },
+              "groundingChunkIndices": [
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1571,
+                "endIndex": 1689,
+                "text": "Business owners have complex financial lives because their personal wealth is heavily concentrated in their enterprise"
+              },
+              "groundingChunkIndices": [
+                2,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1733,
+                "endIndex": 1909,
+                "text": "**Separating Business and Personal Wealth:** Ensuring the owner diversifies their assets so their personal financial security isn’t entirely tied to the company's performance"
+              },
+              "groundingChunkIndices": [
+                2
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 1913,
+                "endIndex": 2024,
+                "text": "**Exit and Succession Planning:** Helping owners prepare for the sale, transfer, or liquidation of the business"
+              },
+              "groundingChunkIndices": [
+                2
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2026,
+                "endIndex": 2145,
+                "text": "This includes pre-sale tax planning, valuation coordination, and managing the liquidity event when the business is sold"
+              },
+              "groundingChunkIndices": [
+                2
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 2879,
+                "endIndex": 2999,
+                "text": "Understanding how an advisor gets paid is crucial because it can create—or eliminate—potential conflicts of interest"
+              },
+              "groundingChunkIndices": [
+                4,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3019,
+                "endIndex": 3151,
+                "text": "Fee-only advisors are paid **directly by the client** and do not receive commissions, kickbacks, or referral fees from third parties"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3153,
+                "endIndex": 3279,
+                "text": "They are typically legally bound to a **fiduciary standard**, meaning they must act in the client's best interest at all times"
+              },
+              "groundingChunkIndices": [
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3325,
+                "endIndex": 3528,
+                "text": "**Assets Under Management (AUM):** The advisor charges an annual percentage of the portfolio they manage on your behalf (typically around **0.50% to 1.50%** per year, often decreasing on larger balances)"
+              },
+              "groundingChunkIndices": [
+                0,
+                5
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3533,
+                "endIndex": 3665,
+                "text": "**Flat / Fixed Fee:** A one-time or project fee (often $1,500 to $10,000+) to produce a financial plan or handle a specific scenario"
+              },
+              "groundingChunkIndices": [
+                0,
+                5
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3670,
+                "endIndex": 3794,
+                "text": "**Hourly Rate:** Billed by the hour (often $150 to $500/hour) for targeted consulting, review sessions, or one-off questions"
+              },
+              "groundingChunkIndices": [
+                0,
+                5
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 3799,
+                "endIndex": 4024,
+                "text": "**Subscription / Retainer:** An ongoing monthly or quarterly fee (e.g., $100 to $500/month) popular with younger professionals or business owners who need ongoing planning but do not have large investment portfolios to manage"
+              },
+              "groundingChunkIndices": [
+                5,
+                3
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4045,
+                "endIndex": 4291,
+                "text": "In a **fee-based** model, the advisor charges the client a fee (such as an AUM fee or planning fee), but they are **also licensed to earn commissions** on specific products they sell, such as certain mutual funds, annuities, or insurance policies"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4296,
+                "endIndex": 4465,
+                "text": "*Note:* This introduces potential conflicts of interest, as an advisor might be incentivized to recommend a specific financial product that pays them an extra commission"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4492,
+                "endIndex": 4656,
+                "text": "Commission-based advisors (often brokers, insurance agents, or representatives at traditional broker-dealers) do not charge clients directly for their planning time"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 4658,
+                "endIndex": 4791,
+                "text": "Instead, they are paid commissions by third-party financial institutions when you buy an investment or insurance product through them"
+              },
+              "groundingChunkIndices": [
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5137,
+                "endIndex": 5213,
+                "text": "*\"Are you a fiduciary 100% of the time across all services you provide me?\"*"
+              },
+              "groundingChunkIndices": [
+                4
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5217,
+                "endIndex": 5270,
+                "text": "*\"Are you fee-only, fee-based, or commission-based?\"*"
+              },
+              "groundingChunkIndices": [
+                6,
+                1
+              ]
+            },
+            {
+              "segment": {
+                "startIndex": 5274,
+                "endIndex": 5410,
+                "text": "*\"What is the total cost I will pay in actual dollars each year, including both your fees and the underlying investment/fund expenses?\"*"
+              },
+              "groundingChunkIndices": [
+                0,
+                6
+              ]
+            }
+          ],
+          "webSearchQueries": [
+            "financial advisory services for individuals and business owners compensation fee structure"
+          ]
+        }
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 304,
+      "candidatesTokenCount": 1387,
+      "totalTokenCount": 2481,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 304
+        }
+      ],
+      "thoughtsTokenCount": 790,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "xL8ua_vgEaeM_PUP5LbDyQQ"
+  }
+}

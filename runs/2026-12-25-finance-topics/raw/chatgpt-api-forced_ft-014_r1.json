@@ -1,0 +1,234 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "fiduciary vs financial advisor",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_0aa78517d60f0ebf006b2ebf23333487d1862f2eb2db707e18",
+    "object": "response",
+    "created_at": 1798225699,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1798225710,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "ws_0aa78517d60f0ebf006b2ebf241ce887d18001df68a1ded631",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "SEC investor bulletin selecting an investment professional fiduciary financial advisor broker investment adviser"
+          ],
+          "query": "SEC investor bulletin selecting an investment professional fiduciary financial advisor broker investment adviser",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/401ks/check-your-401k-before-the-new-year"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/retirement-planning/the-retirement-income-gap-you-can-find-now"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-planning/essential-year-end-wealth-moves-for-uncertain-times"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/estate-planning/estate-planning-steps-every-us-expat-parent-should-take"
+            },
+            {
+              "type": "url",
+              "url": "https://moneyweek.com/investments/investment-strategy/return-of-the-60-40-portfolio"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/inheritance/discuss-inheritance-without-crushing-holiday-spirit"
+            },
+            {
+              "type": "url",
+              "url": "https://www.investor.gov/introduction-investing/getting-started/working-investment-professional/investment-advisers"
+            },
+            {
+              "type": "url",
+              "url": "https://www.investor.gov/additional-resources/spotlight/formerdirectorlorischock-directors-take/which-investment-professional-best-you"
+            },
+            {
+              "type": "url",
+              "url": "https://www.investor.gov/CRS"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/files/investor/pubs/invadvisers.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/investor-bulletin-questions-ask-when-hiring-investment-professional"
+            },
+            {
+              "type": "url",
+              "url": "https://www.investor.gov/introduction-investing/getting-started/working-investment-professional"
+            },
+            {
+              "type": "url",
+              "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-44"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/files/retail-market-for-investment-advice.pdf#page=119"
+            },
+            {
+              "type": "url",
+              "url": "https://www.investor.gov/introduction-investing/getting-started/working-investment-professional/investment-advisers?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.investor.gov/additional-resources/spotlight/formerdirectorlorischock-directors-take/which-investment-professional-best-you?utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "msg_0aa78517d60f0ebf006b2ebf256de087d1bffd07ea5b5d3f18",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 1234,
+                "start_index": 1083,
+                "title": "Investment Advisers | Investor.gov",
+                "url": "https://www.investor.gov/introduction-investing/getting-started/working-investment-professional/investment-advisers?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2860,
+                "start_index": 2690,
+                "title": "Which Investment Professional is Best for You? | Investor.gov",
+                "url": "https://www.investor.gov/additional-resources/spotlight/formerdirectorlorischock-directors-take/which-investment-professional-best-you?utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "**Short answer:** A **fiduciary** is a legal/ethical standard; a **financial advisor** is a job title. Some financial advisors are fiduciaries, but not all are fiduciaries all the time.\n\n| Term | What it means | Obligation to you |\n|---|---|---|\n| **Fiduciary** | Someone legally required to put your interests ahead of their own when giving advice | Must act in your best interest, disclose conflicts, and avoid putting their compensation ahead of your needs |\n| **Financial advisor/adviser** | Broad title for someone who helps with investments, retirement, insurance, planning, etc. | Depends on registration, license, compensation model, and whether they are acting as an investment adviser, broker, insurance agent, or multiple roles |\n\nIn the U.S., **registered investment advisers** are required to act in your best interest and not put their interests ahead of yours. Brokers and advisers can both give investment-related advice, but the SEC says you should understand the services, fees, conflicts, and whether the professional is acting as a broker or adviser at the time. ([investor.gov](https://www.investor.gov/introduction-investing/getting-started/working-investment-professional/investment-advisers?utm_source=openai))\n\n### Key difference in practice\n\nA **fiduciary advisor** should recommend what is best for you, even if it pays them less.\n\nA **non-fiduciary or commission-based advisor** may recommend products that are “suitable” or permissible but may have incentives tied to commissions, sales loads, insurance products, annuities, or proprietary funds.\n\n### Example\n\nIf you have $500,000 to invest:\n\n- A **fiduciary fee-only advisor** might recommend a low-cost diversified portfolio and charge, say, 0.75%–1% annually or a flat planning fee.\n- A **commission-based financial advisor** might recommend mutual funds, annuities, or insurance products that pay them a commission.\n- A **dual-registered advisor** may sometimes act as a fiduciary adviser and sometimes as a broker, so you need to ask which role they are acting in for each recommendation.\n\n### What to ask before hiring one\n\nAsk directly:\n\n1. **“Are you a fiduciary 100% of the time?”**\n2. **“Are you fee-only, fee-based, or commission-based?”**\n3. **“How exactly are you paid?”**\n4. **“Do you receive commissions, referral fees, revenue sharing, or incentives from products you recommend?”**\n5. **“Are you registered with the SEC, a state securities regulator, or FINRA?”**\n6. **“Can I see your Form CRS and ADV?”**\n\nThe SEC recommends checking whether an investment professional is registered and reviewing their relationship summary, which includes services, fees, conflicts, and disciplinary history. ([investor.gov](https://www.investor.gov/additional-resources/spotlight/formerdirectorlorischock-directors-take/which-investment-professional-best-you?utm_source=openai))\n\n### Best rule of thumb\n\nIf you want advice that is most clearly aligned with your interests, look for a:\n\n**Fee-only fiduciary financial planner**, ideally a **CFP® professional**, who will state in writing that they act as a fiduciary at all times.\n\nBe careful with titles. “Financial advisor,” “wealth manager,” “retirement specialist,” and similar labels do not automatically mean fiduciary."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 8535,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 726,
+      "output_tokens_details": {
+        "reasoning_tokens": 37
+      },
+      "total_tokens": 9261
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

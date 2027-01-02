@@ -1,0 +1,695 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "small business tax planning strategies",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_0dd99496388562de006b2ebf06741087d1bda69838dd940566",
+    "object": "response",
+    "created_at": 1798225670,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1798225712,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "rs_0dd99496388562de006b2ebf076c5887d1b5989b5597f5339b",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrLr8wQXT1pf-PYy7UPpWKObZPUftyM0NsnHpWR-uLKUhVoSbKEdVv6mWaqG9_obl9ylpzEs2WvrRw_JG0CRVcWuBQfltzW-wmNEpxFjcZ8aB-SV2MwXlSjAgu3CO2zHlLJVnnBbOgsKSfpiLQKG91WgahVPckcFncexgpPTmXK61_WnCiCk_5b_n6z6QpFjkooNoSUn0QLypmfiQsuSqV1vRUb_11FSMnC_owTnVunlP2GBLnTGdrkOnO5kr54CFaBDSf3peeG6zby0skfKt6obTvz2dsLqYgjWlFRA3tmya8Xz7SnzuraCRM4C-xomuZS1e6uTbP3EKVG7f9ZfhCJdi79g-G5S6ZxtzQoNpGLFj4dAqLO2d8TeNUaL00kQ8YIpEVJMatKIJrVimDIwtGGi41X_3xBhl9OMFqeEpdgrjptwRqsQF9IPFsTl7c_ZRd2P9Zf7oKQQfSPo7eUb_w7mDJyLPxD8ZErui4HubIVAhjXm3AweJRRNmWLc5mgl3XsQiFC_1soCbj32o7vOqEUdu-YLCjWfFp-UJekImWRSxpGRtm_72bizIz5dYsM4isKB25MfiskB52flGqiIfyXbsOYDwFTERJapRfnGzxYoU1aN69A3UiNYa692s1WrNjvajMtVIH1A6PMXyir-2Ne1t5frkL0PFMEfUU9UW0M_pwvSCJDWWqdSvyHPfxmLK_WwW7UiCAp2pGvHaif6s2qKlb7W2XG7_mU8mcPvnRNKYNcRqczr942z6FuxHJmiiLervj73_JhB9lR831uDt-G9NE9KGEkE-nNp3E-RwwiZtsqUBxruIoekGA3BH8VddTCEM1aGvdwESUJZVAzqBb_2OZwicS9tDQMOb64Ky0w4kYBFSqh6wUTpl_ntfPo87pSgZz6SDTtKOPQdIzByFRkCQdDQl8dDCOdMy7orvJbF6Alove-hhzgHZud5YGso01GVByjXOI_8aluigkRMfvh_5FA9EMz0kYiWJQjB2Tzcza47FyRDEGq6ROiI0mbM1LZqDUe_fvbqN4nV1nUbiIiiwUwzfX3ZucqOLDx7Ex3G69u9Zja15-IXHWxNuhtnElr74Ipt4xaH5yTOYuyA8WjfZVmSG-IXeBSslP0HKXIbUwIUPj0zsPYoLCAKU0neI6z3BPbQZsrvv4s3OVXjDFb27XBFJYN-zo125F5XVHput8gu6QmnCcLY1eivYc982oLTXQGc00K4WjiMJhARpGYFWcCWSJ_mbY0_vzGE7xQmFrgyJBKVEQQKm1exvHT-S-iIML2riuuZa0t8LZT-ihBOTD29BWbyXUxuEzBqK8lAbhdgkC074aS4-rwooXbGszi_xIbq7IfWr9O-vM3JAbEvWcP9VOZgtOGnss0yhBsnXi04-AOZKDAlTZQ0pI_2i1ockSrqQjuzGN4C8HcBZBtSOx27XbI0PGcjnETheFqMzhPvQwR0H3oV8-cG4YOi340LtYcuUt1lX9Yn-SYsOD6Erlork5C-2wdNZ3kxMncIBZILOQtUHYLdU2Yf9Goo8S4Bb6hS0keiXIaswmtc15d4fUKZqHPKbAGnMQZj-GVdxyHIeZLRhmicO3BzOyzn5P366_f7c3yzixmzQvxEmuDTeMVc1nh6peMXZUR9bn0wx82jvpnpp8zrmqDvb-jy7YbzpWQqDAywKK5wKtXGOwR8bFxbf_S7XZIh540xs1M2sshvylTD0jPP-5uJHEUgJdFN3dfGmFp1llio_Gq-HIW7gvo688VBtPJ6a02ZLJ9iTNtgQaPb9b-0bJ02TEpXozx9Q6Ukb6GVAcsEq6Jplp4nMKpYyRJqBGIenUfdcPYcUnyoxLwjYXkCxzfMwsi2pXt_4ly37YuLNHe0hOFEgGeGATdoHeqOEOhbX9Ahmu5vh6wP08kFnl6rR2tjH2EZU3Qub5c5TTVrXL82rlRZxqt4A2krx_uxHsmM6FAZ1a8DSSKkh_u6xRYFDObIrfU0hUdnTnJkLB0oPp3pen413EJEY1-TseWsLMkR4__9mnuVVDICHK1GujZM02uqphGr61GFBVNZ6KfwHv49C3zo0C9GP8_jPDhOBM5I8QUDI2Br76XEnXuPkE81qHm5PmOMwtZ6FRNHYwfODUi6vrCBU8hkHfCfFNbfBDWu74BKo2ZXam13741u_wRw9VquiQa1PZJ-d_d3d9VgqR5EG1AtOOaI7eyzdwu8d1tQ_dDbUgZ5FJRXdbniBZD8rAIWKLvo4FJBvzzF4p3n-wwHxPyfVSZT5TscF6-LxqRut4glFTfbYtbsJvs8nfUtZBi93VDt_YKzhT1CJGVOvYt7qZqltwLFcwjppK__sFX_YcbS092cKr7AUvH10peXq4Mz1ZXNBZ-Yb7ypbwSjQ2kbAiVpgSDNGvvIqOQl0ZTN-ckZYNyKHm7jGWZFPMm7KReZuthQd_NuAxzvJP4V3dQuDci_M6sI9O1lLGihj3AcSa9DzBHrF6Ao1BXX7YEaJrYOsQHe0_h_z_UIJuAYdMpxNNiz7PEQR8Y8lI5vrtupMqF-oMytDbZYYuyJF-r5Nf5MIzDjtJ6jHERh6MZhF1qdbuwh_tu8OUiJCOn-J-ftyFxVY0zNmE4aeueoNkvpntJ6783SftdKGgjMa7iL92IFq7cogzuVCdHKCx9kOF4YzjemWW-ggxEyME1qPe0lp8jkH8JA8zw0TS917LdETJpm9NRm8qijm3EpXVFEuqH477TfqKybcw6FM1ZaKv8jmSU3VjCBurEvoqpAFLFXRFO0crvsOYW3NzCOOIaU-_aRbAuurXydrJfuzpEKsaKVUJ2Nth1_QO8x9OQlfsIt0tkIY5Upbgwx2pip66ORVT7Z-LRBDxbMBLAPM=",
+        "summary": []
+      },
+      {
+        "id": "ws_0dd99496388562de006b2ebf07d35487d189f48f66e87209be",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "IRS small business tax credits deductions 2026 Section 179 standard mileage rate 2026",
+            "IRS retirement plans small business SEP SIMPLE 401(k) 2026 limits",
+            "IRS Qualified Business Income deduction QBI 2026 small business",
+            "IRS employer tax credits small business health care credit 2026"
+          ],
+          "query": "IRS small business tax credits deductions 2026 Section 179 standard mileage rate 2026",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-planning/higher-tax-bracket-considerations-for-your-first-big-year"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-planning/essential-year-end-wealth-moves-for-uncertain-times"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/401ks/check-your-401k-before-the-new-year"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/retirement-planning/kickstart-your-retirement-planning"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/601125/reasons-you-might-go-broke-in-retirement"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/new-rmd-rules"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i2106"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/irb/2026-29_irb?utm_medium=referral&utm_source=smartbills.io"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i1040sc"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p334.pdf#page=5"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits?utm_campaign=tax-smart-moves-for-high-earners-2024-guide&utm_medium=referral&utm_source=kingdoms-newsletter-fa86dc.beehiiv.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p560"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-prior/i2106--2026.pdf?utm_source=chatgpt.com#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/i1040sc.pdf?year=2026#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i1040sc?ref=blog.limewire.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/newsroom/qualified-business-income-deduction?os=io&ref=app"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/irb/2026-04_IRB?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.dol.gov/index.php/agencies/ebsa/about-ebsa/our-activities/resource-center/publications/choosing-a-retirement-solution-for-your-small-business"
+            },
+            {
+              "type": "url",
+              "url": "https://www.forden.ai/guides/small-business-tax-deductions"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0dd99496388562de006b2ebf0ae3a887d1aec420cb8cd7bda9",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrLr8wnV3SNXdkKFk3UjX6hRiT82470aXGTLS6CbMU25A2nVZ7DTDHGJ9gi4WzZCiU2KGbn4hrG3O-QavMwb-YHvNZQEjTQqE7TPVcqxeu_gV0S4p7nCaT9YqW34A_Fqs1YUjXRJWNN0EpDweGaIHeM848SkN0AW1sYc9SRicuwg5wQTYzOJdptpRberstkHiaoMBJB-b61wOTzLe-5xlG1Yb6cbW4sXd5bArliG0pTjh6S7_v_eCbXiHp9HoUP7m1ZuhscjNuMnz2u0GNoyaV5XOBI0Go0b-80X3ddn3hVQPC90yzOoM7JKJ20fqULnqwfuxFgYeZ-h-jf5Dw0GqQbiAZbrvDN3Q4u9OBLNlEiwwB3f8B60smJa2iO13WF0asU9kiocjDWWRD1WNkAHRrH2l5Kx6CwafpFr41yvrD03fEtjCwFurkG0vuh3K0Yk6uCGKYuezAGkxTnSFIM-oSj3pcKBZsFj9nuXHv3oLm4Mp5rJdOnXE8eUyIyWW67SdJDA1WCgn9fzRdx5tX37E-Ymvjkvp-06q-u56nKchmeoNz-6P0Cem9NAfjA8azUAzBZ8i-2mxf8IWsvC5TQeg1Rq5ZdSkznoFxbyftqfpZfvwVaqzIMX5Zks065uYpoAW50KUQb9qfdS53ajSUvw9Gb7hVv8fLzIvY3ReioMloqBV6hOq6Uu4waJeB_8RC85r4gBjuzyQ6Md_e2aXeyGxscLYqCjYItja3jvEqLh93LahnVhItxtuGFEbctFum308UbXgGOz9taHKnEaI_BmYatep66RxJNBxqrWkR_g-_em99l1QqGimMXnzvsbBDG7z6gE3COSQj1P7qFz3dSbbGECOQ0klwBmJPc9wA83YLXfTeKltjITHTrlc1KQBtELqsZTX2VwLohMqsPf2AJ1uLdueuZxRrE2lEY7zzmLZZu5qv8hTQmB_Ps9i_UWSsxKoqwGZZEA90bUy3m2bavKdp_XMFJXlo1FBFboGP6Fs05UFo9s1SleKlhVlgGCCxsrlL_OD6Pf34RvZEMD5hsGguXbcvQAM3b_H0Wf89ulO1SQK5RLqU9DE59U12ecQrDy75S6sGuOev4Mq5JiADaJY0LwdGA9gBi25vJGFpG7YPziPPPH4eX_-9Yh-JZGJp1S1zeuCCP-Y4eBqM81jlFP0RYW2byYiG0ZtplFRVH1UCmOgaMI29RdjvzZ-U_3WaPqCOVYzQZkOtvgs5gyOWMyKaZLRmX2cRhpQ50eOVnbJTbzy2LrCT7BBpkh39ajoNCwMQm2PCl-7EAAENy15pfoXB79kHvzc1V8IsgnovcBprQAG5vVILSqlKmzd3bRKzPHdK_6KEzUrhGvDsSSGNmf_7iMtYcarg7g7TyYoUK4zJPwiaTFpdi_3qFzcU5NAHuRveQwH98likPPmE_RMMy0JmkLK6tj3ORcLRf9RmfkGgqjZn3DsIgmbVwi1UFwINf7JxPLSS2bbuNCUPRIwAzixtg_SX8PtXhS_qCOAEprK6RPuzi4RKKMf8Vjg6ZrPjS08XFKxojiotceuXn2POuxALM_hoUtRIiRFbTb_ltZNYiWdnjNpbhrG_2LHX6fykmNeaG5Nvp0vgE_RpIscWRwQ5rdjM7cNNOems5c3wldwbcVAcAwEz2yPj5T0Vi3HfjG9VBKmJ_qMsE4QiI1pQ1fGzxKVr9jLE8W2Ygs6lTUlYsBsOWP3F6wyfdwpBu34ghW4BAYohVCQ3Z_zYomHxdh49J_9ZMHTK2IgSBhZbbzzGfuD5h5Zzb_ErTh4XJOYt1QOUIzu1JUCrZqRiVTPShq_lnrHlMDR054NOm10uYmpKGepjtiaGWH6WrSQKq_OyCVhZmT9GKWYzJcsJE7j-cjblyeniPYF25KpOSMLHaTPrIwGqwTz9ikCE_vvBMBfOglzyTEF2g4EwYH6yUPlB8mfCpPHIYO7ujCSum0mOwmdZVeuWoFZw6ecUYbdf8lN96qYoR8v1tE0-hmzmf2p7k1mmlq4G0Kkqnaq4Oy6GmmwOpG0qcpPsfEZ9bk1ZDYPTlmDX7-4NA-TFoibHwWEkUkm_2ILg1Zy0jl4ckuSz_MOCBEnlzN5XFLt6LeQy7N9Hiqx9OFlC2AL5TrcN5Mr4ImSu1i530CSC6q9sOw6fAYc_Ilj6grL71AiqrtcgHSk9aRGB-zwl5R295CCp5Jyi9ueqQq7ng4DYuKvX-iV_oxMl50t7HdYc7VcHV1Q9XWyfzm5yVqsV-9gF_28oysMFLFIMaVsCW5O8WxIfWivYM-uZqZtQKtCI7NrEOmnCkrdyDIMKSd57G8_EZNAPgt0kOVYGAg3i5Z88JWQt2_j_HwoqIoz1RB5ZBaQlHCn1yB8kBPIgByJFOblT6uuol7FeMJPMUcFeNIJhSCyqvkFuTN90E-BMnRRyIAI6eHxLe6GkxH2wUALjKV6h4dTeI2CzWXCuDSCDvTE0jMf94-BfJRZtXgpwzGx7q5m1EZHLZapfoqacGmiuA2uGNzpOwiYT1eBcJve1p4EMXoHm-gsp5KqkwjCPInDcWJCG0g8h1JGbeWIE_gWse9jJh--yhePVYDWWDIhb5GizCbULZzSkQgMKm4UWEmnK2DYqFIQHWHlLsX37POa749f9Q8QRr5mJIzxcp9R3YnpYyPQ2izG6Y87WXRFv0IyIXY9poM9y70eTMNoTiRXh6Sewoknmq3mHX1PLMa6VZAfF9i0jW3ctzLfH5sOkDDHZMLwcpbOp4JQeuCpunhCQIGoRFLZXS_Z1Rw3A41kVlwUkV-NNphmm6TQlMBNGZUQOsU9rd2vWRvYGtUyWzG00rtQ1wV_ssDPtYxwxGslKtIga2Z34Rl8pROlUqPfYmGmlWdlEAhMKeb8BAbekCdLmI0ZpSUFoEIJ_LYP5QGjBfJfCsWx-dp0b0aOtbtubYfULWN8T_xGFfmu3KZTjMQQn",
+        "summary": []
+      },
+      {
+        "id": "ws_0dd99496388562de006b2ebf0b5d3887d1a49ff4f7cd3d0a6d",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "IRS small business health care tax credit employer 25 employees 50 percent premiums",
+            "IRS business tax credits small business work opportunity tax credit disabled access credit employer-provided childcare credit 2026",
+            "IRS home office deduction simplified option 5 dollars square foot 300 square feet",
+            "IRS estimated taxes individuals self employed pay as you go 2026"
+          ],
+          "query": "IRS small business health care tax credit employer 25 employees 50 percent premiums",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-planning/higher-tax-bracket-considerations-for-your-first-big-year"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/estate-planning/why-the-best-year-end-reviews-focus-on-life-decisions"
+            },
+            {
+              "type": "url",
+              "url": "https://time.com/article/2026/12/21/your-employer-might-know-too-much-about-your-health/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-planning/year-end-planning-for-high-net-worth-families"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/retirement-planning/is-your-retirement-plan-in-good-shape"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/estate-planning/estate-attorneys-guide-to-choosing-the-right-trust"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/simplified-option-for-home-office-deduction"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/employer-provided-child-care-credit-tax-year-2026-and-later"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/tax-benefits-for-businesses-who-have-employees-with-disabilities"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p6203.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/credits-deductions/businesses"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p334?utm="
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p334"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/faqs/small-business-self-employed-other-business/income-expenses/income-expenses-4"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes?swcfpc=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/i8941.pdf?fgngofgo5wh=#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/taxtopics/tc509?os=svergi&ref=app"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/irm/part21/irm_21-007-004r"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/work-opportunity-tax-credit?utm_medium=email&utm_source=govdelivery"
+            },
+            {
+              "type": "url",
+              "url": "https://www.lexology.com/library/detail.aspx?g=4a5d807b-894e-4a20-bacd-99450cb5a327"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/i1040sc.pdf?gh_jid=4165172#page=12"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0dd99496388562de006b2ebf0e09b087d1a1445d5f7772c6aa",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrLr8wjKAZhcvLzXOh-KCrgrOAVJTwGnBo5Fnr8EjJeRty1LdssIZyvRbuU3KFwXuNq4ox6WMYiSg-h2-pDIt_2szfF4XFeEB5J663eWZkJ7KBkHH-FlvNKqMLeiEDyVXDzdyADaXsb38acZ-jED7PQF-qxohxYSt4tUzREYZYS-kfxMvA9IeoRBIW0WCA00nAanxW9HPIyw949UYv7aAO3I4NSjyi1O0mXoTYbOr6-sZXeDloQ5BA-9OsvTUaZGXkzKH-cxRbreeuFsJ82ZK0ofIgaoI-MswEu0igQB5x63WcbSiCctPTBBSVzglj7fvQPvGTKg551r5zUgWrw4Shxjutz0DGhFAqSB6XtiHD93dKDQg1nh0yWHrnbc9zZgQIwOna8pQrsY3q6PIiAWjGkncJ0YPa6pSeClItAoNIWW-4mb5CHRJt6eeBZ3xNd57iufE4jk4XdxinAPIvpI2cfJEuweX8ep9Zs9maousAcsj6raw_08ALxAi1LVQrw3UpAzHSbUB3cGORq1KXn3Aq0tslvTtWbQmx9fcMatetbwCZ2wS5Fcy6m5YeHgCJMCXDDiu8Y1-UW15NcTFsLhpLtAt4stvqQJ4Pfzxwsp2LII9HgoqwSvMCH1bBv1W2WkTrXdanXtCDthYlQH3frXFRp9SDdXbKDIdSJ67deFv3BGiyVNKPnDT701236sQk9yJeDrV7KRemTpuHrZFtZCvXD1ozX2NHZgu5WgrFcIFvQTB_tQYfsQmjz6DWH_hFr3aAfZHADblljGKJR0AvvFpPLXTi0RhrhedMcViqGy3_7EL55wvjWJWF0YDt3lsPl4mVRmZIvgpX8jFEtqcnqq4Ovnpf3QKmAAo9_E54SYq0uKFHwAlZ65j2VzFFzA0UnySLclgjTVfF6cBK0Y0IDzqwh1lfG24wteG_lRJlZfB8xM6X4eeou3EJJXySxNdRoXjLIZluM6ncAWBqKnmtFmk0p4bjDwX6pbVlHK7FCyrd-yrFQsjAN2hupasPFsqHlwYIEV013XZTKyzeczye_nkFe6DB9EmpJt2U-EGkKn5JpAkcQ_16knk9CylaYSi8wOFcj_B2lNiHsfCyzQSiDjBkpCzcTVmho5aBAzcZ8Cl4d0dIsGn3OV9KDaeuZm3eDldlsTXOCMyr0erF-kkbAyVUOnWGRPL60vF2lwwG0UZYkMKO2SdBXnV-nP7M9yqcxtX3p39KRUjyTm2SGs8-_uq1l5IGJFCz5zPfYzk45WrtYaRhNoikR1aY1vCMUTGhUBaRtUFt8DAGHlTsdDR1n02Ix_IU7rkCiZpzHk_RRDeTD07XUdiWrPmoEr8Z5od1fOMA0Q3_KCvn8pCEPd47LryMGEcdQ58Y5bN1kmZLQ2JnaH7LKigkAicgfgpUu_9d9wCfUma6tkPkgKhnquGg5_8E1jJCBYobUImrFHMVNIfcCx6UXiKbDjTWd7ZBAu4ZP5-kYM-dTHqoews9VJI4vs16RAI26UO4gVa8jZ2-C6gt0NKMrv3VW5ZcV8y4MX3VhAYoAJ2PjnF22bYYuCEyKvfEiN-a0I3pDtbqp67d9R413Rkh4AB1KwnbLFaOnX1SQVVMu5w6m5iH1LnXziSm8QV8CXkLliHkWcJENRaJEBKOpAeQOwALR7qifIbr9FzzW2nF6_WdMxr4eszU0GNwbOt0h3o5PyLD5AIW5OxoJVPyNy14xxHf0xjuYoAtCRn3jEx9dDdYcQ4P5QXYJiZjFBIoYt-3Vuh3xCnUzJVbRJIfDN8di9LUfuGR_k8HP6oNxNbssNXmaXBlhQ1eDoW4NLiUrEnHon95PAf58AJ6St5fYmVHDXqyXdGk1ZmSnLpQ618qNitJ6ZgnDl1tV9RRD9YRCVsdzhKYPeynRS-56zUVFPuAZHss3Nx4uU-qETLkN1hhwozPo2fcTwydLwKHfCBfSWUh2IwSFrtsb3_7Xce8BqWNyqV2D0mGBUluTVuFJwuJ-xtSBpnzmXq91AOnf0srCoUWTuTTXMr8CiEo7fVxGqb1YtiHq0tQquKCrH9co-rFLCeCkHzW5rr1ZAtZ0VjnCxNXg4wrcaMsdzZFzUcr035XgPbSxSVfsOWiFqls-NTTzZQCvxqd-RkzG-nSQROpXt_FqIgdSUrwCvWVABzxsN8ONbHIeRX2LZFa95Lf1abf7_nKMY4vuJzgWxq7K1buM3HaXRRuObMMqQCk2sMzgEGD38GV5vZ2zjJLRvTLGO3GPKwVE66vh0HeBLEQzGWiwl-yRYoaM3vx2dVMCr8gHKUrd932Op40ifDU7USXdATFwdhr54BfX1jCBgJ1AuW27dK9o7Hfy85Cs1OBvp4ssBkGtq0xzo6jszUuJHNXBgvwRmr1wEqrRSnVaxXSF-jy1Vp_CW4gcpL9x7SU4U_MPWrBQoARiSwrQF5459RwV0zOtGZrZAO2E79iD0NuLklhURbchHLjrqsZb8B8p2i23RNUdqa-YyiBZoYmprTvSfYty212FrbbOcX4nM5rJlCAIbyr3LV6OxSgQ-aoeFW5DfWalKkcddTGWWTE35rHJwAAZpi6d0X04AQKRfh0khvMUEHQzBuQ3h7c-uoYRgeyO0Ri6mNigauamNVkQ9qWIhuOF1e2WHogJPaQW9Ywc2JcR3KBfA7S1DnGNjGXOrNMdNn4E6gt-jDsLSXvFOjpcV1oU5GnF5oonAFDApKDxnYdx8bFQ15n3JQ-qs5yADU-dgAZIV8SzSwx8uaVIgigk_9SaatJYTZ-PTWIE2aQeG81urq5882qM4Tcv6z2H2WbQnFEuUoBv8pbPiR73mOsV-gnjkdf84swlnXJLev7XDbLel_ifksRtx9_-L-KTyXruyO7_LUin47nYZROHkybTizHETLXwiLEVDHXc8ZeQI-PQjpLpteo7IEeP-JhLN4LsJ-qbn4VvqDiEZXI_hcg6nNEkowgQ9zAzA688-nNyRLCGRe-8Auf8xXiniW27JMfxDUDcE-HfZUcP1RsprFgfsH82yKB",
+        "summary": []
+      },
+      {
+        "id": "ws_0dd99496388562de006b2ebf0e538487d1ba6d12010ebb02ca",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "IRS S corporation shareholder employee reasonable compensation distributions payroll taxes",
+            "IRS business structures sole proprietorship partnership corporation S corporation LLC tax",
+            "IRS accountable plans reimburse employee business expenses substantiated",
+            "IRS de minimis safe harbor tangible property 2500 invoice small business"
+          ],
+          "query": "IRS S corporation shareholder employee reasonable compensation distributions payroll taxes",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-planning/higher-tax-bracket-considerations-for-your-first-big-year"
+            },
+            {
+              "type": "url",
+              "url": "https://time.com/article/2026/12/21/your-employer-might-know-too-much-about-your-health/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-employees-shareholders-and-corporate-officers"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/business-structures?trk=article-ssr-frontend-pulse_little-text-block"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/s-corporation-compensation-and-medical-insurance-issues?trk=article-ssr-frontend-pulse_little-text-block"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/tangible-property-final-regulations"
+            },
+            {
+              "type": "url",
+              "url": "https://www.eitc.irs.gov/pub/irs-pdf/p5557.pdf#page=3"
+            },
+            {
+              "type": "url",
+              "url": "https://content.govdelivery.com/accounts/USIRS/bulletins/41a6e1b"
+            },
+            {
+              "type": "url",
+              "url": "https://legacy.sba.gov/business-guide/launch-your-business/choose-business-structure"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p5868.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p15?ref=jevid.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-news/fs-08-25.pdf?fbclid=IwAR0QkFazr5yr3ZgA1I2dtJ6UqlEcB3Iz31pzaN-ZQGRc5LOgHSBvk60cadc#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p583.pdf?responsive=true#page=3"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/faqs/small-business-self-employed-other-business?utm_source=chatgpt.com"
+            },
+            {
+              "type": "url",
+              "url": "https://messnerandhadley.com/blog/reasonable-compensation-for-s-corporation-shareholders-rules-risks-documentation-and-practical-planning"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-news/fs-08-22.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.wolterskluwer.com/en/expert-insights/choosing-business-types-llc-vs-s-corp-vs-c-corp"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i1040sc?_bhlid=5da84603441f72131da1702122a506a1319b26f7&utm_campaign=ask-the-stache-10-17-26&utm_medium=newsletter&utm_source=taxstache.com"
+            },
+            {
+              "type": "url",
+              "url": "https://kpmg.com/kpmg-us/content/dam/kpmg/pdf/2026/2027-personal-tax-planning-guide-final.pdf#page=77"
+            },
+            {
+              "type": "url",
+              "url": "https://www.thetaxadviser.com/issues/2024/oct/advising-s-corporation-clients-on-reasonable-compensation/"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0dd99496388562de006b2ebf10be4c87d1aa4d80c10b156212",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrLr8wyWNy1wnf8DnDOliMDwEWWmrx8HisGu35s3bHLnNBelOp-by4nHwAEv7udf0JFPkw_fEvSQbb0UJfebW8qtto63nPhFSIOnKSQvC9_N-jCHQ4eCoCweex8zC-tbEFbUj_S0W2lGXiU4wG5m71hEHaFMNux7O4aeWMzOdVy7QwEvU1h9XjacWz6wbpn62kqVXUTm7odIrk4e8i8P-E37AAjhLEonWWy2eXOOfUAGVRrmdvko8PSu40_DpI4uZtrVNqDyIcJ9DipGl4c8nEdRzeDNwEYfFrnDpRRmhvtc11G1FCI1P8uvXV2hxMpX_6i5uNtrVscLKUBbMxzR576nNjSHlU0BLlP5P3vDTXbdrHvs3d_01MriCM1vR4S5njalDNWVniIXHnltX5gMHWr4s-Sx_axp8955ulnjisgPc1l2QpLVTTzASbbvlZRJUCI__zhqEIt9jhzj-EhAsBYPllNqhgdAPu1cKWhse7yIYv6znYfHFD5Cp3Wfvy31c8REwIDlf9_h7FNcmaQ9D1tNazwNN4N1LTgirC8m4rBwgrJdGMibj-eKDKVb2UJTYJxvfAkP0VmLowyF0Z2wpJjPuJGyJpKLlqJqDxvVbQ9IAgtEkXFi159OGMIk9Qw_6oabKTV2pid5fFcTvKaqmfJUsWSYtOgd3T7EUzoEzJBlLiUmaZKnotbRn4Z-85sPg0e_Cz14Dne5SPlmP79Bx3poaW2qLoJXZtz2mgBGI8n9x43u6JP13gzq99FGd4eZKKUg2lnZI7XJtwRrGIvXnZ3QlqjQaFAPG-Zck5QpJDFzVZ1IjCrcjl1w-RUzbSCIycxKvWj90jV9fIEQT4RjytO4694raiZBPWILqavtYXnABfCoxsmPGTxK_VP9mgD6djZbDD8f5dsV0oMC6zOZfbQ1wDB0-GvyZ5Y30ufhtGS-5PgD4mvEILml3n7g_hXdezVfSygxcPbIv9CSa9pIuXPa0LBWd0BfLlBs4-EfcyES6uMWKsXrwNR100wCVBP95PM8uag-n6ddIyhOA8r53pC00k5I5Zd-AU6A1LWCT7qSu8FDVCGZM28n9ANuOzpjtNCipARNh8HIIj9pUh_mELjJdxFl_ei0wRVQdPaHFFj0R3aoGjsyra5jHrpwgo2HRo8nqYUnV3CM9fUJaQnUo-M7F82niSKT8HhkM5JdzAkyK51174rJqvAUpgVXnkSNSREKsZgHRzrse0GuiEFv_hBWUZV2f-_TjxcFLQL8_3FfFgS0-yKmG4CjeKnylYMi8ZXZeC3Y2N8BcsWd4XpQ83esVBh7Dn00EHV98bOCcd9kI-HFlFyzq0d3TlI13oWMuRUsT2tO2GIyQnyRKhr1MBLocMeL4ytQ0dwDc4aAlefgCxgKUryKfs-fsvkG3EnPUGwCzGxDf3DoDaisyHKhFlJrepACEoGDHbWWFaBYrzNdR0QqUB4HmkbRrnZgnwZhmQCitw05yP1sjxmj4jtG38dHRANKT0qHnQYjlBeUFTS7U1mN70mOXN3UBkEei-nTr5qJeVOc0CQ-K1ZHUjMTbn3LyGAipJwX6VLloHBZ1cCe7leuDFQPzwcqRs-T2UPgQzsj4a_3szL7tbvy_13PuckXGCE2GAsmSEcjo8xVk_qyl8lkIqFGLm7QBoGdoz5Ntx1yTOFt96WxZsRJNp_jaRSMOx081zdBEieU54sHZ6DtBilOSol_ufdNzZmvzld3WO9s7hTrpgqjMGwchyPAM6EZZ0ZFm6lcy8Dx2Woin_cPaklFFFCgx1ScHSSwcGSsptRCyjJKjE4LHBJ6pRWTMbiHZnRwTqMvFqtX2mMSpkdrftz4YQtEMq6X44dDP2Oh7Ycnwotd8_wogrOWo3RdeHxSQijTzME2EV1xBbvcgny5SPHiu7UVbut473KDdJb9Rs_e9gAk6avq_IkrTFcj1zXpHONsNeiJFw0Oq81qXCoQrvbtkZjFHgSVl9VUD-y4dbkUm2rFpReCB3iEKk0E1R4OGBTu0givlNMeN-F17Cm7frTvp6UC13kBBR4IGS1-KrkDu9YwKsiFcPwig9ReOsMDOupIZlb-7sf6ytM08bkulCt8GDTyDYVh6GC699GDN7ruvaxsElCNSOFydnEA3A3JX9z6jZ6Lwv56FNQwDa7Z6DCCdirsOiidiIuaYkKiTO1318sEeFX2RFxZLdbAD-Ep5HNHiWwdHnHRny1bvjULidbLOEqV6Tcos4GB9WBh4Z7bjL-41A4xhiZ-wFQdfOCHpN331h-cF3jULurFFIMli-vRtPtIieSVfkBKeg4Chs_qnHf60zlOAupolzqc8aNtA3hKJ5z96lELSBRyZogTs_sqGQksEcaTMXCXR5b2Gsykm-Bxo-gmDsuW4NonCE8gANCNyxwvdcmuZliWrR5yFkJ2heCMMMAdhVqp5HIyszLcI10SFsUGGBT9N-ay-8TKCvarQoouVH84g5T6XO0v2-9mAEoOu6xTH3FHYoKZj26XTYoTilHz5ZTcaD5yo5W2qKztnz7x0KwSiwaEq-777sNwVn1ThAXaKRBZxtMt1Te6r1J72bK7YkeccLAUz4tLs0waXiik20a3eQx9MIwZLBdF4ZGhhxOSOfH7jOL455PawlCX8iisrlXXgtCiv3Zo39UHF_RJoUjKqkney05hTXcK-p1ymm7EoPHjY0-oKJ3xyB2SBFbmTZFmXKE027vT5-izqpM-ChpbEauKaczQRfAsubNjy_NVtAWoRKhzdnS-TRXQYhfeXfzrWqJHPlYWsN7Yi4yDxYvSBYMe30VSuOsbdCOPPsLQuBGIbNWU6qkDX8vCQ0PHy1Y_VEhV8TsPjZF_HJjnYH4SE2nZR_qRx9_VQo240t8dVfBt03xm7uAI86bNq7q6ZJW91EDF7YbRrJVnAePmqdWm3lsBVhCbgWIUdJUmm9QKKq686DoVbKrn056Sm5rxFpowg18kUMBR3ZdLeQyDT_kgNygN_SGj9ErXQszdJzdprc33c7Dy7k84W9yOXSsey2w3z0mBuxwRKde-5_E5dPhEf8Dkppyhw-PqtRqKNcpbG79mB34inSNRPwxbmF6r2ImqjqDcqCT6CxKvQASsc6Dh81vcak_z84lZh5fWlaTLcvJbSD1IvHVhVXA09biKF12HihI53yvc85i8yqnx_TPBMCBETLSjTsa-hx1JBXJcJm-2iagoIOMA9kD0LbTVHWJXUKmuT07a5kKXWqPcI6k26Wfiy6eRBSCoraE0DKNQYewkRo3F76biTnhsszno0e7qvjhSeeGuEmwVjmjMMv49GfAGczUx2Qqg3TCVWxmocs_aMFeYPbp9xt6IWWHDBsSTMHSUzKp74EPoULe8CQmHwemVGyfOzHSE7XEVS4EHKMZZG2isaFAdh8AZ_kuU-NyPXuXVkIuQ2VNd813WlJW0X5jb4FQlVz3_0HWmbQUT6EgBEfJLfCd7ri2HZXFNmSb2p4ZfMoTcsan3oX0pEo_up8fX2oIJ5MCgxfBqgOF0W-hPeGYHkoMjSDaCA33XQ7WmjxPcH_DlzMj_N5GhMnC9FTmFBp9N5PLsumUa2BVC7yxWnaxUYOdnvKizkVgTU1huz0A5SdptHDtRAeYMnLLJJ2Ha3Q-AxkkHCKuuVl7vJWSv6fBlhwLXJtyfhfwQgyrBoigBQBws9LlTK0ev6iSbRejoc05QsERYXRPOw0v6qiysge3wGy6o0DFx3E1uHzXABZlV6dsX3qYlv-FSP-Pl6O8SZ6UDn2lWI-IN0fuhHF6YqOZU-xvk6xia3Vejg6-BusGTiO9fun2cSITGgfAl-rdPItS-uLD3CYybxjhxmnmIuwEnzOg_jh90LFPTxaflnr0JTAdIueTSlW28wMhIKxtS0LQ6Yo5lqX7BsamYqpW9282zKj7yHokrTGmYyo-oKhAB-h-OhCalIRCJitnwTrtLwqdKKHXv9DI2ivn6vQG-BMJgpSXBxrlZEFkZsjagosDr5L-X-H5DnOzcklxCMAEdC74ir_pQ2Noj9cAoFuMaaS78KdCsIYjRD6-I7EM62waL52t7xwpFWfXpjSd56kA0DTBXH3y3rl2Tt2qag5FbaYajKxVbRXSwwn2GoZopOPY2ygWLdPcgypCVBCq_uS2Po05Rk_hjHQySrGlCDbcbkK5zWYI-L_dx2S2jpR5VwyrbcvQHpnpobcWFrq-D7sY6PteyN8q0wo3YdrH0rYLJPnDnx5aHUj-Co-OqCyYUbeZhAVs8iUYuvTbY_tjrkBH2qi6TWtgfnuzjTDIXMOR9z3u_nOLSGWOnMNcW2vd157MQxinJdK5B8G80zE1RFF1I6jPDaddfaiAHVtNhca93hmoMCZ5p0wNm91nvPv53m4aqZVx_SlKCsg0m3k9BRrwzuCqCwHNDmEq528Jk4-E2k5_-dgCu73Iauhi4kbPMJbERLrpFXbudaqrQH1eDjueovNTKQ-W_VgmzpRQSZMn_tnaBk1o2-hkXChKxtC15PWskZyUEtK7MgJYM7iJPJOmvUr3hATGwEVJpmcPv1DaLXTvdkk_fDdQRapS7cTQr7gwWNLDzbTACCS3jytJFcHB5SoBIbNjckuEryZtV6_IlE1pejZ0jjxizW2EydDrR-oVPIKWqixUB-vi2yBI4obbQoe6kLcRQgEhSNTgs2yhvSafkmP5UI9xuAKPfRqXOUQUjOwNIbLHSDuT5q97cK42gULChZV3vguwfvtyhG-V-V7xojVNloMY8IZBIfrFaLjbBiRqA9ZEGYgPyqrWKZ53qd6p6ycde9ZGEzyQNzGHDks6zrK-pmOhiyFRKy9BVMuSqfEMxSaTijssDzT3jq3SwQ_OR4Fu0nrt_wwPLNHW5Lp4eRoF4R3T0NtvdF-9r4G9JJ3M83USO_vdFxQG12ym8Mc4gnSv64TXTLzS7lbK_xi2yow5EYJ0xTv-T9iMoHb-FbXHorfNKsOhEikIqFC5CJhvp-SNUNYiZXP9BTvajOfn2CUZFOa84tlKMNV6lwHkwDrG60KS0GGDgJUfa9m-Nimu_1GgRoheGF02NlDpOoREIgPAwhgjIeayvbrPZE2GFWXJhp78WzFHj1eJ4UJ6qXayRhsfsm-RyTDwIhyhukG1iqgqiuIC1TLSu7NvIxy4BAdnagsZGXdtKw-xA8Sv47db3ntP5UiKg5sfZ7nLPDuHWSP8qEgZu4B9AKpjKQfo6LpnIMMAoO9KYD_43c3PG9NNd0hhDrwJbTj_Qok-vNK2AiFvhXzGV7LSKtlEPYzmpOjqJC0lWSvv0MKOkHdIc7lKMTr-zLMJhneMMdiI3pKbyPFWb5eP3DdztSMy7JDBxwlWcxEXcKWNAA3RZmDEdJr0u2rJB4=",
+        "summary": []
+      },
+      {
+        "id": "ws_0dd99496388562de006b2ebf1308fc87d1b643f3890e6f0a9a",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "IRS 100% bonus depreciation qualified property acquired after January 19 2025 2026",
+            "IRS bonus depreciation 2026 qualified property 100 percent OBBBA"
+          ],
+          "query": "IRS 100% bonus depreciation qualified property acquired after January 19 2025 2026",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-planning/year-end-planning-for-high-net-worth-families"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/estate-planning/estate-attorneys-guide-to-choosing-the-right-trust"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p946"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/irb/2026-06_IRB"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/instructions/i4562"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/i4562.pdf#page=6"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p946?utm="
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p946?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.duanemorris.com/alerts/2026_year_end_tax_planning_guide_1226.html"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-irbs/irb26-13.pdf#page=7"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-dft/p334--dft.pdf#page=6"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-pdf/p946.pdf?partner=yahoo-smb&utm_source=chatgpt.com#page=2"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0dd99496388562de006b2ebf149a7087d1bf653d4b3ba23e43",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrLr8wO3C-aiMZ3KuqqkBIP1BbUUMoO0R06nR9Id1ERhvnVhUHgZAihYc0as0PQ4b3it_hx5jAi6WH3GVhWyVPvvX4sWZBFrE5gj02_TQ6LgVc2RsdPdE7UxaY1bOD6pgQeMR4CFPBeff1_TYz_zQf9bMTxrxyuah9I-wvfjofmDsESyowqDHe49k4S9OCQW5PC8pX7tu42tJd8UYWZIBCIx7FUsviwLatNyfGUDWM9kQafsIIXDseiDfCsnauKkTyChOf-Po7c1tj5829ic3w98vFgtN15ynBbhxo09xe3Kk2jk6olHzQghtPBiwdAgcyGnPZAJEtXdCFSbAoB7gFf8cTvm2Sui6uLLzq7ccyL2EytVDE_XfZctAQA78RMu0F6YwZTiCkeWw4wctHxTDkz1Q69dzmvW4qDw17D_SUVMO5-6dneMpyKao0g_AU99msPJTexqYh2DyfNsP3GU_GitX4oYvWnku_ej_1iH1uW7y9WzrNFS5MabQ_li5UamjpWt_furyAB4h3Q6KnBVz4wkcu6UYIYwJMuxgniASGCJaMhP8OsW1cCF6VZynXxZqLg46DZQK1qFLbur9zkdSwY4Pn-WOF6N2v4jsrwDlsFw20vf4vlfn7OZePQtPtSCPMixlChnssCj-zTlQd06abSQPaVFB8f0tVCgFa3RmHJmY2JB_cI5CyS2PWCR_XXUbx257DqN15EJS9ZqSO488rYNnLx_LayzOaagO_stAH0GUH4T8Ncy2fYXhDUycjdBW0NUrPpL9996ipNumps743_LlO4E4aSRtg87er-Zhr4cEz28obI8I2_nRPJe4yC2MA8uTE2wKlWdxA3jh9gB4MF_OboQHfqRBYiiuZAM_YTdINLPKU9woMxy5XmmoJnGqgFAvis9CmXqEdo5bE7ou7PhYNwIHfkjbdHEQT39uCGRsk4s0L55uX_9dK4ML3g-CC0Qq-TBy-HTTpNVHSbhYhiOWykHNQ6CusiciAK8lI7mvB8qQk3vNaCjEhMEO1lNk1b5QP36wYeS0hQivvt-d5sgEYkAAHtXKpZYqGfpZHzxNU90vMipg56BVOo1458TTCyjG3S5Gx5WwG5ffmBAhD1Jbu3s7dPIaWfNmgbjF0UHdxBWRfh09x3FYSUA4Ijq8fFIhz6EISewcVHDJKklf_J2kHQAcq9flN9hN4Z1stnaXcd-UKbtYh9Hilj_b19qIL5Y-vIvrKnExvSWWGhFJfjwOEfROxPc8SwyTfAP22BZlKUX33kPw0DIFZsEwi0tW-ZwE8d6iiLG_4LEdl5FWL3FcG1GAaucYQZL2eMMLJwD6_QVWdj0BoHm9gxm2_JbuuoIHTO9mjzOpEC0WPDzfgHlnakKszCozp9YGOO_KlWUY_tHSPcpEBEHMaR4RZzmSr6qeCI8cnGXRQ7fsRBUQ4wVjx5MoTw9gA7lHS9STNg-3mSGBfxTNcGluz60_ahg7D0H4j0BR63q_YD2n_UN-6z9HpjbvFXzucA6yAtlgzTTNp2he4Ati8qLlu9U8QJgbov85-9TTsyNvg5-wayd-o7C5PU__mBWALHmv78SnV9f0aslGvj3U1xBmbfLbssxLVd9ERkFHAPZLbLGjhR6n1kkj8kewhIqZ2H-z0Ixgyq538XrWGin3EWoQYoOfQj_mLzjbcbLGhsx7cjoW0XTGGYBbLqhPw4LzEREY_CBM_L57SWno8wPsm-ASSK0ZlEc9uElZcpniSMylXqiYxdgaoSIGHdKmu5q8YBWxZQeMRLRl4CiiMlElDj50ehKQxPnTtbad4Qf4UoslLvGHfCbx7ikt4sReriUqnXKwFgUgCog6HhvztHe1enf5HbGX6JkWJ_ZR-KLTBl3mgjXn1_-0l0o5jENk3lsUvwU2Pha2-0vmDaB6t3o9sr79qo6xfMl_emhuTFivJMjBSwVfebvtSI2p8w_4N6Ciplrd6O3_k6RJeNtspdibWrOzHB28tWw2YXPhWEmGT8y0kfTfekObIYkCs9OoIxENrqyU2MT_jHesIUS5r2_yHSPlxalpNiCWpyHCm-fCREJF7LRVnlP2zjoskzjhWyjJbIxaxsZkK5ycVgAdnLcVvFNgH1qeWHD_3Je8hhnqHiH5sb0wFE-I62v_336L1UPmNFHNCZbzQoNA2xD9gj8G4-Pye48ME6ab9CDTuR1sssL5alIJp4hQoQvMK6M5h1XWCNYIRr7N7MSGLv4Sb1utc4R4adMzjeal6-FP295q_LMmCy5gi-nRZjUoCSN-Owg-6jxhjPLmu5fAeGdpDzI-nisEbdxWz3mVP_a4CFNMZMDjNm69qS5oAMLu-BJKkuRKKKpT9vW1bfOXITHFN07bPcTDS6yHbOEQMgQi12rPYepCcGdLnY-9gqpijZnZMlXeFJjZyW8GDsyrPUha6hnmp-kJ9uXyy_1Y77BBOpPSSQiDvpyD2X_bFPEocklPVIucyshtJKFZm2SUPUOy1CTNm7VtaB8hTl6R8fIPF7bKN-KY4yFmSf3ol8ArfGHPxadtjIZ6YdXyuedFxaWnNy7LEG-R4ivPmXcWm1ZXUgUg9QT_5QSG4MZ9I48oV7OMruRxIdjZ8QOnl1_H4MzS6zEt4hEdEVZOcP-fUHxb2nB6f44oIsAY_pfhaJZqHG8MUZrgiodjJgtpvPcGA15xpF0HMsDMp6z91rMDpOKhFnejxSImjbDJt2bMe5JyJGZUN6HQrtWPZckSNhBx31EzArF9SMeXr-FWzzYcugoMLmTEPXGKNF7_H_4Ut3nDLdfvASR7JJLjbiulHC1B3WGkkOFH5OQiESJGewiC_vmkrnKRkGkG68JL9d07ZuddXbVRbxYexcBsEPI8deWHkcWplydTFZjxzmfF5tTYCU2agQloQNqepHlEpA9De-4UeSlZJn9VLyXAk5L2c83r44bVlKMYjfLpxv9J1bID8cPf_zxdz3QaFfUa88f9u9MRWLv_zlA7rpBnoic8KGU-okdcqNlYJO2qplETKvK1AWYv2D4u9mrpqXUP5u58Kohf4W9vCwQJW94gK-CPOm6WsESldCM60-a-xL0X4FqHrUJb8SknzGBak4qg-UHrRm20FibmBGKwOGYCPu0LjVGRvoVcY0XhaOVgnxcPFqErKQS_WGBCqahVJvV1Jlc6evMTit1KL2IEzTQyk8Atc_S24E6pYlyuMP007b4c4qJMnn8LCWDN6J09GM6-keKOMk8exNfmFac2IgbN6KOG2ARssGntuZC2Zx35cUjKBB5DL7odxaXgYUWMbKx3OdxsHOmcZYqiFIbqGxIlBukJbgxEp4nRGw-h6a6LsZwQaMKyj950f8q7mWwBoISPlr8sgiQPXa-QBOGPhkmGJ7vyCNYqFUMxMl_iyGdsACf437SU8QC42qVb7hlCPcWn9X-eW76S9WS15EmENycZRTHldlueparGFVweVd_kH76YVauCS85ul1XF9OkthilsOUg0xMsNsaMhPA7raj2ZzPf__ouM8guYfMoH8PfrspU3ncfqpXRX2S-5vUxO3oy6YZTK23jKL8UgyxvFrTaP2ew86k-xLTmamRQuLa4hO6EF5o4V2EHjqj6yY1ux1cIgjLwXye6mL5DlfUMGbvuKJWCUMTlZFHmCvXP0wbp4k2-i718eiflstiQr87UARsrfXpGiVv8BYnGSX_VQfrtJ_QBYnB1qXK_oxnjE8rEkQTGFJ5dHHXziImjlaNdMYbcYLEDgjTxuJ0Zumlu_HUhTtWQfv4C2GTP0vsKxlLY5I_Q__7B7zJkuUYSO9BkjIj3mPDbBTLB7i9-Q0RhQgT47MCgeEdebkhFu5piBpxA4TVduVy3NtveTKK2QJ9oLb1WcX3r0gzv2J7bqt30V4vEgK0H3_wIicb3Dyg60W4ajo6gzRQUhNSdPclV4dUWbK770h9SbytO8_x23PSHwoECHjgsqkx8ArBuBh6CyBwoF4Zn2SzcROTySAooQeu4IjQRdudW83b5MMV3nTXUQflgw9zIXk0Akhwxys9aX94VRETw2__hxc-7hRlruejCJKVHNGRUFsJkQ-TDwz8hMSAT5huyXAGfz7y3tc2KsyISqkkbaaWu5ZCk3e9LbCEV0HAEpzFay9ymfOtRSyp3aBo7btQWeVHChvmsyOifVLmnfVI2XS0z3__DXQgS_7E4UFOW3ot6t_TbYDFM-XbKPaCxdPRxQjjqPKf5hbZgpExy1CImDM6707tIbGmADVWa5LMIypkX8VoL8qjVmaxSgOT7gQpYFJtorgJogr4H-4ZOCL_tHTQ61CrKX2LUrUwaJPj7DBhl6xuli0nJOaQ7af8GuaNO83fqWEo9Ezbw1oh1tmkBcay9msMGdqNMRgjcOKcezDQNCV2FdtBDG1zN4FX-vmpEn-qAnQkb-nT-CmjafpjvZ8Sp-1eph7Yykck1WflBb1aROz_Nvu-SOfC4nI_S1dw3tn-IXgO4Zg3HUgz9ZIdqH5LLrxYbV7tG-KYwUmcVB3LbSxXQL1IP-H7ZkhBsM8QkwSmW2CFDPso7XX8rSH22xwKCshRqi-WvUQvzZ78APWspt4n2oB6v9sJzmYrHTYTGZZSYqWxPoVUzXm0yCp0vkelY7yKpxDPu1ruk27pV87pDmQgh2H4lN3SwafhPJNFsSoVecNpb_gywnxE3I38dyrwnE1YqbQl5NnTEHT6g6sMYOpPsEptv2OQckC6ldd-yy40069AaESfg7n08tCGaWqk79C6H3IWelxyZaJSI1-jkw3opQzm4qHVZMh5gTW6BKnTg4S8QV8z2U7YocI3Pn831Ps62Y8C9tff9EleF7bExhkURpqS-CG_nQHewwcfcS4zwz0uFdeZbA1qIjDyNCwOH404SMs0JXSAuZxJSFjLNJGqiUYl-dFtOqfoNKkM6afOetXUFUFOOtZJAqaDknC1JRPuyvrRzPq0qkDGHHANu-OeP4o3oayHU2LuUQaxHbL3txrgx-RjBEbqHNYmsJxq_jdugyYDyjp7o7NWu09I3s0aqO2s76d68bkZ2vw3lsWECCE_RODkkcRn53sUGxlC6B0xBRbUQettog5RvknU3wssclkFtXwQHj2DK1NCS2c4imtJsj0FhOcl0ugZJWbCFUq6SL5fcqAqpKQTQ8VMOghQ0qVkxYCO4O_1-ieMa8MxWVeZi5yW9QUkxQ1dKwAkKj1t4RNTiEBb0jd0b7zapZEImYnqpFRS89faAp8XWTUkRmoFr95TzSLh2VJ6Glb-POdbrB3tUaX26GV6nyMOBKL5kMCtRB7hRzZnLr1ZulkEv0CdA2joqtKY7ArsVS8XxK54uZOgn3yzNcTfhzC7yYJj9MsgmeeoerISTjUWLhW9gyt-GP74nMYqip0KcMARcwl1L1OYDhyqv9_3gcxa8Jb2L8553NsK7Wzh7AWC3MjX4WoztyTTdEEP4NmDa1LOCmnKgiBBsrCvMKcKv8qPSwmyUH0KTBfxK5qsrglb9knkiGq4pQezO8fMonyjGDGx6xqf_3z1ccYql87Ih22QPi1fC4A1wuuotFFLgue5v1YDlpii6fFEQDWRCNcQjp--22y817Vjw86eFzg4ouDdFZaW9VjHxdjWaqlZ26c830lP9837MelGGbFNIjpeW0Zvn4GACP2vjG1O8djkqJSgghW59ZQ4SYwLH2xiOQOui2tnDSEREXsLiZTIhnSREKet8JmSVWHUVxYOo8E7CEL6LmJjMRRCuC2L1LGtMi7X-RLCnX42NkwawhIH_Vsja7BtcvJO2B6vjquN2DkuYdi6eKSJNb223ELooM3lwZlI-ojeuc8C51rGpx--YLkBzqKImsxex2BJlHuKFHrD-jkSKNsvk3bphhI6k1wZzRKjJwcJ3iikUDRpPn2HqIRWVdsJs_yaZrOY3WV2HsXMyoGV1CZ5xjClsO5qXvMYw_MvviLQBoQD1ne9IEQENhV5x2L0qEnfQI60-3A1-jHgu6HGwuhUMCtq7dHXgZbd962n3tZI19el7cP3-kVNgQLBLw2Qg4Zf1qfkQZ5bnxg3Hozw267NknBZg4rU5Pxjh5ElBLG8wR2HV2mTAXIxNEHBo0pkw3gstwHLs5s_aqiN367HTfyGTI_mmSenu-H3no6FFBL7ljVrmZoy6ITdoqUoxPLR-QsS9sYW5wP7_3ezOZ2RJcC0opG0bhjHm1FbRQ3gSMh9sayy1bZo7Olsh-0qHxl6UlepI4N0njd7CyuT28HNXfTePToIkECeLDTECI5RfFA58KoDPgjiTt4MpE9KONTgET-0zzkADwFXXm4cTITyZ0q3SO9xn3l7DJjxXSYDAlK-jTQn_8qKYTu7na-9IaT1xisqcAl",
+        "summary": []
+      },
+      {
+        "id": "ws_0dd99496388562de006b2ebf17c3ec87d188d2efe87e67a5fd",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "IRS 2026 retirement plan contribution limits 401(k) IRA SIMPLE SEP small business"
+          ],
+          "query": "IRS 2026 retirement plan contribution limits 401(k) IRA SIMPLE SEP small business",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-planning/higher-tax-bracket-considerations-for-your-first-big-year"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/401ks/check-your-401k-before-the-new-year"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-planning/year-end-planning-for-high-net-worth-families"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/new-rmd-rules"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/601125/reasons-you-might-go-broke-in-retirement"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/retirement-planning/kickstart-your-retirement-planning"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-simple-ira-contribution-limits"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits?utm_campaign=tax-smart-moves-for-high-earners-2024-guide&utm_medium=referral&utm_source=kingdoms-newsletter-fa86dc.beehiiv.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits?utm_campaign=external_link&utm_medium=article&utm_source=bina.capital"
+            },
+            {
+              "type": "url",
+              "url": "https://www.dol.gov/index.php/agencies/ebsa/about-ebsa/our-activities/resource-center/publications/choosing-a-retirement-solution-for-your-small-business"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/retirement-plans/cola-increases-for-dollar-limitations-on-benefits-and-contributions?trk=article-ssr-frontend-pulse_little-text-block&utm_source=chatgpt.com"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/business-structures?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/newsroom/qualified-business-income-deduction?os=io&ref=app&utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/pub/irs-prior/i2106--2026.pdf?utm_source=openai#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/simplified-option-for-home-office-deduction?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/publications/p15?ref=jevid.com&utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/credits-deductions/businesses?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes?swcfpc=1&utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0dd99496388562de006b2ebf19be2887d1b944f6fd1f5adc8f",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrLr8wvGkFDls46qNIeiFCfUCgam1SLMO8X-bKYxcIy7kCY-rm06aRAbRIcTrXgRDlyXdnUN5UjNCo1KRFb_OB4o8yYGJEbeMOn1Zs9CEFbk_3i8QC2s1GTKdwUkdJiFXykazJbcv7YJvCRwtkWKDC09Dsk1tuqoie_02vDDkqesiB-jW8wF80t5SwEd7Lcd_r6qImBiHz06mNO4jGDnfqis_buleCrUoqddwbgpC6p0pGDT92aHihp8wmiLzH2weYLoyQZY7Jk2JorEGNq90XMYvt6JlMfC-Xihicm00n8_ctYG1huVHtwOGM8-tVbDLAMSgOYw3ZHDpjMU-B2fRj7wTvPkD2A0tBx-tERJqYoKNPYgfrbAqlBmdm6rlg-8KMvsmzJvaZL4HXp2sKNXIQppkNLIlIq1j7IXiCg9A6JMMJVFFo6jzg0JsVLTu05BwvuEuAZAodgDfyhlaGpGIZSG8zFzUqtBcbjs5FEdHIAUMjQ-n1RWhudkgW180J0KF4_L9Ydut5WFfL4vTcdS3Abz8CbiIpczu5B41RlVrvNPMjBF-j5OnpnR3hjuwUyjvYyUF-NXH3tyYCw4TRYw8SnuxmtQIWhDb3csb3FmY97GBWxJ6aoBs_ButGEyjFKK5S0_5P9219RalRzl-Q7Q1Z5OzC-RduAm2yj_jJs5OoDkNl8tobNDCNzu7rlniG3YvA7NNlrwPlq6UHNFdZzjElVW0mkenPYx0xJn9yEVNbmy8jA314ldfwz_lxoCVZz5azuWnm94oTLf6aaLXKK_ms0VmL_PpvC5alwUoPr6dXMdHxXHrIiel4O74l7pDC3zwW9VNVTEulllCVGHUTYUVLsLOwx8QFYnGsnc6M-pk5eL7mCNRtoZyGHGGI7GTVV9y_jz4EETRf_B_SXkCBx4ebinKOL7d16fvfRSE1H0_70K9d7kMipvJw7kmnVPxLRaJ798-MO6MxspHZbcLx2eNNCdkYqbo4fRzpVuvfVFbwob5y8EhK0AJfmITQNhfU4diwTzK1YTnHyHl9h-M2GgvC8bCUB8UvvxU9Ib4T-uThSTI2JRxy_R7TBU2HJbEN3ph6yfp7Wc4I-izP19gcn6FXtsLqM2Fc3oJglP7Rcav3XvFiG7M8sLDz-QdKNJnUybAEs8fIadWfkdKBqH93mneNpuZSgQc_2q3UGHdvp90SBqFLJP1lx-quD4ITO9zLzb92Vp8uR2_Fa9U2MchXwNOHVgrJabryQRiTIjgEn62zuvfp6yxka_WaoQHjhCZONt5fgUXh0osfzVO_4Mu9lyCi_urNqDfbsd2aP34yvBbZorgQBxyItjNz_s5-2Fb12kkG1UnTfHlqK9WV7bcOsjhzDqtrKhsd-gFjjGGSinEFtdZmd1Gz9k249ypGfMWY8SPu0nodqmuv1DyV4tG7DO7-Vqc5Y8xSNQMLWS8GoO1p0Dw5Pnad2lQxaW3sz4JBZGf_304IUuE-NYOu1P0MFHVQNcAkYVLSuTH0onGLSHCKeEP3qh57IZ9YdHlpO1CBFhPL-xfAIJnU4HwsLiDNuyLwPwa3FMXMYOo4CNppZTK2NzJ7-V5cAuwEsE6EJXQRNAqqSTel0HcRWNZUx7KpzPJXOFlr-4x8e3Db0ICijJ5CVcSwBPwGTv7uTxfPTIQ2m0-PNMfYyRcnmlFJoYvBcFFVZyfW6jPk150csOoltQsw5kvqJ9sOxDOkjaK1E4vqrCKStVMiwkREsCLhTgaiMRdhHhjWDpvXgy7Sh6Tpkc62dzK1YsjUczf1_X118ida9ZXRlkgRMBKTX0KLQ2NA2aRTDMaRGuQxkK4ScU8Jv9KtiTrMzPrj3Lqvoh8ghehW2TICSDAr4K2ItDwMsp9ra8hV0I-fIbXQEhDetHjkJBquVMStVoEsT1M2SZu1I2mF7Piz1OCeBa6u9A5ms54uH3bmnmmhQAo7YDLiE0bu5ij0qUxQrKSmohIbpQQo8QbtZYKgYM4wJMzaP-9pwQpvmE6fPGqPeg_qwYJTT6Em2fmN6tpE6XZTS_ySFFxscXpS4lD5y7mfnuBrKXuPOSgAoV_e66KGoDayMdUbVWbkZiA_iUkuX9Q80UKwHH7dsHB-KyYK2KBiBZ3fHtTOkmdAX7fxu5Yvqit3hK2cpAY4MjbaiZTQoqSKClALzODgjTan-OKWM44Fulto_Y1dJ3Y0YTT0lwm7HhNS5h2k-I56Um4fwwEovNcG-OtFM0z6pOEKE_wdge0vO90zoMTFGxPgKZ6s2Oo6vliaHzaYUB39Z2hRWLjbHGiXqZGzvj9GSFFalOf_FerAK7Fsp7VoRYddWlg24cJpFskSOfbF0uvKDao_XofX6txVcPQoXezK2CKRce2vL_NJZ3Y7_o8Gg_XQDdk3FZzvlPyMR0fSgB_VvdB9878LKr--lES5bhEewh7woIhr-ENsp5_7R-Q7plG79jNzwUo3HLHja8CKpfz3n6NBulvQ9pn8onEus4K5wxGKDNoX7p0cdOeBwnp0XhQ_8S7T90UvFmtU6fNy4OFx4ULyd8xhdcX8Uk-SW6s20eQbmLAZaFdW8mwXprR3XJyUMRdatv-hpMOyGmDkNpDQBUkuCGQK8sF075zHJTWpd123E4yOXIWVMH97TWVI3k2uXhdIBbUIucj6FqQQI-aXlHXm7alb09tRY8js5CvwhqYYRmL0d28goR0CbWqJ6pXYphDchyA5wZ3jiFjoITbsJKnLl5X-w9lLzi1N7wHaT5hrvEkQkbibK7TlT8WQJK33JmPsNaW-Flxzzmt39doPusP-YspnoykfMP4vSP3pojHjrp_lUodt8iCm9HQ0BK0bMsmZsWMiKHPzxjGhpwhXD5QS1SMwFj16fPfUUAlxTH-Rgz6mPd5bNkyxs_UGdtcTc6qOXeQFbYX4BOSFCutOLj9Nhl252kdCnPHN8dTR7J-ZBxsaZ-HBsrfn69YNtO4IR51KM8ccLLKMavh5n-h7qAZwLlq47i8RHK8hQ-oMqmR1KjPc9qZKW3iRc-Tx4THMowytPrC_yO5aPSA2QLZENvgXFgcIZoEbuJtf-Vu_JNyguQGbpDXbX45U9KWbtintnZafrmJr2SupPE0QWRqlcCmCU5GzL7mLHiRd9iQQQaQ5pL4qhxP4tBeoXe4dZKYYIQ15uq4IYvOBhWgB-nHDvL3AQAeEeg7iH8jQBgNELiKwufQcVa7cX07jSbTafk0q01YOKvJ2DdXUpSl-JF3_ichhMHs-aAoOhcEq2zPQWDG7N68yotUly2p__m4Uua1I5fgTvcZMP_CipfeeOv_fyMYOHKscTSmvWJh_DtU3xaiFBD6JWrCDdeyefgkt8aKNKKXRiX4EMzry7klR3-DkuvbKYKpf2AB-7BiAQBB95PkKNUtiDAERrRs8phYZUnIi1bSURjsBbB8F_M_Li-dnk2XAjDGmF1H2OfP8TizuZWrg0kY_yZF0qy7ftHrIrhuqqt2TN9Q4rvTtWVu3PyT549_bEtebMaIADKrKfqcOsm8Va52k3LXMZYk0u06AUvezX6i7tJuxVE2LQ63Aytf9Nud3y6y-LcU9I0n8HIBo4KRPJ8YKE2_R75MqWxqbsnJsc-4EPqz91lLnoPXNO3Y3sS1ZaSbH624O_M6CQP8oy6BJgt9UbOyrRsACTkEJso-zQ6pBi3S3lJqL9BIN23tIh9cKsqZ3YgjtPlmItJaDHbxb6jEQ0_Tfr9Zb7NNlwmQWozE52Jvs7KIMYraIsQ7UYjKs6xjMPt1MO1KEXimIqCvzTHQ-ddfV5SPSkZLok514YkWtqAzHPiNa5XKPvgGH2186uiv2we0SO5S2HARIvY21nTIGqD7dtgZaM8GZjTmL5iNG4M-eh5XpZTFOjI95wq0hWj_UN4LseYn_NzBqLub_C9VCMYJ5MXwVe-urPy6q0vafocEa05y9RgkVaNFAoJk-uOQX9O94Hb1ToyfiOhAVmPlaUaTCXccx6lCLoNtnhndSutCwK2EKQL36WN7xtuB1nfTcc684Bg1tF4gkNsfo97kxnxG8yAPUbUlepKFa5zlMuasUrrqomo7knlDTO0UWHp8mDKsr05z19H56jP0CThH9oIILdKXIK5olstA3_O-3mcu8AwPFJo3CrVSz-41DXKPr3Tij-glHuq8S8w8S5TvN2aa_xc8Cjb4FPld9543w3w9VI7JAd091vnoiGrmRRpJLxL8gC0IHxHIFpSgPXXjfj4ArSR_GPHMumFxgwlrqiX1t2LhB7EnujrxY2On2ktGVPTIR_DM7XZkNG__YCf0pF4yyKeFKxnm2SOE49lbIsuVNfMAIhiXEO4Docyyr_4hJDNpeTvatrD2JP76CWC4TV4NcljNjA3g4D2DMxor7rbd7172zO5FL9CsvK0rO97r-ctKws1lzBkdEL96j4gQOKQpoOM8abLWWid89Lw4YjjcxYYXMybJSxi8w0i_wcnUobp4FGX-zOEaZaSa8efrwD7YWhwLoqwA1FA6U4RbMdsYKaSRS2Xkf00mtmkgC3vz1HbHz_FKBozrDehKtTjgb3ds2LNCiRAJNDJxeGs4zV_EfR6quClZdj7enor8pwAHHd6h3RBXxNV0m_61iPAwbTLgPps_xZlCG3mySO-oYTQsCsowAzdJharG-MLKRNVn5RPQnyWS70YJAhYfCFE1378p75gd2sUEsmnqrkwkg8ENkk9suQmT6lYC2qVrUfxayzez-Hko8CQMCP4k1ux9c7l833wwwHDJP4XX-l0BGfz4z5UvhPNv7Td-hA8AKbsa_w2I2njn4NRc_YaUHAZRT6Mbz0wKMTDMslr5s3EWqN83RT44nmf_bbVwprWh8GbaFtoxEHnS4vyR2bEPCueawaflOAmdG0Urd3-omRTVTi_tHwbxlvPgtWlmRA0gaacLB13LFguzQ3jLmZruXleGB1GjVKbDpa6l4HWbW9v_CdYHPtL2Z7-JDOx7gH3M8hknQ_9nuAXY6ttNfzYq5L4vMXw1FRQIzjtzvJy_mdOWpO4rFr-XtB5aWwTqAnwAuZ-zqrxX30SFFbG64mwhzjRfUpTmrhSmPS3d8Liza_3l3jISD8lKXC-ZRE2fm1SSWSYC1521zGayKI23crB8JKiwbSy-xKHEjTG5AHDuSYgXBuL4gZLzex00dHXi9eNGNTVSi9XTW1-FBujl8WhxmfJa5IbUD8fZHQ8ZirRuPqa3-IFES_kCGiDFRE4_FI7fY1MvMEcr3Yb9PDOnrjlFZFOvHenEX173O1IHyUHfz2-2g8SNdg5sYIsf0GzWqGgBXCR-rFDNYEl4zbYoS2TppiGeMSN5wj0MFw-f9wv2oBsxlu-UNz9X8PNsUl2R7B7sB7NFS2kFB8d6ehPQ5yqat2j3gRDGd31LNizTlmr0ULSVnr9rAuX47W15RY0Ni8TRBe6qQiy-5KePrcj0S4pSBfqkvIHut50exPsF0V-dEbGv6iTTp9k4qSij-Xbp-e4GV6_rrbOgKtbEVIy9CoIPhWHTKVCoQZB2Q1twGvBb7CmqxumByoHPyiPtlmwRIEj9Nb2R17clZALMErMDR0Hzi6d7tB8erI9bu5Cn3nfpjXKYoeX8Lx7Bs4Yms3uOUQ82C7ldi9bjp-lndrVlJorBIr9IZ1wXUgKOUY8VZJnx6nyaCJ41pSH2L9orDwWQWJ4xdg7uGKxikaolj3ciaOt2zG2UCvbDCMMZEvrLRkpxKdDhnFE_78yRRbhyjUb5PTmf3-kS3dLglrLSbbSQuu7C4KM9SNlEkiwN_M-mnz6djrG9QUQjXexPA1ejBjQjYXmifvyUK8U4liVlR-Xrv3i-vcpzLrm-qccpAgxpTO5H5Wa9jYg0E2VMrOAhpu6sxEUUd94LJ8e0x47Y95SSKCU5ZSqhZj2skWi4eRcz-_4BhpKZcKOvMpB-L_TxxkeXMpqdtzLdFLhX6ln1NY7XmhT0AIWaNUTcL-s9hTpUz6oDUB9DZddBdlsLr_uKtoCTUA8_bnWHqAiXveY3OUBXpeXJbKNqT5aY4jj1jiLgShj6MFRggFhuHSGKniJM_sXMwZxXNSgET2XQbboDz1FVo7CKIlnjKEoKhcqsUeHCPKKd78wXF-IXsFZYEKwzS43nY3FOv34mj1DLVeoyfNWbr4Gld9_cylLll-SrkeXaQDf6bgeNEy4-5vOOxuriGJ7EoJpbltYODU19kdILRCSk_2kYP4L16x4UjyPF7lN8fwqx2ymKPUgD-0yPzC0C5lkxbmf8Kxwb25FpBr8Fy7egJyr07BqlBjcWXB6KTkuW6pW9B7XAyE9zFx2eTfX7oOaSg840t7s0ONRRpgBFeJdhk3ntocLq8w9W6U6aUOFCrRjecvyka6xaVpl_r7Brr_LZ834viU1wD1fd6q16qLjsXWCYctOIDG-jW_evtRfFItQY-dxnDhcpbWPDk82XT9hJOh9fABZ84wQPY7eASeIzUtJVB48v3RGUVPIljsJWzLRzD8xO9Jfv8msSGixABXPC4fjz7kUgZXmKz926pSgi-Q8fFeKvMFsScPTlaF7GOeIpvc4jKdFiaJ0jSf_jLlwQ71LghsH1jDOP4U4qNcAiRvDieiKGJBYaVDZ_GEtZ9Z51zI9fFY9sQp2n9Inc1udDhyuik2YdbMc6vSmWYZV95n7Wgu90DLcQzNGJr6yW_nxpKtASktjQMXoxgJsJ_n2dkv2xG1dPoGXvBfe3FMgmVnah6oDvCwDrdXWulBrJbRNR8fOACDS-Jm1EzvLnUdfsCDBWxeK-dTrxZNlhZJgVjZuUcG9DZ-K6O2Tggdu2iEfLAZiqX_V764CQqd90179r0TrWIIz8JmNAcw2sE_qdtuax0xBY6tJSjXfTrVL0WeZSCO7dWG6HIFke0yUTewg02pHayBKPuh_TdxehfKIYvLam1-nRuczf-YqA3RdBWHF33BNtJHrJrQnR4aBzqJmPudqmZgMFcN3J-A8p1TtbQ7EYKKcLxVFJmkrpUz2CMB02tE3JcUY5dR_2OvYaux0IffW7LhAXctQlQ06JZnlaHsYAgfwAhPHdQqJ3G9avTCmeg3OfCK4wz82DyjhfOPTXsb06lhG_KvnGMrxjKy_TwHZREDgFWBEht_6XmkGnDeMavuLrPfEuofwjVfFBTKUnrCC3iT42Sdm06UMabTo-GAOivuBTz9P6AwfYVJ2eLhudLyvaxNImluMsNaHF50rGIXaYKUgYvsKCo0s5Dkt6fmeik1jFrswWFPvgVlKpPhCcCrglL7qegpZRF0rtKJj0r2pHqPkhj_UHRYylOSsJq8A0ieYUWMZ4m2Ego5-X4oKiZnzaFykcHJq1rKyFPcKFMImCuTBW7_91ziwxb_fpGZOIol-HEC0ho8l7mFixdMdOkWKNIrdS0dLelS7YKMZ0EyZ0nhb9vFmmCj6DxGbMVxL9lSQg36Qtxdk8PVkHUzb38ndn0qoBMWu55jrgq1_f5SigzxVsNepu_UwV_Z4JhtGB8TWjK9WRdihgQSFAIAn_vVNWoNRu_S7rmilKhDMouqPAOFS2mG_gHOHjHUB_bWqYVer1dVKAJSomC05RuSVK-m28NG5ao6b79SxlLoZkGW2sdVFIsHQNVIWdSDzWWMbJtZdJrsAFmANkyaFbCPFwb1JymWMDpqfCRcoc37-W73mnnbbX4j7Q8fZ1lj3M4fVQB7mG5baIr-HvWc9U7CCkI8PxZ7prAgKNrtNehMaDuy0SDf0WQUl-iVTj1XfYBKBm6Bzc5dqTCk1oo17iAJ6vJGrg4tBc0cNqxwgjQA0DvRKToJTQ6ZcFZXmGUYFJfupz65DlYKkPVZRebg9h21c69OpuIRrOz9Xfviqk68SiJdH2BzWZfcKxnEL1X21Goel8gZ94ZVoM9VEs3jeNtYAqYCq-170xcawN5Z2uihD-fhUjf_xjresg7tiyt6IpPSPwFuB-vkMwyF8cmgULwMTTHB8Jb3S2vgq6GVUdQXGlWT2ETXvaBCTwwkEY0gEaaoYlPIN6k7SlzhBl0ZwuuzlRVVaZjDeZu6cyUCBhECQwD6Zlk20DxSitVx0qxn4QeHxihbH2bMzjPWamFz4pcWxuIXEgj56rzvPO7Hr3HCigws4mHDXseeGPGWrz0DP66t-2AMHuOnMW6tAADN5Oa8prlpqkrJbXn14UfCqim1ND6Hc_gpjZA0RKCGfyQo9TfwDuHjFGI6c2WUHK9GBkpuHT8o311aoO4EcRbcPTzYKs8DE8obXLaLuaH9RpUL-VIE3lLjrKyWmtcoHkkXwMlPg43v-IzhG5_vTDv1dN9bLSEkxL8tIqit9KLTeG2GDj_P0xlmN_DyUiUx9PmNJ5UesdunbBPf9B2Rpu3zlXwco7emKH_mKqN6uHe-jnJ7KSFGv_s4nypUgBfBTRAibb888ryekAi0ZCksSa_8Az7YDhckmlnFOwY1sYDLTUOjGTLyp4ffSJC0Gnny0AWNm0KbgPbH8v4LhTYVw==",
+        "summary": []
+      },
+      {
+        "id": "msg_0dd99496388562de006b2ebf1e02e887d193116eee97e77fa5",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 1005,
+                "start_index": 844,
+                "title": "Business structures | Internal Revenue Service",
+                "url": "https://www.irs.gov/businesses/small-businesses-self-employed/business-structures?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1560,
+                "start_index": 1451,
+                "title": "Qualified business income deduction | Internal Revenue Service",
+                "url": "https://www.irs.gov/newsroom/qualified-business-income-deduction?os=io&ref=app&utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2269,
+                "start_index": 2109,
+                "title": "Retirement topics - 401(k) and profit-sharing plan contribution limits | Internal Revenue Service",
+                "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 3229,
+                "start_index": 3142,
+                "title": "2026 Instructions for Form 2106",
+                "url": "https://www.irs.gov/pub/irs-prior/i2106--2026.pdf?utm_source=openai#page=1"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 3738,
+                "start_index": 3651,
+                "title": "2026 Instructions for Form 2106",
+                "url": "https://www.irs.gov/pub/irs-prior/i2106--2026.pdf?utm_source=openai#page=1"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 4304,
+                "start_index": 4168,
+                "title": "Simplified option for home office deduction | Internal Revenue Service",
+                "url": "https://www.irs.gov/businesses/small-businesses-self-employed/simplified-option-for-home-office-deduction?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 4809,
+                "start_index": 4728,
+                "title": "Publication 15 (2027), (Circular E), Employer’s Tax Guide | Internal Revenue Service",
+                "url": "https://www.irs.gov/publications/p15?ref=jevid.com&utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 5399,
+                "start_index": 5319,
+                "title": "Credits and deductions for businesses | Internal Revenue Service",
+                "url": "https://www.irs.gov/credits-deductions/businesses?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 6642,
+                "start_index": 6486,
+                "title": "Self-employment tax (Social Security and Medicare taxes) | Internal Revenue Service",
+                "url": "https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes?swcfpc=1&utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "Below are **U.S. small business tax planning strategies** to discuss with your CPA or tax adviser. Tax rules are time-sensitive; this is **federal-focused and current as of December 25, 2026**. State/local taxes can materially change the best strategy.\n\n## 1. Choose the right tax structure\n\nYour entity choice affects how you file, how profits are taxed, payroll obligations, self-employment tax exposure, liability planning, and administrative cost. Common structures include sole proprietorship, partnership, corporation, S corporation, and LLC; legal and tax considerations both matter. If profits are consistently high, an **S corporation election** may reduce self-employment/payroll tax exposure, but shareholder-employees who perform services must generally be paid **reasonable W-2 compensation** before taking non-wage distributions. ([irs.gov](https://www.irs.gov/businesses/small-businesses-self-employed/business-structures?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))\n\n## 2. Plan around the 20% QBI deduction\n\nPass-through businesses may qualify for the **Qualified Business Income deduction**, generally up to **20% of qualified business income**, subject to taxable-income limits, business type, W-2 wage limits, and qualified property limits. Planning levers include retirement contributions, timing income/expenses, wages paid, entity choice, and whether you operate in a specified service trade or business. ([irs.gov](https://www.irs.gov/newsroom/qualified-business-income-deduction?os=io&ref=app&utm_source=openai))\n\n## 3. Use retirement plans to reduce taxable income\n\nSmall business owners can use **SEP IRAs, SIMPLE IRAs, solo 401(k)s, traditional 401(k)s, and profit-sharing plans** to create deductions while building retirement savings. For 2026, IRS guidance notes the compensation amount considered for certain plan contributions is limited to **$360,000**, and employer deductions for defined contribution plan contributions are generally limited to **25% of eligible compensation**. SIMPLE IRA rules have separate contribution limits and catch-up rules. ([irs.gov](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-401k-and-profit-sharing-plan-contribution-limits?utm_source=openai))\n\n## 4. Time income and deductions strategically\n\nIf you use the cash method, you may be able to **defer income** into next year and **accelerate deductible expenses** into this year—useful if you expect your tax rate to be lower next year. If next year will be higher-income, the opposite may be better. Before December 31, consider prepaying ordinary business expenses, billing timing, bonuses, retirement plan funding, and equipment purchases.\n\n## 5. Maximize equipment deductions carefully\n\nFor 2026, the **Section 179 deduction limit is $2,560,000**, phased down when qualifying property placed in service exceeds **$4,090,000**. Certain qualified property acquired after January 19, 2025 can also qualify for **100% bonus depreciation**, subject to eligibility rules. Don’t buy equipment solely for a tax deduction—make sure it supports cash flow and business needs. ([irs.gov](https://www.irs.gov/pub/irs-prior/i2106--2026.pdf?utm_source=openai#page=1))\n\n## 6. Deduct vehicle expenses properly\n\nFor business vehicles, keep mileage logs and compare the **standard mileage method** with actual expenses. For 2026, the IRS business standard mileage rate is **72.5 cents per mile from January 1–June 30** and **76 cents per mile from July 1–December 31**. Vehicle depreciation and Section 179 rules can be complex, especially for passenger autos and mixed personal/business use. ([irs.gov](https://www.irs.gov/pub/irs-prior/i2106--2026.pdf?utm_source=openai#page=1))\n\n## 7. Don’t miss home office deductions\n\nIf you qualify, you may deduct business use of your home. The simplified method allows **$5 per square foot**, up to **300 square feet**, but it does not change the underlying eligibility requirements. The actual-expense method may produce a larger deduction if you have substantial rent, mortgage interest, utilities, insurance, repairs, or depreciation allocable to the business area. ([irs.gov](https://www.irs.gov/businesses/small-businesses-self-employed/simplified-option-for-home-office-deduction?utm_source=openai))\n\n## 8. Use accountable plans for reimbursements\n\nIf you operate as an S corp or have employees, set up an **accountable reimbursement plan** so legitimate business expenses—travel, mileage, home office reimbursements, supplies—can be reimbursed tax-free to the employee and deducted by the business, provided substantiation and return-of-excess rules are met. Nonaccountable reimbursements can be treated as taxable wages. ([irs.gov](https://www.irs.gov/publications/p15?ref=jevid.com&utm_source=openai))\n\n## 9. Review tax credits, not just deductions\n\nCredits reduce tax dollar-for-dollar and can be more valuable than deductions. Depending on your business, review:  \n- **Small employer health insurance credit**  \n- **Employer-provided child care credit**  \n- **Disabled access credit**  \n- **Work Opportunity Tax Credit**  \n- **Small employer pension plan startup credit**  \n\nFor 2026 and later, the employer-provided child care credit was expanded, with a higher maximum credit for eligible small businesses. ([irs.gov](https://www.irs.gov/credits-deductions/businesses?utm_source=openai))\n\n## 10. Manage owner compensation and payroll taxes\n\nIf you are a sole proprietor or partner, remember that business income may be subject to **self-employment tax**. If you operate as an S corporation, ensure payroll is run correctly and compensation is reasonable. If you have employees, stay current on payroll tax deposits, worker classification, benefits, and year-end forms.\n\n## 11. Track health insurance and fringe benefits\n\nSelf-employed owners may be able to deduct qualifying health insurance costs, subject to limitations. Businesses can also consider tax-favored benefits such as retirement plans, health reimbursement arrangements, group health insurance, education assistance, dependent care assistance, and accountable expense reimbursements.\n\n## 12. Make estimated tax payments\n\nSmall business owners often need quarterly estimated tax payments for income tax and self-employment tax. Underpaying during the year can trigger penalties even if you pay in full when filing. Review your 2026 profit before year-end and adjust the January 2027 estimated payment if needed. ([irs.gov](https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes?swcfpc=1&utm_source=openai))\n\n## Quick year-end checklist\n\nBefore **December 31, 2026**, consider:\n\n- Run a profit projection.\n- Confirm estimated tax payments.\n- Buy needed equipment and place it in service.\n- Pay deductible expenses where appropriate.\n- Fund or establish retirement plans if eligible.\n- Review owner payroll and S corp salary.\n- Clean up bookkeeping.\n- Collect W-9s from contractors.\n- Review receivables, bad debts, inventory, and depreciation.\n- Ask your CPA whether QBI, credits, or state pass-through entity tax elections apply.\n\nIf you want, I can also make you a **custom tax planning checklist** if you tell me your entity type, estimated annual profit, state, number of employees, and whether you use a home office or vehicle."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 5
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 31415,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 2887,
+      "output_tokens_details": {
+        "reasoning_tokens": 1367
+      },
+      "total_tokens": 34302
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

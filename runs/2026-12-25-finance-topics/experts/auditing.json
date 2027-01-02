@@ -1,0 +1,143 @@
+{
+  "topic": "auditing",
+  "category": "financial_planning_accounting",
+  "model": "gpt-5.5-2026-04-23",
+  "captured_at": "2026-12-25T19:10:41+00:00",
+  "pages": [
+    {
+      "url": "https://www.journalofaccountancy.com/issues/2017/sep/importance-of-audit-planning/",
+      "title": "The importance of audit planning",
+      "author": "Daniel J. Gartland",
+      "credentials": "CPA",
+      "organization": "Journal of Accountancy / AICPA",
+      "expert_type": "practitioner",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.journalofaccountancy.com/issues/2025/may/evaluating-fraud-risks-related-to-revenue-recognition/",
+      "title": "Evaluating fraud risks related to revenue recognition",
+      "author": "J. Gregory Jenkins",
+      "credentials": "CPA, Ph.D.",
+      "organization": "Journal of Accountancy / AICPA",
+      "expert_type": "academic",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.cpajournal.com/2025/06/13/tips-for-a-smooth-nonprofit-audit-process/",
+      "title": "Tips for a Smooth Nonprofit Audit Process",
+      "author": "",
+      "credentials": "",
+      "organization": "The CPA Journal",
+      "expert_type": "professional_body",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.cpajournal.com/2016/12/23/5-steps-prepare-audit-season/",
+      "title": "5 Steps to Prepare for Audit Season",
+      "author": "",
+      "credentials": "",
+      "organization": "The CPA Journal",
+      "expert_type": "professional_body",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://pcaobus.org/oversight/standards/auditing-standards/details/as-2101-audit-planning-2022",
+      "title": "AS 2101: Audit Planning",
+      "author": "",
+      "credentials": "",
+      "organization": "Public Company Accounting Oversight Board",
+      "expert_type": "regulator",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://assets.pcaobus.org/pcaob-dev/docs/default-source/standards/auditing/documents/auditing_standards_audits_after_december_15_2020.pdf#page=91",
+      "title": "Auditing Standards: AS 2101 Audit Planning",
+      "author": "",
+      "credentials": "",
+      "organization": "Public Company Accounting Oversight Board",
+      "expert_type": "regulator",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://us.aicpa.org/content/dam/aicpa/advocacy/state/downloadabledocuments/what-is-an-audit.pdf#page=1",
+      "title": "CPA Financial Services: Audits",
+      "author": "",
+      "credentials": "",
+      "organization": "AICPA",
+      "expert_type": "professional_body",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://us.aicpa.org/content/dam/aicpa/research/standards/auditattest/downloadabledocuments/au-c-00300.pdf#page=1",
+      "title": "AU-C Section 300: Planning an Audit",
+      "author": "",
+      "credentials": "",
+      "organization": "AICPA",
+      "expert_type": "professional_body",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.thecaq.org/wp-content/uploads/2019/03/in-depth_guidetopubliccompanyauditing.pdf#page=2",
+      "title": "Guide to Public Company Auditing",
+      "author": "",
+      "credentials": "",
+      "organization": "Center for Audit Quality",
+      "expert_type": "professional_body",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.theiia.org/globalassets/site/content/guidance/recommended/supplemental/practice-guides/developing-the-internal-audit-strategy/gpg_developing_the_internal_audit_strategy.pdf#page=19",
+      "title": "Developing the Internal Audit Strategy",
+      "author": "",
+      "credentials": "",
+      "organization": "The Institute of Internal Auditors",
+      "expert_type": "professional_body",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://kpmg.com/us/en/board-leadership/articles/kpmg-audit-committee-guide.html",
+      "title": "KPMG Audit Committee Guide",
+      "author": "",
+      "credentials": "",
+      "organization": "KPMG",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://kpmg.com/us/en/board-leadership/articles/2023/audit-committee-blueprint.html",
+      "title": "Audit Committee Blueprint",
+      "author": "",
+      "credentials": "",
+      "organization": "KPMG / NACD",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www2.deloitte.com/content/dam/Deloitte/us/Documents/audit/preparing-for-the-first-time-audit-2024.pdf#page=4",
+      "title": "Preparing for the first-time audit",
+      "author": "Heather Gates",
+      "credentials": "",
+      "organization": "Deloitte & Touche LLP",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.pwc.com/im/en/services/Assurance/pwc-understanding-financial-statement-audit.pdf#page=3",
+      "title": "Understanding a financial statement audit",
+      "author": "",
+      "credentials": "",
+      "organization": "PwC",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    },
+    {
+      "url": "https://www.pwc.com/us/en/services/governance-insights-center/library/overseeing-external-auditors.html",
+      "title": "Audit committee oversight of external auditors",
+      "author": "",
+      "credentials": "",
+      "organization": "PwC Governance Insights Center",
+      "expert_type": "specialist_firm",
+      "in_search_sources": true
+    }
+  ]
+}

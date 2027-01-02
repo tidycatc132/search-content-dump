@@ -1,0 +1,234 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "What budgeting method works best for a growing company: zero-based, incremental or rolling forecasts?",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_091abc249e05d81c006b2ebf065e9087d18395039d56e2de34",
+    "object": "response",
+    "created_at": 1798225670,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1798225681,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "ws_091abc249e05d81c006b2ebf076b4487d193a531e2a3c839c0",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "CFO rolling forecasts zero based budgeting incremental budgeting growing company best practices"
+          ],
+          "query": "CFO rolling forecasts zero based budgeting incremental budgeting growing company best practices",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/your-budget-is-killing-your-strategy-here-are-four-ways-to-fix-it?cid=cl4c-cml&sid=CL4C"
+            },
+            {
+              "type": "url",
+              "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/your-budget-is-killing-your-strategy-here-are-four-ways-to-fix-it"
+            },
+            {
+              "type": "url",
+              "url": "https://www.cpestore.com/pdf_courses/B447304/B447304_1603723296_book.pdf#page=158"
+            },
+            {
+              "type": "url",
+              "url": "https://corporatefinanceinstitute.com/resources/fpa/top-budget-models-fpa/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.wolterskluwer.com/en/expert-insights/enterprise-budgeting-planning-forecasting-ultimate-guide"
+            },
+            {
+              "type": "url",
+              "url": "https://corporatefinanceinstitute.com/resources/team-development/best-practices-for-finance-teams/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.cpestore.com/pdf_courses/B447304/B447304_1603723296_book.pdf#page=147"
+            },
+            {
+              "type": "url",
+              "url": "https://www.accaglobal.com/content/dam/ACCA_National/me/News/Budgeting_Strategies_2018.pdf#page=3"
+            },
+            {
+              "type": "url",
+              "url": "https://www.netsuite.com/portal/resource/articles/financial-management/rolling-forecast-best-practices.shtml"
+            },
+            {
+              "type": "url",
+              "url": "https://nowcfo.com/budget-management/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.mckinsey.com/~/media/McKinsey/Business%20Functions/Strategy%20and%20Corporate%20Finance/Our%20Insights/Just%20in%20time%20budgeting%20for%20a%20volatile%20economy/Just%20in%20time%20budgeting%20for%20a%20volatile%20economy.ashx#page=4"
+            },
+            {
+              "type": "url",
+              "url": "https://www.cfo.com/news/no-time-for-budgets/665353/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.mindstreamanalytics.com/content/MSA-Playbook-Budgeting-Planning-and-Forecasting-Software-Selection-Guide%20.pdf#page=5"
+            },
+            {
+              "type": "url",
+              "url": "https://pacera.com/knowledge-hub/blogs/zero-based-vs-incremental-budgeting-which-strategy-should-cfos-choose/"
+            },
+            {
+              "type": "url",
+              "url": "https://corporatefinanceinstitute.com/resources/fpa/top-budget-models-fpa/?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/your-budget-is-killing-your-strategy-here-are-four-ways-to-fix-it?cid=cl4c-cml&sid=CL4C&utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "msg_091abc249e05d81c006b2ebf08b5d487d1830c171e7059e8b3",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 1374,
+                "start_index": 1247,
+                "title": "Top 6 Budget Models in FP&A (+ 1 Niche) Explained | CFI",
+                "url": "https://corporatefinanceinstitute.com/resources/fpa/top-budget-models-fpa/?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2167,
+                "start_index": 1962,
+                "title": "Your budget is killing your strategy—here are four ways to fix it",
+                "url": "https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/your-budget-is-killing-your-strategy-here-are-four-ways-to-fix-it?cid=cl4c-cml&sid=CL4C&utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "For a **growing company**, the best default is usually **rolling forecasts**, often combined with **selective zero-based budgeting** for major spend areas. I would **not** rely mainly on incremental budgeting unless the business is already quite stable and predictable.\n\n### Short answer\n\n| Method | Best fit | Verdict for a growing company |\n|---|---|---|\n| **Rolling forecasts** | Fast-changing revenue, hiring, cash needs, sales pipeline, market conditions | **Best primary method** |\n| **Zero-based budgeting** | Reassessing costs, scaling efficiently, deciding which functions deserve investment | **Use selectively** |\n| **Incremental budgeting** | Stable, mature operations with predictable costs | **Use only for routine costs** |\n\n### Recommended approach\n\nUse a **rolling forecast as the core planning system** — updated monthly or quarterly, looking 12–18 months ahead. Growing companies often face changing assumptions around sales, hiring, working capital, marketing efficiency, and cash runway, so a static annual budget can become obsolete quickly. Rolling forecasts are designed to keep planning aligned with current business conditions and are widely recommended for companies operating in volatile or fast-changing environments. ([corporatefinanceinstitute.com](https://corporatefinanceinstitute.com/resources/fpa/top-budget-models-fpa/?utm_source=openai))\n\nThen add **zero-based budgeting selectively** for large or strategic spending categories: headcount, marketing, software, facilities, major capex, and new initiatives. This forces managers to justify spend based on current priorities rather than last year’s habits. It is especially useful when a company is scaling and needs to avoid letting legacy costs grow automatically. McKinsey also notes that stronger budgeting processes increasingly tie budgets to strategic choices, value creation, scenario planning, and dynamic reallocation rather than treating the annual budget as fixed. ([mckinsey.com](https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/your-budget-is-killing-your-strategy-here-are-four-ways-to-fix-it?cid=cl4c-cml&sid=CL4C&utm_source=openai))\n\nUse **incremental budgeting only for predictable baseline expenses** — rent, insurance, basic admin costs, contractual software renewals, utilities, or recurring operating expenses. It is simple and efficient, but for a growing company it can preserve outdated assumptions and underfund new priorities.\n\n### My recommendation\n\n**Best model: Rolling forecast + targeted zero-based reviews.**\n\nA practical setup:\n\n1. **Annual strategic budget**  \n   Set high-level revenue, margin, cash, hiring, and investment targets.\n\n2. **Monthly or quarterly rolling forecast**  \n   Refresh revenue, expenses, cash flow, hiring, and capital needs based on actual performance.\n\n3. **Zero-based review for major spend**  \n   Require justification for big or fast-growing expense categories, not every tiny line item.\n\n4. **Incremental treatment for low-risk recurring costs**  \n   Don’t waste management time rebuilding every small expense from zero.\n\n### Rule of thumb\n\n- If your company is **scaling fast, hiring, fundraising, entering new markets, or has volatile revenue**: use **rolling forecasts**.\n- If your company has **margin pressure or cost discipline problems**: add **zero-based budgeting**.\n- If your company has **stable operations and predictable costs**: incremental budgeting is acceptable, but rarely sufficient on its own for growth.\n\nSo the best answer is: **rolling forecasts should be the main method, supported by zero-based budgeting for key spending decisions.**"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 8501,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 0
+      },
+      "output_tokens": 702,
+      "output_tokens_details": {
+        "reasoning_tokens": 36
+      },
+      "total_tokens": 9203
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

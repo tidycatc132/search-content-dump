@@ -1,0 +1,51 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "how does venture capital work"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ]
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "**Venture Capital (VC)** is a form of private equity financing where investors provide money to early-stage, high-potential startups in exchange for **equity** (ownership shares in the company). \n\nBecause most startups fail, venture capital is an inherently high-risk, high-reward business designed to fund innovative companies that traditional lenders (like banks) won't touch.\n\nHere is a breakdown of how the venture capital ecosystem works, step by step:\n\n---\n\n### 1. The Key Players\nA VC ecosystem involves three primary groups:\n\n* **Limited Partners (LPs):** The people and institutions who supply the actual cash. These include university endowments, pension funds, sovereign wealth funds, family offices, and wealthy individuals. They invest in VC funds to earn higher returns than the stock market offers.\n* **General Partners (GPs):** The professional venture capitalists who manage the fund. They raise capital from LPs, evaluate startups, make investment decisions, and guide the companies.\n* **Founders / Entrepreneurs:** The creators building high-growth companies (usually tech, biotech, or consumer goods) who need capital to hire talent, build products, and scale.\n\n---\n\n### 2. How a VC Fund Operates (The 10-Year Cycle)\nVC firms don't usually invest directly from their own bank accounts; they create individual **funds** that typically run on a **10-year lifespan**:\n\n1. **Fundraising (Years 1–2):** The GPs pitch their investment thesis to LPs to raise a pool of money (e.g., a $100 million fund).\n2. **Investment Period (Years 1–5):** The VC team reviews thousands of pitch decks, meets with founders, conducts due diligence, and invests capital into 15 to 30 startups.\n3. **Growth & Portfolio Support (Years 3–8):** VCs don’t just write checks; they often take board seats, help founders recruit executive talent, facilitate customer introductions, and help negotiate future funding rounds.\n4. **Exits & Liquidity (Years 5–10):** The goal is to turn paper shares into actual cash through an **exit**, typically via:\n   * **Acquisition (M&A):** A larger corporation buys the startup.\n   * **Initial Public Offering (IPO):** The startup goes public on the stock exchange.\n   * **Secondary Sales:** The VC sells their shares to another private investor.\n\n---\n\n### 3. The Stages of Funding\nStartups raise venture capital in sequential \"rounds\" as they prove their business model:\n\n* **Pre-Seed / Seed:** Capital to build a prototype, test an idea, and find early customer interest ($250K to $3M).\n* **Series A:** The company has a working product and early revenue. Capital is used to optimize the product and prove \"product-market fit\" ($3M to $15M).\n* **Series B:** The business model works, and the company is scaling customer acquisition and marketing ($15M to $50M).\n* **Series C and Beyond (Growth Stages):** Rapid international expansion, acquiring competitors, or preparing for an IPO ($50M+).\n\n---\n\n### 4. How VCs Make Money: The \"2 and 20\" Rule\nVC management firms are usually compensated using a model known as **\"2 and 20\"**:\n\n* **Management Fee (~2% annually):** Used to cover everyday operating expenses—partner salaries, legal fees, travel, rent, and software.\n* **Carried Interest (\"Carry\", ~20%):** The real upside. After the fund returns all the original capital back to the LPs, the GPs keep around 20% of the remaining *profits*, while 80% is distributed to the LPs.\n\n---\n\n### 5. The Underlying Math: The \"Power Law\"\nTraditional investing relies on diversified portfolios where most stocks yield modest positive returns. Venture capital works on a completely different model called the **Power Law** (or Pareto Principle):\n\n* **~50–60%** of startups in a fund go to zero or lose money.\n* **~20–30%** return roughly what was put into them (1x to 2x).\n* **~5–10%** generate massive returns (20x to 100x+).\n\nBecause of this dynamic, **one single \"home run\" investment (like an early check into Uber, Airbnb, or Stripe) often generates more profit than the rest of the portfolio combined.** This is why VCs are rarely interested in small, steadily profitable businesses; they only invest in companies that have the potential to become multi-billion-dollar market leaders.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 6,
+      "candidatesTokenCount": 1016,
+      "totalTokenCount": 1784,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 6
+        }
+      ],
+      "thoughtsTokenCount": 762,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "N78ua6iuKuCPjMcP1JzIqA8"
+  }
+}

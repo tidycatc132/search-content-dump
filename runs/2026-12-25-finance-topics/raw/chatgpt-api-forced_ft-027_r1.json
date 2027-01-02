@@ -1,0 +1,292 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "How do companies identify, measure and hedge market, credit and liquidity risk?",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_0d19664d8337375f006b2ebf4469f087d1a93424a550c02f5e",
+    "object": "response",
+    "created_at": 1798225732,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1798225767,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "ws_0d19664d8337375f006b2ebf453d0c87d1b71446b2792af28d",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "BIS principles market credit liquidity risk management companies identify measure hedge market credit liquidity risk"
+          ],
+          "query": "BIS principles market credit liquidity risk management companies identify measure hedge market credit liquidity risk",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/retirement-planning/is-your-retirement-cash-working-hard-enough"
+            },
+            {
+              "type": "url",
+              "url": "https://moneyweek.com/investments/where-to-invest"
+            },
+            {
+              "type": "url",
+              "url": "https://moneyweek.com/investing/investment-trends"
+            },
+            {
+              "type": "url",
+              "url": "https://moneyweek.com/investments/investment-strategy/return-of-the-60-40-portfolio"
+            },
+            {
+              "type": "url",
+              "url": "https://www.bis.org/committees/bcbs/basel-framework/standard/bcp/40/inforce/2024-04-25/published/2024-04-25"
+            },
+            {
+              "type": "url",
+              "url": "https://www.bis.org/publications/principles-financial-market-infrastructures.pdf#page=38"
+            },
+            {
+              "type": "url",
+              "url": "https://www.bis.org/publications/200806-consultation-principles-sound-liquidity-risk-management-and-supervision.pdf#page=16"
+            },
+            {
+              "type": "url",
+              "url": "https://www.bis.org/speeches/20240301-importance-counterparty-credit-risk-management.pdf#page=3"
+            },
+            {
+              "type": "url",
+              "url": "https://www.bis.org/publications/202611-consultation-liquidity-targeted-review-principles-sound-liquidity-risk-management-and-supervision.pdf#page=14"
+            },
+            {
+              "type": "url",
+              "url": "https://www.bis.org/publications/principles-financial-market-infrastructures.pdf#page=63"
+            },
+            {
+              "type": "url",
+              "url": "https://www.bis.org/publications/principles-financial-market-infrastructures.pdf#page=42"
+            },
+            {
+              "type": "url",
+              "url": "https://www.bis.org/committees/bcbs/basel-consolidated-guidelines/module/lqy/10"
+            },
+            {
+              "type": "url",
+              "url": "https://www.bis.org/committees/bcbs/basel-framework/standard/srp/32/inforce/2019-12-15/published/2019-12-15"
+            },
+            {
+              "type": "url",
+              "url": "https://www.bis.org/committees/bcbs/basel-framework/standard/srp/32/inforce/2023-01-01/published/2020-03-27"
+            },
+            {
+              "type": "url",
+              "url": "https://www.bis.org/committees/bcbs/basel-framework/standard/bcp/40/inforce/2024-04-25/published/2024-04-25?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.bis.org/committees/bcbs/basel-framework/standard/srp/32/inforce/2019-12-15/published/2019-12-15?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.bis.org/speeches/20240301-importance-counterparty-credit-risk-management.pdf?utm_source=openai#page=3"
+            },
+            {
+              "type": "url",
+              "url": "https://www.bis.org/publications/200806-consultation-principles-sound-liquidity-risk-management-and-supervision.pdf?utm_source=openai#page=16"
+            },
+            {
+              "type": "url",
+              "url": "https://www.bis.org/committees/bcbs/basel-consolidated-guidelines/module/lqy/10?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.bis.org/publications/principles-financial-market-infrastructures.pdf?utm_source=openai#page=63"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0d19664d8337375f006b2ebf46d48487d181c186528825c0d6",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrLr9nd9oHjPcYUJq-Yv012vpCFofxe5iDydNHfmTEwCs7AeDknrmC3mAKfBBgeuWYlndRYfDEEMrIzgMafUIM0hJNZ_9YHojU4AKhbefv3nG3ybr1SIohK1-5uqi0Nq90db3o6I2DXDCRhjph2MmQU6wKTWi5Uo-lwS-L-dxr7DUYP7otWfYxmN0H61tWTX5EGeWbQIY6Cwv7b_oG9FRG7pH4S1vVVz8kHGOUUMKDvxBOMPb8_jUm-4V90Iqqkvszfs337sfFi14OS8q8kDfL-ZSQHMiAxzORroEii9Hi-rSedTopber-9ninTK-5k9_jz59kIwb3OatzU282k8gZjCaMZkyTwlNoOD_on5kfIZNspUefXaKGsb4zgITgKpPErlJ2Gao4oF3qMcQVvM5XS_Ta42VmTiBZm50uYBABBhgT91JKjlruSYkB8KYG200cPLnmrOo-QllJkimo3RsA7uq2s9DZoad7aPkq_IRhhzigh1nQlwRlhAWG2OMrfIJ6RwlbziOtQmUMT1criZt_Yfe019GPDRE_y2v7bSWy39TmQcIQWR8obAI5gp10RocDmgq3WaLF3H_FOD6-qp0Qd9AdNb0OmbadvEU1WuRPl5h07_FMq8rT47Sxqp4dtuj3lYOGeNt7FsobByfwHqjUEReAjWJgo9aWwhHrfREFjYtnZx8i6s0CGtEKDZaDbzqJal68x2Jy53CNu0fT4IpwewUas9WagMz8p-dx3XhTxzD8rQGP7oSCo_CZcOfhkABujxekj-p4eRSUOlMRX0kZvUYM9UTnhlN50kuVFF8fFFMGh1nv7XZZNQSdw_Mk2hYkWzAS8j51NbfeBoS0gPrr_IAXExTIbNV2DJ38e-LRMuTdO2nx5O2opH99ThOOWJiM5N0fi_Xkn0PYh0NchekvwaYgQlO1KE2nxjFZuncXTRFg9Kc7ftfQSmu0FW8l-fslsN3yUsNprAoxrH7CqQD8vyU721DPQDT0VFpr2PEnv9dsVSJlmJ1oag3QQwjl0EGJXHCdL1FGjp8YKOtzvl9EB0z8PUycQ31ZYetLM8VYRDk2uArM8ssQUWoMTdWJ_-4NJeX1zkSzxue7bojrTc2auZt8lCicn8voVp2a0LdztPC_8XukPUKBJ8_2il2RbYxosvo-KpXLid7vga5wJBlG0UgdrxiDMj8_hT-rQtL-bBvXNOVZwXq0VjEA4jLKRwZwMxFjbGC634L59-VA5gYt57s7rYNNcn95Wt46B2hbDifFCLT1d4HXZdvVFHUJD-7qHp3eXxcdDhMK3WKX73AOXHvJxB-ATQcouAJBAMtjpskw7ulDWmztObODp0O1EagKla6e8C_cZMW4aDswHv485h6Rfn1QaOXPy_jKJ7BEd5-iWb90zj2WpuleqRff1pzC-1Z2ayUoFOeBz3ZBWPWJ_hxQqQT38-2cCccOIjzDxuJNiYSzloNjoGq10a2VGzNekJtt1myyJIAlbUgVuF5K9yVIi6refQZa2DfHiDM4SgizcZBv6RxkOLhy6eK6rYDpmRK-z6HdBWxewAexH-cTdsTdFxGb7oEFLP4R1FfGMAS7znrieEVEWoPFp79F2IF6Jvo_Jjhhe_vtO9Opgmt2E90y_0KTzezGnATUmVUtZzwdjwsxxUrckCQlV_Lmp2hDsFA0YXKi5LJO3PPUZPixpxuNUKkDKg-NvS30mjHXEVT0TxZvIp8HmHcbm0lQfdlhbmPJ_f-3KR-HH7TpGWLE9eFeAZpCGmuoMC917maSMAIqztBNjePSmD2qWnoe-KBc1YA3yMVLcQwnqLgSi8yGWHU4XZgkttSAmT7HsJXhJ5HT20pj0aGU7IL6cDqzRgEQ3VgCLYokrNx23WHS5SQwF8wq8_AsO43v4sTqpf2EgUm1kKix2XZ0DWlK9R40GKpkJHKkNEoUBPdLzX3hVJmzPf800WZ_cpJpifgKLMS_Vg8tnyYcgAcXMM-uL1sBrrvm-JbDeE2l_Yl9f_Kh9114f5qh8Nj8XMBwMpgqKW1sG3-J_qoEKzptSi21L7JyF0-ZYHU95blSiqOUldWjfhGW0g6ELZmU-GTRp87ICCEzwJgFhg8iqZ21fzkeD7PHHThvxD5L_OGWIcKjalfdYCQtYYfs9Ak4CRjQMiePEKfWfZruEOZe3OZcXylCRGadSqiSbjVq9g4dc2lUcRtEltGYruDyKS6Rfu8pgzFQflSN6uhD8GBCTGyPnxRtysCjSwt0ZAbgJ3ncVAqaub3W003q_Y4kK-6ymgvQidh8g-YkZ3W4ew0jFv736GbBIv9xzgVveaZqBBXVuCYKE7FZPBy4p2OAt0mntspCnoLCD-hURYUOlNDnXA0gQrqT3Keeg15Gn13voWz1xoKwS-kRR2BPi_6DYkp8kSkpv6WKlU2g7SOmsnq6XBY6cCOedn_xsdhGnRW-2Dzl7sas2DnCf4kLYidBE6ySiMeF8ijrdzN5Sx6Gup0loFRqdx8vYWzIvYwCDafLXG3BPzVPC0ctBKUGM39-8wg66NvDnpChweUEf2-0-BoSMZZCe3Go_WnPQ1B0gi8LNMnb-MPlhQY0H-NDb1T7ADgNZb_GpIJ69JaCoIRYhLp_ATTtL-Rc2xTlHxz7yfiY96d639NTtcHaNxPZ5uqv8-y-ghXls3FrnGJEBwcWyK-Tt8ORvfX4NYOJLTfNAdkT2YKN3Jp7TujkP2kroIToYiiuXbm5nsFNBNeBoVqHUoqyf89RyNBpZTn2prgxqxDaseutyCS6X-dImUYeNLcbYLZ4D5o4Zim-jTOBBT7NjDsmIQRSmtnVD14sxmoLbuk_qVbeeTCt-2jZH67HSjh376fbTfw9vl8g7Q2RYx_Z6P5UPfm7W5Atf315a_QK9ZX4I334uqomHPrdn2j23aEWIJ8EyMBnQd31fliiIA14qqwVoPZvpOozWagj-lJv4Lbj4XyH_Mvi_hZrnJkKrkjv786bN5Zv-0TriiszhIDiI0MVyksMIaanqqZzvQIATTeWBfe6TA_OLeeacpDVvKqsQB55AD1q6W4t3YLEeKdWsyVdR_zUaVo8p1ySLuf22vuk",
+        "summary": []
+      },
+      {
+        "id": "msg_0d19664d8337375f006b2ebf4741cc87d19457f7a73d33e417",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 905,
+                "start_index": 767,
+                "title": "The Core Principles and assessment criteria | Bank for International Settlements",
+                "url": "https://www.bis.org/committees/bcbs/basel-framework/standard/bcp/40/inforce/2024-04-25/published/2024-04-25?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2879,
+                "start_index": 2741,
+                "title": "The Core Principles and assessment criteria | Bank for International Settlements",
+                "url": "https://www.bis.org/committees/bcbs/basel-framework/standard/bcp/40/inforce/2024-04-25/published/2024-04-25?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 4625,
+                "start_index": 4487,
+                "title": "Credit risk | Bank for International Settlements",
+                "url": "https://www.bis.org/committees/bcbs/basel-framework/standard/srp/32/inforce/2019-12-15/published/2019-12-15?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 6611,
+                "start_index": 6485,
+                "title": "Michael S Barr: The importance of counterparty credit risk management",
+                "url": "https://www.bis.org/speeches/20240301-importance-counterparty-credit-risk-management.pdf?utm_source=openai#page=3"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 7834,
+                "start_index": 7680,
+                "title": "Principles for Sound Liquidity Risk Management and Supervision, June 2008",
+                "url": "https://www.bis.org/publications/200806-consultation-principles-sound-liquidity-risk-management-and-supervision.pdf?utm_source=openai#page=16"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 8713,
+                "start_index": 8603,
+                "title": "Liquidity risk management and supervision | Bank for International Settlements",
+                "url": "https://www.bis.org/committees/bcbs/basel-consolidated-guidelines/module/lqy/10?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 9868,
+                "start_index": 9749,
+                "title": "Principles for Financial Market Infrastructures",
+                "url": "https://www.bis.org/publications/principles-financial-market-infrastructures.pdf?utm_source=openai#page=63"
+              }
+            ],
+            "logprobs": [],
+            "text": "Companies manage **market, credit, and liquidity risk** through a recurring cycle:\n\n1. **Identify exposures** — what could go wrong and where?\n2. **Measure exposures** — how large is the potential loss or cash shortfall?\n3. **Set limits and controls** — how much risk is acceptable?\n4. **Hedge, transfer, or mitigate** — reduce unwanted risk.\n5. **Monitor and stress test** — check whether the risk changes under normal and stressed conditions.\n\nRegulated financial firms do this very formally; non-financial companies use many of the same tools, usually with less regulatory complexity. Basel/BIS guidance for banks emphasizes policies, limits, independent valuation, reliable data, stress testing, and regular monitoring across market, credit, and liquidity risks. ([bis.org](https://www.bis.org/committees/bcbs/basel-framework/standard/bcp/40/inforce/2024-04-25/published/2024-04-25?utm_source=openai))\n\n---\n\n## 1. Market risk\n\n**Market risk** is the risk of loss from changes in market prices: interest rates, FX rates, commodity prices, equity prices, credit spreads, inflation, or volatility.\n\n### How companies identify it\n\nCompanies map exposures by asking:\n\n- Do we have **foreign-currency revenues, costs, debt, or assets**?\n- Are we exposed to **interest-rate changes** on floating-rate debt or investments?\n- Do we buy or sell **commodities** such as oil, gas, power, metals, or agricultural inputs?\n- Do we hold securities or derivatives that change in value with market prices?\n- Are customer demand, margins, or working capital sensitive to macro variables?\n\nExamples:\n\n| Company type | Market risk exposure |\n|---|---|\n| Airline | Jet fuel price risk, FX risk, interest-rate risk |\n| Exporter | USD/EUR/GBP revenue translation risk |\n| Bank | Interest rates, FX, equities, credit spreads |\n| Utility | Power, gas, emissions-credit price risk |\n| Manufacturer | Metals, energy, FX, borrowing rates |\n\n### How they measure it\n\nCommon tools include:\n\n- **Sensitivity analysis**: “What happens if EUR/USD moves 5%?”\n- **Duration / DV01**: measures interest-rate sensitivity of bonds or debt.\n- **Value at Risk, or VaR**: estimates potential loss over a horizon at a confidence level.\n- **Expected Shortfall**: estimates average loss in the tail beyond VaR.\n- **Scenario analysis**: e.g., oil +30%, dollar -10%, rates +200 bps.\n- **Stress testing**: severe but plausible shocks.\n- **Earnings-at-risk / cash-flow-at-risk**: effect on profits or cash flows.\n- **Mark-to-market valuation**: current fair value of market-sensitive positions.\n\nFor banks, supervisors expect market risk processes to identify, measure, monitor, report, and control risk, with appropriate limits and valuation practices independent of risk-taking units. ([bis.org](https://www.bis.org/committees/bcbs/basel-framework/standard/bcp/40/inforce/2024-04-25/published/2024-04-25?utm_source=openai))\n\n### How they hedge it\n\nCommon hedging instruments:\n\n| Exposure | Typical hedge |\n|---|---|\n| FX risk | Forward contracts, FX swaps, options, natural hedges |\n| Interest-rate risk | Interest-rate swaps, caps, floors, fixed-rate debt |\n| Commodity risk | Futures, swaps, options, long-term supply contracts |\n| Equity price risk | Equity futures, options, collars |\n| Credit-spread risk | Credit default swaps, bond hedges |\n\nCompanies may also use **natural hedging**, such as matching foreign-currency costs with foreign-currency revenues, borrowing in the same currency as cash flows, or sourcing inputs in the same currency as sales.\n\n---\n\n## 2. Credit risk\n\n**Credit risk** is the risk that a counterparty, borrower, customer, or issuer fails to meet its obligations.\n\nThis applies not only to banks but also to ordinary companies. A manufacturer that sells on 60-day terms has credit risk to its customers. A company holding corporate bonds has issuer credit risk. A firm using derivatives has counterparty credit risk.\n\n### How companies identify it\n\nThey identify:\n\n- Customer receivables exposure.\n- Loan or bond exposure.\n- Supplier or distributor default risk.\n- Bank deposit exposure.\n- Derivative counterparty exposure.\n- Concentrations by customer, sector, country, or rating.\n- Wrong-way risk, where exposure rises when the counterparty becomes weaker.\n\nFor counterparty credit risk, BIS guidance emphasizes measuring exposures gross and net of collateral, considering concentrations by counterparty, industry, market, and strategy, and integrating credit limits with risk measurement models. ([bis.org](https://www.bis.org/committees/bcbs/basel-framework/standard/srp/32/inforce/2019-12-15/published/2019-12-15?utm_source=openai))\n\n### How they measure it\n\nCommon measures include:\n\n- **Credit ratings / internal scorecards**.\n- **Probability of Default, or PD**: likelihood of default.\n- **Loss Given Default, or LGD**: percentage lost if default occurs.\n- **Exposure at Default, or EAD**: amount exposed when default happens.\n- **Expected loss**:  \n  **Expected Loss = PD × LGD × EAD**\n- **Aging schedules** for receivables.\n- **Credit limits** per customer or counterparty.\n- **Collateral coverage** and margin requirements.\n- **Current exposure and potential future exposure** for derivatives.\n- **Concentration analysis**.\n- **Stress testing**, e.g., recession, industry downturn, sovereign crisis.\n\nExample:\n\nIf a customer owes $10 million, has a 2% probability of default, and estimated loss given default is 40%, then:\n\n**Expected loss = $10 million × 2% × 40% = $80,000**\n\nThat does not mean the company expects to lose exactly $80,000; it is a statistical estimate used for pricing, provisioning, limits, and capital planning.\n\n### How they hedge or mitigate it\n\nCommon methods include:\n\n| Credit risk | Mitigation |\n|---|---|\n| Customer non-payment | Credit checks, limits, deposits, guarantees, letters of credit |\n| Large receivables | Credit insurance, factoring, securitization |\n| Bank/counterparty default | Diversify banks, collateral agreements, netting agreements |\n| Bond issuer default | Diversification, CDS hedges, ratings limits |\n| Derivative counterparty risk | ISDA agreements, collateral, margin, central clearing |\n| Supplier default | Dual sourcing, performance bonds, advance monitoring |\n\nBanks and trading firms often use collateral and margining. Regulators have highlighted that risk-based margining and sound counterparty credit controls are important because weak margin practices can allow excessive leverage and disorderly liquidation during stress. ([bis.org](https://www.bis.org/speeches/20240301-importance-counterparty-credit-risk-management.pdf?utm_source=openai#page=3))\n\n---\n\n## 3. Liquidity risk\n\n**Liquidity risk** is the risk that a company cannot meet cash obligations when due, or can only do so at excessive cost.\n\nThere are two main types:\n\n1. **Funding liquidity risk** — inability to raise cash or refinance debt.\n2. **Market liquidity risk** — inability to sell assets quickly without large price discounts.\n\n### How companies identify it\n\nCompanies identify:\n\n- Upcoming debt maturities.\n- Payroll, taxes, lease payments, supplier payments.\n- Seasonal working-capital needs.\n- Drawdowns under credit lines.\n- Margin calls on derivatives.\n- Customer payment delays.\n- Covenant breaches.\n- Reliance on short-term funding.\n- Assets that may become hard to sell in stress.\n\nLiquidity risk often interacts with market and credit risk. For example, a fall in market prices can trigger margin calls, while a customer default can create a cash shortfall. BIS liquidity guidance notes that banks should forecast cash flows across assets, liabilities, off-balance-sheet commitments, and derivatives under normal and stressed conditions. ([bis.org](https://www.bis.org/publications/200806-consultation-principles-sound-liquidity-risk-management-and-supervision.pdf?utm_source=openai#page=16))\n\n### How they measure it\n\nCommon tools include:\n\n- **Cash-flow forecasting** by day, week, month, and quarter.\n- **Liquidity gap analysis**: cash inflows minus cash outflows by time bucket.\n- **Current ratio / quick ratio**.\n- **Minimum cash balance policies**.\n- **Debt maturity ladder**.\n- **Available committed liquidity**: cash plus committed undrawn facilities.\n- **Stress tests**: revenue drop, market closure, credit downgrade, customer default.\n- **Survival horizon**: how long the firm can operate under stress without new funding.\n- **Liquidity Coverage Ratio / Net Stable Funding Ratio**, mainly for banks.\n\nRegulatory guidance for banks stresses regular liquidity stress tests under short-term and prolonged institution-specific and market-wide scenarios. ([bis.org](https://www.bis.org/committees/bcbs/basel-consolidated-guidelines/module/lqy/10?utm_source=openai))\n\n### How they hedge or mitigate it\n\nLiquidity risk is not usually “hedged” with one derivative; it is managed through balance-sheet structure and contingency planning.\n\nCommon mitigants:\n\n| Liquidity issue | Mitigation |\n|---|---|\n| Near-term cash shortfall | Cash buffers, revolving credit facilities |\n| Debt refinancing risk | Staggered maturities, long-term funding |\n| Market closure | Diversified funding sources |\n| Margin calls | Collateral buffers, lower leverage |\n| Customer payment delays | Receivables financing, tighter credit terms |\n| Asset fire-sale risk | Hold high-quality liquid assets |\n| Bank dependency | Multiple banking relationships |\n| Stress event | Contingency funding plan |\n\nFinancial institutions also maintain liquid resources such as cash, central-bank-eligible collateral, committed lines, and highly marketable securities. BIS principles emphasize identifying and monitoring settlement and funding flows, including intraday liquidity, and maintaining resources for extreme but plausible conditions. ([bis.org](https://www.bis.org/publications/principles-financial-market-infrastructures.pdf?utm_source=openai#page=63))\n\n---\n\n## How the three risks interact\n\nThese risks are not independent.\n\nExample: A company has floating-rate debt, foreign-currency revenue, and customers with weak credit.\n\n- Interest rates rise → **market risk** increases interest expense.\n- Customers slow payments → **credit risk** becomes cash-flow risk.\n- Lenders tighten terms → **liquidity risk** rises.\n- The company sells assets quickly → market liquidity may be poor, creating losses.\n\nThat is why firms often use an integrated **enterprise risk management** framework rather than managing each risk in isolation.\n\n---\n\n## Typical governance framework\n\nMost companies use some version of the following structure:\n\n1. **Board risk appetite**\n   - Defines how much risk the company is willing to take.\n\n2. **Risk policies**\n   - FX policy, treasury policy, counterparty policy, investment policy, liquidity policy.\n\n3. **Limits**\n   - VaR limits, credit limits, country limits, liquidity minimums, debt maturity limits.\n\n4. **Risk systems and reporting**\n   - Daily, weekly, or monthly dashboards.\n\n5. **Independent oversight**\n   - Treasury may execute hedges, while risk, finance, audit, or the board reviews exposures.\n\n6. **Stress testing**\n   - Tests resilience under severe but plausible conditions.\n\n7. **Hedge effectiveness review**\n   - Checks whether hedges reduce the intended exposure and whether accounting treatment is appropriate.\n\n---\n\n## Simple example\n\nSuppose a U.S. manufacturer sells €100 million annually in Europe, buys copper, and has floating-rate debt.\n\n| Risk | Identification | Measurement | Hedge / mitigation |\n|---|---|---|---|\n| FX risk | EUR revenue | EUR/USD sensitivity, cash-flow-at-risk | EUR forwards, euro debt, local euro costs |\n| Commodity risk | Copper purchases | $/ton sensitivity, scenario analysis | Copper futures/swaps, supplier contracts |\n| Interest-rate risk | Floating-rate loan | DV01, interest expense sensitivity | Interest-rate swap or cap |\n| Credit risk | European customer receivables | Aging, PD/LGD, credit limits | Credit insurance, letters of credit |\n| Liquidity risk | Seasonal cash needs and debt service | Cash forecast, liquidity gap, stress test | Cash buffer, revolver, staggered maturities |\n\n---\n\n## Bottom line\n\nCompanies identify, measure, and hedge these risks as follows:\n\n- **Market risk**: identify price-sensitive exposures, measure with sensitivities/VaR/stress tests, hedge with derivatives or natural offsets.\n- **Credit risk**: identify counterparties and concentrations, measure with ratings, PD/LGD/EAD, exposure and collateral models, mitigate with limits, collateral, guarantees, insurance, and diversification.\n- **Liquidity risk**: identify cash-flow and funding vulnerabilities, measure with forecasts, liquidity gaps, stress tests, and survival horizons, mitigate with cash buffers, committed facilities, diversified funding, and contingency plans."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 8590,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 2664,
+      "output_tokens_details": {
+        "reasoning_tokens": 79
+      },
+      "total_tokens": 11254
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

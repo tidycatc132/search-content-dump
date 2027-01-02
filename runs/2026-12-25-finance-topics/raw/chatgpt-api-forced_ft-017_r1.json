@@ -1,0 +1,256 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "investment banking valuation methods",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_0fe8698deb5e1d30006b2ebf25c25887d19c9fe756edf79f20",
+    "object": "response",
+    "created_at": 1798225701,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1798225722,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "ws_0fe8698deb5e1d30006b2ebf26900087d18e0cb5db9ff6a2fb",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "investment banking valuation methods overview discounted cash flow precedent transactions comparable companies"
+          ],
+          "query": "investment banking valuation methods overview discounted cash flow precedent transactions comparable companies",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/investing/stocks/upcoming-ipos"
+            },
+            {
+              "type": "url",
+              "url": "https://www.streetofwalls.com/articles/investment-banking/learn-the-basics/investment-banking-valuations/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.investmentbankingcouncil.org/blog/business-valuations-cheat-sheet-for-investment-banking-professional"
+            },
+            {
+              "type": "url",
+              "url": "https://macabacus.com/learn/valuation-methods"
+            },
+            {
+              "type": "url",
+              "url": "https://www.streetofwalls.com/finance-training-courses/investment-banking-technical-training/valuation-techniques-overview/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.streetofwalls.com/articles/investment-banking/recruiting-interviewing/investment-banking-technical-questions/"
+            },
+            {
+              "type": "url",
+              "url": "https://corporatefinanceinstitute.com/resources/valuation/valuation-methods/"
+            },
+            {
+              "type": "url",
+              "url": "https://download.pli.edu/WebContent/pm/336213/pdf/06-14-22_0915_134300_Wallace_Ben.pdf#page=24"
+            },
+            {
+              "type": "url",
+              "url": "https://guidingwallstreet.com/guides/investment-banking/recruiting/interviews/technical/"
+            },
+            {
+              "type": "url",
+              "url": "https://cdn-careercenter.wesleyan.edu/wp-content/uploads/sites/160/2024/09/400-Question-IB-Bible.pdf#page=102"
+            },
+            {
+              "type": "url",
+              "url": "https://bpb-us-w2.wpmucdn.com/voices.uchicago.edu/dist/8/3622/files/2025/09/Valuation-Guide-_-Questions-and-Answers.pdf#page=25"
+            },
+            {
+              "type": "url",
+              "url": "https://foundersib.com/core/uploads/2015/08/White-Paper_Art-and-Science-of-Valuing-OFS-Companies.pdf#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://tobinandco.com/wp-content/uploads/2023/11/Tobin-Company-Investment-Banking-Group-LLC-%E2%80%93-StreetWise-Newsletter-%E2%80%93-June-2013.pdf#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://bpb-us-w2.wpmucdn.com/voices.uchicago.edu/dist/8/3622/files/2025/09/Accounting-Guide-_-Questions-and-Answers.pdf#page=98"
+            },
+            {
+              "type": "url",
+              "url": "https://www.pantomathcapital.com/insights/valuation-methodologies-investment-banking-dcf-2025"
+            },
+            {
+              "type": "url",
+              "url": "https://corporatefinanceinstitute.com/resources/valuation/valuation-methods/?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.streetofwalls.com/articles/investment-banking/recruiting-interviewing/investment-banking-technical-questions/?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.streetofwalls.com/finance-training-courses/investment-banking-technical-training/valuation-techniques-overview/?utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "msg_0fe8698deb5e1d30006b2ebf28255087d1a486b23e736677c9",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 1263,
+                "start_index": 1134,
+                "title": "Valuation Methods - Three Main Approaches to Value a Business",
+                "url": "https://corporatefinanceinstitute.com/resources/valuation/valuation-methods/?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2495,
+                "start_index": 2333,
+                "title": "Investment Banking Technical Questions | Street Of Walls",
+                "url": "https://www.streetofwalls.com/articles/investment-banking/recruiting-interviewing/investment-banking-technical-questions/?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 3827,
+                "start_index": 3698,
+                "title": "Valuation Methods - Three Main Approaches to Value a Business",
+                "url": "https://corporatefinanceinstitute.com/resources/valuation/valuation-methods/?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 5053,
+                "start_index": 4889,
+                "title": "Valuation Techniques Overview | Street Of Walls",
+                "url": "https://www.streetofwalls.com/finance-training-courses/investment-banking-technical-training/valuation-techniques-overview/?utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "Investment banking valuation usually uses **multiple methods** to triangulate a company’s value rather than relying on one answer. The core methods are:\n\n## 1. Comparable Company Analysis — “Trading Comps”\n\n**What it is:**  \nValues a company based on how similar publicly traded companies are valued by the market.\n\n**Common multiples:**\n- **EV / Revenue**\n- **EV / EBITDA**\n- **EV / EBIT**\n- **P / E**\n- **P / Book**, especially for banks and financial institutions\n\n**Basic process:**\n1. Select peer companies.\n2. Calculate their valuation multiples.\n3. Apply median or mean multiples to the target company’s financials.\n4. Derive an implied valuation range.\n\n**Best for:**  \nPublic companies or private companies with clear public peers.\n\n**Pros:**\n- Market-based\n- Easy to explain\n- Reflects current investor sentiment\n\n**Cons:**\n- Depends heavily on quality of peer group\n- Public market values may be temporarily distorted\n- Does not fully reflect control premiums or synergies\n\nComparable company analysis, precedent transactions, and DCF are widely considered the three most common valuation approaches in investment banking. ([corporatefinanceinstitute.com](https://corporatefinanceinstitute.com/resources/valuation/valuation-methods/?utm_source=openai))\n\n---\n\n## 2. Precedent Transaction Analysis — “Transaction Comps”\n\n**What it is:**  \nValues a company based on prices paid in past M&A transactions involving similar companies.\n\n**Common multiples:**\n- **EV / Revenue**\n- **EV / EBITDA**\n- **EV / EBIT**\n- Sometimes industry-specific metrics, such as EV / Subscribers, EV / AUM, EV / Reserves, etc.\n\n**Basic process:**\n1. Find historical transactions involving similar companies.\n2. Determine transaction value or enterprise value.\n3. Calculate transaction multiples.\n4. Apply those multiples to the target company.\n\n**Best for:**  \nM&A situations where the goal is to estimate what a buyer might pay.\n\n**Pros:**\n- Reflects actual acquisition prices\n- Includes control premiums\n- Often captures buyer synergies and strategic value\n\n**Cons:**\n- Past deals may be outdated\n- Deal terms may not be fully disclosed\n- Market conditions may differ\n- Hard to find truly comparable transactions\n\nPrecedent transactions typically produce higher values than public trading comps because M&A prices often include a control premium. ([streetofwalls.com](https://www.streetofwalls.com/articles/investment-banking/recruiting-interviewing/investment-banking-technical-questions/?utm_source=openai))\n\n---\n\n## 3. Discounted Cash Flow Analysis — DCF\n\n**What it is:**  \nAn intrinsic valuation method based on the present value of a company’s future free cash flows.\n\n**Basic formula:**\n\n```text\nEnterprise Value = Present Value of Projected Free Cash Flows + Present Value of Terminal Value\n```\n\n**Basic process:**\n1. Project revenue, margins, taxes, capex, depreciation, and working capital.\n2. Calculate **unlevered free cash flow**.\n3. Discount cash flows using **WACC**.\n4. Estimate terminal value using:\n   - Exit multiple method, or\n   - Gordon growth / perpetuity growth method.\n5. Sum present values to calculate enterprise value.\n6. Bridge from enterprise value to equity value.\n\n**Best for:**  \nCompanies with predictable cash flows and long-term operating visibility.\n\n**Pros:**\n- Fundamentally driven\n- Captures company-specific forecasts\n- Less dependent on current market multiples\n\n**Cons:**\n- Highly sensitive to assumptions\n- Terminal value often drives most of the valuation\n- Less useful for companies with volatile or negative cash flow\n\nA DCF values a company by forecasting future free cash flows and discounting them back at the company’s weighted average cost of capital, or WACC. ([corporatefinanceinstitute.com](https://corporatefinanceinstitute.com/resources/valuation/valuation-methods/?utm_source=openai))\n\n---\n\n## 4. Leveraged Buyout Analysis — LBO\n\n**What it is:**  \nValues a company from the perspective of a financial sponsor, such as a private equity firm.\n\n**Core question:**  \n“How much can a private equity buyer pay while still achieving its target internal rate of return?”\n\n**Basic process:**\n1. Assume purchase price.\n2. Determine debt capacity.\n3. Project operating performance.\n4. Estimate debt repayment.\n5. Assume exit multiple and exit year.\n6. Calculate sponsor IRR and money-on-money return.\n\n**Best for:**  \nCompanies that are stable, cash-generative, and can support leverage.\n\n**Pros:**\n- Reflects financial buyer perspective\n- Useful in sponsor-led M&A\n- Focuses on cash flow and debt repayment\n\n**Cons:**\n- Highly dependent on financing markets\n- Sensitive to exit multiple and leverage assumptions\n- Usually produces a lower valuation than strategic M&A analysis\n\nLBO analysis is commonly used to estimate what a financial buyer could pay while achieving a required return, often based on leverage, exit assumptions, and projected cash flow. ([streetofwalls.com](https://www.streetofwalls.com/finance-training-courses/investment-banking-technical-training/valuation-techniques-overview/?utm_source=openai))\n\n---\n\n## 5. Sum-of-the-Parts Analysis — SOTP\n\n**What it is:**  \nValues different business segments separately and adds them together.\n\n**Example:**\n\n```text\nSegment A Value\n+ Segment B Value\n+ Segment C Value\n+ Non-operating Assets\n- Net Debt\n= Equity Value\n```\n\n**Best for:**\n- Conglomerates\n- Companies with distinct business units\n- Businesses with different growth, margin, or risk profiles\n\n**Pros:**\n- More precise for diversified companies\n- Allows different multiples or discount rates by segment\n\n**Cons:**\n- Requires detailed segment data\n- Can be subjective\n- May ignore corporate overhead or dis-synergies\n\n---\n\n## 6. Liquidation Valuation\n\n**What it is:**  \nValues a company based on what its assets would be worth if sold off, minus liabilities.\n\n**Best for:**\n- Distressed companies\n- Bankruptcy scenarios\n- Asset-heavy businesses\n\n**Pros:**\n- Useful downside case\n- Focuses on tangible value\n\n**Cons:**\n- Often ignores going-concern value\n- Asset sale proceeds may be uncertain\n- Less relevant for profitable operating companies\n\n---\n\n## 7. Book Value / Adjusted Book Value\n\n**What it is:**  \nValues a company based on its balance sheet equity, sometimes adjusted to reflect market value of assets and liabilities.\n\n**Best for:**\n- Banks\n- Insurance companies\n- Real estate companies\n- Asset-heavy businesses\n\n**Common multiples:**\n- **P / Book**\n- **P / Tangible Book Value**\n- **P / Net Asset Value**\n\n**Pros:**\n- Useful where balance sheet drives value\n- Important for financial institutions\n\n**Cons:**\n- Less useful for asset-light companies\n- May not reflect earnings power\n- Accounting values may differ from market values\n\n---\n\n# Typical Valuation Output\n\nInvestment bankers usually present a **valuation football field**, showing a range from each method:\n\n```text\nComparable Companies:        $900M – $1.1B\nPrecedent Transactions:      $1.0B – $1.3B\nDCF Analysis:                $950M – $1.4B\nLBO Analysis:                $800M – $1.0B\n```\n\nThe banker then uses judgment to recommend a valuation range.\n\n---\n\n# Which Method Usually Gives the Highest Value?\n\nA common ranking is:\n\n```text\nStrategic M&A / Precedent Transactions: Often highest\nDCF: Depends heavily on assumptions\nTrading Comps: Usually market-based middle range\nLBO: Often lower because financial sponsors need target returns\nLiquidation Value: Usually lowest\n```\n\nHowever, this varies depending on market conditions, company performance, industry, and buyer type.\n\n---\n\n# Quick Interview Answer\n\nIf asked in an investment banking interview:\n\n> “The main valuation methods are comparable company analysis, precedent transaction analysis, discounted cash flow analysis, and leveraged buyout analysis. Comps and precedent transactions are relative valuation methods based on market multiples, while DCF is an intrinsic valuation method based on projected free cash flows. LBO analysis values the company from the perspective of a financial sponsor by determining what purchase price allows the sponsor to achieve its target IRR.”"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 8521,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 1714,
+      "output_tokens_details": {
+        "reasoning_tokens": 35
+      },
+      "total_tokens": 10235
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

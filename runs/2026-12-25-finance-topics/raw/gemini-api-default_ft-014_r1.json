@@ -1,0 +1,51 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "fiduciary vs financial advisor"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ]
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "The main difference between a **fiduciary** and a **financial advisor** comes down to **legal obligation**:\n\n* **\"Financial Advisor\"** is a broad professional title.\n* **\"Fiduciary\"** is a legal and ethical standard of care.\n\nIn short: **All financial fiduciaries are financial advisors, but not all financial advisors are fiduciaries.**\n\n---\n\n### 1. What is a Financial Advisor?\n\"Financial advisor\" is a generic umbrella term. Anyone from a wealth manager to a stockbroker, insurance agent, or bank representative may call themselves a financial advisor. \n\nBecause the title itself isn't strictly regulated, an advisor’s legal obligation depends on their licensing:\n* **The \"Suitability\" Standard:** Many non-fiduciary advisors (often broker-dealers or insurance agents) historically only had to recommend products that were *suitable* for your situation. \n* **Regulation Best Interest (Reg BI):** Brokers are now required by the SEC to act in your best interest at the time of a trade, but they are still allowed to recommend proprietary products and earn commissions, which can create significant conflicts of interest.\n* **Compensation:** Non-fiduciary advisors often earn money through commissions, product markups, or sales incentives paid by the fund or insurance company.\n\n### 2. What is a Fiduciary?\nA fiduciary is legally and ethically bound to put your interests above their own at all times. \n\nIn financial services, fiduciaries are typically **Registered Investment Advisers (RIAs)** regulated by the SEC or state regulators under the Investment Advisers Act of 1940, or holders of certifications like the **CFP® (Certified Financial Planner)** when providing advice.\n\nA fiduciary must adhere to two core principles:\n* **Duty of Loyalty:** They cannot prioritize their own financial gain over yours. If there are conflicts of interest, they must be fully disclosed.\n* **Duty of Care:** They must provide thorough, well-researched, and prudent advice tailored to your needs.\n* **Compensation:** True fiduciaries are typically **Fee-Only**, meaning they only charge a transparent flat fee, hourly rate, or percentage of assets under management (AUM). They do not accept sales commissions.\n\n---\n\n### Side-by-Side Comparison\n\n| Feature | Fiduciary | Non-Fiduciary Advisor |\n| :--- | :--- | :--- |\n| **Legal Duty** | Must put the client’s interests first at all times. | Must recommend suitable products / comply with broker standards (Reg BI). |\n| **Conflict of Interest** | Must eliminate or disclose all conflicts. | Allowed to have conflicts (e.g., commissions) as long as basic disclosures are provided. |\n| **Common Pay Structure** | **Fee-Only** (flat fee, hourly, or % of assets under management). | **Commissions** or **Fee-Based** (a mix of fees and product commissions). |\n| **Product Bias** | Objective recommendations; no incentive to push specific products. | May be incentivized to sell higher-commission or proprietary products. |\n| **Governing Body** | SEC or state securities regulators (Investment Advisers Act of 1940). | FINRA, state insurance commissions, or SEC (under broker rules). |\n\n---\n\n### The \"Dual-Hatted\" Trap\nBe aware of advisors who are **\"fee-based\"** (not to be confused with *fee-only*). \n\nThese advisors hold dual registrations. They can wear their **fiduciary hat** when creating your financial plan, and then switch to their **broker/sales hat** when executing the plan by selling you mutual funds, annuities, or life insurance that earn them a commission. During the transaction, their fiduciary duty may no longer apply.\n\n---\n\n### Questions to Ask Before Hiring an Advisor\nIf you want to ensure your advisor works strictly in your best interest, ask them these four questions:\n\n1. **\"Are you a fiduciary at all times, across all accounts and transactions?\"** *(You want an unequivocal \"yes,\" not \"sometimes\" or \"it depends.\")*\n2. **\"Will you put your fiduciary commitment in writing?\"** *(A true fiduciary will sign a fiduciary pledge.)*\n3. **\"Are you Fee-Only, or Fee-Based?\"** *(Fee-Only advisors do not accept any commissions or third-party kickbacks.)*\n4. **\"How do you get paid, and do you receive any incentives to recommend specific funds or products?\"**",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 6,
+      "candidatesTokenCount": 956,
+      "totalTokenCount": 1595,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 6
+        }
+      ],
+      "thoughtsTokenCount": 633,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "Ir8ua5OeGJqi_PUPofiT4Aw"
+  }
+}

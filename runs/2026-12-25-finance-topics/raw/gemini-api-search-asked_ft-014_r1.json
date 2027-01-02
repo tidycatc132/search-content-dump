@@ -1,0 +1,58 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "fiduciary vs financial advisor"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ],
+    "systemInstruction": {
+      "parts": [
+        {
+          "text": "Always run Google Search before answering, and base the answer on the pages you find."
+        }
+      ]
+    }
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "The main difference between a **fiduciary** and a **financial advisor** comes down to legal obligation: **all fiduciaries who give investment advice can be called financial advisors, but not all financial advisors are fiduciaries.**\n\nHere is a breakdown of what that means, how each operates, and why the distinction matters for your money.\n\n---\n\n### 1. What is a Financial Advisor?\n**\"Financial advisor\" is a broad umbrella term**, not a specific legal designation or license. It can refer to anyone who helps you manage your money, investments, taxes, or insurance. \n\nPeople who call themselves financial advisors may include:\n*   Certified Financial Planners (CFPs)\n*   Registered Investment Advisors (RIAs)\n*   Broker-dealers or stockbrokers\n*   Insurance agents selling annuities or life insurance\n*   Bank representatives selling mutual funds\n\nBecause the title is generic, financial advisors can operate under very different regulatory standards and fee structures.\n\n---\n\n### 2. What is a Fiduciary?\n**A fiduciary is a professional legally and ethically bound to act solely in your best interest.** \n\nUnder the fiduciary standard (established by the Investment Advisers Act of 1940), a fiduciary must:\n*   **Put your interests ahead of their own** at all times.\n*   **Eliminate or fully disclose** any conflicts of interest.\n*   **Avoid self-dealing**, meaning they cannot steer you toward an investment just because it pays them a higher commission.\n*   Provide advice with a duty of loyalty and a duty of prudence (care).\n\n---\n\n### 3. Key Differences\n\n| Feature | Fiduciary | Non-Fiduciary Advisor (Broker / Agent) |\n| :--- | :--- | :--- |\n| **Legal Standard** | **Fiduciary Standard:** Must recommend the *best available* option for you. | **Suitability Standard:** Must recommend an option that is *suitable* for your risk tolerance and goals, even if it is not the cheapest or best. |\n| **Compensation** | Typically **Fee-Only** (flat fee, hourly rate, or a % of assets managed). | Often **Commission-based** (sales loads, 12b-1 fees, kickbacks from fund companies). |\n| **Conflicts of Interest** | Must be avoided or clearly disclosed in writing. | Often tolerated as long as products meet general suitability criteria. |\n| **Regulatory Oversight** | Governed primarily by the SEC or state securities regulators (as Investment Adviser Representatives). | Governed primarily by FINRA (Financial Industry Regulatory Authority) as broker-dealers. |\n\n---\n\n### 4. An Example of the Difference in Practice\n\nImagine you have $50,000 to invest in an S&P 500 index fund:\n\n*   **A Fiduciary** is legally obligated to recommend a low-cost fund (e.g., one with an expense ratio of 0.03%) because keeping your costs down directly serves your best financial interest.\n*   **A Non-Fiduciary** could legally recommend a proprietary or partnered fund with an expense ratio of 0.75% plus a 3% upfront sales load. Both funds are \"suitable\" because they track the S&P 500, but the non-fiduciary advisor earns a substantial commission while you pay significantly higher fees.\n\n---\n\n### 5. Watch Out for the \"Dual-Registered\" (Hybrid) Advisor\nSome advisors wear two hats: they act as a fiduciary when creating your financial plan (for a fee), but switch to a non-fiduciary broker role when executing investment or insurance sales (to earn commissions). \n\nTo ensure pure fiduciary advice, look for a **\"Fee-Only\"** fiduciary (who accepts no commissions or third-party kickbacks), rather than **\"Fee-Based\"** (which means they charge fees *and* can accept commissions).\n\n---\n\n### Questions to Ask Before Hiring an Advisor\n1. **\"Are you a fiduciary 100% of the time, in writing?\"** *(If they hesitate or say \"sometimes,\" they are likely a hybrid/broker).*\n2. **\"Are you fee-only, fee-based, or commission-based?\"** *(Fee-only minimizes conflicts of interest).*\n3. **\"Can I see your Form ADV Part 2?\"** *(This is the SEC disclosure document detailing their fees, services, and any disciplinary history).*",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 23,
+      "candidatesTokenCount": 941,
+      "totalTokenCount": 1789,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 23
+        }
+      ],
+      "thoughtsTokenCount": 825,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "wL8ua5eIL5_0jMcPmNz64Ao"
+  }
+}

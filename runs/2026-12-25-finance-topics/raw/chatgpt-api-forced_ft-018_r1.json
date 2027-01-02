@@ -1,0 +1,298 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "How does an IPO work and what role does the investment bank play at each stage?",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_0af145f668b959ae006b2ebf2601d887d1aa6abaf43d34f573",
+    "object": "response",
+    "created_at": 1798225702,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1798225731,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "ws_0af145f668b959ae006b2ebf26d57887d18f87fb039e46d8e2",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "SEC initial public offerings investor bulletin how IPO works investment bank underwriter role"
+          ],
+          "query": "SEC initial public offerings investor bulletin how IPO works investment bank underwriter role",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/investing/stocks/upcoming-ipos"
+            },
+            {
+              "type": "url",
+              "url": "https://www.axios.com/newsletters/axios-pro-rata-5064f2e4-5722-4d1d-a1bc-95e0d8c6b336"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/files/ipo-investorbulletin.pdf#page=2"
+            },
+            {
+              "type": "url",
+              "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-17"
+            },
+            {
+              "type": "url",
+              "url": "https://www.fidelity.com/stock-trading/faqs-ipos"
+            },
+            {
+              "type": "url",
+              "url": "https://infiba.org/corporate-and-institutional-banking/investment-banking/ipos/"
+            },
+            {
+              "type": "url",
+              "url": "https://scs.fidelity.com/stock-trading/faqs-ipos"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/files/ipo-investorbulletin.pdf?trk=article-ssr-frontend-pulse_little-text-block#page=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.fidelity.com/stock-trading/faqs-ipos?ccsource=Facebook"
+            },
+            {
+              "type": "url",
+              "url": "https://www.nasdaq.com/newsroom/how-nasdaq-supports-ipo-process"
+            },
+            {
+              "type": "url",
+              "url": "https://if-bank.com/corporate-and-institutional-banking/investment-banking/ipos/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-17?trk=article-ssr-frontend-pulse_little-text-block"
+            },
+            {
+              "type": "url",
+              "url": "https://www.mayerbrown.com/-/media/files/perspectives-events/publications/2022/01/what_s-the-deal--ipos--an-introduction.pdf%3Frev%3D-1#page=6"
+            },
+            {
+              "type": "url",
+              "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-17?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.fidelity.com/stock-trading/faqs-ipos?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-17?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://scs.fidelity.com/stock-trading/faqs-ipos?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.nasdaq.com/newsroom/how-nasdaq-supports-ipo-process?utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0af145f668b959ae006b2ebf282f4487d18bd0c980b93c4acc",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrLr9EWc0W8pk1OJv92-KUYtxKYkgVuwqSdKsBDlk9WJVkL0az85oc8wcc6YfQZsk1-apRRwPjcRa5Ed7Auyc5kV5zhmw7Pzt4Obtq6sa8KLcxfoN1FNCs4eZYfJM4TsMbeLwAXinPRAFQMSCiWUv0WrZaC9YsNmlsxbMX22gqsLr2K6h1M8vXPhvdu_Te3KnDxEj-SGTLKZuiA3apSn80vBJnY8YMZUA3K7rV2y_eEMuWucG7mYRxaWGnF39RnskEYyv5nq8Fja3_W9SWYIdI1CoNMVKWbKCSh_40DdQVlofa6HeTNdwmd3tihc-cnDkt411D-m5MmeSdzj6oyaXZqFO-gunF4T20taAXUXMkcaQZ37HIL0ZMavv4LbQgTKCmXWq9d4SAh1rwKNkvmNei44GDvjFXt7EGYlciGiJpC5O479asX5AOcOf9WpS62kR4MFmIjBD7JYlp-0GBGVIWnNLxQ1gxxwblDHliqS9_3yW5668D58dcgA6pV-CPT6BSrfD9INZvYK-M62iT51fcLgQSTNs1z33FXUtgNbA6_FZLWH8SBQgMFBja4i0s1XzBb84xu5J5DyFQNxy3CknA7mEB0CeOzIwGC43VpUW91RqdN1OcnffwwnTvodv1sqNNesb9RXP8OaRUmDixWRMVQtP1P078qcArPGY-5uenhICf8jsr6jaghZRv6oxbOpzl8nT7mrPgHCCRkusSiwJpPvzAADGMIdDQA9_5zm7nRSfOvXsynZv9OEZ1l0mAf6M4sC701sb_a4NW9tbzTcfhFu9Qra8baV6YnxrHXdAmIJYMv4LAouvaqMqNUxSz3vTW86V-3wq6DcldBGtn8-eoYoDWCvqwSWbkmRDPfxbCHByU6-ZFxjBdW2xNdVxDp9Hdyd7-NTK8rJ0nxjcWpv5FhUo8NfxWXTRYvWe5x-wZ7uf5t37ULXDF7wppwXGTjSjYluIF5sHIGLfMI8yKIteZWiTcW47BIOvpQWdfKvZbgFunQ6LdWZg6rPmYT_Rh8ScZakV_DCZm7eQoiz1bRmX0RkQ7JWnobBnrCGk_RhRpvCNgkJ7-BAo2MEDC2Q6WlkbyNx2-F5brYubciA-yxatzA_c7An5q4PZmyHEP4fs29nZK7wHVOBXrJpQl7d8qvdTcgErGoajVBNlpz-BiY-fwWAQ6qQQZHQeA7fSYpr_FstcQYbAjzVZFxCaV4tWsmu4-ED7pKGTUaf-TJWpUVkGIz7KW8UIFWt9p0CfcQNC5gILj7mGHzBASNvHmuIrXW6QOqIt8L4yhljveAslQ1oLRD8Sk5wX8qERAk7yPK4EEG0Ty8Sxk-ENwYoSKFy3YZNFNceCeX87gOt3iEqHCnKpO80RSZzPwCuhnit2F5WCmUwDdnDkTlN-NH5isoGOxo1yN77wNdKPuqnZRMdmhqGbhP9pdPtqvLR76KqKjj78ZJtez-ANRfArn4AHZntAJteCT6l5kQMz96KhLGSQe5uwaotYC3yJ1gszCluzHoyLOkJlodwetCI4t3R390CFt7u5mW2OREOSHsNaReKdRz0FiJOtVo0x3-qASEy7LYszwbKCOcNHKMpO4eYDvQlraR8SQ9nkcLw1iUV-nDknXLnVXgCU1djMkqthuBlx1_hDlL6Hc_jUtiaI_mMb7OpM8cH2m-414MYyVtKK7Jh9U2f5JN7gSvGJ6Qlsjyr_0PJ7LiWP1oPUQuMQvS-Tn5OwDyVXga_G1dmkBcgXCT7F4jPUgtoShEartbb543sNFEHRvm3dCr2tuR2Szpq7UWtUrQkvzlEOcgVD6nwEwo85z5xYp7PN7G8aotnrdtNgkCAB6Q6a5VGUzf7rWEWzK7Wm1qICYASJEyjy7bFYljdS_1NKKMDg18CdQfPoJmUSYgUqTE4f-lptnpWoOP-FB-oC5Y5Bqk-B7ISAiyH4FeWbveWWrmnV_sJplYN_02M0TJXMUQ8CGbTHjNHkcCBtIfX39jRqEqHKlYcKYDyEhbIPAaj01eoGpYaLYC7f41i_aum2lf2jCID1I9kiGryz4WykMl9YCweLMWHo-b1HW-bZBTNKCO4B7gsQUfNXL0rsuTemYGXzn0GwFCdU2Me7vtLIi7pC3R3Nro14qFb-UlPE1FMIcfb4NDHlFRLHu8C6qdnBF9ZTtItABcP_Nol0GGZCCr6bUFzb7a4aD4LHzDT4Vu8MfKsgquNwS-LFJgpRMayR-iOB96pZ1BNv6Zz-6Jw4-Wt8He71LH8uNFz7QZfI_3WaY_s3hQtLw4Sahm99e7kwzb5KtukYkP-mY6MyDMbj051KEoO6cGbxYD5QUqHTVT3tdxfYRp-yxYuuAeXxCSzXooZn1uDsyiyHw1AwxkAtqFh5QS7YYjByVUrBHKQ2oJ0zRIJYETHJUfk6dFb3Gv0JQrGS5x7X56dKxcj4LzsQKe9WMMmhFQu7v2vIVFfl0TCYuLhxmKP2M-lBWPwjdyiWDsOBvkDrdKw1MPS5nTBa4Gp5erYOTmIVj8HazqqmQYqCxqUeH7tzu6Mrc_norbRlPQX3I8NOOGzPXpZGMGGhi9Lv_UzqA5wvmBnjqc1FsLgTAFovet7okrF8FTlDctz6MeCWel3LUsFq3L6yLqw7IuotrE7rE03aeiZdU2gC4Erkq8UKmuht_ABTkxjOKRdAmX3DD2tQkyD6HwPVfn6kzfs4Jr-pJYrwQek7QE3awDqxry75ZeJOLLuOlnxZNydKkJ291oKvZUFI4O3ofMeEXYVhTx1_lGRijY16rd8uuCmNkF43V03_A3WegLmL4SFRo3XscUalJaxwlPmOHcH_9NlsKU2ASgApwqQned3sj195OXGx3DyOpFblcDfdV_pqpu-2kGTuFUte5AJvy2UuKVr148M1G9MtwtY8gexkbpd_ZKL-JonjGxUS17ZJyDAEo5MehkjlB5lwCX-ZODoi5TqQH_jJ2ZV6IrL9vvh5mgjy771mnDAuiKZSigMFNCaE-FkaN78F5Cn6F3zuCF-1RllbHL3mm",
+        "summary": []
+      },
+      {
+        "id": "msg_0af145f668b959ae006b2ebf28999087d1a320968fef6aafc3",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 617,
+                "start_index": 465,
+                "title": "Updated Investor Bulletin: Investing in an IPO | Investor.gov",
+                "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-17?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 1953,
+                "start_index": 1801,
+                "title": "Updated Investor Bulletin: Investing in an IPO | Investor.gov",
+                "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-17?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2931,
+                "start_index": 2847,
+                "title": "IPO FAQ | Fidelity",
+                "url": "https://www.fidelity.com/stock-trading/faqs-ipos?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 4393,
+                "start_index": 4192,
+                "title": "Updated Investor Bulletin: Investing in an IPO | Investor.gov",
+                "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-17?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 4663,
+                "start_index": 4579,
+                "title": "IPO FAQ | Fidelity",
+                "url": "https://www.fidelity.com/stock-trading/faqs-ipos?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 5504,
+                "start_index": 5352,
+                "title": "Updated Investor Bulletin: Investing in an IPO | Investor.gov",
+                "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-17?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 6386,
+                "start_index": 6298,
+                "title": "IPO FAQ | Fidelity",
+                "url": "https://scs.fidelity.com/stock-trading/faqs-ipos?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 7912,
+                "start_index": 7828,
+                "title": "IPO FAQ | Fidelity",
+                "url": "https://www.fidelity.com/stock-trading/faqs-ipos?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 8805,
+                "start_index": 8708,
+                "title": "Q&A: How Nasdaq Supports the IPO Process | Nasdaq",
+                "url": "https://www.nasdaq.com/newsroom/how-nasdaq-supports-ipo-process?utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "An **IPO — initial public offering —** is the process by which a private company sells shares to public investors for the first time and becomes a publicly traded company. In a traditional IPO, an **investment bank acts as the underwriter**, meaning it helps the company prepare, market, price, sell, and support the offering. The SEC reviews IPO registration materials for disclosure and compliance, but it does **not** judge whether the IPO is a good investment. ([investor.gov](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-17?utm_source=openai))\n\n## 1. IPO planning and banker selection\n\n**What the company does:**  \nThe company decides whether it is ready to go public: financial reporting, governance, legal structure, growth story, internal controls, board composition, and investor-readiness all matter.\n\n**Investment bank’s role:**  \nThe company usually invites banks to “pitch.” Banks compete by presenting:\n\n- Expected valuation range\n- Market timing\n- Likely investor demand\n- Comparable public companies\n- Offering size\n- Suggested exchange and investor targeting\n- Their distribution strength and research reputation\n\nThe company then selects one or more banks. The most important bank is the **lead left** or **lead underwriter**, which coordinates the deal. Other banks may serve as co-managers.\n\n## 2. Due diligence and IPO preparation\n\n**What the company does:**  \nThe company, its lawyers, auditors, and bankers prepare detailed disclosure materials. In the U.S., this typically includes a **Form S-1 registration statement** and preliminary prospectus. The prospectus contains information about the company’s business, financial condition, management, risk factors, use of proceeds, and securities being offered. ([investor.gov](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-17?utm_source=openai))\n\n**Investment bank’s role:**  \nThe bank conducts **due diligence** to understand the company and reduce legal and reputational risk. It helps test and refine the company’s “equity story,” including:\n\n- Why the company is attractive\n- How it compares to public peers\n- What growth drivers investors should focus on\n- Key risks and how they should be disclosed\n- Preliminary valuation framework\n\nThe bank does **not** independently audit the company’s financials, but it works closely with auditors, lawyers, and management to make sure the offering materials are credible and marketable.\n\n## 3. Filing with the SEC and responding to comments\n\n**What the company does:**  \nThe company files the registration statement with the SEC. The SEC staff reviews the filing for disclosure and regulatory compliance. The company may need to amend the filing several times before it is declared effective. ([fidelity.com](https://www.fidelity.com/stock-trading/faqs-ipos?utm_source=openai))\n\n**Investment bank’s role:**  \nThe investment bank helps manage the process alongside legal counsel. It may advise on:\n\n- How investors will interpret disclosures\n- Whether financial metrics are clearly presented\n- Whether the risk factors and business description are complete enough\n- How to position the company relative to public peers\n- Timing the launch based on market conditions\n\nThe bank also helps prepare the company’s management team for investor questions.\n\n## 4. Valuation, offering structure, and syndicate formation\n\n**What the company does:**  \nThe company decides how many shares to sell, whether the IPO includes newly issued shares, existing shareholder shares, or both, and how much capital it wants to raise.\n\n**Investment bank’s role:**  \nThe underwriter helps structure the offering. It advises on:\n\n- **Primary shares:** new shares sold by the company to raise capital\n- **Secondary shares:** existing shares sold by insiders or early investors\n- **Offering size:** how many shares to sell\n- **Price range:** the expected IPO price range\n- **Float:** the percentage of shares available for public trading\n- **Lock-ups:** restrictions preventing insiders from selling immediately after the IPO, often around 180 days, though terms vary ([investor.gov](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-17?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))\n\nThe lead bank also forms an **underwriting syndicate**, a group of investment banks and broker-dealers that help distribute shares to institutional and sometimes individual investors. ([fidelity.com](https://www.fidelity.com/stock-trading/faqs-ipos?utm_source=openai))\n\n## 5. Marketing and roadshow\n\n**What the company does:**  \nManagement meets with potential investors — usually large institutions such as mutual funds, hedge funds, pension funds, and asset managers — to explain the business and answer questions.\n\n**Investment bank’s role:**  \nThe bank organizes the **roadshow** and investor meetings. It decides which investors to target and collects feedback from them. Investors may submit **indications of interest**, which help the bank estimate demand at different prices. The SEC notes that underwriters typically use these indications of interest to recommend a share price to the issuer, though the issuer ultimately determines the IPO price. ([investor.gov](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-17?utm_source=openai))\n\nThis stage is also called **bookbuilding** because the bank builds a “book” of investor demand.\n\n## 6. Pricing the IPO\n\n**What the company does:**  \nAfter the roadshow, the company and underwriters agree on the final IPO price and number of shares sold.\n\n**Investment bank’s role:**  \nThe bank analyzes investor demand and recommends the final price. The goal is to balance several objectives:\n\n- Raise enough capital for the company\n- Create enough investor demand for a successful offering\n- Avoid pricing too high, which could cause poor trading\n- Avoid pricing too low, which leaves money on the table\n- Allocate shares to long-term investors rather than purely short-term traders\n\nIn many IPOs, the final price is set shortly after the SEC declares the registration statement effective. ([scs.fidelity.com](https://scs.fidelity.com/stock-trading/faqs-ipos?utm_source=openai))\n\n## 7. Underwriting and share sale\n\n**What the company does:**  \nThe company sells shares to the underwriters, or through the underwriters, depending on the underwriting arrangement.\n\n**Investment bank’s role:**  \nIn a typical **firm commitment underwriting**, the investment banks buy the shares from the company at a discount to the public offering price and resell them to investors. The difference is the **underwriting spread**, which is the banks’ compensation.\n\nFor example:\n\n- IPO price to investors: **$20.00 per share**\n- Price paid by underwriters to company: **$18.60 per share**\n- Underwriting spread: **$1.40 per share**\n\nThat spread compensates the banks for marketing, distribution, risk, due diligence, and execution.\n\nThere are other arrangements, such as **best efforts**, but large traditional IPOs are usually firm commitment deals.\n\n## 8. Allocation of shares\n\n**What the company does:**  \nThe company usually has some input into allocation strategy, especially regarding desired long-term holders.\n\n**Investment bank’s role:**  \nThe bank allocates IPO shares among investors. In practice, institutional investors often receive most of the allocation. Retail investors may receive access through broker platforms, but access is usually more limited. Fidelity describes the IPO primary market as consisting of the underwriting syndicate and broker-dealers that allocate shares to institutional and individual investors. ([fidelity.com](https://www.fidelity.com/stock-trading/faqs-ipos?utm_source=openai))\n\nThe bank considers:\n\n- Size and quality of investor orders\n- Investor reputation\n- Long-term holding potential\n- Existing relationship with the bank\n- Price sensitivity\n- Feedback during the roadshow\n\nThis allocation process is one reason IPO shares can be hard for ordinary retail investors to obtain before trading begins.\n\n## 9. First day of trading\n\n**What the company does:**  \nThe company’s shares begin trading on an exchange such as the NYSE or Nasdaq.\n\n**Investment bank’s role:**  \nThe bank helps coordinate the opening trade with the exchange. On IPO day, the opening price is determined through exchange mechanisms that balance buy and sell orders. Nasdaq describes underwriters as involved in the price discovery process for the opening stock price by balancing supply and demand. ([nasdaq.com](https://www.nasdaq.com/newsroom/how-nasdaq-supports-ipo-process?utm_source=openai))\n\nThe IPO price and the opening trading price are not necessarily the same. For example, a company might price its IPO at $20, but the first public trade could occur at $25 if demand is strong.\n\n## 10. Stabilization and aftermarket support\n\n**What the company does:**  \nAfter the IPO, the company begins life as a public company, with ongoing reporting obligations, quarterly earnings, investor relations, and public market scrutiny.\n\n**Investment bank’s role:**  \nThe underwriter may engage in permitted **stabilization activities** to support orderly trading shortly after the IPO. The bank may also exercise the **greenshoe option**, also called the overallotment option, if demand is strong. This usually allows underwriters to buy additional shares from the company or selling shareholders, commonly up to 15% of the base offering size.\n\nBanks may also provide:\n\n- Research coverage, subject to regulatory restrictions\n- Market-making\n- Investor introductions\n- Follow-on offering advice\n- Convertible debt or debt financing advice\n- M&A advice after the company is public\n\n## Simple IPO timeline\n\n| Stage | What happens | Investment bank’s role |\n|---|---|---|\n| 1. Readiness | Company decides whether to go public | Advises on valuation, timing, market appetite |\n| 2. Bank selection | Company hires underwriters | Pitches, competes for lead role |\n| 3. Due diligence | Business, legal, and financial review | Tests story, reviews risks, supports disclosure |\n| 4. SEC filing | S-1/prospectus filed and reviewed | Helps prepare investor-facing materials |\n| 5. Marketing | Roadshow with investors | Organizes meetings and builds order book |\n| 6. Pricing | Final IPO price set | Recommends price based on demand |\n| 7. Allocation | Shares distributed to investors | Allocates shares through syndicate |\n| 8. Trading begins | Shares list on exchange | Helps coordinate opening and price discovery |\n| 9. Aftermarket | Stock trades publicly | Stabilization, research, market support |\n\n## The bank’s core value\n\nThe investment bank is essentially the company’s **financial advisor, marketer, distributor, pricing agent, and risk intermediary**. Its most important jobs are to:\n\n1. Prepare the company for public investors  \n2. Help determine a credible valuation  \n3. Generate demand for the shares  \n4. Price the deal  \n5. Allocate shares  \n6. Support orderly trading after the IPO  \n\nA good IPO is not just about getting the highest possible price. It is about finding a price that raises capital, satisfies the company, attracts strong shareholders, and supports healthy trading after the stock lists."
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 8430,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 2291,
+      "output_tokens_details": {
+        "reasoning_tokens": 75
+      },
+      "total_tokens": 10721
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

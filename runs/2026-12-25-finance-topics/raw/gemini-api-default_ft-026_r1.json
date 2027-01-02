@@ -1,0 +1,51 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "enterprise risk management framework"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ]
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "An **Enterprise Risk Management (ERM) Framework** is a structured, organization-wide approach used to identify, assess, respond to, and monitor risks that could threaten an organization’s strategic objectives or operational success. \n\nUnlike traditional risk management, which often operates in department silos (e.g., IT handles cyber, legal handles compliance), ERM provides an integrated, top-down and bottom-up view of risk across the entire enterprise.\n\n---\n\n### 1. Leading ERM Framework Standards\n\nOrganizations rarely build an ERM framework from scratch; they typically adopt or adapt recognized international standards:\n\n* **COSO ERM (Committee of Sponsoring Organizations):**\n  * *Focus:* **Integrating with Strategy and Performance**.\n  * Built around five interrelated components: Governance & Culture; Strategy & Objective-Setting; Performance; Review & Revision; and Information, Communication, & Reporting.\n  * Emphasizes that risk management is not just about avoiding failure, but also about creating and preserving value.\n* **ISO 31000:2018 (Risk Management — Guidelines):**\n  * *Focus:* Universal principles and process-oriented guidelines applicable to any organization.\n  * Structure consists of **Principles** (value creation, continual improvement), a **Framework** (leadership, integration, design, implementation, evaluation), and a **Process** (scope/context, risk assessment, risk treatment, monitoring).\n* **NIST Risk Management Framework (RMF):**\n  * *Focus:* Information security and cybersecurity (widely used in government and regulated tech/defense industries).\n\n---\n\n### 2. Core Components of an ERM Framework\n\nA comprehensive ERM framework generally includes the following stages:\n\n#### A. Governance & Risk Culture\n* **Tone at the Top:** The Board of Directors and executive leadership set expectations for risk awareness, ethics, and accountability.\n* **Roles & Responsibilities:** Defining clear ownership using governance models such as the **Three Lines Model**:\n  * *1st Line (Operational Management):* Owns and manages daily risks.\n  * *2nd Line (Risk & Compliance functions):* Oversees, monitors, and provides the framework and tools.\n  * *3rd Line (Internal Audit):* Provides independent assurance to the board.\n\n#### B. Strategy & Risk Appetite\n* **Risk Appetite Statement (RAS):** Formally defines the amount and type of risk an organization is willing to pursue or retain to achieve its strategic goals.\n* **Risk Tolerance:** Specific, measurable operational boundaries (e.g., maximum allowable downtime, debt-to-equity ceilings).\n\n#### C. Risk Identification & Assessment\n* **Identification:** Cataloging internal and external risks across categories:\n  * *Strategic:* Market shifts, competitive disruption, M&A.\n  * *Operational:* Supply chain disruption, human error, vendor failure.\n  * *Financial:* Currency fluctuations, credit risk, liquidity.\n  * *Compliance/Legal:* Regulatory penalties, lawsuits.\n  * *Reputational/Cyber:* Data breaches, ESG controversies.\n* **Assessment (Inherent vs. Residual):**\n  * **Inherent Risk:** The level of risk before any controls are applied.\n  * **Residual Risk:** The remaining risk after controls/mitigations are implemented.\n  * Evaluated through **Likelihood (probability)** and **Impact (severity)** matrices or quantitative modeling (e.g., Value at Risk, Monte Carlo simulations).\n\n#### D. Risk Response & Treatment\nOnce risks are prioritized, leadership chooses an appropriate action:\n* **Avoid:** Discontinue the activity causing the risk.\n* **Mitigate/Reduce:** Implement internal controls, process redesigns, or safeguards to reduce likelihood or impact.\n* **Transfer/Share:** Shift risk to third parties via insurance, outsourcing, or contracts.\n* **Accept:** Acknowledge the risk without taking action if it falls within the organization's risk appetite.\n\n#### E. Monitoring, Reporting, & Communication\n* **Risk Register:** A central repository documenting identified risks, owners, ratings, controls, and action plans.\n* **Key Risk Indicators (KRIs):** Early-warning metrics that signal changes in risk exposure before an incident occurs.\n* **Dashboards & Executive Reporting:** Regular risk reports provided to the Executive Committee and the Board’s Audit/Risk Committee.\n\n---\n\n### 3. Key Benefits of an ERM Framework\n\n* **Better Strategic Decision-Making:** Embeds risk analysis into capital allocation, new product launches, and strategic planning.\n* **Reduced Surprises & Volatility:** Identifies emerging threats early to avoid operational disruptions and unexpected financial losses.\n* **Resource Optimization:** Eliminates redundant controls and prioritizes funding and effort where risk is highest.\n* **Regulatory Compliance:** Satisfies corporate governance requirements (e.g., Sarbanes-Oxley, Dodd-Frank, GDPR, Basel III).\n* **Enhanced Resilience:** Improves the organization's ability to withstand shocks and bounce back from crises.\n\n---\n\n### 4. Steps to Implement an ERM Framework\n\n1. **Secure Executive Sponsorship:** Obtain clear mandate and funding from the Board and C-suite.\n2. **Establish the Foundation:** Form an ERM charter, define taxonomy/risk scoring criteria, and set up a risk steering committee.\n3. **Draft the Risk Appetite:** Partner with leadership to agree on boundaries for financial, operational, and brand risks.\n4. **Conduct Pilot Risk Assessments:** Run risk workshops across 1–2 key business units to refine the process before rolling it out company-wide.\n5. **Implement Risk Registers & Reporting:** Select ERM software or templates to capture data and track KRIs.\n6. **Continuous Review & Iteration:** Review top risks quarterly, evaluate control effectiveness, and adapt to changing market conditions.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 5,
+      "candidatesTokenCount": 1223,
+      "totalTokenCount": 1777,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 5
+        }
+      ],
+      "thoughtsTokenCount": 549,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "R78ua9O8Id7e-sAP1t6F0AY"
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "what does a financial advisor do",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_0d2c8cbe7df3a537006b2ebf1aafd887d1a68265be7e0c86ea",
+    "object": "response",
+    "created_at": 1798225690,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "openai"
+    },
+    "completed_at": 1798225698,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "ws_0d2c8cbe7df3a537006b2ebf1b761887d1979cfa072eeecffa",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "SEC Investor.gov financial professionals financial planners investment advisers brokers what they do"
+          ],
+          "query": "SEC Investor.gov financial professionals financial planners investment advisers brokers what they do",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/retirement/estate-planning/why-the-best-year-end-reviews-focus-on-life-decisions"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/investing/wealth-management/charitable-giving-strategies-for-overnight-millionaires"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/investing/s-and-p-index-fund-strategy-from-an-investing-pro"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/investing/ai-investing-power-infrastructure"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-planning/roth-conversions-for-high-income-earners"
+            },
+            {
+              "type": "url",
+              "url": "https://www.kiplinger.com/taxes/tax-planning/essential-year-end-wealth-moves-for-uncertain-times"
+            },
+            {
+              "type": "url",
+              "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/financial-planners"
+            },
+            {
+              "type": "url",
+              "url": "https://www.investor.gov/introduction-investing/getting-started/working-investment-professional/investment-advisers"
+            },
+            {
+              "type": "url",
+              "url": "https://www.investor.gov/CRS?lid=0sc4canid1i6"
+            },
+            {
+              "type": "url",
+              "url": "https://www.investor.gov/introduction-investing/getting-started/working-investment-professional/brokers"
+            },
+            {
+              "type": "url",
+              "url": "https://www.investor.gov/CRS"
+            },
+            {
+              "type": "url",
+              "url": "https://www.investor.gov/additional-resources/spotlight/formerdirectorlorischock-directors-take/which-investment-professional-best-you"
+            },
+            {
+              "type": "url",
+              "url": "https://www.investor.gov/introduction-investing/getting-started/working-investment-professional"
+            },
+            {
+              "type": "url",
+              "url": "https://www.sec.gov/resources-small-businesses/capital-raising-building-blocks/investment-advisers"
+            },
+            {
+              "type": "url",
+              "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/financial-planners?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.investor.gov/introduction-investing/getting-started/working-investment-professional/investment-advisers?utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "msg_0d2c8cbe7df3a537006b2ebf1cffc487d19e9539197552630f",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 1721,
+                "start_index": 1593,
+                "title": "Financial Planners | Investor.gov",
+                "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/financial-planners?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2380,
+                "start_index": 2229,
+                "title": "Investment Advisers | Investor.gov",
+                "url": "https://www.investor.gov/introduction-investing/getting-started/working-investment-professional/investment-advisers?utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "A **financial advisor** helps people make decisions about money so they can reach goals like retiring, buying a home, paying for college, investing, or reducing financial stress.\n\nCommon things a financial advisor may do:\n\n- **Create a financial plan** — looks at your income, expenses, debts, savings, goals, and timeline.\n- **Help with investing** — recommends or manages investments like stocks, bonds, mutual funds, ETFs, and retirement accounts.\n- **Retirement planning** — estimates how much you need, how to save, when to claim Social Security, and how to withdraw money.\n- **Budgeting and cash-flow planning** — helps you understand where your money is going and how much you can save.\n- **Debt strategy** — helps prioritize paying off credit cards, student loans, mortgages, etc.\n- **Tax planning coordination** — may suggest tax-efficient strategies, though they usually don’t replace a CPA.\n- **Insurance planning** — helps assess life, disability, long-term care, or other insurance needs.\n- **Estate planning coordination** — helps you think through wills, beneficiaries, trusts, and legacy goals, usually with an attorney.\n- **Accountability and behavioral coaching** — helps you avoid emotional financial decisions, especially during market ups and downs.\n\nThere are different types. Some financial planners look at your full financial life, while some professionals focus mainly on investments or specific products. The SEC’s Investor.gov notes that financial planners may cover saving, investments, insurance, taxes, retirement, and estate planning, but services vary widely. ([investor.gov](https://www.investor.gov/introduction-investing/investing-basics/glossary/financial-planners?utm_source=openai))\n\nA key thing to ask is **how they get paid**:\n\n- **Fee-only**: paid directly by you, often hourly, flat fee, or a percentage of assets managed.\n- **Commission-based**: paid when they sell certain financial products.\n- **Fee-based**: a mix of fees and commissions.\n\nBefore hiring one, check whether they’re registered and understand their fees, services, conflicts of interest, and whether they act as a fiduciary. Investor.gov provides tools to check a financial professional’s registration and background. ([investor.gov](https://www.investor.gov/introduction-investing/getting-started/working-investment-professional/investment-advisers?utm_source=openai))"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 8428,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 499,
+      "output_tokens_details": {
+        "reasoning_tokens": 36
+      },
+      "total_tokens": 8927
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

@@ -1,0 +1,313 @@
+{
+  "request": {
+    "model": "gpt-5.5",
+    "input": "cash flow forecasting methods for treasury",
+    "tools": [
+      {
+        "type": "web_search",
+        "user_location": {
+          "type": "approximate",
+          "country": "US"
+        }
+      }
+    ],
+    "tool_choice": "required",
+    "reasoning": {
+      "effort": "medium"
+    },
+    "include": [
+      "web_search_call.action.sources"
+    ]
+  },
+  "response": {
+    "id": "resp_06ae2b6f4605527a006b2ebf4f89dc87d1a0658a2a0bcf4dfb",
+    "object": "response",
+    "created_at": 1798225743,
+    "status": "completed",
+    "access_programs": null,
+    "background": false,
+    "billing": {
+      "payer": "developer"
+    },
+    "completed_at": 1798225778,
+    "error": null,
+    "frequency_penalty": 0.0,
+    "image": {
+      "context_compression": "disabled"
+    },
+    "incomplete_details": null,
+    "input_transformations": [],
+    "instructions": null,
+    "max_output_tokens": null,
+    "max_tool_calls": null,
+    "model": "gpt-5.5-2026-04-23",
+    "moderation": null,
+    "output": [
+      {
+        "id": "ws_06ae2b6f4605527a006b2ebf5061c487d1aa0a2ae2649da088",
+        "type": "web_search_call",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "queries": [
+            "corporate treasury cash flow forecasting methods direct indirect liquidity forecasting best practices"
+          ],
+          "query": "corporate treasury cash flow forecasting methods direct indirect liquidity forecasting best practices",
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.apqc.org/What-Are-the-Best-Practices-for-Cash-Flow-Forecasting-in-Treasury"
+            },
+            {
+              "type": "url",
+              "url": "https://www.jpmorgan.com/insights/treasury/treasury-management/how-to-create-cash-flow-forecasts-and-projections"
+            },
+            {
+              "type": "url",
+              "url": "https://eco.com/support/en/articles/18598620-cash-flow-forecasting-for-treasury-teams-methods-and-horizons"
+            },
+            {
+              "type": "url",
+              "url": "https://www.financialprofessionals.org/training-resources/resources/articles/details/fundamentals-and-best-practices-of-cash-forecasting-for-2023"
+            },
+            {
+              "type": "url",
+              "url": "https://treasury.ripple.com/posts/cash-flow-forecasting-process"
+            },
+            {
+              "type": "url",
+              "url": "https://treasury.ripple.com/posts/cash-flow-forecasting-a-comprehensive-guide"
+            },
+            {
+              "type": "url",
+              "url": "https://monetaryhq.com/blog/a-complete-guide-to-cash-flow-forecasting-methods-for-treasury-teams/"
+            },
+            {
+              "type": "url",
+              "url": "https://treasury.ripple.com/posts/what-is-cash-flow-forecasting-how-to-build-a-cash-flow-forecast"
+            },
+            {
+              "type": "url",
+              "url": "https://www.pacificabs.com/knowledge-center/blog/what-is-cash-flow-forecasting-improve-forecast-accuracy/"
+            },
+            {
+              "type": "url",
+              "url": "https://hub.treasurers.org/bedrock-of-treasury-cash-flow-forecasting/"
+            },
+            {
+              "type": "url",
+              "url": "https://assets.ctfassets.net/rb9cdnjh59cm/2vWlG7vVl1nwn42iZHYuKQ/a6d0840e9a4052871791e78937bff631/cgma-treasury-cash-management-essentials.pdf#page=14"
+            },
+            {
+              "type": "url",
+              "url": "https://www.re-cap.com/financial-management/cash-management"
+            },
+            {
+              "type": "url",
+              "url": "https://corporates.db.com/files/documents/DB_ACT_100_Day_Guide.pdf#page=30"
+            },
+            {
+              "type": "url",
+              "url": "https://insights.tispayments.com/hubfs/Content%20Files/EN%20pdf/00%20New%20Content%20Library/2023/Whitepapers/08%20Cash%20Forecasting%20Best%20Practices%20for%20Treasury/Cash%20Forecasting_Whitepaper_21-06-23.pdf#page=4"
+            },
+            {
+              "type": "url",
+              "url": "https://www.financialprofessionals.org/training-resources/resources/articles/details/fundamentals-and-best-practices-of-cash-forecasting-for-2023?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://eco.com/support/en/articles/18598620-cash-flow-forecasting-for-treasury-teams-methods-and-horizons?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://corporates.db.com/files/documents/DB_ACT_100_Day_Guide.pdf?utm_source=openai#page=30"
+            },
+            {
+              "type": "url",
+              "url": "https://treasury.ripple.com/posts/cash-flow-forecasting-process?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.apqc.org/What-Are-the-Best-Practices-for-Cash-Flow-Forecasting-in-Treasury?utm_source=openai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.jpmorgan.com/insights/treasury/treasury-management/how-to-create-cash-flow-forecasts-and-projections?utm_source=openai"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_06ae2b6f4605527a006b2ebf51c9d087d1af3ccf66fb44f196",
+        "type": "reasoning",
+        "content": [],
+        "encrypted_content": "gAAAAABrLr9yoZ_k0PEoG_TMd5Y6wyQeEr4wP7ECZWBBqIouc52mAh6vc7LPXqAX8QOwg1c8oqofOV0WYg2ttGV-kfKLHbTy0HOl3qeqKCrWypPp3cdgN7PMzzNNGbcJrTya4rN4UrSzXxoXdDmsT0KK4MmuwxwID2Ji8ZBIa9ReqrcxRnLDfPjqPBTpeuxh8nKSIt_1uimJreLognE3WTXk83i3E8QcHPCI8NVk4EkXBfo3dLXP7gmWV0gaz3Zw9_sGcZvpKlPl0ClQcvznu1xHSpx4ZkkS4WQr6nh3ilSxGqjRSnE2gU534W1yvRxBLs84hBw_xcngG0zb98BJZfb0qZusYYvU1zmZ742ZwvN3MCOQZLtkOKL01SHadLu1NdExyoUk3J-XBTC0t3GzQqt5oz-ST3MJ-qAPY_BQwmf_VYaRN-ZS_4X3bw0mZoozppvx7OqY32GkWdtq2FPfPyubohEvThqpaqMTUyGWWJnsFy4lcnR5srrMyvJpdO6pVNomJZ7bW9g9X1vXE-hcgXTVYK53Lm-ZJTif4yJRrtvBfxzB1n56BfU6_A_241vFoPemVElsJRU76tyjuAsFuw9df31E7_BTe99MdWqY4w6SW5EkefVgiW14ZUcSHisdxsOCHREvQXFctYHYZaaM7lwtExs9FCdhpb41tE1-rSTJmDStbRw1tmGzLZAcAGyyXbDGcNZvU2OtzXsSB8cohBQne6HQ0ptfymFxWxZZflW88P_S_4jWDji9Ri3wJgaFQEOWRcKTWHAqEXYJ6ljkD4OR3dVoq9AnZRHgIiq-4DtJCKD7-xgzvKezdx1ivyJBOYhms5VGDFNMWWYYnSjmA-I6v7m9oB7icp03ypYU1mQOvuZ-NvIGCeIHx3Qd15ctPV_mDiR7tWJydzRiee_3fVmquuU_SCbDeefQlsRXD7CMAB2XytwwlsKi-UD9QbfbM3BQF6ZtDQlamHtjsVBE1rbb2801YHh1mcxq91wn2begKw-dofRIlUPJWCdT9NRTYNd7FVdA3jbBJEC7O7KBfRJEGK4_qVtnK9-7nF2tnauf7qYq-kO52pNWbqyvdDC41GRqA-5SlWN_A-NPWy0iRNiYSIGUxfNMDYTFQyMpYMlkSRfnap10od7jWpLnFY7MgbJdHk5qunDcbmwSMVnYRHgrf9svixVagXd2VkIgQA6qa_MoNqvqqUyqt6nZx3GNpLi1cAjEtRmqnkrmmJ7OzfZSehaI7sOheH1ftwjiMAtz-rcrUKmCDCqmODanodhsQthIoA1dMUhhjbTPYcPmau9qOg73Rug99CvkN-6DdqHDxm8BVGpSFFo7vnZgzm4ZPT4_8GBIO9BWTIMr7C2qvDp01l-W3I01vgxzpgS28Lp-voI6XlmJDx4zyMVgBJ0Fjq4Uq9owReSWjY4RLiG7CLUs7407MuwVKVhwkj31ySgB4GYJe0xy_7XEN309pEdwHnAoj4NF6ijhnmHUV4ZvZhr-CMJ109dNoqiFIvRF64RrxzjWoxJp3PoRN51RQuduL1ku674lZsUzpmrri0LHwGh100x3k-Vyf8Nncyk8KhroJImcV5K-oOVdk05FPeGeQGwqKt_E-rodYEcDMUOZY8scJaySA4pZpG3n_kU6j7TvvCyp7aJq2wFfpmcZBuIk__GVkaw7v9UQCKAbEC-lndEORFBi_7hWTnBJOe3fuukJF12NKSwN7kwECjLQByR0g2yFdOkKUcLTfFNeTU-moYiwSX0pQnItIRBAVIt0ayXwNNcoNjMDqPqqkuzcMyzTORZYn4lnEqrckNpBGG0EQjGsU8SQcQNRJpJ56iHyQZzMaV104mr2O5lD0idFoXc0Rl9Cfq0F57tj-UFH73X_R9oOAAdnpiHoLi2GHFeIfVzDMrwGFjvpz3KoQ2ClCvACALDD9ljxEMFILJakzLWcf95OWvWtV58zxmFot34WqalzuRGTIwLx51Lr8Tj4lrMa4Yv8YH65CZPODpBkDuX7N-kIUb1lW-GzwkGSkYNpXcu3DPKy3xT90cRoB6MqK_2G4JUYMSiNPhfxkgDkBlTmjODrqWYOiLt1Xa9wKPBkKjLplhI3FTK7nwgZ0FT-mK1gTmgk6UAAJJR71hXu5etQXJhLiXvvME8_DwBA5kUInK2y21AoGFqkxduLBIhEtNjNlG1kIKeH-f5JlLaFCiS8nxfUWwj3f07t4eb-48pQCYStIC2xHrcSLvH9ZqlZFVJURMqMYuoMqL-tjtCHfWE6mOdCvc8UJe8w8x2UnQfto6KGZ0bkJzrKJOCWtnaiXp9n4nWKD8HH0wI_f7qguKYlu-h1gPMmh1EEXGm2uLYEvYqRlpw59Z8_KGWNQ3SDOKCmJN0qIu2iGOhpMgjjX0jRLPo3upizYfVrOeD0g1msvO146xa28v--F-7AyuD-fPTspSTnL1R_xfHTGWmwS3XmgxLV6daLkxKbcD4D3ixvP9sjRHxIjwaG4-1dKuC82abgdHqf1Kk1bNoVScXNfHfgi5uyJlul313H2GZkkmJ3pwPBed9AhdUj-X-YwiopyPlOAnvGDKl6Yy_yvJXe7BPBx8Ob-43gIRz5oLM3XqGkr5RY974tcGvCNN2k2EjuDEFPhL7ZgYD9ukRgqZK1mcIAoeahbFJTt2pBdmsS8qXNh99VRxeZeR_95S0PrmkxliorJmoOxi2DCldFI6oS2kZBWQFLj82RBgKYfIh0H8AFPeYWplMaY2zed39q6tbaXzJKpnevJfRWvUKO0m5M94fiozO9lpwBEIykCANF_GK53WL12PLAQlRDcrYBSiu9Z8lRHxJ7rXupfjZLL4UMnqKPvhC-FG-ZI2Kj8NjYt4UN7eILP2NkDoXh_33U9YBD00ucuydX32f_fDyAFvwZPPkXPR0fE1S0RIERjFBjNQ9x8LJIEvez5KBF7qDnRntwP77TifdAlyJ_e1qrRzI3FdUbSahsmVqdLOk46Q==",
+        "summary": []
+      },
+      {
+        "id": "msg_06ae2b6f4605527a006b2ebf52202887d1adec5316f1e9215e",
+        "type": "message",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "end_index": 1107,
+                "start_index": 912,
+                "title": "Fundamentals and Best Practices of Cash Forecasting",
+                "url": "https://www.financialprofessionals.org/training-resources/resources/articles/details/fundamentals-and-best-practices-of-cash-forecasting-for-2023?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 2500,
+                "start_index": 2363,
+                "title": "Cash Flow Forecasting for Treasury Teams: Methods and Horizons | Eco Help Center",
+                "url": "https://eco.com/support/en/articles/18598620-cash-flow-forecasting-for-treasury-teams-methods-and-horizons?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 3828,
+                "start_index": 3713,
+                "title": "# What do I need to know about cashflow forecasting?",
+                "url": "https://corporates.db.com/files/documents/DB_ACT_100_Day_Guide.pdf?utm_source=openai#page=30"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 4928,
+                "start_index": 4733,
+                "title": "Fundamentals and Best Practices of Cash Forecasting",
+                "url": "https://www.financialprofessionals.org/training-resources/resources/articles/details/fundamentals-and-best-practices-of-cash-forecasting-for-2023?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 5802,
+                "start_index": 5607,
+                "title": "Fundamentals and Best Practices of Cash Forecasting",
+                "url": "https://www.financialprofessionals.org/training-resources/resources/articles/details/fundamentals-and-best-practices-of-cash-forecasting-for-2023?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 6895,
+                "start_index": 6700,
+                "title": "Fundamentals and Best Practices of Cash Forecasting",
+                "url": "https://www.financialprofessionals.org/training-resources/resources/articles/details/fundamentals-and-best-practices-of-cash-forecasting-for-2023?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 7906,
+                "start_index": 7800,
+                "title": "Setting Up a Cash Flow Forecasting Process | Ripple Treasury",
+                "url": "https://treasury.ripple.com/posts/cash-flow-forecasting-process?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 8822,
+                "start_index": 8704,
+                "title": "Best Practices for Cash Flow Forecasting in Treasury | APQC",
+                "url": "https://www.apqc.org/What-Are-the-Best-Practices-for-Cash-Flow-Forecasting-in-Treasury?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 11343,
+                "start_index": 11195,
+                "title": "How to Create Cash Flow Forecasts & Projections",
+                "url": "https://www.jpmorgan.com/insights/treasury/treasury-management/how-to-create-cash-flow-forecasts-and-projections?utm_source=openai"
+              },
+              {
+                "type": "url_citation",
+                "end_index": 12759,
+                "start_index": 12641,
+                "title": "Best Practices for Cash Flow Forecasting in Treasury | APQC",
+                "url": "https://www.apqc.org/What-Are-the-Best-Practices-for-Cash-Flow-Forecasting-in-Treasury?utm_source=openai"
+              }
+            ],
+            "logprobs": [],
+            "text": "Below are the main **cash flow forecasting methods used by treasury**, organized by purpose and time horizon.\n\n## 1. Direct cash flow forecasting\n\n**Best for:** short-term liquidity management, daily cash positioning, 13-week forecasts.\n\nThe **direct method** forecasts actual expected cash receipts and payments. It uses inputs such as:\n\n- Customer collections / AR aging\n- Supplier payments / AP schedules\n- Payroll\n- Taxes\n- Debt service\n- Capex payments\n- Intercompany transfers\n- Interest, dividends, leases, rent\n- Bank balances and known transactions\n\nThis is the most common method for **short-term treasury forecasting** because it focuses on the timing of real cash movements. Treasury teams often use it for daily, weekly, or 13-week liquidity forecasts. AFP and other treasury sources commonly describe short-term forecasts as being built from AR, AP, bank data, and expected receipts/disbursements. ([financialprofessionals.org](https://www.financialprofessionals.org/training-resources/resources/articles/details/fundamentals-and-best-practices-of-cash-forecasting-for-2023?utm_source=openai))\n\n**Example format:**\n\n| Week | Opening Cash | Receipts | Payments | Net Cash Flow | Closing Cash |\n|---|---:|---:|---:|---:|---:|\n| Week 1 | 10.0m | 4.0m | 6.5m | -2.5m | 7.5m |\n| Week 2 | 7.5m | 8.0m | 5.0m | +3.0m | 10.5m |\n\n**Strengths:**\n- Best view of near-term liquidity\n- Useful for borrowing, investing, and funding decisions\n- Highlights daily or weekly cash shortfalls\n\n**Limitations:**\n- Requires frequent updates\n- Depends heavily on AR/AP accuracy\n- Can be labor-intensive without automation\n\n---\n\n## 2. Indirect cash flow forecasting\n\n**Best for:** medium- to long-term planning, budgeting, covenant forecasting, board reporting.\n\nThe **indirect method** starts with projected profit, EBITDA, or net income, then adjusts for non-cash items and balance sheet movements, such as:\n\n- Depreciation and amortization\n- Changes in receivables\n- Changes in payables\n- Inventory movements\n- Accruals and provisions\n- Capex\n- Debt repayments\n- Tax payments\n- Dividends\n\nThis method is usually aligned with FP&A, budgets, and financial statements. It is less precise for daily cash timing but useful for longer-term liquidity planning and strategic funding decisions. IFRS also distinguishes between direct and indirect cash flow presentation methods. ([eco.com](https://eco.com/support/en/articles/18598620-cash-flow-forecasting-for-treasury-teams-methods-and-horizons?utm_source=openai))\n\n**Strengths:**\n- Good for 12-month, multi-year, and strategic forecasts\n- Links to P&L, balance sheet, and budget\n- Useful for lender, investor, and board reporting\n\n**Limitations:**\n- Less useful for daily cash management\n- Timing of cash flows may be imprecise\n- Depends on quality of financial planning assumptions\n\n---\n\n## 3. Rolling 13-week cash flow forecast\n\n**Best for:** liquidity control, turnaround situations, working capital monitoring, debt management.\n\nA **13-week cash flow forecast** is a common treasury tool that uses a direct-method structure over a rolling 13-week horizon. Each week, treasury updates actuals, refreshes assumptions, and adds a new week at the end.\n\nTypical categories include:\n\n**Inflows**\n- Customer collections\n- Intercompany receipts\n- Asset sale proceeds\n- Tax refunds\n- Financing inflows\n\n**Outflows**\n- Supplier payments\n- Payroll\n- Rent\n- Taxes\n- Debt service\n- Capex\n- Interest\n- Dividends\n\nThis method is especially useful when cash is tight or when management needs a clear view of borrowing needs. Sources such as Deutsche Bank and treasury practitioners describe short-term forecasts as heavily driven by AR/AP data, tax, interest, and major planned payments. ([corporates.db.com](https://corporates.db.com/files/documents/DB_ACT_100_Day_Guide.pdf?utm_source=openai#page=30))\n\n**Strengths:**\n- Very practical for treasury operations\n- Shows funding gaps before they occur\n- Encourages discipline across AR, AP, FP&A, and business units\n\n**Limitations:**\n- Requires strong data ownership\n- Forecast quality declines if business units provide poor inputs\n- Needs regular variance analysis\n\n---\n\n## 4. Receipts and disbursements method\n\n**Best for:** operational cash forecasting.\n\nThis is a direct forecasting approach focused on expected **cash receipts** and **cash disbursements**.\n\nTreasury estimates:\n\n### Receipts\n- Collections from existing AR\n- New sales converted into expected collections\n- Customer payment behavior\n- Seasonality\n- One-off receipts\n\n### Disbursements\n- AP due dates\n- Payroll\n- Taxes\n- Interest\n- Rent\n- Capex\n- Supplier payment runs\n\nAFP describes this as one of the common short-term forecasting methods, often called the **working capital approach**. ([financialprofessionals.org](https://www.financialprofessionals.org/training-resources/resources/articles/details/fundamentals-and-best-practices-of-cash-forecasting-for-2023?utm_source=openai))\n\n**Best used when:**\n- Treasury has access to AR/AP detail\n- The company has predictable payment cycles\n- Short-term liquidity accuracy is important\n\n---\n\n## 5. Bank-data-based forecasting\n\n**Best for:** companies with strong bank connectivity and high transaction volumes.\n\nThis method uses actual bank transactions, prior payment patterns, and cash position data to project future cash movements.\n\nInputs may include:\n\n- Prior bank statement history\n- Recurring payment patterns\n- Bank balances\n- Sweep activity\n- Lockbox collections\n- Payment files\n- Merchant settlement data\n\nAFP identifies a **bank data approach** as one of the common short-term cash forecasting methods. ([financialprofessionals.org](https://www.financialprofessionals.org/training-resources/resources/articles/details/fundamentals-and-best-practices-of-cash-forecasting-for-2023?utm_source=openai))\n\n**Strengths:**\n- Based on real cash movement\n- Useful when ERP data is incomplete or delayed\n- Can be automated with bank APIs or treasury management systems\n\n**Limitations:**\n- May not capture future one-off items\n- Historical patterns may break during stress periods\n- Needs clean bank data and account mapping\n\n---\n\n## 6. Statistical or business intelligence forecasting\n\n**Best for:** high-volume, data-rich businesses.\n\nThis method uses historical trends, seasonality, and statistical models to estimate future cash flows. It may include:\n\n- Moving averages\n- Regression analysis\n- Seasonality models\n- Payment behavior analytics\n- Machine learning models\n- Customer-specific collection curves\n- Supplier payment pattern analysis\n\nAFP refers to this as a **business intelligence or statistical modeling approach**, often used when there is sufficient historical data and transaction volume. ([financialprofessionals.org](https://www.financialprofessionals.org/training-resources/resources/articles/details/fundamentals-and-best-practices-of-cash-forecasting-for-2023?utm_source=openai))\n\n**Strengths:**\n- Good for large data sets\n- Can identify patterns humans miss\n- Useful for recurring flows such as payroll, customer collections, subscriptions, and supplier payments\n\n**Limitations:**\n- Requires quality data\n- Models must be monitored and recalibrated\n- Less effective for unusual events, M&A, restructuring, or crisis periods\n\n---\n\n## 7. Scenario-based forecasting\n\n**Best for:** risk management, stress testing, liquidity planning.\n\nScenario forecasting models different possible outcomes, such as:\n\n- Base case\n- Downside case\n- Severe downside case\n- Upside case\n\nTreasury may model:\n\n- Delayed customer collections\n- Higher interest rates\n- FX movements\n- Supply chain disruption\n- Capex delays\n- Debt refinancing failure\n- Revenue shortfalls\n- Commodity price changes\n\nScenario analysis is widely used to assess liquidity risk and support management decisions during uncertainty. ([treasury.ripple.com](https://treasury.ripple.com/posts/cash-flow-forecasting-process?utm_source=openai))\n\n**Strengths:**\n- Helps treasury prepare for liquidity stress\n- Supports funding and credit facility decisions\n- Useful for board and risk committee reporting\n\n**Limitations:**\n- Only as good as assumptions\n- Can become overly complex\n- Requires clear triggers and action plans\n\n---\n\n## 8. Rolling forecast method\n\n**Best for:** continuous planning.\n\nA **rolling forecast** updates the forecast regularly and extends the forecast horizon. For example:\n\n- Weekly update to a 13-week forecast\n- Monthly update to a 12-month forecast\n- Quarterly update to an 18- or 24-month liquidity plan\n\nThis keeps the forecast current and avoids relying only on static annual budgets. APQC emphasizes the importance of updating forecasts as conditions change and measuring both forecast accuracy and cycle time. ([apqc.org](https://www.apqc.org/What-Are-the-Best-Practices-for-Cash-Flow-Forecasting-in-Treasury?utm_source=openai))\n\n**Strengths:**\n- More current than annual budgeting\n- Improves responsiveness\n- Encourages ongoing accountability\n\n**Limitations:**\n- Requires recurring input from teams\n- Can become a process burden if over-engineered\n\n---\n\n## 9. Bottom-up forecasting\n\n**Best for:** decentralized organizations, multinational groups, business-unit-driven cash flows.\n\nIn a **bottom-up forecast**, business units, subsidiaries, or regions submit their expected cash flows to group treasury.\n\nCommon contributors include:\n\n- Local finance teams\n- AR teams\n- AP teams\n- Procurement\n- Tax\n- Payroll\n- FP&A\n- Business unit controllers\n\nTreasury consolidates the submissions, challenges assumptions, and compares them to actual results.\n\n**Strengths:**\n- Captures local knowledge\n- Useful for global treasury structures\n- Helps identify entity-level surpluses and deficits\n\n**Limitations:**\n- Inconsistent quality across units\n- Risk of bias or conservatism\n- Requires strong templates, deadlines, and accountability\n\n---\n\n## 10. Top-down forecasting\n\n**Best for:** quick strategic estimates and long-range planning.\n\nA **top-down forecast** starts with high-level assumptions, such as:\n\n- Revenue growth\n- EBITDA margin\n- Working capital ratios\n- Capex as a percentage of sales\n- Days sales outstanding\n- Days payable outstanding\n- Inventory days\n\nTreasury then derives expected cash generation or funding needs.\n\n**Strengths:**\n- Faster than detailed bottom-up forecasting\n- Useful for long-range planning\n- Good for strategic scenarios\n\n**Limitations:**\n- Less accurate for near-term cash\n- May miss timing issues\n- Not ideal for daily liquidity management\n\n---\n\n# Common treasury forecast horizons\n\n| Horizon | Typical Method | Main Use |\n|---|---|---|\n| Daily to 4 weeks | Direct / bank-data / receipts and disbursements | Cash positioning, payments, short-term borrowing |\n| 13 weeks | Direct rolling forecast | Liquidity management, working capital, debt drawdowns |\n| 3 to 12 months | Hybrid direct + indirect | Funding needs, capex, tax, dividends |\n| 1 to 5 years | Indirect / top-down / scenario-based | Strategic planning, covenants, capital structure |\n\nTreasury teams commonly use different methods for different horizons rather than relying on one single model. Short-term forecasts are usually more operational and direct; long-term forecasts are more strategic and indirect. ([jpmorgan.com](https://www.jpmorgan.com/insights/treasury/treasury-management/how-to-create-cash-flow-forecasts-and-projections?utm_source=openai))\n\n---\n\n# Best-practice approach for treasury\n\nA strong treasury forecasting framework usually combines:\n\n1. **Daily cash positioning**  \n   Actual bank balances and known transactions.\n\n2. **13-week direct cash forecast**  \n   AR, AP, payroll, tax, debt service, capex, and intercompany flows.\n\n3. **12-month liquidity forecast**  \n   Hybrid of direct cash inputs and FP&A projections.\n\n4. **Long-term strategic cash forecast**  \n   Indirect method linked to budget, business plan, and capital structure.\n\n5. **Scenario analysis**  \n   Base, downside, and stress cases.\n\n6. **Variance analysis**  \n   Compare forecast vs. actuals by category and owner.\n\n7. **Continuous improvement**  \n   Refine assumptions for customer collections, supplier payments, tax, capex, and one-off items.\n\n---\n\n## Key accuracy measures\n\nTreasury should track forecast accuracy using metrics such as:\n\n- Forecast variance by week\n- Forecast variance by category\n- Opening cash accuracy\n- Receipts accuracy\n- Payments accuracy\n- Entity-level accuracy\n- Bias: consistently over- or under-forecasting\n- Forecast cycle time\n\nAPQC notes that treasury teams should compare projected and actual cash flows and investigate whether errors come from receivables, payables, bank data, assumptions, manual entry, or delayed inputs. ([apqc.org](https://www.apqc.org/What-Are-the-Best-Practices-for-Cash-Flow-Forecasting-in-Treasury?utm_source=openai))\n\n---\n\n## Practical recommendation\n\nFor most treasury teams, the best setup is:\n\n- **Daily cash position:** actual bank balances  \n- **1–13 weeks:** direct receipts and disbursements forecast  \n- **3–12 months:** hybrid forecast using AR/AP, tax, capex, debt, and FP&A assumptions  \n- **12+ months:** indirect forecast linked to budget and balance sheet  \n- **All horizons:** scenario analysis and variance tracking  \n\nIn short: **use the direct method for operational liquidity, the indirect method for strategic planning, and scenario/rolling forecasts to manage uncertainty.**"
+          }
+        ],
+        "phase": "final_answer",
+        "role": "assistant"
+      }
+    ],
+    "parallel_tool_calls": true,
+    "presence_penalty": 0.0,
+    "previous_response_id": null,
+    "prompt_cache_key": null,
+    "prompt_cache_retention": "24h",
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": null
+    },
+    "safety_identifier": null,
+    "service_tier": "default",
+    "store": true,
+    "temperature": 1.0,
+    "text": {
+      "format": {
+        "type": "text"
+      },
+      "verbosity": "medium"
+    },
+    "tool_choice": "required",
+    "tool_usage": {
+      "image_gen": {
+        "input_tokens": 0,
+        "input_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "output_tokens": 0,
+        "output_tokens_details": {
+          "image_tokens": 0,
+          "text_tokens": 0
+        },
+        "total_tokens": 0
+      },
+      "web_search": {
+        "num_requests": 1
+      }
+    },
+    "tools": [
+      {
+        "type": "web_search",
+        "return_token_budget": "default",
+        "search_content_types": [
+          "text"
+        ],
+        "search_context_size": "medium",
+        "user_location": {
+          "type": "approximate",
+          "city": null,
+          "country": "US",
+          "region": null,
+          "timezone": null
+        }
+      }
+    ],
+    "top_logprobs": 0,
+    "top_p": 0.98,
+    "truncation": "disabled",
+    "usage": {
+      "input_tokens": 8417,
+      "input_tokens_details": {
+        "cache_write_tokens": 0,
+        "cache_write_tokens_details": {
+          "ttl_12h_tokens": 0,
+          "ttl_30m_tokens": 0
+        },
+        "cached_tokens": 3584
+      },
+      "output_tokens": 2798,
+      "output_tokens_details": {
+        "reasoning_tokens": 69
+      },
+      "total_tokens": 11215
+    },
+    "user": null,
+    "metadata": {}
+  }
+}

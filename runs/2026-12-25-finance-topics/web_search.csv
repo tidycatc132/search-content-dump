@@ -1,0 +1,115 @@
+prompt_id,position,url,title
+ft-001,1,https://finance.yahoo.com/economy/policy/articles/high-income-earners-pay-less-103003359.html,What High-Income Earners Can Do to Pay Less in Taxes
+ft-001,2,https://www.freshbooks.com/hub/taxes/tax-saving-strategies-for-high-income-earners,11 Tax-Saving Strategies for High-Income Earners
+ft-001,3,https://www.aol.com/articles/high-earners-6-tax-planning-121316269.html,High Earners: These 6 Tax Planning Moves Matter More Than Deductions
+ft-001,5,https://www.kiplinger.com/kiplinger-advisor-collective/ways-high-income-earners-can-optimize-their-tax-strategy,Six Ways High-Income Earners Can Optimize Their Tax Strategy
+ft-001,6,https://www.findlaw.com/tax/federal-taxes/ten-ways-to-lower-your-taxes.html,Ten Ways to Lower Your Taxes
+ft-001,7,https://smartasset.com/taxes/tax-saving-strategies-for-high-income-earners,Tax-Saving Strategies for High-Income Earners
+ft-001,8,https://www.kiplinger.com/taxes/tax-planning/income-tax-maze-for-high-earners,How High Earners Can Get Through the Income Tax Maze
+ft-001,10,https://benzinga.com/money/how-to-reduce-taxable-income-for-high-earners,6 Strategies to Reduce Tax for High-Income Earners
+ft-002,6,https://www.shopify.com/blog/business-tax-planning,Business tax planning
+ft-002,7,https://www.capterra.com/resources/small-business-tax-planning/,6 Smart Tax Planning Strategies for Small Businesses
+ft-002,8,https://www.lendingtree.com/business/year-end-tax-planning-strategies,5 Tax Planning Strategies for Small Business
+ft-002,9,https://paychex.com/articles/payroll-taxes/tax-saving-tips-at-year-end,Tax saving tips at year end
+ft-002,10,https://www.paychex.com/articles/finance/year-end-tax-planning-tips-for-business,Year-end tax planning tips for business
+ft-004,2,https://squareup.com/au/en/townsquare/budgeting-for-small-businesses,How to Create a Budget for Your Small Business
+ft-004,6,https://www.salesforce.com/blog/create-a-budget-for-your-small-business/,Create a budget for your small business
+ft-004,9,https://www.uschamber.com/co/run/finance/starting-business-on-a-budget,Starting a business on a budget
+ft-005,1,https://public.dhe.ibm.com/software/za/cost_busters/presentations/Cognos_Planning_Budgeting_and_Forecasting.pdf,Cognos Planning Budgeting and Forecasting
+ft-005,3,https://blog.workday.com/en-us/how-prepare-budget-sheet-effectively.html,How to Prepare a Budget Sheet Effectively
+ft-005,4,https://www.bdo.com.au/en-au/insights/business-services/articles/budgeting-and-forecasting-set-your-business-up-for-financial-stability,Budgeting and forecasting: set your business up for financial stability
+ft-005,6,https://www.mass.gov/info-details/revenue-and-expenditure-forecasting,Revenue and Expenditure Forecasting
+ft-005,8,https://www.oreilly.com/library/view/handbook-of-budgeting/9781118170618/OEBPS/9781118170618_epub_c10.htm,"Handbook of Budgeting, chapter ten"
+ft-005,9,https://www.toptal.com/management-consultants/budgeting/quantitative-tools-for-the-budgeting-process,Quantitative tools for the budgeting process
+ft-005,10,https://community.thomsonreuters.com/tax-accounting/f/financial-planning-analysis/34335/best-practices-for-forecasting-and-budget-planning-in-fp-a,Best Practices for Forecasting and Budget Planning in FP&A
+ft-007,1,https://www.netsuite.com/portal/resource/articles/financial-management/financial-statement-audit.shtml,Financial statement audit
+ft-007,7,https://www.accountingtools.com/articles/what-is-a-financial-statement-audit.html,Financial statement audit definition
+ft-007,8,https://www.shopify.com/blog/what-is-a-financial-audit,What is a financial audit
+ft-007,9,https://en.wikipedia.org/wiki/Financial_audit,Financial audit
+ft-008,1,https://www.accountingtools.com/articles/the-difference-between-internal-and-external-audits.html,The difference between internal and external audits
+ft-008,2,https://www.blackline.com/resources/glossaries/internal-audit-vs-external-audit/,Internal Audit vs. External Audit
+ft-008,3,https://www.blackline.com/blog/bridging-accounting-internal-audit,Internal Audit vs. External Audit
+ft-008,8,https://jobs-au.pwc.com/au/en/three-differences-between-external-audit-and-internal-audit-grad,Three differences between external audit and internal audit
+ft-008,10,https://blog.ipleaders.in/internal-audit-v-external-audit-comparative-study/,Internal audit v external audit: comparative study
+ft-010,1,https://quickbooks.intuit.com/live/bookkeeping-guide/bookkeeping-basics/,Bookkeeping basics
+ft-010,2,https://quickbooks.intuit.com/r/accounting/bookkeeping-basics/,Bookkeeping basics
+ft-010,4,https://quickbooks.intuit.com/r/bookkeeping/start-bookkeeping-for-small-business/,Start bookkeeping for a small business
+ft-010,6,https://www.nerdwallet.com/business/software/learn/bookkeeping-basics,Bookkeeping 101: Bookkeeping Basics for Small Businesses
+ft-010,7,https://quickbooks.intuit.com/r/bookkeeping/what-is-bookkeeping/,What is bookkeeping
+ft-010,8,https://careers.usc.edu/blog/2024/08/05/bookkeeping-101-a-beginners-guide-for-small-business-owners/,Bookkeeping 101: A Beginner's Guide for Small Business Owners
+ft-010,9,https://bench.co/bookkeeping-basics/,Bookkeeping Basics for Small Business Owners
+ft-011,3,https://shopify.com/blog/month-end-close-checklist,Month end close checklist
+ft-011,5,https://www.bakertilly.com/insights/month-end-close-checklist,Month end close checklist
+ft-011,8,https://www.brex.com/spend-trends/accounting/month-end-close-process-checklist,"Month-End Close Process: Checklist, Best Practices, and More"
+ft-011,10,https://insightsoftware.com/blog/5-steps-to-a-better-close-with-cxo-multisource-reports/,5 steps to a better close
+ft-013,5,https://www.lpl.com/investors/investment-essentials/finding-researching-advisors/what-a-financial-advisor-actually-does.html,What Does a Financial Advisor Actually Do?
+ft-013,7,https://www.nerdwallet.com/financial-advisors/learn/what-does-a-financial-advisor-do,What Does a Financial Advisor Do?
+ft-013,8,https://wealthsimple.com/en-ca/learn/what-does-financial-advisor-do,What does a financial advisor do
+ft-014,1,https://finance.yahoo.com/news/not-advisors-equal-heres-real-154159741.html,The Real Difference Between Fiduciary and Financial Advisors
+ft-014,2,https://experian.com/blogs/ask-experian/fiduciary-vs-financial-advisor,Fiduciary vs. Financial Advisor: What's the Difference?
+ft-014,3,https://www.aol.com/finance/fiduciary-vs-financial-advisor-types-140051585.html,Fiduciary vs. financial advisor: How these types of advisors compare
+ft-014,4,https://www.bankrate.com/investing/fiduciary-vs-financial-advisor,Fiduciary vs financial advisor
+ft-014,6,https://smartasset.com/financial-advisor/fiduciary-vs-financial-advisor,Fiduciary vs financial advisor
+ft-014,7,https://www.moneycrashers.com/fiduciary-vs-financial-advisor/,Fiduciary vs financial advisor
+ft-016,1,https://sofi.com/learn/content/what-do-investment-bankers-do,What do investment bankers do
+ft-016,2,https://ca.finance.yahoo.com/news/what-do-investment-bankers-do-122212126.html,What do investment bankers do?
+ft-016,3,https://corporatefinanceinstitute.com/resources/career/what-do-investment-bankers-do,What Do Investment Bankers Do?
+ft-016,6,https://www.masterclass.com/articles/what-do-investment-bankers-do,What Do Investment Bankers Do? Definition and Career Guide
+ft-016,8,https://www.theforage.com/blog/careers/investment-banker,Investment banker
+ft-016,9,https://www.city.ac.uk/prospective-students/career-development/pathways/how-to-become-an-investment-banker,How to become an investment banker
+ft-017,1,https://medium.com/banking-at-michigan/an-introduction-to-the-major-valuation-techniques-aafa6ce02ff6,An Introduction to the Major Valuation Techniques
+ft-017,2,https://www.oreilly.com/library/view/investment-banking-valuation/9780470478196/,Investment Banking: Valuation (book)
+ft-017,4,https://www.corporatefinanceinstitute.com/resources/valuation/valuation-methods/,Valuation Methods
+ft-017,8,https://macabacus.com/learn/valuation-methods,Valuation Methods
+ft-017,9,https://www.evalueserve.com/wp-content/uploads/2026/03/Post-9-Valuations.pdf,Post 9 Valuations
+ft-017,10,https://streetofwalls.com/finance-training-courses/investment-banking-technical-training/valuation-techniques-overview/,Valuation Techniques Overview
+ft-019,1,https://wise.com/gb/blog/merger-acquistion-process,"The merger and acquisition process, from start to finish"
+ft-019,2,https://www.smartsheet.com/content/merger-and-acquisition-process,The Ultimate Guide to the M&A Process for Buyers and Sellers
+ft-019,3,https://wolterskluwer.com/en/expert-insights/10-key-phases-of-a-m-and-a-deal,10 key phases of an M&A deal
+ft-019,7,https://app.lucid.co/blog/how-to-plan-mergers-and-acquisitions,How to plan and execute successful mergers and acquisitions
+ft-019,8,https://corporatefinanceinstitute.com/resources/valuation/mergers-acquisitions-ma-process/,Mergers Acquisitions M&A Process
+ft-019,9,https://onlinedegrees.scu.edu/media/blog/mergers-and-acquisitions-analysis,Mergers and acquisitions analysis
+ft-019,10,https://www.oreilly.com/library/view/mergers-acquisitions/9781394169504/c03.xhtml,"Mergers & Acquisitions, chapter 3"
+ft-020,1,https://www.wolterskluwer.com/en/expert-insights/ma-transactions-8-essential-compliance-requirements,M&A transactions: 8 essential compliance requirements
+ft-020,3,https://legal.thomsonreuters.com/blog/m-and-a-due-diligence-checklist-for-public-and-private-deals,M&A due diligence checklist for public and private deals
+ft-020,4,https://wolterskluwer.com/en/expert-insights/creating-an-ma-due-diligence-checklist,Creating an M&A due diligence checklist
+ft-020,5,https://www.egnyte.com/guides/financial-services/mergers-acquisitions-due-diligence-checklist-investors-acquirers,M&A Due Diligence Checklist: What Investors and Acquirers Must Evaluate
+ft-020,6,https://legal.thomsonreuters.com/blog/mergers-and-acquisitions-due-diligence-guide/,Mergers and acquisitions due diligence guide
+ft-020,8,https://www.harvey.ai/en-US/blog/m-and-a-due-diligence-checklist,M&A due diligence checklist
+ft-020,9,https://www.diligent.com/insights/board-of-directors/mergers-acquisitions-due-diligence-checklist,Mergers & acquisitions due diligence checklist
+ft-020,10,https://pro.bloomberglaw.com/insights/contracts/ma-due-diligence-checklist/,M&A due diligence checklist
+ft-022,1,https://gusto.com/resources/glossary/venture-capital,What is venture capital?
+ft-022,2,https://www.nerdwallet.com/article/small-business/venture-capital,How Venture Capital Works
+ft-022,3,https://www.svb.com/startup-insights/vc-relations/what-is-venture-capital/,What is venture capital
+ft-022,6,https://corporatefinanceinstitute.com/resources/knowledge/trading-investing/venture-capital-investing/,Venture capital investing
+ft-022,7,https://www.nerdwallet.com/investing/learn/venture-capital,Venture Capital: How It Works and How to Invest
+ft-022,10,https://www.investing.com/academy/trading/what-is-venture-capital/,What is venture capital
+ft-023,1,https://mercury.com/blog/the-venture-capital-term-sheet,The venture capital term sheet
+ft-023,2,https://www.oreilly.com/library/view/venture-deals-3rd/9781119259756/c03.xhtml,"Venture Deals, chapter 3: Overview of the Term Sheet"
+ft-023,3,https://www.fool.com/the-ascent/small-business/articles/term-sheet/,How to Read Your Term Sheet
+ft-023,4,https://americanexpress.com/en-us/business/trends-and-insights/infographics/the-vc-term-sheet-decoded,The VC term sheet decoded
+ft-023,5,https://www.svb.com/startup-insights/vc-relations/venture-capital-term-sheets/,Venture capital term sheets
+ft-023,6,https://www.svb.com/startup-insights/raising-capital/read-startup-term-sheet/,Read a startup term sheet
+ft-023,8,https://www.netsuite.com/portal/resource/articles/business-strategy/term-sheet.shtml,Term sheet
+ft-025,1,https://www.salesforce.com/au/financial-services/financial-risk-management/,The fundamentals of financial risk management
+ft-025,3,https://www.business.qld.gov.au/running-business/finance/essentials/risks,Manage financial risks
+ft-025,4,https://www.netsuite.com/portal/resource/articles/financial-management/financial-risk-management.shtml,Financial risk management
+ft-025,5,https://corporatefinanceinstitute.com/resources/risk-management/financial-risk-management-strategies/,Financial risk management strategies
+ft-025,7,https://blog.hubspot.com/the-hustle/financial-risk,How To Manage Financial Risk
+ft-025,8,https://www.techtarget.com/news/What-is-financial-risk-management/846847/,What is financial risk management
+ft-026,2,https://www.smartsheet.com/content/enterprise-risk-management-framework-model,Enterprise Risk Management Frameworks and Models
+ft-026,5,https://techtarget.com/searchcio/feature/Implementing-an-enterprise-risk-management-framework,ISO 31000 vs. COSO: Comparing risk management standards
+ft-026,7,https://www.umt.edu/internal-audit/enterprise-risk-management/coso-erm-overview.pdf,COSO ERM overview
+ft-026,8,https://www.oracle.com/erp/risk-management/what-is-enterprise-risk-management/,What is enterprise risk management (ERM)?
+ft-026,9,https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.1303.pdf,NIST SP 1303
+ft-026,10,https://www.stjohns.edu/sites/default/files/2023-08/ERM-Frameworks%20Elements%20and%20Integration%202018.pdf,ERM Frameworks: Elements and Integration
+ft-028,1,https://stripe.com/en-hk/resources/more/corporate-treasury-management-101-what-it-is-how-it-works-and-why-it-matters,"Corporate treasury management: What it is, how it works, and why it matters"
+ft-028,5,https://aspireapp.com/en-us/blog/corporate-treasury,"Corporate Treasury Explained: How Founders Manage Cash, Risk & Scale"
+ft-028,6,https://prioritycommerce.com/resource-center/what-is-corporate-treasury/,What is corporate treasury
+ft-028,8,https://accountingtools.com/articles/treasury-functions,Treasury functions
+ft-028,10,https://www.toptal.com/management-consultants/treasury-manager/treasury-management-best-practices,Treasury management best practices
+ft-029,2,https://www.financialprofessionals.org/topics/treasury/cashforecasting,Cash Forecasting
+ft-029,4,https://www.financialprofessionals.org/training-resources/resources/articles/Details/what-is-cash-forecasting,What is cash forecasting
+ft-029,5,https://www.financialprofessionals.org/training-resources/resources/articles/details/fundamentals-and-best-practices-of-cash-forecasting-for-2023,Fundamentals and best practices of cash forecasting for 2023
+ft-029,7,https://treasury.ripple.com/posts/cash-flow-forecasting-a-comprehensive-guide,"Cash Flow Forecasting Guide: Methods, Best Practices and Process Steps"
+ft-029,9,https://treasury.ripple.com/posts/the-four-most-popular-time-series-cash-forecasting-methods,The four most popular time series cash forecasting methods

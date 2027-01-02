@@ -1,0 +1,51 @@
+{
+  "request": {
+    "contents": [
+      {
+        "role": "user",
+        "parts": [
+          {
+            "text": "how to create a budget for a small business"
+          }
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "google_search": {}
+      }
+    ]
+  },
+  "response": {
+    "candidates": [
+      {
+        "content": {
+          "parts": [
+            {
+              "text": "Creating a budget for a small business gives you a clear picture of your cash flow, helps you plan for growth, and prevents surprise shortfalls. \n\nHere is a step-by-step guide to building an effective, actionable business budget:\n\n---\n\n### Step 1: Total Up Your Revenue Sources\nBegin by estimating how much money is coming into the business each month. If you are an established business, review sales data from the past 12 months. If you are a startup, base this on market research and conservative projections.\n\n* **Examples:** Product sales, service retainers, consulting fees, affiliate income, investment/interest gains.\n* **Tip:** Distinguish between *gross revenue* (total sales) and *net revenue* (what actually lands in your bank after discounts, refunds, and processing fees).\n\n---\n\n### Step 2: Identify Your Fixed Costs\nFixed costs are recurring expenses that stay the same regardless of how much you sell or produce. \n\n* **Examples:**\n  * Rent or mortgage for office/retail space\n  * Full-time salaries and payroll taxes\n  * Business insurance\n  * Software subscriptions and SaaS tools (e.g., accounting, CRM, web hosting)\n  * Loan repayments\n  * Legal and accounting retainer fees\n\n---\n\n### Step 3: Estimate Your Variable Costs\nVariable costs fluctuate directly with your sales or production volume. When business is booming, these go up; during slow months, they drop.\n\n* **Examples:**\n  * Raw materials and inventory\n  * Hourly contractor/freelancer fees\n  * Shipping, packaging, and logistics\n  * Payment processing fees (e.g., Stripe, PayPal)\n  * Utilities (electricity, water, heating)\n  * Marketing, advertising, and sales commissions\n\n---\n\n### Step 4: Plan for One-Time & Capital Expenses\nOne-time costs can derail a budget if not planned for in advance. Estimate large purchases you plan to make over the next 6 to 12 months.\n\n* **Examples:**\n  * New laptops, machinery, or office furniture\n  * Website redesign or branding overhaul\n  * Equipment repairs and maintenance\n  * Annual permits and business licenses\n\n---\n\n### Step 5: Build in an Emergency Buffer\nEvery business experiences seasonality, late-paying clients, or surprise expenses. \n* Add a line item for **contingency savings** (typically 5% to 10% of total monthly expenses).\n* Aim to build a cash reserve covering **3 to 6 months of operating expenses**.\n\n---\n\n### Step 6: Assemble the Budget & Calculate Net Income\nCombine your figures using the basic formula:\n\n$$\\text{Net Income (Profit/Loss)} = \\text{Total Revenue} - (\\text{Fixed Costs} + \\text{Variable Costs} + \\text{One-Time Costs})$$\n\n* **If positive:** You have a net profit. Decide how much to reinvest in growth, save in reserves, or take as owner's distribution.\n* **If negative:** You are operating at a deficit. Look at variable costs you can trim, negotiate fixed vendor contracts, or refine your sales strategy.\n\n---\n\n### Step 7: Track Variance (Budget vs. Actuals)\nA budget is a living document, not a \"set-it-and-forget-it\" file. \n\n* **Monthly Review:** At the end of every month, compare your **projected numbers** against your **actual numbers** (known as *variance analysis*).\n* **Adjust:** If your marketing spend was $500 over budget or a supplier increased prices, update your projections for the coming months so your forecasts remain accurate.\n\n---\n\n### Practical Tools to Get Started\n* **Spreadsheets:** Google Sheets or Microsoft Excel (free templates are widely available under \"Small Business Operating Budget\").\n* **Accounting Software:** QuickBooks Online, Xero, FreshBooks, or Wave (many have built-in budgeting tools that automatically pull transaction data from your bank).\n\n---\n\n### 3 Golden Rules for Small Business Budgeting\n1. **Be conservative on revenue, liberal on expenses:** It is always better to be pleasantly surprised by higher revenue than caught short by unexpected costs.\n2. **Never mix personal and business finances:** Keep separate bank accounts and credit cards to ensure your numbers are clean and audit-ready.\n3. **Watch cash flow timing:** A profitable month on paper can still lead to a cash crisis if clients take 60 days to pay invoices while your bills are due in 15 days. Budget for when money *enters* the account, not just when you send the invoice.",
+              "thoughtSignature": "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"
+            }
+          ],
+          "role": "model"
+        },
+        "finishReason": "STOP",
+        "index": 0
+      }
+    ],
+    "usageMetadata": {
+      "promptTokenCount": 10,
+      "candidatesTokenCount": 978,
+      "totalTokenCount": 1412,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 10
+        }
+      ],
+      "thoughtsTokenCount": 424,
+      "serviceTier": "standard"
+    },
+    "modelVersion": "gemini-3.8-flash",
+    "responseId": "Bb8ua-f6NPDe_uMPtcrTkQo"
+  }
+}
